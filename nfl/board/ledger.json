@@ -12922,5 +12922,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_12_LV_CLE:RLM:spread:home",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team": "CLE",
+  "pid": null,
+  "game_id": "2026_12_LV_CLE",
+  "week": 12,
+  "matchup": "LV @ CLE",
+  "kickoff": "Sun Nov 29, 8:20 PM ET",
+  "pick": "CLE -5.5",
+  "line": -5.5,
+  "odds": -115,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "70% of bets on LV, line moved +4.5 \u2192 +5.5 for LV",
+  "limit": null,
+  "model_line": -4.5,
+  "flagged": "2026-11-28T18:17:30.090774-05:00",
+  "kickoff_iso": "2026-11-29T20:20:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
