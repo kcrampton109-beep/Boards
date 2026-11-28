@@ -47141,8 +47141,12 @@
   "opener": 141.5,
   "grp": "mid-major",
   "limit": 140.5,
-  "status": "open",
-  "gap_open": 6.2
+  "status": "W",
+  "gap_open": 6.2,
+  "close": 140.5,
+  "clv": 1.0,
+  "units": 0.87,
+  "final": "Fordham 63 - Harvard 60"
  },
  {
   "id": "401929172|spread|68",
@@ -47488,8 +47492,12 @@
   "opener": 28.5,
   "grp": "low-major",
   "limit": 27.0,
-  "status": "open",
-  "gap_open": 4.9
+  "status": "W",
+  "gap_open": 4.9,
+  "close": 18.5,
+  "clv": 10.0,
+  "units": 0.909,
+  "final": "The Citadel 89 - High Point 95"
  },
  {
   "id": "401920728|spread|2294",
@@ -47514,8 +47522,12 @@
   "opener": -31.0,
   "grp": "power 6",
   "limit": -31.5,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "W",
+  "gap_open": 3.8,
+  "close": -32.5,
+  "clv": 1.0,
+  "units": 0.862,
+  "final": "Prairie View A&M 47 - Iowa 88"
  },
  {
   "id": "401919736|total|over",
@@ -47648,8 +47660,12 @@
   "opener": -1.5,
   "grp": "low-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 0.4
+  "status": "W",
+  "gap_open": 0.4,
+  "close": 0.0,
+  "clv": 1.5,
+  "units": 0.909,
+  "final": "Central Connecticut 49 - Navy 50"
  },
  {
   "id": "401911242|spread|257",
@@ -47700,8 +47716,12 @@
   "opener": 9.5,
   "grp": "mid-major",
   "limit": 10.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "W",
+  "gap_open": 2.2,
+  "close": 10.5,
+  "clv": 0.0,
+  "units": 0.847,
+  "final": "Lehigh 82 - Pepperdine 88"
  },
  {
   "id": "401911381|spread|2127",
@@ -47808,8 +47828,12 @@
   "opener": 3.0,
   "grp": "low-major",
   "limit": 3.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": 1.5,
+  "clv": 2.0,
+  "units": 0.87,
+  "final": "Manhattan 86 - Morgan State 60"
  },
  {
   "id": "401926218|spread|2198",
@@ -47860,8 +47884,12 @@
   "opener": 140.5,
   "grp": "low-major",
   "limit": 136.0,
-  "status": "open",
-  "gap_open": 0.6
+  "status": "W",
+  "gap_open": 0.6,
+  "close": 136.0,
+  "clv": 1.5,
+  "units": 0.893,
+  "final": "North Carolina Central 69 - Gardner-Webb 82"
  },
  {
   "id": "401921245|total|over",
@@ -47886,8 +47914,12 @@
   "opener": 131.5,
   "grp": "low-major",
   "limit": 126.5,
-  "status": "open",
-  "gap_open": 0.2
+  "status": "L",
+  "gap_open": 0.2,
+  "close": 126.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Central Connecticut 49 - Navy 50"
  },
  {
   "id": "401920139|total|over",
@@ -47938,8 +47970,12 @@
   "opener": 19.0,
   "grp": "mid-major",
   "limit": 21.5,
-  "status": "open",
-  "gap_open": 0.6
+  "status": "L",
+  "gap_open": 0.6,
+  "close": 22.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Marist 42 - George Mason 75"
  },
  {
   "id": "401929413|spread|2571",
@@ -48016,8 +48052,12 @@
   "opener": -16.5,
   "grp": "mid-major",
   "limit": -13.5,
-  "status": "open",
-  "gap_open": 0.4
+  "status": "L",
+  "gap_open": 0.4,
+  "close": -13.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "North Florida 93 - Columbia 89"
  },
  {
   "id": "401920890|spread|2550",
@@ -48157,8 +48197,8 @@
   "bets": 827,
   "moved": 1.0,
   "mins": 18,
-  "close": 21.0,
-  "clv": 6.5,
+  "close": 27.0,
+  "clv": 0.5,
   "units": 0.909,
   "final": "Alcorn State 77 - Georgia Tech 97"
  },
