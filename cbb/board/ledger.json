@@ -47976,5 +47976,31 @@
   "limit": 148.0,
   "status": "open",
   "gap_open": 3.7
+ },
+ {
+  "id": "401922224|spread|171",
+  "base": "401922224|spread|171",
+  "flagged": "2026-11-28T10:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401922224,
+  "matchup": "North Florida @ Columbia",
+  "kickoff": "2026-11-28T14:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 171,
+  "pick": "Columbia -13.5",
+  "book": "FD",
+  "line": -13.5,
+  "odds": -106.0,
+  "stake": 1.0,
+  "edge": 3.4,
+  "model": 16.9,
+  "opener": -16.5,
+  "grp": "mid-major",
+  "limit": -13.5,
+  "status": "open",
+  "gap_open": 0.4
  }
 ]
