@@ -613,12 +613,12 @@
    }
   },
   "2026_12_CAR_TB": {
-   "ts": "2026-11-28T08:47:46.623619-05:00",
+   "ts": "2026-11-28T12:17:33.248004-05:00",
    "wx": {
     "wind": 6.4,
     "gust": 10.7,
     "temp": 67.0,
-    "precip": 12
+    "precip": 17
    }
   }
  },
@@ -7732,7 +7732,7 @@
    }
   },
   "291004": {
-   "ts": "2026-11-28T08:47:46.623619-05:00",
+   "ts": "2026-11-28T12:17:33.248004-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -7770,12 +7770,12 @@
      "name": "Treylon Burks",
      "FD": 320
     },
-    "austin ekeler": {
-     "name": "Austin Ekeler",
-     "FD": 360
-    },
     "rachaad white": {
      "name": "Rachaad White",
+     "FD": 370
+    },
+    "austin ekeler": {
+     "name": "Austin Ekeler",
      "FD": 370
     },
     "josh johnson": {
@@ -7804,7 +7804,7 @@
     },
     "elijah higgins": {
      "name": "Elijah Higgins",
-     "FD": 850
+     "FD": 800
     },
     "zay jones": {
      "name": "Zay Jones",
@@ -7824,6 +7824,10 @@
     },
     "luke mccaffrey": {
      "name": "Luke McCaffrey",
+     "FD": 1300
+    },
+    "robert henry": {
+     "name": "Robert Henry",
      "FD": 1300
     },
     "hunter long": {
