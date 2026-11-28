@@ -47794,5 +47794,31 @@
   "limit": 3.5,
   "status": "open",
   "gap_open": 3.0
+ },
+ {
+  "id": "401926218|spread|2198",
+  "base": "401926218|spread|2198",
+  "flagged": "2026-11-28T08:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401926218,
+  "matchup": "Tennessee Tech @ Eastern Kentucky",
+  "kickoff": "2026-11-28T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2198,
+  "pick": "Eastern Kentucky +5.5",
+  "book": "FD",
+  "line": 5.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.9,
+  "model": -1.6,
+  "opener": 3.5,
+  "grp": "mid-major",
+  "limit": 5.0,
+  "status": "open",
+  "gap_open": 1.9
  }
 ]
