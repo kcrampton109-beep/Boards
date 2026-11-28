@@ -47111,8 +47111,12 @@
   "opener": 155.5,
   "grp": "power 6",
   "limit": 154.5,
-  "status": "open",
-  "gap_open": 6.3
+  "status": "L",
+  "gap_open": 6.3,
+  "close": 157.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Siena 89 - Seton Hall 92"
  },
  {
   "id": "401911202|total|under",
@@ -47454,8 +47458,12 @@
   "opener": 162.5,
   "grp": "power 6",
   "limit": 162.5,
-  "status": "open",
-  "gap_open": 5.3
+  "status": "L",
+  "gap_open": 5.3,
+  "close": 164.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Alcorn State 77 - Georgia Tech 97"
  },
  {
   "id": "401920415|spread|2643",
@@ -47610,8 +47618,12 @@
   "opener": 138.0,
   "grp": "low-major",
   "limit": 135.5,
-  "status": "open",
-  "gap_open": 2.7
+  "status": "L",
+  "gap_open": 2.7,
+  "close": 133.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Hampton 54 - Radford 74"
  },
  {
   "id": "401921245|spread|2426",
@@ -47766,8 +47778,12 @@
   "opener": -1.5,
   "grp": "low-major",
   "limit": 0.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "W",
+  "gap_open": 1.1,
+  "close": -2.5,
+  "clv": 4.0,
+  "units": 0.847,
+  "final": "Hampton 54 - Radford 74"
  },
  {
   "id": "401924779|spread|2363",
@@ -48026,8 +48042,12 @@
   "opener": -17.5,
   "grp": "power 6",
   "limit": -16.0,
-  "status": "open",
-  "gap_open": 1.7
+  "status": "L",
+  "gap_open": 1.7,
+  "close": -14.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Siena 89 - Seton Hall 92"
  },
  {
   "id": "401919736|spread|71",
@@ -48130,13 +48150,17 @@
   "opener": 27.5,
   "grp": "power 6",
   "limit": 27.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 88,
   "bets": 827,
   "moved": 1.0,
-  "mins": 18
+  "mins": 18,
+  "close": 21.0,
+  "clv": 6.5,
+  "units": 0.909,
+  "final": "Alcorn State 77 - Georgia Tech 97"
  },
  {
   "id": "401926796|total|over",
@@ -48220,5 +48244,57 @@
   "limit": 147.0,
   "status": "open",
   "gap_open": 0.7
+ },
+ {
+  "id": "401921098|total|under",
+  "base": "401921098|total|under",
+  "flagged": "2026-11-28T15:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401921098,
+  "matchup": "Rice @ Arkansas State",
+  "kickoff": "2026-11-29T14:00:00-05:00",
+  "tier": "NOV",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 168.5",
+  "book": "FD",
+  "line": 168.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.4,
+  "model": 163.1,
+  "opener": 169.5,
+  "grp": "mid-major",
+  "limit": 168.5,
+  "status": "open",
+  "gap_open": 6.4
+ },
+ {
+  "id": "401919043|total|under",
+  "base": "401919043|total|under",
+  "flagged": "2026-11-28T15:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401919043,
+  "matchup": "Tennessee State @ Oklahoma State",
+  "kickoff": "2026-11-29T15:00:00-05:00",
+  "tier": "NOV",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 170.5",
+  "book": "FD",
+  "line": 170.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.8,
+  "model": 164.7,
+  "opener": 170.5,
+  "grp": "power 6",
+  "limit": 170.0,
+  "status": "open",
+  "gap_open": 5.8
  }
 ]
