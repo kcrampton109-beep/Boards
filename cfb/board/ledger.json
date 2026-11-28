@@ -20770,5 +20770,28 @@
   "grp": "FCS-FCS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401860926|total|under|wx",
+  "base": "401860926|total|under|wx",
+  "flagged": "2026-11-28T10:07-05:00",
+  "season": 2026,
+  "week": 13,
+  "game_id": 401860926,
+  "matchup": "Boise State @ Colorado State",
+  "kickoff": "2026-11-28 18:00:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "under",
+  "pick": "Under 76.5 (wind 16 mph)",
+  "book": "DK",
+  "line": 76.5,
+  "odds": -105.0,
+  "stake": 0.5,
+  "edge": 16.2,
+  "model": null,
+  "grp": "FBS",
+  "limit": null,
+  "status": "open"
  }
 ]
