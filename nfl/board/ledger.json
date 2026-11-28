@@ -12894,5 +12894,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_12_NO_CIN:TD:td:00-0039373",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "NO",
+  "pid": "00-0039373",
+  "game_id": "2026_12_NO_CIN",
+  "week": 12,
+  "matchup": "NO @ CIN",
+  "kickoff": "Sun Nov 29, 1:00 PM ET",
+  "pick": "Audric Estime anytime TD",
+  "line": null,
+  "odds": 600,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.09,
+  "note": "model 23% vs FD 14%",
+  "limit": null,
+  "model_line": -9.8,
+  "flagged": "2026-11-28T13:47:42.488429-05:00",
+  "kickoff_iso": "2026-11-29T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
