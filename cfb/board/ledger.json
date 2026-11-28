@@ -19852,7 +19852,11 @@
   "model": -16.7,
   "grp": "FBS",
   "limit": -11.5,
-  "status": "open"
+  "status": "W",
+  "clv": -1.5,
+  "close": -10.0,
+  "units": 0.943,
+  "final": "Michigan 0 - Ohio State 45"
  },
  {
   "id": "401856756|spread|away|m",
@@ -19902,7 +19906,11 @@
   "model": -5.7,
   "grp": "FBS",
   "limit": -0.5,
-  "status": "open"
+  "status": "L",
+  "clv": 4.0,
+  "close": -2.5,
+  "units": -1.0,
+  "final": "Louisville 21 - Kentucky 24"
  },
  {
   "id": "401856761|moneyline|away|m",
@@ -19925,7 +19933,9 @@
   "model": 64.3,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "Louisville 21 - Kentucky 24"
  },
  {
   "id": "401858540|total|over|m",
@@ -19948,7 +19958,11 @@
   "model": 46.7,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 0.0,
+  "close": 37.5,
+  "units": 0.455,
+  "final": "Michigan 0 - Ohio State 45"
  },
  {
   "id": "401858543|spread|home|m",
@@ -20347,7 +20361,11 @@
   "model": 53.9,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 0.0,
+  "close": 44.5,
+  "units": -0.5,
+  "final": "UConn 17 - Wyoming 10"
  },
  {
   "id": "401934095|total|over|m",
@@ -20370,7 +20388,11 @@
   "model": 60.0,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": -1.0,
+  "close": 51.5,
+  "units": 0.455,
+  "final": "Harvard 41 - Monmouth 34"
  },
  {
   "id": "401934096|spread|away|m",
@@ -20393,7 +20415,11 @@
   "model": 6.8,
   "grp": "FCS-FCS",
   "limit": 10.0,
-  "status": "open"
+  "status": "W",
+  "clv": -2.5,
+  "close": 12.5,
+  "units": 0.435,
+  "final": "Idaho State 38 - North Dakota 41"
  },
  {
   "id": "401934100|spread|away|m",
@@ -20416,7 +20442,11 @@
   "model": 15.8,
   "grp": "FCS-FCS",
   "limit": 21.0,
-  "status": "open"
+  "status": "W",
+  "clv": 0.0,
+  "close": 21.5,
+  "units": 0.909,
+  "final": "Dayton 13 - Tennessee Tech 31"
  },
  {
   "id": "401934102|spread|away|m",
@@ -20516,7 +20546,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 53.5,
+  "units": 0.455,
+  "final": "Louisville 21 - Kentucky 24"
  },
  {
   "id": "401861969|total|under|wx",
@@ -20539,7 +20573,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 44.5,
+  "units": 0.435,
+  "final": "UConn 17 - Wyoming 10"
  },
  {
   "id": "401934095|total|under|wx",
@@ -20562,7 +20600,11 @@
   "model": null,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 1.0,
+  "close": 51.5,
+  "units": -0.5,
+  "final": "Harvard 41 - Monmouth 34"
  },
  {
   "id": "401856875|total|under|wx",
@@ -20585,7 +20627,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 5.0,
+  "close": 45.5,
+  "units": -0.5,
+  "final": "UCF 28 - Colorado 47"
  },
  {
   "id": "401862843|total|under|wx",
@@ -20631,7 +20677,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 2.0,
+  "close": 45.5,
+  "units": -0.5,
+  "final": "Army 35 - Rice 17"
  },
  {
   "id": "401861969|total|under|wx|WEATHER",
@@ -20654,7 +20704,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 44.5,
+  "units": 0.87,
+  "final": "UConn 17 - Wyoming 10"
  },
  {
   "id": "401856875|total|under|wx|WEATHER",
@@ -20677,7 +20731,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 3.0,
+  "close": 45.5,
+  "units": -1.0,
+  "final": "UCF 28 - Colorado 47"
  },
  {
   "id": "401934102|spread|away|m|FCS",
@@ -20746,7 +20804,11 @@
   "model": 6.8,
   "grp": "FCS-FCS",
   "limit": 12.0,
-  "status": "open"
+  "status": "W",
+  "clv": 0.0,
+  "close": 12.5,
+  "units": 0.917,
+  "final": "Idaho State 38 - North Dakota 41"
  },
  {
   "id": "401934096|moneyline|away|m",
@@ -20769,7 +20831,9 @@
   "model": 33.1,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "Idaho State 38 - North Dakota 41"
  },
  {
   "id": "401860926|total|under|wx",
@@ -20815,6 +20879,10 @@
   "model": 0.9,
   "grp": "FBS",
   "limit": 6.0,
-  "status": "open"
+  "status": "L",
+  "clv": 0.0,
+  "close": 6.0,
+  "units": -0.5,
+  "final": "Kansas State 20 - Iowa State 38"
  }
 ]
