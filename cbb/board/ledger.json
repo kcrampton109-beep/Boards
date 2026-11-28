@@ -48002,5 +48002,31 @@
   "limit": -13.5,
   "status": "open",
   "gap_open": 0.4
+ },
+ {
+  "id": "401920890|spread|2550",
+  "base": "401920890|spread|2550",
+  "flagged": "2026-11-28T10:42-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401920890,
+  "matchup": "Siena @ Seton Hall",
+  "kickoff": "2026-11-28T12:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2550,
+  "pick": "Seton Hall -15.5",
+  "book": "DK",
+  "line": -15.5,
+  "odds": -113.0,
+  "stake": 1.0,
+  "edge": 3.7,
+  "model": 19.2,
+  "opener": -17.5,
+  "grp": "power 6",
+  "limit": -16.0,
+  "status": "open",
+  "gap_open": 1.7
  }
 ]
