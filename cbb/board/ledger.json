@@ -48080,5 +48080,31 @@
   "limit": 138.5,
   "status": "open",
   "gap_open": 0.1
+ },
+ {
+  "id": "401912232|spread|349",
+  "base": "401912232|spread|349",
+  "flagged": "2026-11-28T12:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401912232,
+  "matchup": "Rider @ Army",
+  "kickoff": "2026-11-28T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 349,
+  "pick": "Army -6.5",
+  "book": "DK",
+  "line": -6.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": 9.7,
+  "opener": -8.5,
+  "grp": "low-major",
+  "limit": -6.5,
+  "status": "open",
+  "gap_open": 1.2
  }
 ]
