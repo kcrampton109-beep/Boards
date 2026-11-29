@@ -604,12 +604,12 @@
    }
   },
   "2026_12_LV_CLE": {
-   "ts": "2026-11-29T13:17:37.578181-05:00",
+   "ts": "2026-11-29T16:47:36.103356-05:00",
    "wx": {
-    "wind": 9.8,
-    "gust": 31.1,
+    "wind": 13.6,
+    "gust": 28.0,
     "temp": 47.0,
-    "precip": 98
+    "precip": 94
    }
   },
   "2026_12_CAR_TB": {
@@ -7893,7 +7893,7 @@
    }
   },
   "291002": {
-   "ts": "2026-11-29T13:17:37.578181-05:00",
+   "ts": "2026-11-29T16:47:36.103356-05:00",
    "odds": {
     "quinshon judkins": {
      "name": "Quinshon Judkins",
@@ -7915,12 +7915,12 @@
      "name": "Jerry Jeudy",
      "FD": 340
     },
-    "michael mayer": {
-     "name": "Michael Mayer",
-     "FD": 360
-    },
     "deshaun watson": {
      "name": "Deshaun Watson",
+     "FD": 370
+    },
+    "michael mayer": {
+     "name": "Michael Mayer",
      "FD": 370
     },
     "jack bech": {
@@ -7959,16 +7959,16 @@
      "name": "Blake Whiteheart",
      "FD": 1000
     },
+    "tylan wallace": {
+     "name": "Tylan Wallace",
+     "FD": 1200
+    },
     "malachi corley": {
      "name": "Malachi Corley",
      "FD": 1300
     },
     "isaiah bond": {
      "name": "Isaiah Bond",
-     "FD": 1300
-    },
-    "tylan wallace": {
-     "name": "Tylan Wallace",
      "FD": 1300
     },
     "raheim sanders": {
@@ -7981,7 +7981,7 @@
     },
     "connor heyward": {
      "name": "Connor Heyward",
-     "FD": 1900
+     "FD": 1600
     },
     "carsen ryan": {
      "name": "Carsen Ryan",
@@ -7989,7 +7989,7 @@
     },
     "dylan laube": {
      "name": "Dylan Laube",
-     "FD": 2500
+     "FD": 2700
     },
     "carter runyon": {
      "name": "Carter Runyon",
@@ -8009,16 +8009,16 @@
     },
     "dareke young": {
      "name": "Dareke Young",
-     "FD": 6000
+     "FD": 5500
     }
    }
   },
   "291007": {
-   "ts": "2026-11-29T13:17:37.578181-05:00",
+   "ts": "2026-11-29T16:47:36.103356-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
-     "FD": -125
+     "FD": -130
     },
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -8026,7 +8026,7 @@
     },
     "emeka egbuka": {
      "name": "Emeka Egbuka",
-     "FD": 165
+     "FD": 170
     },
     "tetairoa mcmillan": {
      "name": "Tetairoa McMillan",
@@ -8038,27 +8038,27 @@
     },
     "kenneth gainwell": {
      "name": "Kenneth Gainwell",
-     "FD": 300
+     "FD": 290
     },
     "cade otton": {
      "name": "Cade Otton",
-     "FD": 320
-    },
-    "ted hurst": {
-     "name": "Ted Hurst III",
-     "FD": 350
+     "FD": 330
     },
     "darren waller": {
      "name": "Darren Waller",
      "FD": 360
     },
-    "chris godwin": {
-     "name": "Chris Godwin",
-     "FD": 380
+    "ted hurst": {
+     "name": "Ted Hurst III",
+     "FD": 370
     },
     "tommy tremble": {
      "name": "Tommy Tremble",
      "FD": 380
+    },
+    "chris godwin": {
+     "name": "Chris Godwin",
+     "FD": 390
     },
     "tez johnson": {
      "name": "Tez Johnson",
@@ -8072,16 +8072,16 @@
      "name": "Tampa Bay Defense",
      "FD": 600
     },
+    "mitchell evans": {
+     "name": "Mitchell Evans",
+     "FD": 650
+    },
     "trevor etienne": {
      "name": "Trevor Etienne",
      "FD": 700
     },
     "jonathon brooks": {
      "name": "Jonathon Brooks",
-     "FD": 700
-    },
-    "mitchell evans": {
-     "name": "Mitchell Evans",
      "FD": 700
     },
     "bryce young": {
@@ -8120,12 +8120,12 @@
      "name": "Ko Kieft",
      "FD": 2700
     },
-    "kameron johnson": {
-     "name": "Kameron Johnson",
-     "FD": 3300
-    },
     "feleipe franks": {
      "name": "Feleipe Franks",
+     "FD": 3500
+    },
+    "kameron johnson": {
+     "name": "Kameron Johnson",
      "FD": 3500
     },
     "jatavion sanders": {
@@ -8134,11 +8134,11 @@
     },
     "anthony tyus": {
      "name": "Anthony Tyus III",
-     "FD": 4000
+     "FD": 4500
     },
     "aj dillon": {
      "name": "AJ Dillon",
-     "FD": 4000
+     "FD": 4500
     }
    }
   },
@@ -8180,6 +8180,14 @@
   },
   "291016": {
    "ts": "2026-11-29T16:17:33.816293-05:00",
+   "odds": {}
+  },
+  "291018": {
+   "ts": "2026-11-29T16:47:36.103356-05:00",
+   "odds": {}
+  },
+  "291019": {
+   "ts": "2026-11-29T16:47:36.103356-05:00",
    "odds": {}
   }
  }
