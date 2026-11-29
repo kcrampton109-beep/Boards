@@ -49103,5 +49103,31 @@
   "bets": 257,
   "moved": 2.0,
   "mins": 318
+ },
+ {
+  "id": "401917984|spread|2655",
+  "base": "401917984|spread|2655",
+  "flagged": "2026-11-29T09:42-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401917984,
+  "matchup": "UL Monroe @ Tulane",
+  "kickoff": "2026-11-29T14:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2655,
+  "pick": "Tulane -8.5",
+  "book": "FD",
+  "line": -8.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.9,
+  "model": 12.4,
+  "opener": -10.5,
+  "grp": "mid-major",
+  "limit": -9.0,
+  "status": "open",
+  "gap_open": 1.9
  }
 ]
