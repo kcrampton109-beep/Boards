@@ -48543,8 +48543,12 @@
   "opener": 4.5,
   "grp": "low-major",
   "limit": 4.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "L",
+  "gap_open": 3.2,
+  "close": 4.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "New Hampshire 70 - Holy Cross 64"
  },
  {
   "id": "401922232|spread|2511",
@@ -48595,8 +48599,12 @@
   "opener": 9.5,
   "grp": "low-major",
   "limit": 9.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "L",
+  "gap_open": 3.1,
+  "close": 8.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "Central Connecticut 46 - Fairfield 71"
  },
  {
   "id": "401924764|total|over",
@@ -48621,8 +48629,12 @@
   "opener": 130.5,
   "grp": "low-major",
   "limit": 130.5,
-  "status": "open",
-  "gap_open": 5.1
+  "status": "L",
+  "gap_open": 5.1,
+  "close": 133.0,
+  "clv": 2.5,
+  "units": -1.0,
+  "final": "Central Connecticut 46 - Fairfield 71"
  },
  {
   "id": "401925830|spread|249",
@@ -48777,8 +48789,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": 0.5,
-  "status": "open",
-  "gap_open": 1.4
+  "status": "W",
+  "gap_open": 1.4,
+  "close": -9.5,
+  "clv": 11.0,
+  "units": 0.833,
+  "final": "West Georgia 72 - South Carolina Upstate 82"
  },
  {
   "id": "401924898|spread|328",
@@ -48881,13 +48897,17 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 77,
   "money": 76,
   "bets": 297,
   "moved": 1.0,
-  "mins": 798
+  "mins": 798,
+  "close": 5.5,
+  "clv": 2.0,
+  "units": 0.833,
+  "final": "Memphis 70 - Dayton 78"
  },
  {
   "id": "401922232|total|over",
@@ -49020,8 +49040,12 @@
   "opener": 136.5,
   "grp": "low-major",
   "limit": 140.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "W",
+  "gap_open": 1.1,
+  "close": 139.5,
+  "clv": 1.0,
+  "units": 0.926,
+  "final": "New Hampshire 70 - Holy Cross 64"
  },
  {
   "id": "rlm|401924745|spread|43",
@@ -49046,13 +49070,17 @@
   "opener": -8.5,
   "grp": "mid-major",
   "limit": -9.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 70,
   "money": 66,
   "bets": 297,
   "moved": 1.0,
-  "mins": 318
+  "mins": 318,
+  "close": -9.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Quinnipiac 56 - Yale 63"
  },
  {
   "id": "rlm|401917984|spread|2433",
@@ -49077,13 +49105,17 @@
   "opener": 10.5,
   "grp": "mid-major",
   "limit": 9.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 65,
   "money": 9,
   "bets": 297,
   "moved": 1.0,
-  "mins": 288
+  "mins": 288,
+  "close": 9.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "UL Monroe 68 - Tulane 88"
  },
  {
   "id": "rlm|401926869|spread|270",
@@ -49139,8 +49171,12 @@
   "opener": -10.5,
   "grp": "mid-major",
   "limit": -9.0,
-  "status": "open",
-  "gap_open": 1.9
+  "status": "W",
+  "gap_open": 1.9,
+  "close": -9.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "UL Monroe 68 - Tulane 88"
  },
  {
   "id": "rlm|401917905|spread|2698",
@@ -49165,13 +49201,17 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 81,
   "money": 7,
   "bets": 585,
   "moved": 3.0,
-  "mins": 167
+  "mins": 167,
+  "close": 9.5,
+  "clv": -11.0,
+  "units": -1.0,
+  "final": "West Georgia 72 - South Carolina Upstate 82"
  },
  {
   "id": "rlm|401924898|spread|167",
@@ -49227,13 +49267,17 @@
   "opener": 10.5,
   "grp": "low-major",
   "limit": 6.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 72,
   "money": 55,
   "bets": 530,
   "moved": 4.0,
-  "mins": 77
+  "mins": 77,
+  "close": 6.0,
+  "clv": 0.5,
+  "units": 1.0,
+  "final": "NJIT 103 - Sacred Heart 108"
  },
  {
   "id": "401921735|total|over",
@@ -49317,5 +49361,57 @@
   "bets": 833,
   "moved": 1.0,
   "mins": 47
+ },
+ {
+  "id": "401922213|total|over",
+  "base": "401922213|total|over",
+  "flagged": "2026-11-29T16:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401922213,
+  "matchup": "Florida Gulf Coast @ LSU New Orleans",
+  "kickoff": "2026-11-29T17:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 145.5",
+  "book": "DK",
+  "line": 145.5,
+  "odds": -114.0,
+  "stake": 1.0,
+  "edge": 5.6,
+  "model": 151.1,
+  "opener": 147.5,
+  "grp": "low-major",
+  "limit": 146.0,
+  "status": "open",
+  "gap_open": 3.6
+ },
+ {
+  "id": "401928625|spread|2623",
+  "base": "401928625|spread|2623",
+  "flagged": "2026-11-29T16:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401928625,
+  "matchup": "Lindenwood @ Missouri State",
+  "kickoff": "2026-11-30T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2623,
+  "pick": "Missouri State -7.5",
+  "book": "DK",
+  "line": -7.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": 10.8,
+  "opener": -8.5,
+  "grp": "mid-major",
+  "limit": -7.5,
+  "status": "open",
+  "gap_open": 2.3
  }
 ]
