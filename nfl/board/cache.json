@@ -613,12 +613,12 @@
    }
   },
   "2026_12_CAR_TB": {
-   "ts": "2026-11-28T18:47:37.752941-05:00",
+   "ts": "2026-11-28T22:17:34.527007-05:00",
    "wx": {
     "wind": 8.1,
-    "gust": 12.3,
+    "gust": 12.8,
     "temp": 64.0,
-    "precip": 20
+    "precip": 13
    }
   }
  },
@@ -7772,7 +7772,7 @@
    }
   },
   "291004": {
-   "ts": "2026-11-28T18:47:37.752941-05:00",
+   "ts": "2026-11-28T22:17:34.527007-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -7804,18 +7804,18 @@
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
-     "FD": 260
+     "FD": 270
     },
     "treylon burks": {
      "name": "Treylon Burks",
      "FD": 320
     },
-    "austin ekeler": {
-     "name": "Austin Ekeler",
-     "FD": 360
-    },
     "rachaad white": {
      "name": "Rachaad White",
+     "FD": 370
+    },
+    "austin ekeler": {
+     "name": "Austin Ekeler",
      "FD": 370
     },
     "josh johnson": {
@@ -7838,17 +7838,17 @@
      "name": "Washington Defense",
      "FD": 800
     },
-    "ben sinnott": {
-     "name": "Ben Sinnott",
-     "FD": 850
-    },
     "van jefferson": {
      "name": "Van Jefferson",
      "FD": 850
     },
+    "ben sinnott": {
+     "name": "Ben Sinnott",
+     "FD": 900
+    },
     "elijah higgins": {
      "name": "Elijah Higgins",
-     "FD": 850
+     "FD": 900
     },
     "zay jones": {
      "name": "Zay Jones",
@@ -7864,11 +7864,11 @@
     },
     "luke mccaffrey": {
      "name": "Luke McCaffrey",
-     "FD": 1300
+     "FD": 1400
     },
     "robert henry": {
      "name": "Robert Henry",
-     "FD": 1300
+     "FD": 1400
     },
     "hunter long": {
      "name": "Hunter Long",
