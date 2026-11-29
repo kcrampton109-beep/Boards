@@ -568,46 +568,46 @@
    }
   },
   "2026_12_NYJ_MIA": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "wx": {
-    "wind": 4.8,
-    "gust": 9.8,
+    "wind": 6.0,
+    "gust": 12.1,
     "temp": 76.0,
-    "precip": 6
+    "precip": 4
    }
   },
   "2026_12_TEN_JAX": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "wx": {
-    "wind": 4.2,
-    "gust": 15.2,
+    "wind": 6.5,
+    "gust": 19.2,
     "temp": 67.0,
-    "precip": 2
+    "precip": 5
    }
   },
   "2026_12_NO_CIN": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "wx": {
-    "wind": 11.7,
-    "gust": 30.2,
-    "temp": 49.0,
-    "precip": 90
+    "wind": 10.7,
+    "gust": 31.1,
+    "temp": 50.0,
+    "precip": 92
    }
   },
   "2026_12_SEA_SF": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "wx": {
-    "wind": 12.2,
-    "gust": 24.8,
-    "temp": 65.0,
-    "precip": 38
+    "wind": 12.9,
+    "gust": 25.5,
+    "temp": 66.0,
+    "precip": 36
    }
   },
   "2026_12_LV_CLE": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "wx": {
-    "wind": 11.5,
-    "gust": 29.1,
+    "wind": 11.0,
+    "gust": 27.3,
     "temp": 48.0,
     "precip": 100
    }
@@ -6804,27 +6804,27 @@
    }
   },
   "290998": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
-    "breece hall": {
-     "name": "Breece Hall",
-     "FD": 115
-    },
     "ollie gordon": {
      "name": "Ollie Gordon II",
      "FD": 110
     },
+    "breece hall": {
+     "name": "Breece Hall",
+     "FD": 120
+    },
     "garrett wilson": {
      "name": "Garrett Wilson",
-     "FD": 160
+     "FD": 165
     },
     "braelon allen": {
      "name": "Braelon Allen",
-     "FD": 190
+     "FD": 185
     },
     "adonai mitchell": {
      "name": "Adonai Mitchell",
-     "FD": 240
+     "FD": 250
     },
     "caleb douglas": {
      "name": "Caleb Douglas",
@@ -6836,15 +6836,15 @@
     },
     "mason taylor": {
      "name": "Mason Taylor",
-     "FD": 410
+     "FD": 420
     },
     "kenyon sadiq": {
      "name": "Kenyon Sadiq",
-     "FD": 410
+     "FD": 420
     },
     "greg dulcich": {
      "name": "Greg Dulcich",
-     "FD": 420
+     "FD": 430
     },
     "chris bell": {
      "name": "Chris Bell",
@@ -6860,27 +6860,27 @@
     },
     "miami defense": {
      "name": "Miami Defense",
-     "FD": 700
+     "FD": 750
     },
     "jaylen wright": {
      "name": "Jaylen Wright",
-     "FD": 750
+     "FD": 800
     },
     "kyle mccord": {
      "name": "Kyle McCord",
-     "FD": 850
+     "FD": 900
     },
     "geno smith": {
      "name": "Geno Smith",
-     "FD": 950
-    },
-    "tim patrick": {
-     "name": "Tim Patrick",
-     "FD": 1200
+     "FD": 1000
     },
     "will kacmarek": {
      "name": "Will Kacmarek",
      "FD": 1200
+    },
+    "tim patrick": {
+     "name": "Tim Patrick",
+     "FD": 1300
     },
     "kevin coleman": {
      "name": "Kevin Coleman Jr.",
@@ -6888,11 +6888,11 @@
     },
     "jeremy ruckert": {
      "name": "Jeremy Ruckert",
-     "FD": 1500
+     "FD": 1400
     },
     "jelani woods": {
      "name": "Jelani Woods",
-     "FD": 1500
+     "FD": 1400
     },
     "andrew beck": {
      "name": "Andrew Beck",
@@ -6900,52 +6900,52 @@
     },
     "isaiah davis": {
      "name": "Isaiah Davis",
-     "FD": 1900
-    },
-    "jalen tolbert": {
-     "name": "Jalen Tolbert",
-     "FD": 2500
+     "FD": 2000
     },
     "kaytron allen": {
      "name": "Kaytron Allen",
      "FD": 2700
     },
-    "dj herman": {
-     "name": "DJ Herman",
-     "FD": 3300
+    "jalen tolbert": {
+     "name": "Jalen Tolbert",
+     "FD": 2700
     },
     "justin joly": {
      "name": "Justin Joly",
+     "FD": 3500
+    },
+    "dj herman": {
+     "name": "DJ Herman",
      "FD": 3500
     },
     "seydou traore": {
      "name": "Seydou Traore",
      "FD": 3500
     },
-    "kene nwangwu": {
-     "name": "Kene Nwangwu",
-     "FD": 4000
-    },
     "malik mcclain": {
      "name": "Malik McClain",
      "FD": 4000
+    },
+    "kene nwangwu": {
+     "name": "Kene Nwangwu",
+     "FD": 4500
     }
    }
   },
   "291003": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "chris rodriguez": {
      "name": "Chris Rodriguez Jr.",
-     "FD": -180
+     "FD": -175
     },
     "jakobi meyers": {
      "name": "Jakobi Meyers",
-     "FD": 115
+     "FD": 120
     },
     "tony pollard": {
      "name": "Tony Pollard",
-     "FD": 115
+     "FD": 120
     },
     "josh cameron": {
      "name": "Josh Cameron",
@@ -6961,7 +6961,7 @@
     },
     "carnell tate": {
      "name": "Carnell Tate",
-     "FD": 270
+     "FD": 280
     },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
@@ -6969,7 +6969,7 @@
     },
     "travis hunter": {
      "name": "Travis Hunter",
-     "FD": 380
+     "FD": 390
     },
     "ameer abdullah": {
      "name": "Ameer Abdullah",
@@ -6977,30 +6977,30 @@
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
-     "FD": 430
+     "FD": 440
     },
     "nate boerkircher": {
      "name": "Nate Boerkircher",
-     "FD": 440
+     "FD": 450
     },
     "elic ayomanor": {
      "name": "Elic Ayomanor",
-     "FD": 450
+     "FD": 460
     },
     "chimere dike": {
      "name": "Chimere Dike",
-     "FD": 500
-    },
-    "quintin morris": {
-     "name": "Quintin Morris",
-     "FD": 550
-    },
-    "tanner koziol": {
-     "name": "Tanner Koziol",
      "FD": 550
     },
     "lequint allen": {
      "name": "LeQuint Allen Jr.",
+     "FD": 600
+    },
+    "quintin morris": {
+     "name": "Quintin Morris",
+     "FD": 600
+    },
+    "tanner koziol": {
+     "name": "Tanner Koziol",
      "FD": 600
     },
     "jacksonville defense": {
@@ -7009,19 +7009,19 @@
     },
     "tennessee defense": {
      "name": "Tennessee Defense",
-     "FD": 700
+     "FD": 750
     },
     "cam ward": {
      "name": "Cam Ward",
-     "FD": 700
+     "FD": 750
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
-     "FD": 800
+     "FD": 850
     },
     "daniel bellinger": {
      "name": "Daniel Bellinger",
-     "FD": 900
+     "FD": 950
     },
     "cj williams": {
      "name": "C.J. Williams",
@@ -7033,7 +7033,7 @@
     },
     "nicholas singleton": {
      "name": "Nicholas Singleton",
-     "FD": 1300
+     "FD": 1400
     },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
@@ -7045,20 +7045,20 @@
     },
     "kylen granson": {
      "name": "Kylen Granson",
-     "FD": 2700
+     "FD": 3000
     },
     "david martin-robinson": {
      "name": "David Martin-Robinson",
-     "FD": 2700
+     "FD": 3000
     }
    }
   },
   "291001": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "cam skattebo": {
      "name": "Cam Skattebo",
-     "FD": -135
+     "FD": -130
     },
     "jonathan taylor": {
      "name": "Jonathan Taylor",
@@ -7070,15 +7070,15 @@
     },
     "isaiah likely": {
      "name": "Isaiah Likely",
-     "FD": 185
+     "FD": 190
     },
     "anthony richardson": {
      "name": "Anthony Richardson",
-     "FD": 270
+     "FD": 280
     },
     "tyler warren": {
      "name": "Tyler Warren",
-     "FD": 320
+     "FD": 330
     },
     "malachi fields": {
      "name": "Malachi Fields",
@@ -7162,28 +7162,28 @@
     },
     "davon booth": {
      "name": "Davon Booth",
-     "FD": 2200
+     "FD": 2500
     },
     "chris manhertz": {
      "name": "Chris Manhertz",
-     "FD": 2500
-    },
-    "patrick ricard": {
-     "name": "Patrick Ricard",
      "FD": 2700
     },
     "nick westbrook-ikhine": {
      "name": "Nick Westbrook-Ikhine",
      "FD": 3000
+    },
+    "patrick ricard": {
+     "name": "Patrick Ricard",
+     "FD": 3000
     }
    }
   },
   "290999": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "derrick henry": {
      "name": "Derrick Henry",
-     "FD": -160
+     "FD": -155
     },
     "david montgomery": {
      "name": "David Montgomery",
@@ -7191,7 +7191,7 @@
     },
     "nico collins": {
      "name": "Nico Collins",
-     "FD": 115
+     "FD": 120
     },
     "zay flowers": {
      "name": "Zay Flowers",
@@ -7199,7 +7199,7 @@
     },
     "woody marks": {
      "name": "Woody Marks",
-     "FD": 210
+     "FD": 220
     },
     "xavier hutchinson": {
      "name": "Xavier Hutchinson",
@@ -7211,11 +7211,11 @@
     },
     "dalton schultz": {
      "name": "Dalton Schultz",
-     "FD": 300
+     "FD": 310
     },
     "marvin harrison": {
      "name": "Marvin Harrison Jr.",
-     "FD": 300
+     "FD": 310
     },
     "justice hill": {
      "name": "Justice Hill",
@@ -7223,11 +7223,7 @@
     },
     "mark andrews": {
      "name": "Mark Andrews",
-     "FD": 440
-    },
-    "rashod bateman": {
-     "name": "Rashod Bateman",
-     "FD": 500
+     "FD": 430
     },
     "jakobi lane": {
      "name": "Ja'Kobi Lane",
@@ -7237,24 +7233,28 @@
      "name": "Marlin Klein",
      "FD": 500
     },
-    "cj stroud": {
-     "name": "C.J. Stroud",
+    "rashod bateman": {
+     "name": "Rashod Bateman",
      "FD": 550
     },
     "houston defense": {
      "name": "Houston Defense",
      "FD": 550
     },
+    "cj stroud": {
+     "name": "C.J. Stroud",
+     "FD": 600
+    },
     "jacoby brissett": {
      "name": "Jacoby Brissett",
-     "FD": 700
-    },
-    "baltimore defense": {
-     "name": "Baltimore Defense",
-     "FD": 850
+     "FD": 750
     },
     "foster moreau": {
      "name": "Foster Moreau",
+     "FD": 900
+    },
+    "baltimore defense": {
+     "name": "Baltimore Defense",
      "FD": 900
     },
     "josh cuevas": {
@@ -7271,23 +7271,23 @@
     },
     "devontez walker": {
      "name": "Devontez Walker",
-     "FD": 1500
+     "FD": 1600
     },
     "matthew hibner": {
      "name": "Matthew Hibner",
-     "FD": 1600
+     "FD": 1800
     },
     "rasheen ali": {
      "name": "Rasheen Ali",
-     "FD": 1700
+     "FD": 1800
     },
     "adam randall": {
      "name": "Adam Randall",
-     "FD": 1700
+     "FD": 1800
     },
     "nikko remigio": {
      "name": "Nikko Remigio",
-     "FD": 1800
+     "FD": 1900
     },
     "gage larvadain": {
      "name": "Gage Larvadain",
@@ -7304,22 +7304,22 @@
    }
   },
   "291000": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "bijan robinson": {
      "name": "Bijan Robinson",
-     "FD": -125
+     "FD": -120
     },
     "justin jefferson": {
      "name": "Justin Jefferson",
      "FD": -105
     },
-    "aaron jones": {
-     "name": "Aaron Jones",
-     "FD": 165
-    },
     "tj hockenson": {
      "name": "T.J. Hockenson",
+     "FD": 175
+    },
+    "aaron jones": {
+     "name": "Aaron Jones",
      "FD": 170
     },
     "jordan mason": {
@@ -7332,15 +7332,15 @@
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
-     "FD": 340
+     "FD": 360
     },
     "tai felton": {
      "name": "Tai Felton",
-     "FD": 370
+     "FD": 390
     },
     "jauan jennings": {
      "name": "Jauan Jennings",
-     "FD": 400
+     "FD": 410
     },
     "myles price": {
      "name": "Myles Price",
@@ -7374,25 +7374,25 @@
      "name": "Khalil Herbert",
      "FD": 1100
     },
-    "kirk cousins": {
-     "name": "Kirk Cousins",
-     "FD": 1200
-    },
     "chris blair": {
      "name": "Chris Blair",
      "FD": 1200
     },
-    "gavin bartholomew": {
-     "name": "Gavin Bartholomew",
+    "kirk cousins": {
+     "name": "Kirk Cousins",
      "FD": 1300
     },
     "charlie woerner": {
      "name": "Charlie Woerner",
      "FD": 1400
     },
+    "gavin bartholomew": {
+     "name": "Gavin Bartholomew",
+     "FD": 1400
+    },
     "austin hooper": {
      "name": "Austin Hooper",
-     "FD": 1600
+     "FD": 1700
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
@@ -7404,7 +7404,7 @@
     },
     "max bredeson": {
      "name": "Max Bredeson",
-     "FD": 2500
+     "FD": 2700
     },
     "jamarion miller": {
      "name": "Jamarion Miller",
@@ -7417,11 +7417,11 @@
    }
   },
   "290997": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
-     "FD": -130
+     "FD": -125
     },
     "chase brown": {
      "name": "Chase Brown",
@@ -7429,23 +7429,23 @@
     },
     "tee higgins": {
      "name": "Tee Higgins",
-     "FD": 110
+     "FD": 115
     },
     "travis etienne": {
      "name": "Travis Etienne",
-     "FD": 170
+     "FD": 175
     },
     "samaje perine": {
      "name": "Samaje Perine",
-     "FD": 175
+     "FD": 180
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
-     "FD": 190
+     "FD": 195
     },
     "chris olave": {
      "name": "Chris Olave",
-     "FD": 210
+     "FD": 220
     },
     "jordyn tyson": {
      "name": "Jordyn Tyson",
@@ -7453,19 +7453,19 @@
     },
     "joe burrow": {
      "name": "Joe Burrow",
-     "FD": 400
+     "FD": 410
     },
     "tyler shough": {
      "name": "Tyler Shough",
-     "FD": 440
+     "FD": 450
     },
     "alvin kamara": {
      "name": "Alvin Kamara",
-     "FD": 440
+     "FD": 450
     },
     "andrei iosivas": {
      "name": "Andrei Iosivas",
-     "FD": 440
+     "FD": 450
     },
     "noah fant": {
      "name": "Noah Fant",
@@ -7477,11 +7477,11 @@
     },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
-     "FD": 550
+     "FD": 600
     },
     "colbie young": {
      "name": "Colbie Young",
-     "FD": 550
+     "FD": 600
     },
     "jack endries": {
      "name": "Jack Endries",
@@ -7509,19 +7509,19 @@
     },
     "cam grandy": {
      "name": "Cam Grandy",
-     "FD": 900
+     "FD": 950
     },
     "drew sample": {
      "name": "Drew Sample",
-     "FD": 900
+     "FD": 950
     },
     "barion brown": {
      "name": "Barion Brown",
-     "FD": 1400
+     "FD": 1500
     },
     "bryce lance": {
      "name": "Bryce Lance",
-     "FD": 1600
+     "FD": 1700
     },
     "mitchell tinsley": {
      "name": "Mitchell Tinsley",
@@ -7529,16 +7529,16 @@
     },
     "tahj brooks": {
      "name": "Tahj Brooks",
-     "FD": 2700
+     "FD": 3000
     },
     "treyton welch": {
      "name": "Treyton Welch",
-     "FD": 2700
+     "FD": 3000
     }
    }
   },
   "291006": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
@@ -7578,7 +7578,7 @@
     },
     "ladd mcconkey": {
      "name": "Ladd McConkey",
-     "FD": 480
+     "FD": 450
     },
     "eli raridon": {
      "name": "Eli Raridon",
@@ -7586,19 +7586,19 @@
     },
     "tre harris": {
      "name": "Tre Harris",
-     "FD": 550
+     "FD": 600
     },
     "efton chism": {
      "name": "Efton Chism III",
      "FD": 700
     },
-    "new england defense": {
-     "name": "New England Defense",
-     "FD": 750
-    },
     "charlie kolar": {
      "name": "Charlie Kolar",
      "FD": 750
+    },
+    "new england defense": {
+     "name": "New England Defense",
+     "FD": 800
     },
     "quentin johnston": {
      "name": "Quentin Johnston",
@@ -7608,10 +7608,6 @@
      "name": "LA Chargers Defense",
      "FD": 900
     },
-    "kyle williams": {
-     "name": "Kyle Williams",
-     "FD": 1000
-    },
     "oronde gadsden": {
      "name": "Oronde Gadsden",
      "FD": 1000
@@ -7619,6 +7615,10 @@
     "david njoku": {
      "name": "David Njoku",
      "FD": 1000
+    },
+    "kyle williams": {
+     "name": "Kyle Williams",
+     "FD": 1100
     },
     "lan larison": {
      "name": "Lan Larison",
@@ -7642,28 +7642,28 @@
     },
     "scott matlock": {
      "name": "Scott Matlock",
-     "FD": 4000
+     "FD": 4500
     },
     "reggie gilliam": {
      "name": "Reggie Gilliam",
-     "FD": 4500
+     "FD": 5000
     }
    }
   },
   "291005": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
-     "FD": -150
+     "FD": -145
     },
     "zach charbonnet": {
      "name": "Zach Charbonnet",
-     "FD": 125
+     "FD": 130
     },
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
-     "FD": 125
+     "FD": 130
     },
     "george kittle": {
      "name": "George Kittle",
@@ -7671,31 +7671,31 @@
     },
     "mike evans": {
      "name": "Mike Evans",
-     "FD": 260
+     "FD": 270
     },
     "jadarian price": {
      "name": "Jadarian Price",
-     "FD": 300
+     "FD": 310
     },
     "aj barner": {
      "name": "AJ Barner",
-     "FD": 300
+     "FD": 320
     },
     "deebo samuel": {
      "name": "Deebo Samuel",
-     "FD": 340
-    },
-    "cooper kupp": {
-     "name": "Cooper Kupp",
-     "FD": 420
+     "FD": 350
     },
     "rashid shaheed": {
      "name": "Rashid Shaheed",
      "FD": 420
     },
+    "cooper kupp": {
+     "name": "Cooper Kupp",
+     "FD": 430
+    },
     "keenan allen": {
      "name": "Keenan Allen",
-     "FD": 470
+     "FD": 490
     },
     "kaelon black": {
      "name": "Kaelon Black",
@@ -7711,7 +7711,7 @@
     },
     "tory horton": {
      "name": "Tory Horton",
-     "FD": 800
+     "FD": 850
     },
     "san francisco defense": {
      "name": "San Francisco Defense",
@@ -7729,13 +7729,13 @@
      "name": "Eric Saubert",
      "FD": 1300
     },
-    "kyle juszczyk": {
-     "name": "Kyle Juszczyk",
-     "FD": 1400
-    },
     "sam darnold": {
      "name": "Sam Darnold",
      "FD": 1500
+    },
+    "kyle juszczyk": {
+     "name": "Kyle Juszczyk",
+     "FD": 1600
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
@@ -7743,15 +7743,15 @@
     },
     "emanuel wilson": {
      "name": "Emanuel Wilson",
-     "FD": 2200
+     "FD": 2000
     },
     "velus jones": {
      "name": "Velus Jones Jr.",
-     "FD": 2200
+     "FD": 2000
     },
     "luke farrell": {
      "name": "Luke Farrell",
-     "FD": 2500
+     "FD": 2200
     },
     "irv charles": {
      "name": "Irv Charles",
@@ -7767,7 +7767,7 @@
     },
     "brayden willis": {
      "name": "Brayden Willis",
-     "FD": 6000
+     "FD": 5500
     }
    }
   },
@@ -7893,11 +7893,11 @@
    }
   },
   "291002": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "quinshon judkins": {
      "name": "Quinshon Judkins",
-     "FD": 115
+     "FD": 110
     },
     "harold fannin": {
      "name": "Harold Fannin Jr.",
@@ -7905,7 +7905,7 @@
     },
     "kc concepcion": {
      "name": "KC Concepcion",
-     "FD": 170
+     "FD": 175
     },
     "ashton jeanty": {
      "name": "Ashton Jeanty",
@@ -7913,7 +7913,7 @@
     },
     "brock bowers": {
      "name": "Brock Bowers",
-     "FD": 270
+     "FD": 280
     },
     "jerry jeudy": {
      "name": "Jerry Jeudy",
@@ -7941,15 +7941,15 @@
     },
     "mike washington": {
      "name": "Mike Washington Jr.",
-     "FD": 470
+     "FD": 480
+    },
+    "fernando mendoza": {
+     "name": "Fernando Mendoza",
+     "FD": 550
     },
     "cleveland defense": {
      "name": "Cleveland Defense",
      "FD": 550
-    },
-    "fernando mendoza": {
-     "name": "Fernando Mendoza",
-     "FD": 600
     },
     "jalen nailor": {
      "name": "Jalen Nailor",
@@ -7963,10 +7963,6 @@
      "name": "Blake Whiteheart",
      "FD": 950
     },
-    "tylan wallace": {
-     "name": "Tylan Wallace",
-     "FD": 1000
-    },
     "malachi corley": {
      "name": "Malachi Corley",
      "FD": 1200
@@ -7975,17 +7971,21 @@
      "name": "Isaiah Bond",
      "FD": 1200
     },
+    "tylan wallace": {
+     "name": "Tylan Wallace",
+     "FD": 1200
+    },
     "ian thomas": {
      "name": "Ian Thomas",
-     "FD": 1300
-    },
-    "raheim sanders": {
-     "name": "Raheim Sanders",
      "FD": 1300
     },
     "carter runyon": {
      "name": "Carter Runyon",
      "FD": 1300
+    },
+    "raheim sanders": {
+     "name": "Raheim Sanders",
+     "FD": 1500
     },
     "connor heyward": {
      "name": "Connor Heyward",
@@ -8018,7 +8018,7 @@
    }
   },
   "291007": {
-   "ts": "2026-11-28T23:47:40.295173-05:00",
+   "ts": "2026-11-29T03:17:39.293822-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
