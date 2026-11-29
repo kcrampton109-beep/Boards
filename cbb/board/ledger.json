@@ -47786,8 +47786,12 @@
   "opener": -3.5,
   "grp": "low-major",
   "limit": -1.5,
-  "status": "open",
-  "gap_open": 1.5
+  "status": "W",
+  "gap_open": 1.5,
+  "close": -3.0,
+  "clv": 1.5,
+  "units": 0.833,
+  "final": "Morehead State 86 - Charleston Southern 88"
  },
  {
   "id": "401927367|total|over",
@@ -48082,8 +48086,12 @@
   "opener": 146.5,
   "grp": "mid-major",
   "limit": 148.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "W",
+  "gap_open": 3.7,
+  "close": 146.5,
+  "clv": 2.0,
+  "units": 0.87,
+  "final": "Saint Joseph's 79 - Monmouth 68"
  },
  {
   "id": "401922224|spread|171",
@@ -48228,8 +48236,12 @@
   "opener": -8.5,
   "grp": "low-major",
   "limit": -6.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "L",
+  "gap_open": 1.2,
+  "close": -7.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Rider 64 - Army 65"
  },
  {
   "id": "rlm|401920310|spread|2016",
