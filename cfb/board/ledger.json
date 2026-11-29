@@ -19985,7 +19985,11 @@
   "model": -0.5,
   "grp": "FBS",
   "limit": 5.0,
-  "status": "open"
+  "status": "L",
+  "clv": 2.5,
+  "close": 4.0,
+  "units": -1.0,
+  "final": "USC 45 - UCLA 10"
  },
  {
   "id": "401858543|moneyline|home|m",
@@ -20008,7 +20012,9 @@
   "model": 51.2,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "USC 45 - UCLA 10"
  },
  {
   "id": "401858317|spread|away|m",
@@ -20031,7 +20037,11 @@
   "model": -2.0,
   "grp": "FBS",
   "limit": 3.0,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 2.0,
+  "units": 0.909,
+  "final": "Virginia 37 - Virginia Tech 13"
  },
  {
   "id": "401858317|moneyline|away|m",
@@ -20054,7 +20064,9 @@
   "model": 55.2,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "units": 0.3,
+  "final": "Virginia 37 - Virginia Tech 13"
  },
  {
   "id": "401856880|spread|home|m",
@@ -20131,7 +20143,11 @@
   "model": 58.6,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": -4.0,
+  "close": 44.5,
+  "units": -0.5,
+  "final": "UAB 8 - North Texas 23"
  },
  {
   "id": "401858315|spread|away|m",
@@ -20246,7 +20262,11 @@
   "model": -9.5,
   "grp": "FBS",
   "limit": -4.0,
-  "status": "open"
+  "status": "W",
+  "clv": -1.0,
+  "close": -2.5,
+  "units": 0.87,
+  "final": "UAB 8 - North Texas 23"
  },
  {
   "id": "401862843|moneyline|home|m",
@@ -20269,7 +20289,9 @@
   "model": 72.9,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "units": 0.147,
+  "final": "UAB 8 - North Texas 23"
  },
  {
   "id": "401856765|spread|away|m",
@@ -20315,7 +20337,11 @@
   "model": -9.0,
   "grp": "FBS",
   "limit": -3.5,
-  "status": "open"
+  "status": "W",
+  "clv": 2.0,
+  "close": -5.5,
+  "units": 0.909,
+  "final": "UTEP 24 - Northern Illinois 31"
  },
  {
   "id": "401864550|moneyline|home|m",
@@ -20338,7 +20364,9 @@
   "model": 71.9,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "units": 0.147,
+  "final": "UTEP 24 - Northern Illinois 31"
  },
  {
   "id": "401861969|total|over|m",
@@ -20654,7 +20682,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 44.5,
+  "units": 0.439,
+  "final": "UAB 8 - North Texas 23"
  },
  {
   "id": "401862841|total|under|wx",
