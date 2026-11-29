@@ -20946,5 +20946,28 @@
   "close": 6.0,
   "units": -0.5,
   "final": "Kansas State 20 - Iowa State 38"
+ },
+ {
+  "id": "401872642|spread|home|m",
+  "base": "401872642|spread|home|m",
+  "flagged": "2026-11-29T03:37-05:00",
+  "season": 2026,
+  "week": 14,
+  "game_id": 401872642,
+  "matchup": "Alabama A&M @ Prairie View A&M",
+  "kickoff": "2026-12-05 14:00:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "pick": "Prairie View A&M -1.5",
+  "book": "FD",
+  "line": -1.5,
+  "odds": -106.0,
+  "stake": 1.0,
+  "edge": 4.8,
+  "model": -6.3,
+  "grp": "FCS-FCS",
+  "limit": -3.0,
+  "status": "open"
  }
 ]
