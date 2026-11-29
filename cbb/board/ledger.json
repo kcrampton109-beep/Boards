@@ -48396,8 +48396,12 @@
   "opener": 169.5,
   "grp": "mid-major",
   "limit": 168.5,
-  "status": "open",
-  "gap_open": 6.4
+  "status": "L",
+  "gap_open": 6.4,
+  "close": 165.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Rice 115 - Arkansas State 118"
  },
  {
   "id": "401919043|total|under",
@@ -48422,8 +48426,12 @@
   "opener": 170.5,
   "grp": "power 6",
   "limit": 170.0,
-  "status": "open",
-  "gap_open": 5.8
+  "status": "W",
+  "gap_open": 5.8,
+  "close": 169.5,
+  "clv": 1.0,
+  "units": 0.909,
+  "final": "Tennessee State 71 - Oklahoma State 85"
  },
  {
   "id": "rlm|401919851|spread|284",
@@ -48791,8 +48799,8 @@
   "limit": 0.5,
   "status": "W",
   "gap_open": 1.4,
-  "close": -9.5,
-  "clv": 11.0,
+  "close": 0.0,
+  "clv": 1.5,
   "units": 0.833,
   "final": "West Georgia 72 - South Carolina Upstate 82"
  },
@@ -48819,8 +48827,12 @@
   "opener": -4.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
-  "gap_open": 0.4
+  "status": "L",
+  "gap_open": 0.4,
+  "close": 2.5,
+  "clv": -4.0,
+  "units": -1.0,
+  "final": "Utah State 71 - New Mexico 77"
  },
  {
   "id": "401924823|spread|2275",
@@ -48845,8 +48857,12 @@
   "opener": -2.5,
   "grp": "low-major",
   "limit": -2.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "W",
+  "gap_open": 2.9,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 0.926,
+  "final": "Vermont 64 - Hofstra 82"
  },
  {
   "id": "401925067|spread|2447",
@@ -49140,13 +49156,17 @@
   "opener": 19.5,
   "grp": "mid-major",
   "limit": 17.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 83,
   "money": 86,
   "bets": 257,
   "moved": 2.0,
-  "mins": 318
+  "mins": 318,
+  "close": 17.5,
+  "clv": 0.0,
+  "units": 0.98,
+  "final": "Milwaukee 76 - Oregon State 85"
  },
  {
   "id": "401917984|spread|2655",
@@ -49208,8 +49228,8 @@
   "bets": 585,
   "moved": 3.0,
   "mins": 167,
-  "close": 9.5,
-  "clv": -11.0,
+  "close": -0.0,
+  "clv": -1.5,
   "units": -1.0,
   "final": "West Georgia 72 - South Carolina Upstate 82"
  },
@@ -49236,13 +49256,17 @@
   "opener": 4.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 75,
   "bets": 2832,
   "moved": 6.0,
-  "mins": 138
+  "mins": 138,
+  "close": -2.5,
+  "clv": 1.0,
+  "units": 0.926,
+  "final": "Utah State 71 - New Mexico 77"
  },
  {
   "id": "rlm|401920869|spread|2885",
@@ -49413,5 +49437,57 @@
   "limit": -7.5,
   "status": "open",
   "gap_open": 2.3
+ },
+ {
+  "id": "401919737|spread|339",
+  "base": "401919737|spread|339",
+  "flagged": "2026-11-29T17:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401919737,
+  "matchup": "Chicago State @ Evansville",
+  "kickoff": "2026-11-30T20:00:00-05:00",
+  "tier": "NOV_FAV",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 339,
+  "pick": "Evansville -7.5",
+  "book": "DK",
+  "line": -7.5,
+  "odds": -117.0,
+  "stake": 1.0,
+  "edge": 4.2,
+  "model": 11.7,
+  "opener": -7.5,
+  "grp": "mid-major",
+  "limit": -7.5,
+  "status": "open",
+  "gap_open": 4.2
+ },
+ {
+  "id": "401919737|total|over",
+  "base": "401919737|total|over",
+  "flagged": "2026-11-29T17:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401919737,
+  "matchup": "Chicago State @ Evansville",
+  "kickoff": "2026-11-30T20:00:00-05:00",
+  "tier": "NOV_OVER",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 132.5",
+  "book": "DK",
+  "line": 132.5,
+  "odds": -109.0,
+  "stake": 1.0,
+  "edge": 6.1,
+  "model": 138.6,
+  "opener": 132.5,
+  "grp": "mid-major",
+  "limit": 133.5,
+  "status": "open",
+  "gap_open": 6.1
  }
 ]
