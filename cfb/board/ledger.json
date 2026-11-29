@@ -20170,7 +20170,11 @@
   "model": -11.7,
   "grp": "FBS",
   "limit": -6.5,
-  "status": "open"
+  "status": "L",
+  "clv": 17.0,
+  "close": -9.5,
+  "units": -1.5,
+  "final": "Pittsburgh 17 - California 41"
  },
  {
   "id": "401858315|moneyline|away|m",
@@ -20193,7 +20197,9 @@
   "model": 77.4,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "Pittsburgh 17 - California 41"
  },
  {
   "id": "401860929|spread|home|m",
@@ -20216,7 +20222,11 @@
   "model": -4.1,
   "grp": "FBS",
   "limit": 1.0,
-  "status": "open"
+  "status": "W",
+  "clv": 7.0,
+  "close": -3.5,
+  "units": 0.893,
+  "final": "San Diego State 14 - Washington State 20"
  },
  {
   "id": "401860929|moneyline|home|m",
@@ -20239,7 +20249,9 @@
   "model": 60.5,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "units": 0.325,
+  "final": "San Diego State 14 - Washington State 20"
  },
  {
   "id": "401862843|spread|home|m",
@@ -20314,7 +20326,11 @@
   "model": -15.6,
   "grp": "FBS",
   "limit": -10.5,
-  "status": "open"
+  "status": "W",
+  "clv": 3.0,
+  "close": -13.5,
+  "units": 0.909,
+  "final": "Tennessee 26 - Vanderbilt 12"
  },
  {
   "id": "401864550|spread|home|m",
@@ -20888,7 +20904,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 2.0,
+  "close": 74.5,
+  "units": -0.5,
+  "final": "Boise State 49 - Colorado State 28"
  },
  {
   "id": "401856878|spread|away|m",
