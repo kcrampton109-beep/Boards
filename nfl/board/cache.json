@@ -613,7 +613,7 @@
    }
   },
   "2026_12_CAR_TB": {
-   "ts": "2026-11-29T04:47:33.421152-05:00",
+   "ts": "2026-11-29T07:47:43.376586-05:00",
    "wx": {
     "wind": 7.2,
     "gust": 20.1,
@@ -7772,15 +7772,15 @@
    }
   },
   "291004": {
-   "ts": "2026-11-29T04:47:33.421152-05:00",
+   "ts": "2026-11-29T07:47:43.376586-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
-     "FD": 130
+     "FD": 135
     },
     "stefon diggs": {
      "name": "Stefon Diggs",
-     "FD": 150
+     "FD": 155
     },
     "trey mcbride": {
      "name": "Trey McBride",
@@ -7792,15 +7792,15 @@
     },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
-     "FD": 230
+     "FD": 240
     },
     "bam knight": {
      "name": "Bam Knight",
-     "FD": 240
+     "FD": 250
     },
     "antonio williams": {
      "name": "Antonio Williams",
-     "FD": 250
+     "FD": 260
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
@@ -7808,14 +7808,14 @@
     },
     "treylon burks": {
      "name": "Treylon Burks",
-     "FD": 320
-    },
-    "austin ekeler": {
-     "name": "Austin Ekeler",
-     "FD": 370
+     "FD": 330
     },
     "rachaad white": {
      "name": "Rachaad White",
+     "FD": 380
+    },
+    "austin ekeler": {
+     "name": "Austin Ekeler",
      "FD": 380
     },
     "josh johnson": {
@@ -7836,10 +7836,6 @@
     },
     "washington defense": {
      "name": "Washington Defense",
-     "FD": 800
-    },
-    "van jefferson": {
-     "name": "Van Jefferson",
      "FD": 850
     },
     "elijah higgins": {
@@ -7850,9 +7846,13 @@
      "name": "Ben Sinnott",
      "FD": 900
     },
+    "van jefferson": {
+     "name": "Van Jefferson",
+     "FD": 900
+    },
     "zay jones": {
      "name": "Zay Jones",
-     "FD": 950
+     "FD": 1000
     },
     "colson yankoff": {
      "name": "Colson Yankoff",
@@ -7864,19 +7864,19 @@
     },
     "luke mccaffrey": {
      "name": "Luke McCaffrey",
-     "FD": 1300
+     "FD": 1400
     },
     "robert henry": {
      "name": "Robert Henry",
-     "FD": 1300
+     "FD": 1400
     },
     "hunter long": {
      "name": "Hunter Long",
-     "FD": 1400
+     "FD": 1600
     },
     "reggie virgil": {
      "name": "Reggie Virgil",
-     "FD": 1700
+     "FD": 1800
     },
     "evan hull": {
      "name": "Evan Hull",
@@ -7888,7 +7888,7 @@
     },
     "teagan quitoriano": {
      "name": "Teagan Quitoriano",
-     "FD": 3000
+     "FD": 4000
     }
    }
   },
