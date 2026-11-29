@@ -613,11 +613,11 @@
    }
   },
   "2026_12_CAR_TB": {
-   "ts": "2026-11-29T07:47:43.376586-05:00",
+   "ts": "2026-11-29T11:17:32.022952-05:00",
    "wx": {
-    "wind": 7.2,
-    "gust": 20.1,
-    "temp": 59.0,
+    "wind": 6.9,
+    "gust": 17.9,
+    "temp": 63.0,
     "precip": 6
    }
   }
@@ -7772,7 +7772,7 @@
    }
   },
   "291004": {
-   "ts": "2026-11-29T07:47:43.376586-05:00",
+   "ts": "2026-11-29T11:17:32.022952-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -7788,7 +7788,7 @@
     },
     "tyler allgeier": {
      "name": "Tyler Allgeier",
-     "FD": 210
+     "FD": 220
     },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
@@ -7810,24 +7810,24 @@
      "name": "Treylon Burks",
      "FD": 330
     },
-    "rachaad white": {
-     "name": "Rachaad White",
-     "FD": 380
-    },
     "austin ekeler": {
      "name": "Austin Ekeler",
      "FD": 380
+    },
+    "rachaad white": {
+     "name": "Rachaad White",
+     "FD": 390
     },
     "josh johnson": {
      "name": "Josh Johnson",
      "FD": 500
     },
-    "harrison wallace": {
-     "name": "Harrison Wallace III",
-     "FD": 550
-    },
     "simi fehoko": {
      "name": "Simi Fehoko",
+     "FD": 600
+    },
+    "harrison wallace": {
+     "name": "Harrison Wallace III",
      "FD": 600
     },
     "arizona defense": {
@@ -7836,47 +7836,47 @@
     },
     "washington defense": {
      "name": "Washington Defense",
+     "FD": 800
+    },
+    "van jefferson": {
+     "name": "Van Jefferson",
      "FD": 850
     },
     "elijah higgins": {
      "name": "Elijah Higgins",
-     "FD": 850
+     "FD": 900
     },
     "ben sinnott": {
      "name": "Ben Sinnott",
-     "FD": 900
-    },
-    "van jefferson": {
-     "name": "Van Jefferson",
-     "FD": 900
+     "FD": 950
     },
     "zay jones": {
      "name": "Zay Jones",
      "FD": 1000
     },
-    "colson yankoff": {
-     "name": "Colson Yankoff",
-     "FD": 1300
-    },
-    "john bates": {
-     "name": "John Bates",
-     "FD": 1300
-    },
     "luke mccaffrey": {
      "name": "Luke McCaffrey",
-     "FD": 1400
+     "FD": 1300
     },
     "robert henry": {
      "name": "Robert Henry",
+     "FD": 1300
+    },
+    "colson yankoff": {
+     "name": "Colson Yankoff",
+     "FD": 1400
+    },
+    "john bates": {
+     "name": "John Bates",
      "FD": 1400
     },
     "hunter long": {
      "name": "Hunter Long",
-     "FD": 1600
+     "FD": 1700
     },
     "reggie virgil": {
      "name": "Reggie Virgil",
-     "FD": 1800
+     "FD": 1900
     },
     "evan hull": {
      "name": "Evan Hull",
@@ -7884,11 +7884,11 @@
     },
     "devin duvernay": {
      "name": "Devin Duvernay",
-     "FD": 2200
+     "FD": 2500
     },
     "teagan quitoriano": {
      "name": "Teagan Quitoriano",
-     "FD": 4000
+     "FD": 3500
     }
    }
   },
