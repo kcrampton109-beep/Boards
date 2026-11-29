@@ -20513,7 +20513,11 @@
   "model": 0.3,
   "grp": "FCS-FCS",
   "limit": 3.5,
-  "status": "open"
+  "status": "L",
+  "clv": -3.0,
+  "close": 7.5,
+  "units": -1.0,
+  "final": "Incarnate Word 32 - Montana 48"
  },
  {
   "id": "401864546|total|under|wx",
@@ -20806,7 +20810,11 @@
   "model": 0.3,
   "grp": "FCS-FCS",
   "limit": 5.5,
-  "status": "open"
+  "status": "L",
+  "clv": -2.0,
+  "close": 7.5,
+  "units": -1.0,
+  "final": "Incarnate Word 32 - Montana 48"
  },
  {
   "id": "401934102|moneyline|away|m",
@@ -20829,7 +20837,9 @@
   "model": 49.2,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "Incarnate Word 32 - Montana 48"
  },
  {
   "id": "401934096|spread|away|m|FCS",
