@@ -48581,8 +48581,12 @@
   "opener": 39.5,
   "grp": "power 6",
   "limit": 39.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": 35.5,
+  "clv": 4.0,
+  "units": 0.901,
+  "final": "Queens University 60 - Houston 95"
  },
  {
   "id": "401924764|spread|2115",
@@ -48948,8 +48952,12 @@
   "opener": 161.0,
   "grp": "power 6",
   "limit": 155.5,
-  "status": "open",
-  "gap_open": -0.0
+  "status": "L",
+  "gap_open": -0.0,
+  "close": 154.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Queens University 60 - Houston 95"
  },
  {
   "id": "401921415|spread|2515",
@@ -49004,8 +49012,12 @@
   "opener": -10.5,
   "grp": "mid-major",
   "limit": -10.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": -13.5,
+  "clv": 3.0,
+  "units": 0.847,
+  "final": "North Dakota State 73 - Boise State 97"
  },
  {
   "id": "401921192|total|over",
@@ -49030,8 +49042,12 @@
   "opener": 127.5,
   "grp": "low-major",
   "limit": 127.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "W",
+  "gap_open": 4.6,
+  "close": 127.5,
+  "clv": 1.0,
+  "units": 0.926,
+  "final": "Iona 72 - Bryant 83"
  },
  {
   "id": "401921288|total|under",
@@ -49378,13 +49394,17 @@
   "opener": 8.5,
   "grp": "low-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 75,
   "money": 89,
   "bets": 833,
   "moved": 1.0,
-  "mins": 47
+  "mins": 47,
+  "close": 7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Hampton 61 - American University 78"
  },
  {
   "id": "401922213|total|over",
@@ -49489,5 +49509,31 @@
   "limit": 133.5,
   "status": "open",
   "gap_open": 6.1
+ },
+ {
+  "id": "401927383|spread|265",
+  "base": "401927383|spread|265",
+  "flagged": "2026-11-29T18:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401927383,
+  "matchup": "Washington State @ Murray State",
+  "kickoff": "2026-11-30T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 265,
+  "pick": "Washington State +11.5",
+  "book": "DK",
+  "line": 11.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": -8.4,
+  "opener": 9.5,
+  "grp": "mid-major",
+  "limit": 11.5,
+  "status": "open",
+  "gap_open": 1.1
  }
 ]
