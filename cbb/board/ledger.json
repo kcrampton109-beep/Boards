@@ -48513,8 +48513,12 @@
   "opener": 139.5,
   "grp": "low-major",
   "limit": 139.5,
-  "status": "open",
-  "gap_open": 5.4
+  "status": "W",
+  "gap_open": 5.4,
+  "close": 140.5,
+  "clv": 1.0,
+  "units": 0.926,
+  "final": "Radford 76 - UMass Lowell 69"
  },
  {
   "id": "401921288|spread|107",
@@ -48934,8 +48938,12 @@
   "opener": 2.0,
   "grp": "low-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "W",
+  "gap_open": 3.7,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": 0.901,
+  "final": "Radford 76 - UMass Lowell 69"
  },
  {
   "id": "401925831|spread|68",
@@ -49278,5 +49286,36 @@
   "limit": 23.5,
   "status": "open",
   "gap_open": 2.1
+ },
+ {
+  "id": "rlm|401912215|spread|2261",
+  "base": "rlm|401912215|spread|2261",
+  "flagged": "2026-11-29T15:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401912215,
+  "matchup": "Hampton @ American University",
+  "kickoff": "2026-11-29T16:00:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2261,
+  "pick": "Hampton +7.5",
+  "book": "MGM",
+  "line": 7.5,
+  "odds": -102.0,
+  "stake": 1.0,
+  "edge": 1.0,
+  "model": -8.2,
+  "opener": 8.5,
+  "grp": "low-major",
+  "limit": 7.5,
+  "status": "open",
+  "signal": "rlm",
+  "tix": 75,
+  "money": 89,
+  "bets": 833,
+  "moved": 1.0,
+  "mins": 47
  }
 ]
