@@ -48448,13 +48448,17 @@
   "opener": 31.5,
   "grp": "power 6",
   "limit": 29.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 72,
   "money": 84,
   "bets": 893,
   "moved": 2.0,
-  "mins": 168
+  "mins": 168,
+  "close": 28.5,
+  "clv": 1.0,
+  "units": 0.98,
+  "final": "Stonehill 51 - Notre Dame 70"
  },
  {
   "id": "401920776|total|over",
