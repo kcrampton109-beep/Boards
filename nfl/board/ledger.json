@@ -12950,5 +12950,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_12_NO_CIN:RLM:spread:away",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team": "NO",
+  "pid": null,
+  "game_id": "2026_12_NO_CIN",
+  "week": 12,
+  "matchup": "NO @ CIN",
+  "kickoff": "Sun Nov 29, 1:00 PM ET",
+  "pick": "NO +9.5",
+  "line": 9.5,
+  "odds": -105,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "88% of bets on CIN, line moved -10 \u2192 -9",
+  "limit": null,
+  "model_line": -9.8,
+  "flagged": "2026-11-29T10:17:33.654928-05:00",
+  "kickoff_iso": "2026-11-29T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
