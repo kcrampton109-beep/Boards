@@ -49222,5 +49222,31 @@
   "bets": 530,
   "moved": 4.0,
   "mins": 77
+ },
+ {
+  "id": "401921735|total|over",
+  "base": "401921735|total|over",
+  "flagged": "2026-11-29T13:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401921735,
+  "matchup": "Montana @ Arizona State",
+  "kickoff": "2026-11-30T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 140.5",
+  "book": "FD",
+  "line": 140.5,
+  "odds": -112.0,
+  "stake": 1.0,
+  "edge": 5.9,
+  "model": 146.4,
+  "opener": 141.5,
+  "grp": "power 6",
+  "limit": 141.0,
+  "status": "open",
+  "gap_open": 4.9
  }
 ]
