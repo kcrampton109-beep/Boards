@@ -48697,8 +48697,12 @@
   "opener": 163.5,
   "grp": "power 6",
   "limit": 163.0,
-  "status": "open",
-  "gap_open": 5.5
+  "status": "L",
+  "gap_open": 5.5,
+  "close": 162.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Lipscomb 71 - Ohio State 93"
  },
  {
   "id": "401925898|spread|264",
