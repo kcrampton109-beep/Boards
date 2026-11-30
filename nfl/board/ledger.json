@@ -12665,11 +12665,11 @@
   "model_line": -4.5,
   "flagged": "2026-11-25T15:17:36.014763-05:00",
   "kickoff_iso": "2026-11-29T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.87,
+  "close": 37.5,
+  "clv": 3.0,
+  "final": "LV 16 - CLE 13"
  },
  {
   "id": "2026_12_NE_LAC:TEASER:teaser:home",
@@ -12945,11 +12945,11 @@
   "model_line": -4.5,
   "flagged": "2026-11-28T18:17:30.090774-05:00",
   "kickoff_iso": "2026-11-29T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": -6.5,
+  "clv": 1.0,
+  "final": "LV 16 - CLE 13"
  },
  {
   "id": "2026_12_NO_CIN:RLM:spread:away",
@@ -13001,11 +13001,11 @@
   "model_line": -4.5,
   "flagged": "2026-11-29T11:17:32.022952-05:00",
   "kickoff_iso": "2026-11-29T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.42,
+  "close": 6.5,
+  "clv": 0.0,
+  "final": "LV 16 - CLE 13"
  },
  {
   "id": "2026_13_KC_LA:LEAN:spread:home",
