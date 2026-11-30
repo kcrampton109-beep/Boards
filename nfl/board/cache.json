@@ -8139,18 +8139,18 @@
    }
   },
   "291008": {
-   "ts": "2026-11-29T22:17:36.768453-05:00",
+   "ts": "2026-11-30T01:17:42.813335-05:00",
    "odds": {
-    "blake corum": {
-     "name": "Blake Corum",
-     "FD": -115
-    },
     "kenneth walker": {
      "name": "Kenneth Walker III",
-     "FD": -110
+     "FD": -115
     },
     "emmett johnson": {
      "name": "Emmett Johnson",
+     "FD": -115
+    },
+    "blake corum": {
+     "name": "Blake Corum",
      "FD": -110
     },
     "kyren williams": {
@@ -8167,11 +8167,11 @@
     },
     "josh downs": {
      "name": "Josh Downs",
-     "FD": 270
+     "FD": 280
     },
     "konata mumpfield": {
      "name": "Konata Mumpfield",
-     "FD": 280
+     "FD": 290
     },
     "colby parkinson": {
      "name": "Colby Parkinson",
@@ -8183,26 +8183,26 @@
     },
     "xavier worthy": {
      "name": "Xavier Worthy",
-     "FD": 480
+     "FD": 490
     },
     "cj daniels": {
      "name": "CJ Daniels",
      "FD": 550
     },
-    "xavier smith": {
-     "name": "Xavier Smith",
-     "FD": 650
-    },
     "tutu atwell": {
      "name": "Tutu Atwell",
-     "FD": 700
+     "FD": 650
+    },
+    "patrick mahomes": {
+     "name": "Patrick Mahomes",
+     "FD": 650
     },
     "max klare": {
      "name": "Max Klare",
      "FD": 700
     },
-    "patrick mahomes": {
-     "name": "Patrick Mahomes",
+    "xavier smith": {
+     "name": "Xavier Smith",
      "FD": 700
     },
     "noah gray": {
@@ -8223,11 +8223,11 @@
     },
     "jaydn ott": {
      "name": "Jaydn Ott",
-     "FD": 1400
+     "FD": 1300
     },
     "jalen royals": {
      "name": "Jalen Royals",
-     "FD": 1500
+     "FD": 1600
     },
     "matthew stafford": {
      "name": "Matthew Stafford",
