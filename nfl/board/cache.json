@@ -8131,23 +8131,23 @@
    }
   },
   "291008": {
-   "ts": "2026-11-30T14:17:43.263320-05:00",
+   "ts": "2026-11-30T17:47:52.809819-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
-     "FD": -110
+     "FD": -120
+    },
+    "emmett johnson": {
+     "name": "Emmett Johnson",
+     "FD": -120
     },
     "blake corum": {
      "name": "Blake Corum",
      "FD": -110
     },
-    "emmett johnson": {
-     "name": "Emmett Johnson",
-     "FD": -110
-    },
     "kyren williams": {
      "name": "Kyren Williams",
-     "FD": 135
+     "FD": 140
     },
     "travis kelce": {
      "name": "Travis Kelce",
@@ -8167,11 +8167,11 @@
     },
     "colby parkinson": {
      "name": "Colby Parkinson",
-     "FD": 320
+     "FD": 310
     },
     "tyler higbee": {
      "name": "Tyler Higbee",
-     "FD": 320
+     "FD": 310
     },
     "xavier worthy": {
      "name": "Xavier Worthy",
@@ -8199,11 +8199,11 @@
     },
     "noah gray": {
      "name": "Noah Gray",
-     "FD": 800
+     "FD": 750
     },
     "cyrus allen": {
      "name": "Cyrus Allen",
-     "FD": 850
+     "FD": 800
     },
     "los angeles rams defense": {
      "name": "Los Angeles Rams Defense",
@@ -8211,7 +8211,7 @@
     },
     "kansas city defense": {
      "name": "Kansas City Defense",
-     "FD": 1000
+     "FD": 950
     },
     "jaydn ott": {
      "name": "Jaydn Ott",
@@ -8219,23 +8219,23 @@
     },
     "jalen royals": {
      "name": "Jalen Royals",
-     "FD": 1500
+     "FD": 1600
     },
     "matthew stafford": {
      "name": "Matthew Stafford",
      "FD": 1800
     },
-    "ronnie rivers": {
-     "name": "Ronnie Rivers",
-     "FD": 1900
-    },
     "jake briningstool": {
      "name": "Jake Briningstool",
-     "FD": 1900
+     "FD": 1800
+    },
+    "ronnie rivers": {
+     "name": "Ronnie Rivers",
+     "FD": 2000
     },
     "brennan presley": {
      "name": "Brennan Presley",
-     "FD": 2500
+     "FD": 2700
     }
    }
   },
