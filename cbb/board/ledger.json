@@ -48761,8 +48761,12 @@
   "opener": 33.5,
   "grp": "mid-major",
   "limit": 30.0,
-  "status": "open",
-  "gap_open": 6.8
+  "status": "W",
+  "gap_open": 6.8,
+  "close": 30.5,
+  "clv": 3.0,
+  "units": 0.952,
+  "final": "Incarnate Word 71 - Grand Canyon 91"
  },
  {
   "id": "401911348|total|under",
@@ -48787,8 +48791,12 @@
   "opener": 155.5,
   "grp": "mid-major",
   "limit": 155.0,
-  "status": "open",
-  "gap_open": 5.7
+  "status": "L",
+  "gap_open": 5.7,
+  "close": 152.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Incarnate Word 71 - Grand Canyon 91"
  },
  {
   "id": "401917905|spread|2908",
