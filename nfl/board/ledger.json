@@ -11013,11 +11013,11 @@
   "model_line": 1.6,
   "flagged": "2026-11-17T15:47:45.236451-05:00",
   "kickoff_iso": "2026-11-29T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 1.9,
+  "close": -3,
+  "clv": 8.5,
+  "final": "NE 35 - LAC 10"
  },
  {
   "id": "2026_11_LV_DEN:TD:td:00-0038783",
@@ -11769,11 +11769,11 @@
   "model_line": 1.4,
   "flagged": "2026-11-22T16:47:36.943642-05:00",
   "kickoff_iso": "2026-11-29T16:05:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 36.5,
+  "clv": 3.0,
+  "final": "NE 35 - LAC 10"
  },
  {
   "id": "2026_12_NE_LAC:TREND:spread:away",
@@ -11797,11 +11797,11 @@
   "model_line": 1.4,
   "flagged": "2026-11-22T16:47:36.943642-05:00",
   "kickoff_iso": "2026-11-29T16:05:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": -3,
+  "clv": 6.5,
+  "final": "NE 35 - LAC 10"
  },
  {
   "id": "2026_12_SEA_SF:LEAN:spread:away",
@@ -12133,11 +12133,11 @@
   "model_line": 1.4,
   "flagged": "2026-11-22T19:47:40.772462-05:00",
   "kickoff_iso": "2026-11-29T16:05:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.46,
+  "close": -3,
+  "clv": 5.5,
+  "final": "NE 35 - LAC 10"
  },
  {
   "id": "2026_12_NE_LAC:TEASER:teaser:away",
@@ -12161,11 +12161,11 @@
   "model_line": 1.4,
   "flagged": "2026-11-22T19:47:40.772462-05:00",
   "kickoff_iso": "2026-11-29T16:05:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": -3,
+  "clv": 5.5,
+  "final": "NE 35 - LAC 10"
  },
  {
   "id": "2026_12_GB_LA:TD:td:00-0037557",
@@ -12693,11 +12693,11 @@
   "model_line": 1.4,
   "flagged": "2026-11-25T17:17:39.968473-05:00",
   "kickoff_iso": "2026-11-29T16:05:00-05:00",
-  "status": "open",
+  "status": "L",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 3,
+  "clv": -1.5,
+  "final": "NE 35 - LAC 10"
  },
  {
   "id": "2026_12_WAS_ARI:TD:td:00-0037256",
