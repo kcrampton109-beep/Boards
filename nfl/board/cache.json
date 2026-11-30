@@ -8010,7 +8010,7 @@
    }
   },
   "291007": {
-   "ts": "2026-11-29T23:17:36.028577-05:00",
+   "ts": "2026-11-30T02:17:39.704940-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
@@ -8018,7 +8018,7 @@
     },
     "chuba hubbard": {
      "name": "Chuba Hubbard",
-     "FD": 100
+     "FD": -105
     },
     "emeka egbuka": {
      "name": "Emeka Egbuka",
@@ -8058,7 +8058,7 @@
     },
     "tez johnson": {
      "name": "Tez Johnson",
-     "FD": 490
+     "FD": 500
     },
     "baker mayfield": {
      "name": "Baker Mayfield",
@@ -8068,6 +8068,14 @@
      "name": "Tampa Bay Defense",
      "FD": 600
     },
+    "trevor etienne": {
+     "name": "Trevor Etienne",
+     "FD": 700
+    },
+    "jonathon brooks": {
+     "name": "Jonathon Brooks",
+     "FD": 700
+    },
     "mitchell evans": {
      "name": "Mitchell Evans",
      "FD": 700
@@ -8075,14 +8083,6 @@
     "bryce young": {
      "name": "Bryce Young",
      "FD": 700
-    },
-    "trevor etienne": {
-     "name": "Trevor Etienne",
-     "FD": 750
-    },
-    "jonathon brooks": {
-     "name": "Jonathon Brooks",
-     "FD": 750
     },
     "john metchie": {
      "name": "John Metchie III",
@@ -8108,13 +8108,13 @@
      "name": "Xavier Legette",
      "FD": 1900
     },
-    "ko kieft": {
-     "name": "Ko Kieft",
-     "FD": 2700
-    },
     "bauer sharp": {
      "name": "Bauer Sharp",
      "FD": 2700
+    },
+    "ko kieft": {
+     "name": "Ko Kieft",
+     "FD": 3000
     },
     "kameron johnson": {
      "name": "Kameron Johnson",
