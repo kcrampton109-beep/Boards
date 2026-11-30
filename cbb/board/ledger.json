@@ -49894,5 +49894,31 @@
   "limit": 7.5,
   "status": "open",
   "gap_open": 2.5
+ },
+ {
+  "id": "401911339|total|under",
+  "base": "401911339|total|under",
+  "flagged": "2026-11-30T18:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401911339,
+  "matchup": "Denver @ Air Force",
+  "kickoff": "2026-12-01T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 163.5",
+  "book": "DK",
+  "line": 163.5,
+  "odds": -112.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 158.5,
+  "opener": 160.5,
+  "grp": "mid-major",
+  "limit": 163.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
