@@ -49624,5 +49624,31 @@
   "limit": 141.5,
   "status": "open",
   "gap_open": 5.0
+ },
+ {
+  "id": "401926789|spread|50",
+  "base": "401926789|spread|50",
+  "flagged": "2026-11-30T04:42-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401926789,
+  "matchup": "Florida A&M @ Kennesaw State",
+  "kickoff": "2026-11-30T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 50,
+  "pick": "Florida A&M +26.5",
+  "book": "DK",
+  "line": 26.5,
+  "odds": -117.0,
+  "stake": 1.0,
+  "edge": 3.8,
+  "model": -22.7,
+  "opener": 24.5,
+  "grp": "mid-major",
+  "limit": 26.0,
+  "status": "open",
+  "gap_open": 1.8
  }
 ]
