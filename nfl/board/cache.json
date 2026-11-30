@@ -8010,23 +8010,23 @@
    }
   },
   "291007": {
-   "ts": "2026-11-29T19:47:43.512473-05:00",
+   "ts": "2026-11-29T23:17:36.028577-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
-     "FD": -135
+     "FD": -140
     },
     "chuba hubbard": {
      "name": "Chuba Hubbard",
-     "FD": 105
+     "FD": 100
     },
     "emeka egbuka": {
      "name": "Emeka Egbuka",
-     "FD": 170
+     "FD": 165
     },
     "tetairoa mcmillan": {
      "name": "Tetairoa McMillan",
-     "FD": 180
+     "FD": 185
     },
     "jalen coker": {
      "name": "Jalen Coker",
@@ -8034,15 +8034,11 @@
     },
     "kenneth gainwell": {
      "name": "Kenneth Gainwell",
-     "FD": 290
+     "FD": 300
     },
     "cade otton": {
      "name": "Cade Otton",
      "FD": 320
-    },
-    "darren waller": {
-     "name": "Darren Waller",
-     "FD": 370
     },
     "ted hurst": {
      "name": "Ted Hurst III",
@@ -8052,13 +8048,17 @@
      "name": "Chris Godwin",
      "FD": 380
     },
+    "darren waller": {
+     "name": "Darren Waller",
+     "FD": 380
+    },
     "tommy tremble": {
      "name": "Tommy Tremble",
      "FD": 400
     },
     "tez johnson": {
      "name": "Tez Johnson",
-     "FD": 500
+     "FD": 490
     },
     "baker mayfield": {
      "name": "Baker Mayfield",
@@ -8068,14 +8068,6 @@
      "name": "Tampa Bay Defense",
      "FD": 600
     },
-    "trevor etienne": {
-     "name": "Trevor Etienne",
-     "FD": 700
-    },
-    "jonathon brooks": {
-     "name": "Jonathon Brooks",
-     "FD": 700
-    },
     "mitchell evans": {
      "name": "Mitchell Evans",
      "FD": 700
@@ -8084,13 +8076,21 @@
      "name": "Bryce Young",
      "FD": 700
     },
+    "trevor etienne": {
+     "name": "Trevor Etienne",
+     "FD": 750
+    },
+    "jonathon brooks": {
+     "name": "Jonathon Brooks",
+     "FD": 750
+    },
     "john metchie": {
      "name": "John Metchie III",
-     "FD": 700
+     "FD": 750
     },
     "carolina defense": {
      "name": "Carolina Defense",
-     "FD": 750
+     "FD": 800
     },
     "payne durham": {
      "name": "Payne Durham",
@@ -8108,12 +8108,12 @@
      "name": "Xavier Legette",
      "FD": 1900
     },
-    "bauer sharp": {
-     "name": "Bauer Sharp",
-     "FD": 2500
-    },
     "ko kieft": {
      "name": "Ko Kieft",
+     "FD": 2700
+    },
+    "bauer sharp": {
+     "name": "Bauer Sharp",
      "FD": 2700
     },
     "kameron johnson": {
