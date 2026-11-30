@@ -2970,7 +2970,7 @@
   }
  },
  "2026_12_LV_CLE": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": -6.5,
   "close_total": 37.5,
   "best": {
@@ -2981,12 +2981,12 @@
    },
    "away": {
     "line": 6.5,
-    "odds": -112,
+    "odds": -110,
     "book": "MGM"
    },
    "over": {
     "line": 37,
-    "odds": -112,
+    "odds": -110,
     "book": "MGM"
    },
    "under": {
@@ -3105,18 +3105,18 @@
   }
  },
  "2026_12_CAR_TB": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
-  "close_spread": -3.5,
+  "ts": "2026-11-29T20:17:33.478331-05:00",
+  "close_spread": -3,
   "close_total": 43.5,
   "best": {
    "home": {
     "line": -3,
-    "odds": -116,
-    "book": "FD"
+    "odds": -115,
+    "book": "DK"
    },
    "away": {
-    "line": 3.5,
-    "odds": -118,
+    "line": 3,
+    "odds": 100,
     "book": "MGM"
    },
    "over": {
@@ -3132,7 +3132,7 @@
   }
  },
  "2026_13_KC_LA": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": 1.5,
   "close_total": 43.5,
   "best": {
@@ -3159,19 +3159,19 @@
   }
  },
  "2026_13_WAS_TEN": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
-  "close_spread": 5.5,
+  "ts": "2026-11-29T20:17:33.478331-05:00",
+  "close_spread": 6,
   "close_total": 49,
   "best": {
    "home": {
-    "line": 5.5,
-    "odds": -104,
-    "book": "FD"
+    "line": 6,
+    "odds": -109,
+    "book": "DK"
    },
    "away": {
     "line": -5.5,
-    "odds": -110,
-    "book": "DK"
+    "odds": -116,
+    "book": "FD"
    },
    "over": {
     "line": 48.5,
@@ -3180,13 +3180,13 @@
    },
    "under": {
     "line": 49.5,
-    "odds": -110,
+    "odds": -115,
     "book": "DK"
    }
   }
  },
  "2026_13_CIN_CLE": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": 5.5,
   "close_total": 45.5,
   "best": {
@@ -3198,7 +3198,7 @@
    "away": {
     "line": -5.5,
     "odds": -112,
-    "book": "MGM"
+    "book": "DK"
    },
    "over": {
     "line": 44.5,
@@ -3213,61 +3213,61 @@
   }
  },
  "2026_13_DET_ATL": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
-  "close_spread": 4,
-  "close_total": 50.5,
+  "ts": "2026-11-29T20:17:33.478331-05:00",
+  "close_spread": 4.5,
+  "close_total": 51.5,
   "best": {
    "home": {
     "line": 4.5,
-    "odds": -115,
-    "book": "FD"
+    "odds": -110,
+    "book": "DK"
    },
    "away": {
-    "line": -3.5,
-    "odds": -118,
-    "book": "DK"
+    "line": -4.5,
+    "odds": -105,
+    "book": "FD"
    },
    "over": {
-    "line": 50.5,
-    "odds": -109,
-    "book": "DK"
+    "line": 51,
+    "odds": -110,
+    "book": "MGM"
    },
    "under": {
-    "line": 50.5,
-    "odds": -105,
+    "line": 51.5,
+    "odds": -115,
     "book": "FD"
    }
   }
  },
  "2026_13_GB_NO": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
-  "close_spread": 6,
+  "ts": "2026-11-29T20:17:33.478331-05:00",
+  "close_spread": 6.5,
   "close_total": 45.5,
   "best": {
    "home": {
     "line": 6.5,
-    "odds": -120,
-    "book": "FD"
+    "odds": -110,
+    "book": "MGM"
    },
    "away": {
-    "line": -6,
-    "odds": -110,
-    "book": "DK"
+    "line": -6.5,
+    "odds": -100,
+    "book": "FD"
    },
    "over": {
     "line": 45,
-    "odds": -110,
+    "odds": -108,
     "book": "MGM"
    },
    "under": {
     "line": 45.5,
-    "odds": -110,
+    "odds": -116,
     "book": "DK"
    }
   }
  },
  "2026_13_JAX_CHI": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": -3.5,
   "close_total": 49.5,
   "best": {
@@ -3278,23 +3278,23 @@
    },
    "away": {
     "line": 4,
-    "odds": -112,
+    "odds": -110,
     "book": "MGM"
    },
    "over": {
     "line": 49.5,
-    "odds": -105,
+    "odds": -108,
     "book": "FD"
    },
    "under": {
-    "line": 49.5,
-    "odds": -105,
-    "book": "DK"
+    "line": 50,
+    "odds": -110,
+    "book": "MGM"
    }
   }
  },
  "2026_13_LAC_TB": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": -6.5,
   "close_total": 40.5,
   "best": {
@@ -3321,40 +3321,40 @@
   }
  },
  "2026_13_SF_NYG": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
-  "close_spread": 5,
+  "ts": "2026-11-29T20:17:33.478331-05:00",
+  "close_spread": 6,
   "close_total": 46.5,
   "best": {
    "home": {
-    "line": 5.5,
-    "odds": -104,
-    "book": "FD"
+    "line": 6,
+    "odds": -108,
+    "book": "MGM"
    },
    "away": {
-    "line": -4.5,
-    "odds": -113,
-    "book": "DK"
+    "line": -5.5,
+    "odds": -116,
+    "book": "FD"
    },
    "over": {
-    "line": 46.5,
+    "line": 45.5,
     "odds": -110,
     "book": "DK"
    },
    "under": {
     "line": 46.5,
-    "odds": -108,
-    "book": "MGM"
+    "odds": -110,
+    "book": "FD"
    }
   }
  },
  "2026_13_PHI_ARI": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": 3.5,
   "close_total": 38.5,
   "best": {
    "home": {
-    "line": 4.5,
-    "odds": -115,
+    "line": 3.5,
+    "odds": -104,
     "book": "DK"
    },
    "away": {
@@ -3364,8 +3364,8 @@
    },
    "over": {
     "line": 38.5,
-    "odds": -110,
-    "book": "DK"
+    "odds": -108,
+    "book": "MGM"
    },
    "under": {
     "line": 38.5,
@@ -3375,18 +3375,18 @@
   }
  },
  "2026_13_MIA_DEN": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
-  "close_spread": -15.5,
+  "ts": "2026-11-29T20:17:33.478331-05:00",
+  "close_spread": -14.5,
   "close_total": 38.5,
   "best": {
    "home": {
     "line": -14.5,
-    "odds": -115,
-    "book": "FD"
+    "odds": -112,
+    "book": "DK"
    },
    "away": {
-    "line": 15.5,
-    "odds": -108,
+    "line": 15,
+    "odds": -110,
     "book": "MGM"
    },
    "over": {
@@ -3396,19 +3396,19 @@
    },
    "under": {
     "line": 38.5,
-    "odds": -110,
+    "odds": -115,
     "book": "DK"
    }
   }
  },
  "2026_13_BUF_NE": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": 10.5,
   "close_total": 45,
   "best": {
    "home": {
     "line": 10.5,
-    "odds": -105,
+    "odds": -110,
     "book": "FD"
    },
    "away": {
@@ -3423,13 +3423,13 @@
    },
    "under": {
     "line": 45.5,
-    "odds": -115,
+    "odds": -110,
     "book": "FD"
    }
   }
  },
  "2026_13_CAR_MIN": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": -5.5,
   "close_total": 43,
   "best": {
@@ -3456,19 +3456,19 @@
   }
  },
  "2026_13_HOU_PIT": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": 3,
   "close_total": 41.5,
   "best": {
    "home": {
     "line": 3,
-    "odds": -104,
-    "book": "DK"
+    "odds": -108,
+    "book": "MGM"
    },
    "away": {
     "line": -3,
     "odds": -110,
-    "book": "FD"
+    "book": "DK"
    },
    "over": {
     "line": 41.5,
@@ -3483,7 +3483,7 @@
   }
  },
  "2026_13_DAL_SEA": {
-  "ts": "2026-11-29T19:47:43.512473-05:00",
+  "ts": "2026-11-29T20:17:33.478331-05:00",
   "close_spread": -6.5,
   "close_total": 51.5,
   "best": {
@@ -3499,13 +3499,13 @@
    },
    "over": {
     "line": 51.5,
-    "odds": -110,
+    "odds": -105,
     "book": "DK"
    },
    "under": {
-    "line": 52,
-    "odds": -110,
-    "book": "MGM"
+    "line": 51.5,
+    "odds": -105,
+    "book": "FD"
    }
   }
  }
