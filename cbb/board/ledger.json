@@ -48671,8 +48671,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": 1.0,
-  "status": "open",
-  "gap_open": 0.7
+  "status": "W",
+  "gap_open": 0.7,
+  "close": -1.5,
+  "clv": 3.0,
+  "units": 0.833,
+  "final": "North Texas 62 - Drake 47"
  },
  {
   "id": "401916320|total|under",
