@@ -8131,23 +8131,23 @@
    }
   },
   "291008": {
-   "ts": "2026-11-30T11:17:38.577808-05:00",
+   "ts": "2026-11-30T14:17:43.263320-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
-     "FD": -115
-    },
-    "emmett johnson": {
-     "name": "Emmett Johnson",
-     "FD": -115
+     "FD": -110
     },
     "blake corum": {
      "name": "Blake Corum",
      "FD": -110
     },
+    "emmett johnson": {
+     "name": "Emmett Johnson",
+     "FD": -110
+    },
     "kyren williams": {
      "name": "Kyren Williams",
-     "FD": 130
+     "FD": 135
     },
     "travis kelce": {
      "name": "Travis Kelce",
@@ -8159,7 +8159,7 @@
     },
     "josh downs": {
      "name": "Josh Downs",
-     "FD": 280
+     "FD": 270
     },
     "konata mumpfield": {
      "name": "Konata Mumpfield",
@@ -8167,30 +8167,30 @@
     },
     "colby parkinson": {
      "name": "Colby Parkinson",
-     "FD": 310
+     "FD": 320
     },
     "tyler higbee": {
      "name": "Tyler Higbee",
-     "FD": 310
+     "FD": 320
     },
     "xavier worthy": {
      "name": "Xavier Worthy",
-     "FD": 490
+     "FD": 480
     },
     "cj daniels": {
      "name": "CJ Daniels",
      "FD": 550
     },
-    "tutu atwell": {
-     "name": "Tutu Atwell",
+    "max klare": {
+     "name": "Max Klare",
      "FD": 650
     },
     "patrick mahomes": {
      "name": "Patrick Mahomes",
      "FD": 650
     },
-    "max klare": {
-     "name": "Max Klare",
+    "tutu atwell": {
+     "name": "Tutu Atwell",
      "FD": 700
     },
     "xavier smith": {
@@ -8199,7 +8199,7 @@
     },
     "noah gray": {
      "name": "Noah Gray",
-     "FD": 750
+     "FD": 800
     },
     "cyrus allen": {
      "name": "Cyrus Allen",
@@ -8211,7 +8211,7 @@
     },
     "kansas city defense": {
      "name": "Kansas City Defense",
-     "FD": 950
+     "FD": 1000
     },
     "jaydn ott": {
      "name": "Jaydn Ott",
@@ -8219,23 +8219,23 @@
     },
     "jalen royals": {
      "name": "Jalen Royals",
-     "FD": 1600
+     "FD": 1500
     },
     "matthew stafford": {
      "name": "Matthew Stafford",
      "FD": 1800
     },
+    "ronnie rivers": {
+     "name": "Ronnie Rivers",
+     "FD": 1900
+    },
     "jake briningstool": {
      "name": "Jake Briningstool",
      "FD": 1900
     },
-    "ronnie rivers": {
-     "name": "Ronnie Rivers",
-     "FD": 2000
-    },
     "brennan presley": {
      "name": "Brennan Presley",
-     "FD": 2700
+     "FD": 2500
     }
    }
   },
