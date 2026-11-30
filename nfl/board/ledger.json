@@ -13678,5 +13678,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_13_GB_NO:RLM:total:under",
+  "tier": "RLM",
+  "market": "total",
+  "side": "under",
+  "team": null,
+  "pid": null,
+  "game_id": "2026_13_GB_NO",
+  "week": 13,
+  "matchup": "GB @ NO",
+  "kickoff": "Sun Dec 6, 1:00 PM ET",
+  "pick": "Under 45.5",
+  "line": 45.5,
+  "odds": -120,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "61% of bets on the over, total moved 45.5 \u2192 44.5",
+  "limit": null,
+  "model_line": 4.7,
+  "flagged": "2026-11-30T15:17:37.718507-05:00",
+  "kickoff_iso": "2026-12-06T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
