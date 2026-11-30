@@ -10929,11 +10929,11 @@
   "model_line": 0.5,
   "flagged": "2026-11-17T14:17:37.963373-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": -1.5,
+  "clv": 4.0,
+  "final": "SEA 17 - SF 20"
  },
  {
   "id": "2026_12_CHI_DET:STRONG:spread:home",
@@ -11321,11 +11321,11 @@
   "model_line": 3.4,
   "flagged": "2026-11-21T14:47:37.999496-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 6.5,
+  "clv": 0.0,
+  "final": "WAS 27 - ARI 17"
  },
  {
   "id": "2026_11_TB_DET:RLM:spread:away",
@@ -11825,11 +11825,11 @@
   "model_line": 0.4,
   "flagged": "2026-11-22T16:47:36.943642-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -0.5,
+  "close": -1.5,
+  "clv": 4.0,
+  "final": "SEA 17 - SF 20"
  },
  {
   "id": "2026_12_SEA_SF:TEASER:teaser:away",
@@ -11853,11 +11853,11 @@
   "model_line": 0.4,
   "flagged": "2026-11-22T16:47:36.943642-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": -1.5,
+  "clv": 4.0,
+  "final": "SEA 17 - SF 20"
  },
  {
   "id": "2026_12_SEA_SF:RLM:total:under",
@@ -11881,11 +11881,11 @@
   "model_line": 0.4,
   "flagged": "2026-11-22T16:47:36.943642-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 1.0,
+  "close": 40.5,
+  "clv": 6.0,
+  "final": "SEA 17 - SF 20"
  },
  {
   "id": "2026_12_WAS_ARI:RLM:total:under",
@@ -11909,11 +11909,11 @@
   "model_line": 3.3,
   "flagged": "2026-11-22T16:47:36.943642-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 42,
+  "clv": -0.5,
+  "final": "WAS 27 - ARI 17"
  },
  {
   "id": "2026_12_CHI_DET:RLM:total:over",
@@ -12581,11 +12581,11 @@
   "model_line": 4.1,
   "flagged": "2026-11-24T18:17:37.263216-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -0.5,
+  "close": 6.5,
+  "clv": 0.5,
+  "final": "WAS 27 - ARI 17"
  },
  {
   "id": "2026_12_NYG_IND:TD:td:00-0035250",
@@ -12833,11 +12833,11 @@
   "model_line": 1.2,
   "flagged": "2026-11-27T17:47:37.135088-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 1.5,
+  "clv": 0.0,
+  "final": "SEA 17 - SF 20"
  },
  {
   "id": "2026_12_SEA_SF:RLM:spread:away",
@@ -12861,11 +12861,11 @@
   "model_line": 1.2,
   "flagged": "2026-11-27T17:47:37.135088-05:00",
   "kickoff_iso": "2026-11-29T16:25:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": -1.5,
+  "clv": 0.5,
+  "final": "SEA 17 - SF 20"
  },
  {
   "id": "2026_13_SF_NYG:STRONG:spread:home",
