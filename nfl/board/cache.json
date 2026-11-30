@@ -8010,131 +8010,123 @@
    }
   },
   "291007": {
-   "ts": "2026-11-30T08:49:21.478556-05:00",
+   "ts": "2026-11-30T12:17:42.501970-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
-     "FD": -140
+     "FD": -150
     },
     "chuba hubbard": {
      "name": "Chuba Hubbard",
-     "FD": -105
-    },
-    "emeka egbuka": {
-     "name": "Emeka Egbuka",
-     "FD": 165
+     "FD": 100
     },
     "tetairoa mcmillan": {
      "name": "Tetairoa McMillan",
      "FD": 185
     },
-    "jalen coker": {
-     "name": "Jalen Coker",
-     "FD": 280
+    "emeka egbuka": {
+     "name": "Emeka Egbuka",
+     "FD": 195
     },
     "kenneth gainwell": {
      "name": "Kenneth Gainwell",
      "FD": 300
     },
+    "jalen coker": {
+     "name": "Jalen Coker",
+     "FD": 300
+    },
     "cade otton": {
      "name": "Cade Otton",
-     "FD": 320
-    },
-    "ted hurst": {
-     "name": "Ted Hurst III",
-     "FD": 370
-    },
-    "chris godwin": {
-     "name": "Chris Godwin",
-     "FD": 380
+     "FD": 360
     },
     "darren waller": {
      "name": "Darren Waller",
-     "FD": 380
+     "FD": 400
+    },
+    "ted hurst": {
+     "name": "Ted Hurst III",
+     "FD": 400
+    },
+    "chris godwin": {
+     "name": "Chris Godwin",
+     "FD": 410
     },
     "tommy tremble": {
      "name": "Tommy Tremble",
-     "FD": 400
+     "FD": 420
+    },
+    "baker mayfield": {
+     "name": "Baker Mayfield",
+     "FD": 480
     },
     "tez johnson": {
      "name": "Tez Johnson",
      "FD": 500
     },
-    "baker mayfield": {
-     "name": "Baker Mayfield",
-     "FD": 500
-    },
     "tampa bay defense": {
      "name": "Tampa Bay Defense",
-     "FD": 600
+     "FD": 700
     },
     "trevor etienne": {
      "name": "Trevor Etienne",
-     "FD": 700
+     "FD": 750
     },
     "jonathon brooks": {
      "name": "Jonathon Brooks",
-     "FD": 700
-    },
-    "mitchell evans": {
-     "name": "Mitchell Evans",
-     "FD": 700
-    },
-    "bryce young": {
-     "name": "Bryce Young",
-     "FD": 700
-    },
-    "john metchie": {
-     "name": "John Metchie III",
      "FD": 750
     },
     "carolina defense": {
      "name": "Carolina Defense",
+     "FD": 750
+    },
+    "bryce young": {
+     "name": "Bryce Young",
+     "FD": 750
+    },
+    "mitchell evans": {
+     "name": "Mitchell Evans",
      "FD": 800
+    },
+    "john metchie": {
+     "name": "John Metchie III",
+     "FD": 850
     },
     "payne durham": {
      "name": "Payne Durham",
-     "FD": 1400
+     "FD": 1500
     },
     "sean tucker": {
      "name": "Sean Tucker",
-     "FD": 1600
+     "FD": 1500
     },
     "brycen tremayne": {
      "name": "Brycen Tremayne",
-     "FD": 1600
+     "FD": 1700
     },
     "xavier legette": {
      "name": "Xavier Legette",
-     "FD": 1900
+     "FD": 2200
     },
     "bauer sharp": {
      "name": "Bauer Sharp",
      "FD": 2700
     },
-    "ko kieft": {
-     "name": "Ko Kieft",
-     "FD": 3000
-    },
     "kameron johnson": {
      "name": "Kameron Johnson",
-     "FD": 3500
-    },
-    "feleipe franks": {
-     "name": "Feleipe Franks",
-     "FD": 4000
-    },
-    "jatavion sanders": {
-     "name": "Ja'Tavion Sanders",
-     "FD": 4000
+     "FD": 3300
     },
     "anthony tyus": {
      "name": "Anthony Tyus III",
-     "FD": 4500
+     "FD": 3500
     },
     "aj dillon": {
      "name": "AJ Dillon",
-     "FD": 4500
+     "FD": 3500
+    },
+    "ko kieft": {
+     "name": "Ko Kieft",
+     "FD": 3500
     }
    }
   },
