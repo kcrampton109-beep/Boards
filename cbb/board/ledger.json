@@ -48891,8 +48891,12 @@
   "opener": 19.5,
   "grp": "mid-major",
   "limit": 20.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "L",
+  "gap_open": 2.0,
+  "close": 18.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Nicholls 61 - Texas State 82"
  },
  {
   "id": "rlm|401911189|spread|2168",
@@ -49429,8 +49433,12 @@
   "opener": 147.5,
   "grp": "low-major",
   "limit": 146.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": 146.5,
+  "clv": 1.0,
+  "units": 0.877,
+  "final": "Florida Gulf Coast 95 - LSU New Orleans 86"
  },
  {
   "id": "401928625|spread|2623",
@@ -49535,5 +49543,36 @@
   "limit": 11.5,
   "status": "open",
   "gap_open": 1.1
+ },
+ {
+  "id": "rlm|401925898|spread|2450",
+  "base": "rlm|401925898|spread|2450",
+  "flagged": "2026-11-29T19:12-05:00",
+  "season": 2026,
+  "week": 4,
+  "game_id": 401925898,
+  "matchup": "Norfolk State @ Washington",
+  "kickoff": "2026-11-29T19:30:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2450,
+  "pick": "Norfolk State +21.5",
+  "book": "MGM",
+  "line": 21.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 1.0,
+  "model": -28.2,
+  "opener": 22.5,
+  "grp": "power 6",
+  "limit": 21.5,
+  "status": "open",
+  "signal": "rlm",
+  "tix": 66,
+  "money": 39,
+  "bets": 1161,
+  "moved": 1.0,
+  "mins": 17
  }
 ]
