@@ -13958,5 +13958,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_MIN_NE:STRONG:spread:home",
+  "tier": "STRONG",
+  "market": "spread",
+  "side": "home",
+  "team": "NE",
+  "pid": null,
+  "game_id": "2026_14_MIN_NE",
+  "week": 14,
+  "matchup": "MIN @ NE",
+  "kickoff": "Thu Dec 10, 8:15 PM ET",
+  "pick": "NE +6.5",
+  "line": 6.5,
+  "odds": -109,
+  "book": "DK",
+  "stake": 1.0,
+  "edge": 3.8,
+  "note": null,
+  "limit": 5.5,
+  "model_line": 2.7,
+  "flagged": "2026-12-01T15:32:40.789958-05:00",
+  "kickoff_iso": "2026-12-10T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
