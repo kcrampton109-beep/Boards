@@ -8563,7 +8563,7 @@
    "odds": {}
   },
   "291013": {
-   "ts": "2026-12-01T11:47:40.189323-05:00",
+   "ts": "2026-12-01T15:02:42.508266-05:00",
    "odds": {
     "dandre swift": {
      "name": "D'Andre Swift",
@@ -8571,11 +8571,11 @@
     },
     "chris rodriguez": {
      "name": "Chris Rodriguez Jr.",
-     "FD": 115
+     "FD": 120
     },
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
-     "FD": 115
+     "FD": 120
     },
     "kyle monangai": {
      "name": "Kyle Monangai",
@@ -8621,13 +8621,13 @@
      "name": "Kalif Raymond",
      "FD": 390
     },
-    "ameer abdullah": {
-     "name": "Ameer Abdullah",
-     "FD": 480
-    },
     "stephen carlson": {
      "name": "Stephen Carlson",
      "FD": 500
+    },
+    "ameer abdullah": {
+     "name": "Ameer Abdullah",
+     "FD": 550
     },
     "travis hunter": {
      "name": "Travis Hunter",
@@ -8635,7 +8635,7 @@
     },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
-     "FD": 650
+     "FD": 550
     },
     "chicago defense": {
      "name": "Chicago Defense",
