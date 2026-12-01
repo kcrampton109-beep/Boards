@@ -8466,39 +8466,39 @@
    }
   },
   "291012": {
-   "ts": "2026-12-01T14:17:52.136431-05:00",
+   "ts": "2026-12-01T17:47:45.507552-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -400
+     "FD": -425
     },
     "bijan robinson": {
      "name": "Bijan Robinson",
-     "FD": -230
+     "FD": -240
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
-     "FD": -140
+     "FD": -145
     },
     "drake london": {
      "name": "Drake London",
-     "FD": 125
+     "FD": 115
     },
     "jameson williams": {
      "name": "Jameson Williams",
-     "FD": 140
+     "FD": 135
     },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 190
+     "FD": 185
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
-     "FD": 210
+     "FD": 200
     },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
-     "FD": 380
+     "FD": 350
     },
     "olamide zaccheaus": {
      "name": "Olamide Zaccheaus",
@@ -8522,7 +8522,7 @@
     },
     "khalil herbert": {
      "name": "Khalil Herbert",
-     "FD": 800
+     "FD": 750
     },
     "beaux collins": {
      "name": "Beaux Collins",
@@ -8536,21 +8536,21 @@
      "name": "Michael Penix Jr.",
      "FD": 850
     },
+    "jared goff": {
+     "name": "Jared Goff",
+     "FD": 950
+    },
     "austin hooper": {
      "name": "Austin Hooper",
      "FD": 1000
     },
-    "jared goff": {
-     "name": "Jared Goff",
-     "FD": 1000
-    },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 1400
+     "FD": 1300
     },
     "nick muse": {
      "name": "Nick Muse",
-     "FD": 1500
+     "FD": 1400
     },
     "tay martin": {
      "name": "Tay Martin",
@@ -8692,8 +8692,125 @@
    "odds": {}
   },
   "291019": {
-   "ts": "2026-11-29T16:47:36.103356-05:00",
-   "odds": {}
+   "ts": "2026-12-01T17:47:45.507552-05:00",
+   "odds": {
+    "chuba hubbard": {
+     "name": "Chuba Hubbard",
+     "FD": -135
+    },
+    "justin jefferson": {
+     "name": "Justin Jefferson",
+     "FD": -110
+    },
+    "aaron jones": {
+     "name": "Aaron Jones",
+     "FD": 130
+    },
+    "jordan mason": {
+     "name": "Jordan Mason",
+     "FD": 160
+    },
+    "tj hockenson": {
+     "name": "T.J. Hockenson",
+     "FD": 180
+    },
+    "tetairoa mcmillan": {
+     "name": "Tetairoa McMillan",
+     "FD": 260
+    },
+    "jalen coker": {
+     "name": "Jalen Coker",
+     "FD": 330
+    },
+    "tai felton": {
+     "name": "Tai Felton",
+     "FD": 380
+    },
+    "myles price": {
+     "name": "Myles Price",
+     "FD": 390
+    },
+    "darren waller": {
+     "name": "Darren Waller",
+     "FD": 500
+    },
+    "minnesota defense": {
+     "name": "Minnesota Defense",
+     "FD": 550
+    },
+    "tommy tremble": {
+     "name": "Tommy Tremble",
+     "FD": 600
+    },
+    "jonathon brooks": {
+     "name": "Jonathon Brooks",
+     "FD": 650
+    },
+    "bryce young": {
+     "name": "Bryce Young",
+     "FD": 700
+    },
+    "carolina defense": {
+     "name": "Carolina Defense",
+     "FD": 850
+    },
+    "mitchell evans": {
+     "name": "Mitchell Evans",
+     "FD": 900
+    },
+    "gavin bartholomew": {
+     "name": "Gavin Bartholomew",
+     "FD": 1000
+    },
+    "ben yurosek": {
+     "name": "Ben Yurosek",
+     "FD": 1100
+    },
+    "kirk cousins": {
+     "name": "Kirk Cousins",
+     "FD": 1100
+    },
+    "john metchie": {
+     "name": "John Metchie III",
+     "FD": 1300
+    },
+    "cody white": {
+     "name": "Cody White",
+     "FD": 1500
+    },
+    "anthony tyus": {
+     "name": "Anthony Tyus III",
+     "FD": 1700
+    },
+    "trevor etienne": {
+     "name": "Trevor Etienne",
+     "FD": 1700
+    },
+    "jeshaun jones": {
+     "name": "Jeshaun Jones",
+     "FD": 1800
+    },
+    "deejay dallas": {
+     "name": "DeeJay Dallas",
+     "FD": 1800
+    },
+    "brycen tremayne": {
+     "name": "Brycen Tremayne",
+     "FD": 2500
+    },
+    "max bredeson": {
+     "name": "Max Bredeson",
+     "FD": 2700
+    },
+    "xavier legette": {
+     "name": "Xavier Legette",
+     "FD": 3000
+    },
+    "jatavion sanders": {
+     "name": "Ja'Tavion Sanders",
+     "FD": 3000
+    }
+   }
   },
   "291020": {
    "ts": "2026-11-29T20:47:32.737727-05:00",
