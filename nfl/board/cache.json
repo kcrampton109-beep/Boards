@@ -8127,11 +8127,11 @@
    }
   },
   "291008": {
-   "ts": "2026-11-30T21:17:43.389140-05:00",
+   "ts": "2026-12-01T00:17:44.814518-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
-     "FD": -115
+     "FD": -120
     },
     "blake corum": {
      "name": "Blake Corum",
@@ -8139,15 +8139,19 @@
     },
     "kyren williams": {
      "name": "Kyren Williams",
-     "FD": 135
+     "FD": 140
     },
     "travis kelce": {
      "name": "Travis Kelce",
-     "FD": 220
+     "FD": 210
     },
     "rashee rice": {
      "name": "Rashee Rice",
      "FD": 240
+    },
+    "josh downs": {
+     "name": "Josh Downs",
+     "FD": 280
     },
     "emmett johnson": {
      "name": "Emmett Johnson",
@@ -8155,10 +8159,6 @@
     },
     "konata mumpfield": {
      "name": "Konata Mumpfield",
-     "FD": 290
-    },
-    "josh downs": {
-     "name": "Josh Downs",
      "FD": 290
     },
     "colby parkinson": {
@@ -8171,7 +8171,7 @@
     },
     "xavier worthy": {
      "name": "Xavier Worthy",
-     "FD": 500
+     "FD": 480
     },
     "cj daniels": {
      "name": "CJ Daniels",
@@ -8195,11 +8195,11 @@
     },
     "noah gray": {
      "name": "Noah Gray",
-     "FD": 800
+     "FD": 750
     },
     "cyrus allen": {
      "name": "Cyrus Allen",
-     "FD": 900
+     "FD": 850
     },
     "los angeles rams defense": {
      "name": "Los Angeles Rams Defense",
@@ -8223,7 +8223,7 @@
     },
     "ronnie rivers": {
      "name": "Ronnie Rivers",
-     "FD": 2000
+     "FD": 1900
     },
     "jake briningstool": {
      "name": "Jake Briningstool",
@@ -8231,6 +8231,10 @@
     },
     "brennan presley": {
      "name": "Brennan Presley",
+     "FD": 2500
+    },
+    "jack stoll": {
+     "name": "Jack Stoll",
      "FD": 2500
     },
     "jaydn ott": {
@@ -8244,8 +8248,117 @@
    "odds": {}
   },
   "291011": {
-   "ts": "2026-11-29T13:17:37.578181-05:00",
-   "odds": {}
+   "ts": "2026-12-01T00:17:44.814518-05:00",
+   "odds": {
+    "jamarr chase": {
+     "name": "Ja'Marr Chase",
+     "FD": -110
+    },
+    "chase brown": {
+     "name": "Chase Brown",
+     "FD": 120
+    },
+    "quinshon judkins": {
+     "name": "Quinshon Judkins",
+     "FD": 150
+    },
+    "samaje perine": {
+     "name": "Samaje Perine",
+     "FD": 220
+    },
+    "mike gesicki": {
+     "name": "Mike Gesicki",
+     "FD": 230
+    },
+    "kc concepcion": {
+     "name": "KC Concepcion",
+     "FD": 280
+    },
+    "harold fannin": {
+     "name": "Harold Fannin Jr.",
+     "FD": 280
+    },
+    "andrei iosivas": {
+     "name": "Andrei Iosivas",
+     "FD": 330
+    },
+    "jerry jeudy": {
+     "name": "Jerry Jeudy",
+     "FD": 370
+    },
+    "dohnte meyers": {
+     "name": "Dohnte Meyers",
+     "FD": 450
+    },
+    "joe burrow": {
+     "name": "Joe Burrow",
+     "FD": 480
+    },
+    "colbie young": {
+     "name": "Colbie Young",
+     "FD": 500
+    },
+    "shedeur sanders": {
+     "name": "Shedeur Sanders",
+     "FD": 600
+    },
+    "dylan sampson": {
+     "name": "Dylan Sampson",
+     "FD": 600
+    },
+    "drew sample": {
+     "name": "Drew Sample",
+     "FD": 650
+    },
+    "cleveland defense": {
+     "name": "Cleveland Defense",
+     "FD": 700
+    },
+    "jack endries": {
+     "name": "Jack Endries",
+     "FD": 900
+    },
+    "cincinnati defense": {
+     "name": "Cincinnati Defense",
+     "FD": 950
+    },
+    "tylan wallace": {
+     "name": "Tylan Wallace",
+     "FD": 1000
+    },
+    "blake whiteheart": {
+     "name": "Blake Whiteheart",
+     "FD": 1400
+    },
+    "malachi corley": {
+     "name": "Malachi Corley",
+     "FD": 1600
+    },
+    "isaiah bond": {
+     "name": "Isaiah Bond",
+     "FD": 1900
+    },
+    "cam grandy": {
+     "name": "Cam Grandy",
+     "FD": 2200
+    },
+    "mitchell tinsley": {
+     "name": "Mitchell Tinsley",
+     "FD": 2200
+    },
+    "tahj brooks": {
+     "name": "Tahj Brooks",
+     "FD": 3300
+    },
+    "zaire mitchell-paden": {
+     "name": "Zaire Mitchell-Paden",
+     "FD": 4000
+    },
+    "carsen ryan": {
+     "name": "Carsen Ryan",
+     "FD": 6000
+    }
+   }
   },
   "291012": {
    "ts": "2026-11-30T22:17:39.934444-05:00",
