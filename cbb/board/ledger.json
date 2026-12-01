@@ -49513,8 +49513,12 @@
   "opener": -7.5,
   "grp": "mid-major",
   "limit": -7.5,
-  "status": "open",
-  "gap_open": 4.2
+  "status": "L",
+  "gap_open": 4.2,
+  "close": -7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Chicago State 81 - Evansville 85"
  },
  {
   "id": "401919737|total|over",
@@ -49539,8 +49543,12 @@
   "opener": 132.5,
   "grp": "mid-major",
   "limit": 133.5,
-  "status": "open",
-  "gap_open": 6.1
+  "status": "W",
+  "gap_open": 6.1,
+  "close": 134.5,
+  "clv": 2.0,
+  "units": 0.917,
+  "final": "Chicago State 81 - Evansville 85"
  },
  {
   "id": "401927383|spread|265",
@@ -49567,8 +49575,8 @@
   "limit": 11.5,
   "status": "W",
   "gap_open": 1.1,
-  "close": 8.0,
-  "clv": 3.5,
+  "close": 11.5,
+  "clv": 0.0,
   "units": 0.909,
   "final": "Washington State 72 - Murray State 76"
  },
