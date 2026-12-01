@@ -8248,8 +8248,97 @@
    "odds": {}
   },
   "291012": {
-   "ts": "2026-11-29T13:17:37.578181-05:00",
-   "odds": {}
+   "ts": "2026-11-30T22:17:39.934444-05:00",
+   "odds": {
+    "jahmyr gibbs": {
+     "name": "Jahmyr Gibbs",
+     "FD": -370
+    },
+    "bijan robinson": {
+     "name": "Bijan Robinson",
+     "FD": -220
+    },
+    "amon-ra st brown": {
+     "name": "Amon-Ra St. Brown",
+     "FD": -135
+    },
+    "drake london": {
+     "name": "Drake London",
+     "FD": 125
+    },
+    "jameson williams": {
+     "name": "Jameson Williams",
+     "FD": 145
+    },
+    "sam laporta": {
+     "name": "Sam LaPorta",
+     "FD": 195
+    },
+    "kyle pitts": {
+     "name": "Kyle Pitts",
+     "FD": 220
+    },
+    "isaac teslaa": {
+     "name": "Isaac TeSlaa",
+     "FD": 390
+    },
+    "olamide zaccheaus": {
+     "name": "Olamide Zaccheaus",
+     "FD": 500
+    },
+    "sione vaki": {
+     "name": "Sione Vaki",
+     "FD": 500
+    },
+    "atlanta defense": {
+     "name": "Atlanta Defense",
+     "FD": 600
+    },
+    "charlie woerner": {
+     "name": "Charlie Woerner",
+     "FD": 650
+    },
+    "detroit defense": {
+     "name": "Detroit Defense",
+     "FD": 650
+    },
+    "khalil herbert": {
+     "name": "Khalil Herbert",
+     "FD": 800
+    },
+    "beaux collins": {
+     "name": "Beaux Collins",
+     "FD": 850
+    },
+    "michael penix": {
+     "name": "Michael Penix Jr.",
+     "FD": 850
+    },
+    "brock wright": {
+     "name": "Brock Wright",
+     "FD": 900
+    },
+    "austin hooper": {
+     "name": "Austin Hooper",
+     "FD": 1000
+    },
+    "jared goff": {
+     "name": "Jared Goff",
+     "FD": 1000
+    },
+    "tyler conklin": {
+     "name": "Tyler Conklin",
+     "FD": 1400
+    },
+    "nick muse": {
+     "name": "Nick Muse",
+     "FD": 1600
+    },
+    "tay martin": {
+     "name": "Tay Martin",
+     "FD": 2200
+    }
+   }
   },
   "291015": {
    "ts": "2026-11-29T13:17:37.578181-05:00",
