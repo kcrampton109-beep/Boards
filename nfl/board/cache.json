@@ -8244,11 +8244,11 @@
    }
   },
   "291010": {
-   "ts": "2026-12-01T15:17:37.543071-05:00",
+   "ts": "2026-12-01T18:17:46.091847-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
-     "FD": -135
+     "FD": -130
     },
     "tony pollard": {
      "name": "Tony Pollard",
@@ -8260,7 +8260,7 @@
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
-     "FD": 210
+     "FD": 220
     },
     "carnell tate": {
      "name": "Carnell Tate",
@@ -8272,11 +8272,15 @@
     },
     "treylon burks": {
      "name": "Treylon Burks",
-     "FD": 290
+     "FD": 300
     },
     "austin ekeler": {
      "name": "Austin Ekeler",
-     "FD": 300
+     "FD": 310
+    },
+    "elic ayomanor": {
+     "name": "Elic Ayomanor",
+     "FD": 400
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
@@ -8286,17 +8290,13 @@
      "name": "Rachaad White",
      "FD": 420
     },
-    "elic ayomanor": {
-     "name": "Elic Ayomanor",
-     "FD": 420
-    },
     "chimere dike": {
      "name": "Chimere Dike",
-     "FD": 430
+     "FD": 420
     },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
-     "FD": 430
+     "FD": 420
     },
     "van jefferson": {
      "name": "Van Jefferson",
@@ -8306,13 +8306,13 @@
      "name": "Cam Ward",
      "FD": 500
     },
+    "tennessee defense": {
+     "name": "Tennessee Defense",
+     "FD": 650
+    },
     "daniel bellinger": {
      "name": "Daniel Bellinger",
      "FD": 650
-    },
-    "tennessee defense": {
-     "name": "Tennessee Defense",
-     "FD": 700
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
@@ -8324,14 +8324,14 @@
     },
     "ben sinnott": {
      "name": "Ben Sinnott",
-     "FD": 900
-    },
-    "john bates": {
-     "name": "John Bates",
-     "FD": 1100
+     "FD": 950
     },
     "nicholas singleton": {
      "name": "Nicholas Singleton",
+     "FD": 1200
+    },
+    "john bates": {
+     "name": "John Bates",
      "FD": 1200
     },
     "julius chestnut": {
@@ -8563,7 +8563,7 @@
    "odds": {}
   },
   "291013": {
-   "ts": "2026-12-01T15:02:42.508266-05:00",
+   "ts": "2026-12-01T18:17:46.091847-05:00",
    "odds": {
     "dandre swift": {
      "name": "D'Andre Swift",
