@@ -50821,5 +50821,31 @@
   "limit": 139.5,
   "status": "open",
   "gap_open": 6.0
+ },
+ {
+  "id": "401920811|total|over",
+  "base": "401920811|total|over",
+  "flagged": "2026-12-01T15:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920811,
+  "matchup": "Stanford @ Texas A&M",
+  "kickoff": "2026-12-02T21:15:00-05:00",
+  "tier": "TOTAL_LEAN",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 151.5",
+  "book": "DK",
+  "line": 151.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.8,
+  "model": 157.3,
+  "opener": 151.5,
+  "grp": "power 6",
+  "limit": 152.0,
+  "status": "open",
+  "gap_open": 5.8
  }
 ]
