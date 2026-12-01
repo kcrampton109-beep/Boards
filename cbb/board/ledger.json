@@ -49483,8 +49483,12 @@
   "opener": -8.5,
   "grp": "mid-major",
   "limit": -7.5,
-  "status": "open",
-  "gap_open": 2.3
+  "status": "L",
+  "gap_open": 2.3,
+  "close": -8.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Lindenwood 84 - Missouri State 61"
  },
  {
   "id": "401919737|spread|339",
@@ -49561,8 +49565,12 @@
   "opener": 9.5,
   "grp": "mid-major",
   "limit": 11.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "W",
+  "gap_open": 1.1,
+  "close": 8.0,
+  "clv": 3.5,
+  "units": 0.909,
+  "final": "Washington State 72 - Murray State 76"
  },
  {
   "id": "rlm|401925898|spread|2450",
@@ -49843,13 +49851,17 @@
   "opener": -4.5,
   "grp": "low-major",
   "limit": -4.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 42,
   "bets": 3372,
   "moved": 1.0,
-  "mins": 168
+  "mins": 168,
+  "close": -4.5,
+  "clv": 0.0,
+  "units": 0.847,
+  "final": "Montana State 84 - South Dakota 72"
  },
  {
   "id": "401911313|spread|227",
