@@ -1,6 +1,7 @@
 # Boards: CFB + NFL betting models (paper + small real stakes), CBB paper board
 
-Owner bets $10 units at DraftKings / FanDuel / BetMGM on STRONG (+FCS, WEATHER for CFB) plays; every other tier
+Owner bets $10 units at DraftKings / FanDuel / BetMGM on NFL STRONG + WEATHER and CFB FCS, FCS_UNDER, FCS_ML, WEATHER plays
+(CFB STRONG paper-only since Dec 1); every other tier
 stays tracked on the boards. Both models' edge is beating OPENING lines (≈50% vs close), so timing and CLV
 matter more than win-loss; judge changes by CLV first. Ask the owner before changing tiers, thresholds or stakes.
 
@@ -39,7 +40,10 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
 ## Board rules worth knowing
 - **Bets tab** (both pages) is drawn by the shared `site/bets.js` + `site/bets.css` (published at the site root, loaded as
   `../bets.js`) so both boards look identical; each page only normalises its data and calls `Bets.render`. Money tiers:
-  CFB STRONG, FCS, WEATHER; NFL STRONG, WEATHER + 2-team teasers (legs paired in logging order, different games).
+  CFB FCS, FCS_UNDER, FCS_ML, WEATHER; NFL STRONG, WEATHER + 2-team teasers (legs paired in logging order, different games).
+  CFB STRONG plays logged before `STRONG_PAPER_FROM` (page script; same cutoff in the check-in's week_rows.py) stay money plays
+  in Bets/Results (they were alerted and bet); later ones are paper. An FCS_ML card's playable-to is the shortest price (never
+  below +100) that still has 6%+ expected value (ledger `limit`, American odds); moneylines have no CLV and can't be flagged.
   Change the `BET` list at the top of each page's script if the owner changes what they bet; `UNIT = 10` is $ per unit.
   Every bet shows a playable-to number (ledger `limit`, stored since Oct 13; older entries rebuild it from the logged model).
 - **Today + Results tabs** (both pages): shared `site/track.js` + `site/track.css`. Each page builds `trackRows` from the
@@ -58,7 +62,8 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   (localStorage) until `mybets.json` has them. Engines write `board/scores.json` (finals + closing lines); `site/mybets.js`
   grades at the owner's line/odds. Results has a "My bets" chip. Never prefill the GitHub form through the URL: it turns "+" into a space.
 - **Wind unders** (both boards): forecast 18+ mph within 24 h of kickoff (owner's call, Oct 19; was 15+ mph up to 2-4 days
-  out). CFB logs 15+ mph or 24-48 h as near-miss RESEARCH.
+  out). CFB logs 15+ mph or 24-48 h as near-miss RESEARCH. CFB rain unders (Dec 1): forecast rain 6+ mm (~0.25 in) from kickoff
+  to +3 h (`rain_under_mm`, within 48 h) logs a RESEARCH under at 0.5u, play id suffix `rain` (observed rain went 61% vs close).
 - Pages hide inactive tab panels with `hidden`; keep the `[hidden] { display: none !important }` rule (panel CSS beats it).
 - **NFL look-ahead**: books post the following week's lines ~10 days early (DK right after Monday night, FD Tuesday
   afternoon); they move a lot and often aren't on the owner's apps. A next-week game counts only once 3/4 of this week's
@@ -99,15 +104,21 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   (`max_edge`). Oct 25: BetMGM listed one side of Notre Dame vs Navy and it was logged as Notre Dame +30.5 (voided).
 - **CFB strong tier** (owner's call, Oct 26): FBS gap 7+ in weeks 1-6, 5+ from week 7 (`strong_fbs_late`, `late_from_week`),
   and only at early-week prices (`is_early`: Sunday/Monday or 3.5+ days before kickoff); a later gap logs as a lean.
-  FCS-vs-FCS (5+) has no timing rule: its lines post midweek.
+  FCS-vs-FCS has no timing rule: its lines post midweek.
+- **CFB money tiers since Dec 1** (owner: "do as recommended, i am trying to gain money", after the edge search
+  https://claude.ai/artifact/AhAB7MQ7nnbS21J36SEZ4s): FBS STRONG is paper only (still logged, no alert, off Bets) after 36-33
+  while FCS went 61-35; FCS spreads from a 4-point gap (`strong_fcs` 4.0; 4-5 went 125-84 vs the opener 2023-26);
+  FCS_UNDER = FCS-vs-FCS total with the model 5+ under the line, regular season, 1u (81-47 vs the opener, 60.2% at the close);
+  FCS_ML = moneyline on an FCS play with a 5+ gap (`fcs_ml_gap`) whose side is the underdog at +400 or shorter with 6%+ EV,
+  regular season, 0.5u (+39 units on 168 bets at the opener, streaky). FCS playoff games log none of these (regular season only).
 - **Graduation** (owner's call, Nov 4): CFB FCS graduated to a proven real-money tier (66 plays, 44-22, CLV +1.5, beat close
   70%). 1 unit stays $10. FCS is 1u, and 1.5u at a 7+ gap on plays logged from Nov 6 (owner's call; `RULES["fcs_big_gap"]`, `fcs_big_from`; earlier
   entries keep 1u). Under the board's rules 2021-25: 7+ won 61.5% (200 bets), 5-7 won 57.2% (173). The 58.8% vs 57.5% quoted Nov 4 counted 96 bets the board
   wouldn't log (too few games).
-  FBS Strong (5-point rule) met its scorecard Nov 16 (28 plays, CLV +1.29, beat close 68%) but went 11-17, so it stays on trial
-  at $10 until the end of the regular season (owner's call, Nov 17). NFL Strong graduated Nov 17 (owner's call: 42 plays, 28-14,
+  FBS Strong (5-point rule) met its scorecard Nov 16 (28 plays, CLV +1.29, beat close 68%) but went 11-17; kept on trial Nov 17,
+  moved to paper only Dec 1 (owner's call). NFL Strong graduated Nov 17 (owner's call: 42 plays, 28-14,
   CLV +1.83, beat close 71%); unit stays $10, sizes unchanged (1u, 1.5u at 4+, 2u at 6+). `tools/checkin.py` scorecards track
-  both; raise graduation as the owner's decision, never change stakes.
+  NFL Strong and CFB FCS unders; raise graduation as the owner's decision, never change stakes.
 - **CBB paper board** (built Oct 28 2026, `/cbb/`): paper only, flat 1u, no alerts, no Bets/My Bets tab. Model = blend of
   a results ridge and a market-ratings ridge (fit to earlier games' closing lines), `cbb/research/REPORT.md`. Tiers
   (`RULES`): spreads 3-4 / 4+, totals 5-6 / 6+, November games in their own tier; spread gaps 12+ not logged. ESPN
@@ -138,8 +149,8 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
 
 ## Social post (faceless picks account, started Nov 4 2026)
 - Owner is building an audience for a possible paid early-alert tier next season: free game-day posts now, no selling yet.
-- `social/daily_post.py` (run by `post.yml` from the boards as published): on a day with money-tier plays (CFB STRONG/FCS/
-  WEATHER, NFL STRONG/WEATHER; no teasers) it shows each play's logged line vs the current consensus line, so the free
+- `social/daily_post.py` (run by `post.yml` from the boards as published): on a day with money-tier plays (CFB FCS/FCS_UNDER/
+  WEATHER, NFL STRONG/WEATHER; no teasers or moneylines) it shows each play's logged line vs the current consensus line, so the free
   post shows edge already captured and never an early number; otherwise the previous day's results. 1080-wide PNGs
   (up to 4, balanced), caption under 280 chars, phone page `/social/index.html` (long-press save, copy caption).
 - The account name, handle and link come from Actions variables `POST_BRAND`, `POST_HANDLE`, `POST_LINK` (blank = left

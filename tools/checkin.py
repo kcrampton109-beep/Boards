@@ -12,14 +12,16 @@ SITE = "https://kcrampton109-beep.github.io/Boards"
 NOW = dt.datetime.now(dt.timezone.utc)
 BOARDS = {
     "cfb": dict(name="CFB Play Card", workbook="CFB_Model_2026.xlsx",
-                tiers=[("STRONG", "Strong"), ("FCS", "FCS"), ("WEATHER", "Wind unders"), ("LEAN", "Leans"),
+                tiers=[("FCS", "FCS"), ("FCS_UNDER", "FCS unders"), ("FCS_ML", "FCS dog ML"), ("WEATHER", "Wind unders"),
+                       ("STRONG", "Strong (paper since Dec 1)"), ("LEAN", "Leans"),
                        ("RESEARCH", "Research")],
                 # FCS graduated Nov 4 (owner's call: 66 plays, CLV +1.5, beat close 70%). FBS strong under the Oct 26 rule
-                # (gap 5-7 from week 7) met its scorecard Nov 16 but went 11-17, so the owner kept it on trial at $10 (Nov 17)
-                # until the end of the regular season
-                graduated={"FCS": "2026-11-04"},
-                scorecard=("STRONG",), scorecard_new_rule=True,
-                target=dict(n=20, clv=0.5, beat=0.55, review="end of the regular season (kept on trial Nov 17)")),
+                # (gap 5-7 from week 7) met its scorecard Nov 16 but went 11-17; the owner moved Strong to paper on Dec 1 and
+                # made FCS unders (1u) and FCS underdog moneylines (0.5u) money tiers: the scorecard now follows FCS unders
+                # (moneylines have no closing-line value in points)
+                graduated={"FCS": "2026-11-04"}, paper={"STRONG": "2026-12-01"},
+                scorecard=("FCS_UNDER",),
+                target=dict(n=20, clv=0.5, beat=0.55, review="new money tier Dec 1: review after 20 graded")),
     "nfl": dict(name="NFL Game Day Board", workbook="NFL_weekly.xlsx",
                 tiers=[("STRONG", "Strong"), ("LEAN", "Lean"), ("WEATHER", "Wind unders"), ("TEASER", "Teaser legs"),
                        ("RLM", "Reverse line move (tracked)"), ("TREND", "Trend (tracked)"), ("TD", "Anytime TD (research)")],
@@ -81,6 +83,8 @@ def board(key, cfg):
         out["new_strong_rule"] = tier_stats(new_rule)
     if cfg.get("graduated"):
         out["graduated"] = cfg["graduated"]
+    if cfg.get("paper"):
+        out["moved_to_paper"] = cfg["paper"]
     sc = new_rule if cfg.get("scorecard_new_rule") else [e for e in led if e["tier"] in cfg["scorecard"]]
     s = tier_stats(sc)
     tg = cfg["target"]

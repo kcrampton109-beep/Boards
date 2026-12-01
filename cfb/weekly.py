@@ -17,7 +17,7 @@ EXP = ROOT / "exports"
 HIST = B / "ratings_hist"
 EXP.mkdir(exist_ok=True)
 HIST.mkdir(exist_ok=True)
-MAIN = ("STRONG", "FCS", "WEATHER")
+MAIN = ("FCS", "FCS_UNDER", "FCS_ML", "WEATHER")   # money tiers (Strong paper-only since Dec 1)
 
 
 def tier_line(rows):
@@ -51,7 +51,7 @@ def main(out):
         except Exception:
             return None
     week = [e for e in led if e["status"] in ("W", "L", "P") and ko(e) is not None and ko(e) > now - pd.Timedelta(days=8)]
-    last = {t: tier_line([e for e in week if e["tier"] == t]) for t in ("STRONG", "FCS", "WEATHER", "LEAN", "RESEARCH")}
+    last = {t: tier_line([e for e in week if e["tier"] == t]) for t in ("STRONG", "FCS", "FCS_UNDER", "FCS_ML", "WEATHER", "LEAN", "RESEARCH")}
     season = {t: tier_line([e for e in led if e["tier"] == t and e["status"] in ("W", "L", "P")]) for t in last}
 
     # this week's card
@@ -89,9 +89,9 @@ def main(out):
 
     # report
     rep = [f"CFB weekly refresh, {now:%a %b %d %I:%M %p} ET",
-           f"Last week: Strong {fmt(last['STRONG'])}; FCS {fmt(last['FCS'])}; Wind {fmt(last['WEATHER'])}",
+           f"Last week: FCS {fmt(last['FCS'])}; FCS unders {fmt(last['FCS_UNDER'])}; FCS dog ML {fmt(last['FCS_ML'])}; Wind {fmt(last['WEATHER'])}; Strong (paper) {fmt(last['STRONG'])}",
            f"Research tiers last week: Leans {fmt(last['LEAN'])}; Research {fmt(last['RESEARCH'])}",
-           f"Season: Strong {fmt(season['STRONG'])}; FCS {fmt(season['FCS'])}; Wind {fmt(season['WEATHER'])}",
+           f"Season: FCS {fmt(season['FCS'])}; FCS unders {fmt(season['FCS_UNDER'])}; FCS dog ML {fmt(season['FCS_ML'])}; Wind {fmt(season['WEATHER'])}; Strong (paper) {fmt(season['STRONG'])}",
            f"This week's card so far: {len(card)} play{'s' if len(card) != 1 else ''}"
            + (f" (+{len(prov)} provisional, waiting on results)" if prov else "")]
     for p in card[:12]:
@@ -103,7 +103,7 @@ def main(out):
     rep.append(f"Health: {errors} engine errors, longest gap between checks {gap:.1f}h, "
                f"{snaps} line snapshots this week, {calls_left} data calls left this month")
 
-    msg = (f"CFB week: Strong {fmt(last['STRONG'])}, FCS {fmt(last['FCS'])}. "
+    msg = (f"CFB week: FCS {fmt(last['FCS'])}, FCS unders {fmt(last['FCS_UNDER'])}, Strong (paper) {fmt(last['STRONG'])}. "
            f"New card: {len(card)} plays. Workbook attached.")
     if len(msg) > 200:
         msg = msg[:197] + "..."

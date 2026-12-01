@@ -7,10 +7,13 @@ right now; (5) grade finished plays with closing-line value; (6) write board/sta
 
 Rules come from the backtest (research/opener.py): the model beats OPENING lines, not closing
 lines, so plays are flagged on early-week prices and graded on CLV as well as wins.
-  STRONG spread  FBS / FBS-vs-FCS: model differs from your best book by >= 7 pts (regular season)
-  FCS spread     FCS-vs-FCS: >= 5 pts (DK/FD only; tracked separately, paper-only by your choice)
+  STRONG spread  FBS / FBS-vs-FCS: model differs from your best book by >= 7 pts (5 from week 7; regular season). Paper only since Dec 1
+  FCS spread     FCS-vs-FCS: >= 4 pts (5 before Dec 1; DK/FD only). Real money since Nov 4
+  FCS_UNDER      FCS-vs-FCS total, model 5+ pts under the line (regular season). Real money since Dec 1
+  FCS_ML         moneyline on an FCS play with a 5+ gap whose side is the underdog at +400 or shorter. Real money since Dec 1
   RESEARCH       smaller gaps, totals, moneylines, 1H, angles: logged to learn from
-SIZING (since 2026-10-06, see stake_for): strong 9+ 1.5u, FCS 7+ 1.5u (logged from Nov 6), other strong/FCS/weather 1u, FCS lean 4+ 1u, other leans 0.5u,
+SIZING (since 2026-10-06, see stake_for): strong 9+ 1.5u, FCS 7+ 1.5u (logged from Nov 6), other strong/FCS/weather 1u, FCS unders 1u,
+FCS underdog moneylines 0.5u (Dec 1), FCS lean 4+ 1u, other leans 0.5u,
 research unders 1u, overs/near-wind 0.5u, ML alts 0.25u. Flat ledger backup: board/ledger_backup_flat_2026-10-06.json.
 """
 import datetime as dt, json, math, os, pathlib, sys, threading, time, traceback
@@ -31,7 +34,10 @@ AN = "https://api.actionnetwork.com/web/v2/scoreboard/ncaaf"
 LEDGER = BOARD / "ledger.json"
 STATE = BOARD / "state.json"
 SEEN = BOARD / "lines_seen.json"
-RULES = dict(strong_fbs=7.0, strong_fcs=5.0, lean_fbs=5.0, lean_fcs=3.0, tot_fcs=5.0, tot_fbs=9.0,
+# Dec 1 (owner): FCS spreads from a 4-point gap (2023-26 vs the opener: 4-5 won 59.8% of 209); FCS totals unders at a 5+
+# gap are a money tier (FCS_UNDER, 81-47 vs the opener); the moneyline on an FCS play with a 5+ gap whose side is the
+# underdog (+400 or shorter) is a money tier (FCS_ML, +39 units on 168 bets); forecast rain unders are research.
+RULES = dict(strong_fbs=7.0, strong_fcs=4.0, lean_fbs=5.0, lean_fcs=3.0, tot_fcs=5.0, tot_fbs=9.0, fcs_ml_gap=5.0, rain_under_mm=6.0,
              ml_ev=0.06, worst_odds=-125, margin_sd=15.5, wind_under=18.0, wind_hours=24.0,
              stale_pts=3.0,  # a book this far off the market is treated as a stale, unbettable line
              # Oct 26 (owner's call): from week 7 the model is sharper, and FBS gaps of 5+ vs the opener won 57.7% in 2021-25
@@ -42,10 +48,12 @@ RULES = dict(strong_fbs=7.0, strong_fcs=5.0, lean_fbs=5.0, lean_fcs=3.0, tot_fcs
              # Nov 6 (owner's call): FCS gaps of 7+ are 1.5u on plays logged from this time on; earlier entries keep the 1u they were alerted at.
              # Under these rules 2021-25: 7+ won 61.5% (200 bets), 5-7 won 57.2% (173)
              fcs_big_gap=7.0, fcs_big_from="2026-11-06T15:50")
-TIER_RANK = {"RESEARCH": 0, "LEAN": 1, "STRONG": 2, "FCS": 2, "WEATHER": 2}
+TIER_RANK = {"RESEARCH": 0, "LEAN": 1, "STRONG": 2, "FCS": 2, "WEATHER": 2, "FCS_UNDER": 2, "FCS_ML": 2}
 BACKTEST = {  # median-open results 2021-25 (+2026 YTD), research/opener.py
     "strong_fbs": "FBS & FBS-vs-FCS at early-week prices, gap 7+ in weeks 1-6: 55.1% ATS vs opener in 2021-25 (303 bets); gap 5+ from week 7: 57.7% (260 bets, about 6 a week), line moved our way 1.5 pts on average",
-    "strong_fcs": "FCS-vs-FCS, gap 5+: 58.2% ATS vs opener (557 bets); line moved our way 1.9 pts on average",
+    "strong_fcs": "FCS-vs-FCS, gap 5+: 58.2% ATS vs opener (557 bets); line moved our way 1.9 pts on average. Gap 4-5 (added Dec 1): 125-84, 59.8% vs opener in 2023-26",
+    "fcs_under": "FCS-vs-FCS totals, model 5+ under the opener: 81-47 (63.3%) in 2023-26, 60.2% at the close; 51-37 as a 2026 research tier",
+    "fcs_ml": "FCS underdog moneylines on the model's side (gap 5+, +400 or shorter) at the opening price: +39.2 units on 168 bets in 2023-26, streaky",
     "weather": "Wind 15-20 mph at kickoff: unders hit 59.0% (2014-19) and 56.6% (2020-26) vs the CLOSING total (559 games)",
     "vs_close": "Against CLOSING lines the same model is ~50% (FBS) / ~52% (FCS): the edge is getting the early number",
 }
@@ -303,8 +311,13 @@ def stake_for(f):
     """Units for a play, sized from what is known when it's flagged (2021-25 opener backtest, sizing replay 2026-10-06):
     strong edge 9+ 1.5u, FCS edge 7+ 1.5u (a play with no `flagged` yet is new; older entries stay 1u), other strong / FCS / weather 1u;
     FCS leans 4+ 1u, other leans 0.5u;
-    research: model-total unders 1u, overs and near-miss wind 0.5u, moneyline alts 0.25u."""
+    FCS unders (FCS_UNDER) 1u, FCS underdog moneylines (FCS_ML) 0.5u;
+    research: model-total unders 1u, overs, near-miss wind and rain unders 0.5u, moneyline alts 0.25u."""
     t, m, ed = f["tier"], f["market"], f.get("edge") or 0
+    if t == "FCS_UNDER":
+        return 1.0
+    if t == "FCS_ML":
+        return 0.5
     if t == "STRONG":
         return 1.5 if ed >= 9 else 1.0
     if t == "FCS":
@@ -316,7 +329,7 @@ def stake_for(f):
         return 1.0 if f.get("grp") == "FCS-FCS" and ed >= 4 else 0.5
     if m == "moneyline":
         return 0.25
-    if m == "total" and f.get("side") == "under" and "wind" not in (f.get("pick") or ""):
+    if m == "total" and f.get("side") == "under" and "wind" not in (f.get("pick") or "") and "rain" not in (f.get("pick") or ""):
         return 1.0
     return 0.5
 
@@ -562,7 +575,7 @@ def flags(games, sit):
                                 line=line, odds=odds, book=book, edge=round(edge, 1), tier=tier, grp=g["grp"],
                                 model=round(sign * g["model_line"], 1),
                                 limit=math.ceil((sign * g["model_line"] + need) * 2) / 2))
-        # totals (research only)
+        # totals: FCS-vs-FCS unders at a 5+ gap in the regular season are a money tier (FCS_UNDER); the rest is research
         if pd.notna(g.get("model_total")):
             for side, okey in (("over", "over_odds"), ("under", "under_odds")):
                 b = best(g["books"], "tot", okey, higher_better=(side == "under"))
@@ -571,8 +584,9 @@ def flags(games, sit):
                 line, odds, book = b
                 edge = (g["model_total"] - line) if side == "over" else (line - g["model_total"])
                 if edge >= (RULES["tot_fcs"] if fcs else RULES["tot_fbs"]):
+                    tier = "FCS_UNDER" if (fcs and side == "under" and reg) else "RESEARCH"
                     out.append(dict(game_id=g["game_id"], market="total", side=side, pick=f"{side.title()} {line:g}",
-                                    team=None, line=line, odds=odds, book=book, edge=round(edge, 1), tier="RESEARCH",
+                                    team=None, line=line, odds=odds, book=book, edge=round(edge, 1), tier=tier,
                                     grp=g["grp"], model=round(g["model_total"], 1)))
         # weather -> under. Backtest (56.6-59% vs close) used wind MEASURED at kickoff; the board only has forecasts, which
         # run windy 1-2 days out (Oct 15-17: 31 plays on 15-18 mph forecasts went 14-17). Since Oct 19 a WEATHER play
@@ -587,7 +601,17 @@ def flags(games, sit):
                 out.append(dict(game_id=g["game_id"], market="total", side="under", pick=f"Under {line:g} (wind {wx['wind']:.0f} mph)",
                                 team=None, line=line, odds=odds, book=book, edge=round(wx["wind"], 1), tier=tier,
                                 grp=g["grp"], model=None))
-        # moneylines (research only): model win prob from the projected margin
+        # rain -> under (research, Dec 1): observed rain of 0.25 in+ during the game went 61% vs the close in 2014-25;
+        # forecasts are untested, so these log as research until they prove out
+        if wx and (wx.get("rain") or 0) >= RULES["rain_under_mm"]:
+            b = best(g["books"], "tot", "under_odds", higher_better=True)
+            if b:
+                line, odds, book = b
+                out.append(dict(game_id=g["game_id"], market="total", side="under", pick=f"Under {line:g} (rain {wx['rain'] / 25.4:.2f} in)",
+                                team=None, line=line, odds=odds, book=book, edge=round(wx["rain"], 1), tier="RESEARCH",
+                                grp=g["grp"], model=None))
+        # moneylines: model win prob from the projected margin. An FCS play (5+ gap, regular season) whose side is the
+        # underdog at +400 or shorter is a money tier (FCS_ML); every other alternative stays research
         p_home = norm_cdf(-g["model_line"] / RULES["margin_sd"])
         for side, key, p in (("home", "ml_home", p_home), ("away", "ml_away", 1 - p_home)):
             c = [(v[key], k) for k, v in g["books"].items() if v.get(key) is not None]
@@ -595,12 +619,18 @@ def flags(games, sit):
                 continue
             odds, book = max(c)
             evv = p * payout(odds) - (1 - p)
-            strong_side = any(f["game_id"] == g["game_id"] and f["market"] == "spread" and f["side"] == side
-                              and f["tier"] in ("STRONG", "FCS") for f in out)
-            if strong_side and evv >= RULES["ml_ev"] and -300 <= odds <= 400:
-                out.append(dict(game_id=g["game_id"], market="moneyline", side=side, pick=f"{g[side]} ML {odds:+g} (alt to spread)",
-                                team=g[side], line=None, odds=odds, book=book, edge=round(evv * 100, 1), tier="RESEARCH",
-                                grp=g["grp"], model=round(p * 100, 1)))
+            sides = [f for f in out if f["game_id"] == g["game_id"] and f["market"] == "spread" and f["side"] == side
+                     and f["tier"] in ("STRONG", "FCS")]
+            if sides and evv >= RULES["ml_ev"] and -300 <= odds <= 400:
+                money = (sides[0]["tier"] == "FCS" and sides[0]["edge"] >= RULES["fcs_ml_gap"] and odds > 0 and reg)
+                need = (1 + RULES["ml_ev"] - p) / p          # shortest payout still worth it (expected value 6%+)
+                if money:
+                    need = max(need, 1.0)                    # the money tier is underdogs only: never shorter than +100
+                lim = round(need * 100) if need >= 1 else round(-100 / need)
+                out.append(dict(game_id=g["game_id"], market="moneyline", side=side,
+                                pick=f"{g[side]} ML {odds:+g}" + ("" if money else " (alt to spread)"),
+                                team=g[side], line=None, odds=odds, book=book, edge=round(evv * 100, 1),
+                                tier="FCS_ML" if money else "RESEARCH", grp=g["grp"], model=round(p * 100, 1), limit=lim))
         # angle tags
         for label, side, direction in tags_for(g, sit):
             out.append(dict(game_id=g["game_id"], market="angle", side=side if direction > 0 else ("away" if side == "home" else "home"),
@@ -680,7 +710,7 @@ def update_ledger(fl, games, ml, live):
 
 def summary(led):
     out = {}
-    for tier in ("STRONG", "FCS", "WEATHER", "LEAN", "RESEARCH"):
+    for tier in ("STRONG", "FCS", "FCS_UNDER", "FCS_ML", "WEATHER", "LEAN", "RESEARCH"):
         d = [e for e in led if e["tier"] == tier and e["status"] in ("W", "L", "P")]
         w = sum(e["status"] == "W" for e in d)
         l = sum(e["status"] == "L" for e in d)
@@ -697,7 +727,8 @@ def summary(led):
 
 # ---------------------------------------------------------------- 6. state
 def play_id(f):
-    return f"{f['game_id']}|{f['market']}|{f['side']}|{'wx' if 'wind' in (f['pick'] or '') else 'm'}"
+    pk = f["pick"] or ""
+    return f"{f['game_id']}|{f['market']}|{f['side']}|{'wx' if 'wind' in pk else 'rain' if '(rain' in pk else 'm'}"
 
 
 def write_state(games, fl, led, live_ok):

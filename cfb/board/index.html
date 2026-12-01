@@ -48,6 +48,7 @@ header .meta { display: grid; gap: 2px; text-align: right; font-size: 13px }
 .cell:hover, .cell:focus-visible { background: var(--soft); outline: none }
 .code { grid-row: span 2; font: 700 22px/1 var(--display); align-self: center; min-width: 30px }
 .code.STRONG { color: var(--gold) } .code.FCS { color: var(--fcs) } .code.WEATHER { color: var(--wx) }
+.code.FCS_UNDER, .code.FCS_ML { color: var(--fcs) }
 .cell .pk { font-weight: 600; overflow-wrap: anywhere } .cell .px { font-size: 12px; color: var(--muted) }
 .empty { padding: 16px; color: var(--muted) }
 /* tabs */
@@ -71,6 +72,7 @@ section.panel { display: grid; gap: 16px }
 .kv div { display: grid } .kv span:first-child { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em }
 .pill { display: inline-block; font: 600 11px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; padding: 4px 7px; border-radius: 3px; white-space: nowrap }
 .pill.STRONG { background: var(--gold-soft); color: var(--gold) } .pill.FCS { background: var(--fcs-soft); color: var(--fcs) }
+.pill.FCS_UNDER, .pill.FCS_ML { background: var(--fcs-soft); color: var(--fcs) }
 .pill.WEATHER { background: var(--wx-soft); color: var(--wx) } .pill.LEAN, .pill.RESEARCH, .pill.ANGLE { background: var(--soft); color: var(--lean) }
 .pill.W { background: var(--win-soft); color: var(--win) } .pill.L { background: var(--loss-soft); color: var(--loss) } .pill.P, .pill.open, .pill.void, .pill.prov { background: var(--soft); color: var(--muted) }
 .pill.void { text-decoration: line-through }
@@ -149,15 +151,19 @@ tr.flag td:first-child { box-shadow: inset 3px 0 0 var(--gold) }
 <script>
 const BOOKN = { DK: "DraftKings", FD: "FanDuel", MGM: "BetMGM" };
 const TIER = {
-  STRONG: { name: "Strong plays", code: "S", note: "FBS and FBS-vs-FCS games at early-week prices (Sunday, Monday or 3.5+ days before kickoff) where the model differs from your best book by 7+ points in weeks 1-6, or 5+ points from week 7. Backtest against the opening line, 2021-25: 55.1% in weeks 1-6, 57.7% from week 7. A gap first reached later in the week is a lean. On trial at $10 a unit until 20 plays under the 5-point rule are graded." },
-  FCS: { name: "FCS plays", code: "F", note: "FCS-vs-FCS games, model gap 5+ points. DraftKings and FanDuel only. Backtest: 58.2% against the opener (557 bets). Graduated to real bets on Nov 4 (66 plays, 44-22, beat the closing line on 70%). Stake: 1.5u at a 7+ point gap, 1u below that (since Nov 6)." },
+  STRONG: { name: "Strong plays (paper only since Dec 1)", code: "S", note: "FBS and FBS-vs-FCS games at early-week prices (Sunday, Monday or 3.5+ days before kickoff) where the model differs from your best book by 7+ points in weeks 1-6, or 5+ points from week 7. Off the Bets tab and phone alerts since Dec 1 (owner's call): 36-33 for the season, about break-even, while FCS went 61-35. Still logged here as a paper bet." },
+  FCS: { name: "FCS plays", code: "F", note: "FCS-vs-FCS games, model gap 4+ points (5+ before Dec 1). DraftKings and FanDuel only. Against the opener in 2023-26, gaps of 4-5 won 59.8% (209 bets), 5-7 58.4% and 7+ 59.6%. Graduated to real bets on Nov 4. Stake: 1.5u at a 7+ point gap, 1u below that." },
+  FCS_UNDER: { name: "FCS unders", code: "U", note: "FCS-vs-FCS totals where the model's total is 5+ points under the line, regular season only. Against the opener in 2023-26: 81-47 (63.3%), and 60.2% at the close; as a 2026 research tier it went 51-37. Real money since Dec 1, 1u." },
+  FCS_ML: { name: "FCS underdog moneylines", code: "M", note: "The moneyline on an FCS play with a 5+ point gap when that side is the underdog, at +400 or shorter. At the opening price in 2023-26: +39 units on 168 bets (ROI +23%), but streaky, with losing runs of up to 9. Real money since Dec 1, 0.5u. Bet it at the playable-to price or longer." },
   WEATHER: { name: "Weather unders", code: "W", note: "Forecast wind 18+ mph at kickoff, logged only within 24 hours of kickoff (since Oct 19; it was 15+ mph within 48 hours, and forecasts that far out ran windy). Backtest, using wind measured at kickoff: unders hit 56.6-59% against the closing total in both 2014-19 and 2020-26." },
-  LEAN: { name: "Leans", code: "L", note: "Smaller gaps (FBS 5-7, FCS 3-5) or games the model knows too little about. Logged at 0.5u (FCS leans with a 4+ point gap: 1u)." },
-  RESEARCH: { name: "Research", code: "R", note: "Totals, moneyline alternatives and near-miss weather (forecast wind 15-18 mph, or 24-48 hours before kickoff). Untested or unproven markets, logged small: model-total unders 1u, overs and near-miss wind 0.5u, moneyline alts 0.25u." },
+  LEAN: { name: "Leans", code: "L", note: "Smaller gaps (FBS below the strong line, FCS 3-4) or games the model knows too little about. Logged at 0.5u." },
+  RESEARCH: { name: "Research", code: "R", note: "Totals, moneyline alternatives, forecast rain unders (0.25 in+ of rain during the game, since Dec 1) and near-miss weather (forecast wind 15-18 mph, or 24-48 hours before kickoff). Untested or unproven markets, logged small: model-total unders 1u, overs and near-miss wind 0.5u, moneyline alts 0.25u." },
   ANGLE: { name: "Angles", code: "A", note: "The only two situations that beat the closing line in both 2014-19 and 2020-25. Shown as context, not logged." },
 };
 // Bets tab: the plays to put money on, $ at this unit size
-const BET = ["STRONG", "FCS", "WEATHER"];   // money tiers on the Bets tab
+const BET = ["FCS", "FCS_UNDER", "FCS_ML", "WEATHER"];   // money tiers on the Bets tab (Strong went paper-only Dec 1)
+const STRONG_PAPER_FROM = "2026-12-01T10:44";   // Strong plays logged (and alerted) before this stay money plays; later ones are paper
+const isMoney = e => BET.includes(e.tier) || (e.tier === "STRONG" && (e.flagged || "") < STRONG_PAPER_FROM);
 const NEED = { STRONG: 7, FCS: 5 };   // gap a spread play needs (engine RULES strong_fbs / strong_fcs)
 const UNIT = 10;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -195,7 +201,7 @@ function render(S) {
   const games = Object.fromEntries((S.games || []).map(g => [g.game_id, g]));
   const ledger = Object.fromEntries((S.ledger || []).map(e => [e.id, e]));
   const gorder = Object.fromEntries((S.games || []).map((g, i) => [g.game_id, i]));
-  const torder = ["STRONG", "FCS", "WEATHER", "LEAN", "RESEARCH", "ANGLE"];
+  const torder = ["FCS", "FCS_UNDER", "FCS_ML", "WEATHER", "STRONG", "LEAN", "RESEARCH", "ANGLE"];
   const plays = (S.plays || []).filter(p => games[p.game_id])
     .sort((a, b) => torder.indexOf(a.tier) - torder.indexOf(b.tier) || gorder[a.game_id] - gorder[b.game_id]);
   document.getElementById("gen").textContent = S.generated || "–";
@@ -210,7 +216,7 @@ function render(S) {
 
   // records strip
   const sm = S.summary || {};
-  const recs = [["STRONG", "Strong plays"], ["FCS", "FCS plays"], ["WEATHER", "Weather unders"], ["LEAN", "Leans (research)"]];
+  const recs = [["FCS", "FCS plays"], ["FCS_UNDER", "FCS unders"], ["FCS_ML", "FCS dog moneylines"], ["WEATHER", "Weather unders"], ["STRONG", "Strong (paper since Dec 1)"]];
   document.getElementById("records").innerHTML = recs.map(([k, lab]) => {
     const r = sm[k] || {};
     const u = r.units ?? 0;
@@ -223,7 +229,7 @@ function render(S) {
   const le = p => ledger[p.ledger_id || p.id]; // ledger_id: the entry logged at this tier (a lean can be upgraded)
   const stk = p => le(p) && le(p).status !== "void" ? le(p).stake : p.stake;
   // wristband
-  const main = ["STRONG", "FCS", "WEATHER"];
+  const main = BET;
   const counters = {};
   plays.forEach(p => { if (main.includes(p.tier)) { counters[p.tier] = (counters[p.tier] || 0) + 1; p.code = TIER[p.tier].code + counters[p.tier]; } });
   const bandPlays = plays.filter(p => main.includes(p.tier));
@@ -246,7 +252,8 @@ function render(S) {
       ? `<div><span>Model total</span><span class="num">${g.model_total ?? "–"}</span></div>
          <div><span>Consensus</span><span class="num">${g.cons_total ?? "–"}</span></div>
          <div><span>${p.pick.includes("wind") ? "Wind" : "Edge"}</span><span class="num">${p.pick.includes("wind") ? Math.round(g.wx?.wind) + " mph" : p.edge + " pts"}</span></div>`
-      : `<div><span>Model win %</span><span class="num">${p.model}%</span></div><div><span>Expected value</span><span class="num">+${p.edge}%</span></div>`;
+      : `<div><span>Model win %</span><span class="num">${p.model}%</span></div><div><span>Expected value</span><span class="num">+${p.edge}%</span></div>
+         ${p.limit != null ? `<div><span>Playable to</span><span class="num">${odds(p.limit)} or longer</span></div>` : ""}`;
     const tix = g.tix_home != null && p.market === "spread"
       ? `<div><span>Tickets / money</span><span class="num">${p.side === "home" ? g.tix_home : 100 - g.tix_home}% / ${g.money_home == null ? "–" : (p.side === "home" ? g.money_home : 100 - g.money_home) + "%"}</span></div>` : "";
     const log = e ? (e.status === "open"
@@ -264,7 +271,7 @@ function render(S) {
       ${p.tier !== "ANGLE" ? `<div class="logline">${log}</div>` : ""}
     </article>`;
   };
-  const order = ["STRONG", "FCS", "WEATHER", "LEAN", "RESEARCH", "ANGLE"];
+  const order = ["FCS", "FCS_UNDER", "FCS_ML", "WEATHER", "STRONG", "LEAN", "RESEARCH", "ANGLE"];
   document.getElementById("p-plays").innerHTML = order.map(t => {
     const ps = plays.filter(p => p.tier === t);
     if (!ps.length && !main.includes(t)) return "";
@@ -292,11 +299,13 @@ function render(S) {
   // bets: every play to put money on, drawn by the shared ../bets.js (same look on every board)
   const etTxt = s => { try { return new Date(String(s).replace(" ", "T")).toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET"; } catch (e) { return s || ""; } };
   const playBy = {};
-  plays.forEach(p => { if (BET.includes(p.tier)) playBy[p.ledger_id || p.id] = p; });
-  const betLed = (S.ledger || []).filter(e => BET.includes(e.tier) && e.status !== "void");
-  const tierName = t => ({ STRONG: "Strong", FCS: "FCS", WEATHER: "Wind under" })[t] || t;
+  plays.forEach(p => { if (BET.includes(p.tier) || p.tier === "STRONG") playBy[p.ledger_id || p.id] = p; });
+  const betLed = (S.ledger || []).filter(e => isMoney(e) && e.status !== "void");
+  const tierName = t => ({ STRONG: "Strong", FCS: "FCS", FCS_UNDER: "FCS under", FCS_ML: "FCS dog ML", WEATHER: "Wind under" })[t] || t;
   // worst line still worth betting: the model's current limit, else the one logged, else rebuilt from the logged model number
   const playTo = (v, p) => {
+    if (v.market === "moneyline") { const lim = p && p.tier === v.tier && p.limit != null ? p.limit : v.limit;
+      return lim != null ? `${v.team || ""} ML ${odds(lim)} or longer`.trim() : "the price shown or longer"; }
     if (v.market === "total") return v.side === "under" ? `Under ${v.line} or higher` : `Over ${v.line} or lower`;
     const team = String(v.pick).replace(/\s[-+]?[\d.]+$/, "");
     const lim = p && p.tier === v.tier && p.limit != null ? p.limit : v.limit != null ? v.limit
@@ -340,8 +349,10 @@ function render(S) {
   });
   Bets.render(document.getElementById("p-bets"), {
     unit: UNIT,
-    intro: "Only the plays to put money on: <b>strong plays</b>, <b>FCS plays</b> and <b>wind unders</b>. Leans and research plays stay on the other tabs.",
-    summary: BET.map(t => { const r = sm[t] || {}; return { label: { STRONG: "Strong", FCS: "FCS", WEATHER: "Wind unders" }[t], rec: `${r.w || 0}-${r.l || 0}${r.p ? "-" + r.p : ""}`, units: r.units || 0 }; }),
+    intro: "Only the plays to put money on: <b>FCS plays</b>, <b>FCS unders</b>, <b>FCS underdog moneylines</b> and <b>wind unders</b>. Strong plays went paper-only on Dec 1; they, leans and research plays stay on the other tabs.",
+    summary: BET.map(t => { const r = sm[t] || {}; return { label: { FCS: "FCS", FCS_UNDER: "FCS unders", FCS_ML: "FCS dog ML", WEATHER: "Wind unders" }[t], rec: `${r.w || 0}-${r.l || 0}${r.p ? "-" + r.p : ""}`, units: r.units || 0 }; })
+      .concat([(() => { const d = (S.fullLedger || S.ledger || []).filter(e => e.tier === "STRONG" && isMoney(e) && ["W", "L", "P"].includes(e.status)), n = s => d.filter(e => e.status === s).length;
+        return { label: "Strong (bet until Dec 1)", rec: `${n("W")}-${n("L")}${n("P") ? "-" + n("P") : ""}`, units: Math.round(d.reduce((a, e) => a + (e.units || 0), 0) * 100) / 100 }; })()]),
     open: openBets,
     flagged: flaggedList,
     settled: betLed.filter(e => e.status !== "open").sort((a, b) => (b.flagged || "").localeCompare(a.flagged || "")).map(e => ({
@@ -354,11 +365,11 @@ function render(S) {
   const etDate = s => { try { return new Date(String(s).replace(" ", "T")).toLocaleDateString("en-CA", { timeZone: "America/New_York" }); } catch (e) { return ""; } };
   const anyPlay = {};
   plays.forEach(p => { anyPlay[p.ledger_id || p.id] = p; });
-  const TL = { STRONG: "Strong", FCS: "FCS", WEATHER: "Wind under", LEAN: "Lean", RESEARCH: "Research" };
+  const TL = { STRONG: "Strong", FCS: "FCS", FCS_UNDER: "FCS under", FCS_ML: "FCS dog ML", WEATHER: "Wind under", LEAN: "Lean", RESEARCH: "Research" };
   const trackRows = (S.fullLedger || S.ledger || []).filter(e => e.status !== "void").map(e => {
     const p = anyPlay[e.id] && anyPlay[e.id].tier === e.tier ? anyPlay[e.id] : null;
     return { id: e.id, date: etDate(e.kickoff), kickoff: etTxt(e.kickoff), sortKey: String(e.kickoff), week: e.week, tier: e.tier,
-             label: TL[e.tier] || e.tier, money: BET.includes(e.tier), status: e.status, units: e.units, stake: e.stake, clv: e.clv,
+             label: TL[e.tier] || e.tier, money: isMoney(e), status: e.status, units: e.units, stake: e.stake, clv: e.clv,
              pick: e.pick, matchup: e.matchup, odds: odds(e.odds), app: BOOKN[e.book] || e.book, final: e.final, logged: etTxt(e.flagged),
              playTo: e.market === "moneyline" ? null : playTo(e, p), now: e.status === "open" ? nowOf(games[e.game_id], p) : null,
              take: takeFor(e, e.status === "open" ? p : null), mine: mineOf(e.id) };
@@ -370,7 +381,7 @@ function render(S) {
   MyBets.render(document.getElementById("p-mine"), { bets: myBets, scores: S.scores || {}, unit: UNIT, board: "CFB", editKey });
 
   Track.renderResults(document.getElementById("p-results"), { rows: trackRows, unit: UNIT, today: todayET, week: S.week,
-    tiers: [["money", "Money plays"], ["MINE", "My bets"], ["STRONG", "Strong"], ["FCS", "FCS"], ["WEATHER", "Wind unders"], ["LEAN", "Leans"], ["RESEARCH", "Research"], ["all", "All plays"]] });
+    tiers: [["money", "Money plays"], ["MINE", "My bets"], ["FCS", "FCS"], ["FCS_UNDER", "FCS unders"], ["FCS_ML", "FCS dog ML"], ["WEATHER", "Wind unders"], ["STRONG", "Strong"], ["LEAN", "Leans"], ["RESEARCH", "Research"], ["all", "All plays"]] });
 
   // all games
   const flagged = new Set(plays.filter(p => main.includes(p.tier)).map(p => p.game_id));
@@ -386,7 +397,7 @@ function render(S) {
 
   // records
   const led = (S.ledger || []).slice().reverse();
-  const tiers = ["ALL", "STRONG", "FCS", "WEATHER", "LEAN", "RESEARCH"];
+  const tiers = ["ALL", "FCS", "FCS_UNDER", "FCS_ML", "WEATHER", "STRONG", "LEAN", "RESEARCH"];
   let cur = "ALL";
   const drawRec = () => {
     const rows = led.filter(e => cur === "ALL" || e.tier === cur);
@@ -422,7 +433,7 @@ function render(S) {
     <h2>Tested and dropped</h2>
     <p>Byes, short weeks, letdown and lookahead spots, revenge, turnover luck, travel distance, home underdogs, big favorites, fading the public, "sharp" money splits and reverse line moves all failed to beat the closing line in 2014-19 and 2020-25. Two angles survived and appear as tags: visitors climbing 1,000m+ in altitude, and teams with 7+ losses late in the season.</p>
     <h2>Stakes</h2>
-    <p>Every play is tracked here as a paper bet. You bet real money on strong, FCS and weather plays at $10 a unit. FCS graduated on Nov 4 after beating the closing line on 70% of 66 plays; strong plays stay on trial until 20 plays under the 5-point rule are graded. Stakes are sized by what the backtest says each kind of play is worth: strong plays with a 9+ point gap and FCS plays with a 7+ point gap 1.5u; other strong, FCS and weather plays 1u; FCS leans with a 4+ point gap 1u; other leans 0.5u (FBS leans hit about 52% against the opener, close to break-even); research unders 1u, overs and near-miss wind 0.5u, moneyline alternatives 0.25u (they double up a spread bet on the same side). Plays logged before Oct 6 were restated to these sizes. FCS plays with a 7+ point gap went to 1.5u on Nov 6: in 2021-25 they won 61.5% against the opener (200 bets), against 57.2% for gaps of 5-7 (173 bets). FCS plays logged before Nov 6 stay at 1u. Only bet at the "playable to" number or better.</p>
+    <p>Every play is tracked here as a paper bet. You bet real money on FCS plays, FCS unders, FCS underdog moneylines and weather plays at $10 a unit. FCS graduated on Nov 4 after beating the closing line on 70% of 66 plays. Strong plays went paper-only on Dec 1: 36-33 for the season, about break-even, while FCS went 61-35, so the money moved to FCS. Stakes are sized by what the backtest says each kind of play is worth: strong plays with a 9+ point gap and FCS plays with a 7+ point gap 1.5u; other strong, FCS, FCS under and weather plays 1u; FCS underdog moneylines 0.5u; other leans 0.5u (FBS leans hit about 52% against the opener, close to break-even); research unders 1u, overs, near-miss wind and rain unders 0.5u, moneyline alternatives 0.25u (they double up a spread bet on the same side). Plays logged before Oct 6 were restated to these sizes. FCS plays with a 7+ point gap went to 1.5u on Nov 6: in 2021-25 they won 61.5% against the opener (200 bets), against 57.2% for gaps of 5-7 (173 bets). FCS plays logged before Nov 6 stay at 1u. Only bet at the "playable to" number or better.</p>
     <h2>Schedule</h2>
     <p>Prices are checked every 30 minutes on Sunday and Monday (when openers post) and hourly the rest of the week. Results and ratings update each morning.</p></div>`;
 

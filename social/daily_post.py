@@ -1,6 +1,6 @@
 """Daily social post for a faceless picks account, built from both boards' ledgers.
 
-On a day with money-tier plays (CFB STRONG/FCS/WEATHER, NFL STRONG/WEATHER) it shows each play's logged line next to
+On a day with money-tier plays (CFB FCS/FCS_UNDER/WEATHER, NFL STRONG/WEATHER) it shows each play's logged line next to
 the current consensus line, so the post shows the edge already captured without giving away an early number. On a day
 without plays it shows the previous play day's results. Writes 1080x1350 PNGs (X allows 4 images per post), a caption
 under 280 characters (X's limit without Premium) and a phone page (index.html) to save the images and copy the caption.
@@ -25,7 +25,7 @@ ET = ZoneInfo("America/New_York")
 BRAND = os.environ.get("POST_BRAND", "").strip()
 HANDLE = os.environ.get("POST_HANDLE", "").strip()
 LINK = os.environ.get("POST_LINK", "").strip()
-TIERS = {"cfb": {"STRONG": "CFB", "FCS": "FCS", "WEATHER": "WIND"},
+TIERS = {"cfb": {"FCS": "FCS", "FCS_UNDER": "FCS", "WEATHER": "WIND"},   # CFB Strong paper-only since Dec 1
          "nfl": {"STRONG": "NFL", "WEATHER": "WIND"}}
 ROWS_PER_IMAGE = 10
 MAX_IMAGES = 4
