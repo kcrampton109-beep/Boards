@@ -49920,5 +49920,31 @@
   "limit": 163.5,
   "status": "open",
   "gap_open": 2.0
+ },
+ {
+  "id": "401920383|spread|145",
+  "base": "401920383|spread|145",
+  "flagged": "2026-11-30T19:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920383,
+  "matchup": "Ole Miss @ Virginia Tech",
+  "kickoff": "2026-12-01T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 145,
+  "pick": "Ole Miss +1.5",
+  "book": "MGM",
+  "line": 1.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 3.4,
+  "model": 1.9,
+  "opener": -1.5,
+  "grp": "power 6",
+  "limit": 1.5,
+  "status": "open",
+  "gap_open": 0.4
  }
 ]
