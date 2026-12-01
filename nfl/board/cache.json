@@ -8458,11 +8458,11 @@
    "odds": {}
   },
   "291013": {
-   "ts": "2026-12-01T08:47:39.315674-05:00",
+   "ts": "2026-12-01T11:47:40.189323-05:00",
    "odds": {
     "dandre swift": {
      "name": "D'Andre Swift",
-     "FD": -135
+     "FD": -130
     },
     "chris rodriguez": {
      "name": "Chris Rodriguez Jr.",
@@ -8490,27 +8490,27 @@
     },
     "sam roush": {
      "name": "Sam Roush",
-     "FD": 240
+     "FD": 250
     },
     "josh cameron": {
      "name": "Josh Cameron",
-     "FD": 250
+     "FD": 260
     },
     "brenton strange": {
      "name": "Brenton Strange",
-     "FD": 300
+     "FD": 310
     },
     "nate boerkircher": {
      "name": "Nate Boerkircher",
-     "FD": 300
+     "FD": 310
     },
     "brian thomas": {
      "name": "Brian Thomas Jr.",
-     "FD": 300
+     "FD": 310
     },
     "caleb williams": {
      "name": "Caleb Williams",
-     "FD": 360
+     "FD": 370
     },
     "kalif raymond": {
      "name": "Kalif Raymond",
@@ -8518,7 +8518,7 @@
     },
     "ameer abdullah": {
      "name": "Ameer Abdullah",
-     "FD": 470
+     "FD": 480
     },
     "stephen carlson": {
      "name": "Stephen Carlson",
@@ -8530,22 +8530,22 @@
     },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
-     "FD": 600
+     "FD": 650
     },
     "chicago defense": {
      "name": "Chicago Defense",
      "FD": 900
     },
-    "tanner koziol": {
-     "name": "Tanner Koziol",
-     "FD": 900
-    },
     "jacksonville defense": {
      "name": "Jacksonville Defense",
-     "FD": 950
+     "FD": 1000
     },
     "zavion thomas": {
      "name": "Zavion Thomas",
+     "FD": 1000
+    },
+    "tanner koziol": {
+     "name": "Tanner Koziol",
      "FD": 1000
     },
     "quintin morris": {
