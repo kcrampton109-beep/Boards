@@ -50738,5 +50738,31 @@
   "bets": 636,
   "moved": 1.0,
   "mins": 438
+ },
+ {
+  "id": "401925734|spread|130",
+  "base": "401925734|spread|130",
+  "flagged": "2026-12-01T12:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401925734,
+  "matchup": "Mississippi Valley State @ Michigan",
+  "kickoff": "2026-12-01T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 130,
+  "pick": "Michigan -39.5",
+  "book": "FD",
+  "line": -39.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": 42.7,
+  "opener": -41.5,
+  "grp": "power 6",
+  "limit": -39.5,
+  "status": "open",
+  "gap_open": 1.2
  }
 ]
