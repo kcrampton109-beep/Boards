@@ -13734,5 +13734,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_13_WAS_TEN:TD:td:00-0037256",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "WAS",
+  "pid": "00-0037256",
+  "game_id": "2026_13_WAS_TEN",
+  "week": 13,
+  "matchup": "WAS @ TEN",
+  "kickoff": "Sun Dec 6, 1:00 PM ET",
+  "pick": "Rachaad White anytime TD",
+  "line": null,
+  "odds": 410,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.092,
+  "note": "model 29% vs FD 20%",
+  "limit": null,
+  "model_line": 5.4,
+  "flagged": "2026-12-01T12:17:36.492527-05:00",
+  "kickoff_iso": "2026-12-06T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
