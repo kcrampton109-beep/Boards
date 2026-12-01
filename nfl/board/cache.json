@@ -8387,6 +8387,111 @@
   "291020": {
    "ts": "2026-11-29T20:47:32.737727-05:00",
    "odds": {}
+  },
+  "291021": {
+   "ts": "2026-11-30T20:17:40.438510-05:00",
+   "odds": {
+    "jaxon smith-njigba": {
+     "name": "Jaxon Smith-Njigba",
+     "FD": -195
+    },
+    "zach charbonnet": {
+     "name": "Zach Charbonnet",
+     "FD": -185
+    },
+    "javonte williams": {
+     "name": "Javonte Williams",
+     "FD": -155
+    },
+    "ceedee lamb": {
+     "name": "CeeDee Lamb",
+     "FD": 110
+    },
+    "george pickens": {
+     "name": "George Pickens",
+     "FD": 165
+    },
+    "aj barner": {
+     "name": "AJ Barner",
+     "FD": 170
+    },
+    "jadarian price": {
+     "name": "Jadarian Price",
+     "FD": 185
+    },
+    "cooper kupp": {
+     "name": "Cooper Kupp",
+     "FD": 250
+    },
+    "rashid shaheed": {
+     "name": "Rashid Shaheed",
+     "FD": 260
+    },
+    "ryan flournoy": {
+     "name": "Ryan Flournoy",
+     "FD": 450
+    },
+    "brevyn spann-ford": {
+     "name": "Brevyn Spann-Ford",
+     "FD": 480
+    },
+    "tory horton": {
+     "name": "Tory Horton",
+     "FD": 500
+    },
+    "dak prescott": {
+     "name": "Dak Prescott",
+     "FD": 550
+    },
+    "seattle defense": {
+     "name": "Seattle Defense",
+     "FD": 650
+    },
+    "dallas defense": {
+     "name": "Dallas Defense",
+     "FD": 650
+    },
+    "jashaun corbin": {
+     "name": "Jashaun Corbin",
+     "FD": 900
+    },
+    "kavontae turpin": {
+     "name": "KaVontae Turpin",
+     "FD": 900
+    },
+    "sam darnold": {
+     "name": "Sam Darnold",
+     "FD": 1000
+    },
+    "eric saubert": {
+     "name": "Eric Saubert",
+     "FD": 1000
+    },
+    "luke schoonmaker": {
+     "name": "Luke Schoonmaker",
+     "FD": 1100
+    },
+    "hunter luepke": {
+     "name": "Hunter Luepke",
+     "FD": 1300
+    },
+    "nick kallerup": {
+     "name": "Nick Kallerup",
+     "FD": 1700
+    },
+    "james mitchell": {
+     "name": "James Mitchell",
+     "FD": 2200
+    },
+    "camden brown": {
+     "name": "Camden Brown",
+     "FD": 2500
+    },
+    "irv charles": {
+     "name": "Irv Charles",
+     "FD": 3000
+    }
+   }
   }
  }
 }
