@@ -8127,15 +8127,11 @@
    }
   },
   "291008": {
-   "ts": "2026-11-30T17:47:52.809819-05:00",
+   "ts": "2026-11-30T21:17:43.389140-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
-     "FD": -120
-    },
-    "emmett johnson": {
-     "name": "Emmett Johnson",
-     "FD": -120
+     "FD": -115
     },
     "blake corum": {
      "name": "Blake Corum",
@@ -8143,50 +8139,54 @@
     },
     "kyren williams": {
      "name": "Kyren Williams",
-     "FD": 140
+     "FD": 135
     },
     "travis kelce": {
      "name": "Travis Kelce",
-     "FD": 210
+     "FD": 220
     },
     "rashee rice": {
      "name": "Rashee Rice",
-     "FD": 230
+     "FD": 240
     },
-    "josh downs": {
-     "name": "Josh Downs",
-     "FD": 270
+    "emmett johnson": {
+     "name": "Emmett Johnson",
+     "FD": 280
     },
     "konata mumpfield": {
      "name": "Konata Mumpfield",
      "FD": 290
     },
+    "josh downs": {
+     "name": "Josh Downs",
+     "FD": 290
+    },
     "colby parkinson": {
      "name": "Colby Parkinson",
-     "FD": 310
+     "FD": 320
     },
     "tyler higbee": {
      "name": "Tyler Higbee",
-     "FD": 310
+     "FD": 320
     },
     "xavier worthy": {
      "name": "Xavier Worthy",
-     "FD": 480
+     "FD": 500
     },
     "cj daniels": {
      "name": "CJ Daniels",
      "FD": 550
     },
+    "tutu atwell": {
+     "name": "Tutu Atwell",
+     "FD": 700
+    },
     "max klare": {
      "name": "Max Klare",
-     "FD": 650
+     "FD": 700
     },
     "patrick mahomes": {
      "name": "Patrick Mahomes",
-     "FD": 650
-    },
-    "tutu atwell": {
-     "name": "Tutu Atwell",
      "FD": 700
     },
     "xavier smith": {
@@ -8195,42 +8195,46 @@
     },
     "noah gray": {
      "name": "Noah Gray",
-     "FD": 750
+     "FD": 800
     },
     "cyrus allen": {
      "name": "Cyrus Allen",
-     "FD": 800
+     "FD": 900
     },
     "los angeles rams defense": {
      "name": "Los Angeles Rams Defense",
-     "FD": 850
+     "FD": 900
     },
     "kansas city defense": {
      "name": "Kansas City Defense",
      "FD": 950
     },
-    "jaydn ott": {
-     "name": "Jaydn Ott",
-     "FD": 1300
-    },
     "jalen royals": {
      "name": "Jalen Royals",
      "FD": 1600
     },
+    "andrew armstrong": {
+     "name": "Andrew Armstrong",
+     "FD": 1600
+    },
     "matthew stafford": {
      "name": "Matthew Stafford",
-     "FD": 1800
-    },
-    "jake briningstool": {
-     "name": "Jake Briningstool",
-     "FD": 1800
+     "FD": 1900
     },
     "ronnie rivers": {
      "name": "Ronnie Rivers",
      "FD": 2000
     },
+    "jake briningstool": {
+     "name": "Jake Briningstool",
+     "FD": 2200
+    },
     "brennan presley": {
      "name": "Brennan Presley",
+     "FD": 2500
+    },
+    "jaydn ott": {
+     "name": "Jaydn Ott",
      "FD": 2700
     }
    }
