@@ -8361,7 +8361,7 @@
    }
   },
   "291012": {
-   "ts": "2026-11-30T22:17:39.934444-05:00",
+   "ts": "2026-12-01T01:47:37.679189-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -8377,11 +8377,11 @@
     },
     "drake london": {
      "name": "Drake London",
-     "FD": 125
+     "FD": 130
     },
     "jameson williams": {
      "name": "Jameson Williams",
-     "FD": 145
+     "FD": 140
     },
     "sam laporta": {
      "name": "Sam LaPorta",
@@ -8419,25 +8419,25 @@
      "name": "Khalil Herbert",
      "FD": 800
     },
-    "beaux collins": {
-     "name": "Beaux Collins",
-     "FD": 850
-    },
-    "michael penix": {
-     "name": "Michael Penix Jr.",
-     "FD": 850
-    },
     "brock wright": {
      "name": "Brock Wright",
      "FD": 900
     },
-    "austin hooper": {
-     "name": "Austin Hooper",
-     "FD": 1000
+    "michael penix": {
+     "name": "Michael Penix Jr.",
+     "FD": 900
+    },
+    "beaux collins": {
+     "name": "Beaux Collins",
+     "FD": 950
     },
     "jared goff": {
      "name": "Jared Goff",
      "FD": 1000
+    },
+    "austin hooper": {
+     "name": "Austin Hooper",
+     "FD": 1100
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
@@ -8445,7 +8445,7 @@
     },
     "nick muse": {
      "name": "Nick Muse",
-     "FD": 1600
+     "FD": 1700
     },
     "tay martin": {
      "name": "Tay Martin",
