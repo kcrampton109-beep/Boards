@@ -49366,8 +49366,12 @@
   "opener": 141.5,
   "grp": "power 6",
   "limit": 141.0,
-  "status": "open",
-  "gap_open": 4.9
+  "status": "L",
+  "gap_open": 4.9,
+  "close": 142.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Montana 57 - Arizona State 72"
  },
  {
   "id": "401921735|spread|149",
@@ -49392,8 +49396,12 @@
   "opener": 22.5,
   "grp": "power 6",
   "limit": 23.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": 21.5,
+  "clv": 2.0,
+  "units": 0.909,
+  "final": "Montana 57 - Arizona State 72"
  },
  {
   "id": "rlm|401912215|spread|2261",
@@ -49638,8 +49646,12 @@
   "opener": 141.5,
   "grp": "power 6",
   "limit": 141.5,
-  "status": "open",
-  "gap_open": 5.0
+  "status": "L",
+  "gap_open": 5.0,
+  "close": 142.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Montana 57 - Arizona State 72"
  },
  {
   "id": "401926789|spread|50",
