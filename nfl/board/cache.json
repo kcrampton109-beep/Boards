@@ -8244,63 +8244,63 @@
    }
   },
   "291010": {
-   "ts": "2026-12-01T12:17:36.492527-05:00",
+   "ts": "2026-12-01T15:17:37.543071-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
-     "FD": -145
+     "FD": -135
     },
     "tony pollard": {
      "name": "Tony Pollard",
-     "FD": -140
+     "FD": -130
     },
     "stefon diggs": {
      "name": "Stefon Diggs",
-     "FD": 130
+     "FD": 140
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
-     "FD": 200
+     "FD": 210
     },
     "carnell tate": {
      "name": "Carnell Tate",
-     "FD": 210
+     "FD": 230
     },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
-     "FD": 210
+     "FD": 230
     },
     "treylon burks": {
      "name": "Treylon Burks",
-     "FD": 280
+     "FD": 290
     },
     "austin ekeler": {
      "name": "Austin Ekeler",
      "FD": 300
     },
-    "elic ayomanor": {
-     "name": "Elic Ayomanor",
-     "FD": 390
-    },
     "gunnar helm": {
      "name": "Gunnar Helm",
-     "FD": 400
-    },
-    "chimere dike": {
-     "name": "Chimere Dike",
-     "FD": 400
-    },
-    "xavier restrepo": {
-     "name": "Xavier Restrepo",
-     "FD": 400
+     "FD": 410
     },
     "rachaad white": {
      "name": "Rachaad White",
-     "FD": 410
+     "FD": 420
+    },
+    "elic ayomanor": {
+     "name": "Elic Ayomanor",
+     "FD": 420
+    },
+    "chimere dike": {
+     "name": "Chimere Dike",
+     "FD": 430
+    },
+    "xavier restrepo": {
+     "name": "Xavier Restrepo",
+     "FD": 430
     },
     "van jefferson": {
      "name": "Van Jefferson",
-     "FD": 460
+     "FD": 500
     },
     "cam ward": {
      "name": "Cam Ward",
@@ -8308,47 +8308,47 @@
     },
     "daniel bellinger": {
      "name": "Daniel Bellinger",
-     "FD": 600
+     "FD": 650
     },
     "tennessee defense": {
      "name": "Tennessee Defense",
-     "FD": 650
+     "FD": 700
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
-     "FD": 800
+     "FD": 850
     },
     "washington defense": {
      "name": "Washington Defense",
-     "FD": 850
+     "FD": 900
     },
     "ben sinnott": {
      "name": "Ben Sinnott",
      "FD": 900
     },
-    "nicholas singleton": {
-     "name": "Nicholas Singleton",
-     "FD": 1100
-    },
     "john bates": {
      "name": "John Bates",
      "FD": 1100
     },
+    "nicholas singleton": {
+     "name": "Nicholas Singleton",
+     "FD": 1200
+    },
     "julius chestnut": {
      "name": "Julius Chestnut",
-     "FD": 2000
+     "FD": 2200
     },
     "colson yankoff": {
      "name": "Colson Yankoff",
-     "FD": 2700
+     "FD": 3000
     },
     "kylen granson": {
      "name": "Kylen Granson",
-     "FD": 2700
+     "FD": 3000
     },
     "david martin-robinson": {
      "name": "David Martin-Robinson",
-     "FD": 2700
+     "FD": 3000
     }
    }
   },
