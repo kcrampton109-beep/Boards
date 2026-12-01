@@ -8458,7 +8458,7 @@
    "odds": {}
   },
   "291013": {
-   "ts": "2026-12-01T05:17:54.132834-05:00",
+   "ts": "2026-12-01T08:47:39.315674-05:00",
    "odds": {
     "dandre swift": {
      "name": "D'Andre Swift",
@@ -8466,15 +8466,15 @@
     },
     "chris rodriguez": {
      "name": "Chris Rodriguez Jr.",
-     "FD": 110
+     "FD": 115
     },
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
-     "FD": 110
+     "FD": 115
     },
     "kyle monangai": {
      "name": "Kyle Monangai",
-     "FD": 145
+     "FD": 150
     },
     "luther burden": {
      "name": "Luther Burden III",
@@ -8482,7 +8482,7 @@
     },
     "jakobi meyers": {
      "name": "Jakobi Meyers",
-     "FD": 180
+     "FD": 185
     },
     "rome odunze": {
      "name": "Rome Odunze",
@@ -8496,17 +8496,17 @@
      "name": "Josh Cameron",
      "FD": 250
     },
-    "brian thomas": {
-     "name": "Brian Thomas Jr.",
-     "FD": 300
-    },
     "brenton strange": {
      "name": "Brenton Strange",
-     "FD": 310
+     "FD": 300
     },
     "nate boerkircher": {
      "name": "Nate Boerkircher",
-     "FD": 310
+     "FD": 300
+    },
+    "brian thomas": {
+     "name": "Brian Thomas Jr.",
+     "FD": 300
     },
     "caleb williams": {
      "name": "Caleb Williams",
@@ -8536,17 +8536,17 @@
      "name": "Chicago Defense",
      "FD": 900
     },
+    "tanner koziol": {
+     "name": "Tanner Koziol",
+     "FD": 900
+    },
     "jacksonville defense": {
      "name": "Jacksonville Defense",
      "FD": 950
     },
     "zavion thomas": {
      "name": "Zavion Thomas",
-     "FD": 950
-    },
-    "tanner koziol": {
-     "name": "Tanner Koziol",
-     "FD": 950
+     "FD": 1000
     },
     "quintin morris": {
      "name": "Quintin Morris",
@@ -8558,7 +8558,7 @@
     },
     "jahdae walker": {
      "name": "Jahdae Walker",
-     "FD": 2200
+     "FD": 2000
     },
     "cj williams": {
      "name": "C.J. Williams",
