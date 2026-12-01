@@ -12077,11 +12077,11 @@
   "model_line": -2.7,
   "flagged": "2026-11-22T18:17:41.888630-05:00",
   "kickoff_iso": "2026-11-30T20:15:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 3.5,
+  "clv": -1.0,
+  "final": "CAR 38 - TB 20"
  },
  {
   "id": "2026_12_NYJ_MIA:RLM:total:under",
