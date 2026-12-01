@@ -8466,19 +8466,19 @@
    }
   },
   "291012": {
-   "ts": "2026-12-01T11:17:42.480926-05:00",
+   "ts": "2026-12-01T14:17:52.136431-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -370
+     "FD": -400
     },
     "bijan robinson": {
      "name": "Bijan Robinson",
-     "FD": -220
+     "FD": -230
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
-     "FD": -135
+     "FD": -140
     },
     "drake london": {
      "name": "Drake London",
@@ -8490,7 +8490,7 @@
     },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 195
+     "FD": 190
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
@@ -8508,17 +8508,17 @@
      "name": "Sione Vaki",
      "FD": 500
     },
+    "atlanta defense": {
+     "name": "Atlanta Defense",
+     "FD": 550
+    },
     "charlie woerner": {
      "name": "Charlie Woerner",
      "FD": 600
     },
-    "atlanta defense": {
-     "name": "Atlanta Defense",
-     "FD": 600
-    },
     "detroit defense": {
      "name": "Detroit Defense",
-     "FD": 650
+     "FD": 600
     },
     "khalil herbert": {
      "name": "Khalil Herbert",
@@ -8530,19 +8530,19 @@
     },
     "brock wright": {
      "name": "Brock Wright",
-     "FD": 900
+     "FD": 850
     },
     "michael penix": {
      "name": "Michael Penix Jr.",
-     "FD": 900
+     "FD": 850
+    },
+    "austin hooper": {
+     "name": "Austin Hooper",
+     "FD": 1000
     },
     "jared goff": {
      "name": "Jared Goff",
      "FD": 1000
-    },
-    "austin hooper": {
-     "name": "Austin Hooper",
-     "FD": 1100
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
@@ -8550,7 +8550,7 @@
     },
     "nick muse": {
      "name": "Nick Muse",
-     "FD": 1700
+     "FD": 1500
     },
     "tay martin": {
      "name": "Tay Martin",
