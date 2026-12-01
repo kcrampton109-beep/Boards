@@ -13930,5 +13930,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_13_HOU_PIT:TEASER:teaser:home",
+  "tier": "TEASER",
+  "market": "teaser",
+  "side": "home",
+  "team": "PIT",
+  "pid": null,
+  "game_id": "2026_13_HOU_PIT",
+  "week": 13,
+  "matchup": "HOU @ PIT",
+  "kickoff": "Sun Dec 6, 8:20 PM ET",
+  "pick": "PIT +2.5 \u2192 +8.5",
+  "line": 2.5,
+  "odds": -120,
+  "book": "DK",
+  "stake": 1.0,
+  "edge": null,
+  "note": "total 40",
+  "limit": null,
+  "model_line": 4.5,
+  "flagged": "2026-12-01T14:47:32.037216-05:00",
+  "kickoff_iso": "2026-12-06T20:20:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
