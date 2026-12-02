@@ -51796,5 +51796,31 @@
   "limit": 1.5,
   "status": "open",
   "gap_open": 0.4
+ },
+ {
+  "id": "401920870|spread|2426",
+  "base": "401920870|spread|2426",
+  "flagged": "2026-12-02T09:42-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920870,
+  "matchup": "Navy @ NJIT",
+  "kickoff": "2026-12-02T19:00:00-05:00",
+  "tier": "SPREAD",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2426,
+  "pick": "Navy +1.5",
+  "book": "DK",
+  "line": 1.5,
+  "odds": -108.0,
+  "stake": 1.0,
+  "edge": 4.0,
+  "model": 2.5,
+  "opener": 1.5,
+  "grp": "low-major",
+  "limit": 1.5,
+  "status": "open",
+  "gap_open": 4.0
  }
 ]
