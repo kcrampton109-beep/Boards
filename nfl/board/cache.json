@@ -8797,8 +8797,121 @@
    "odds": {}
   },
   "291016": {
-   "ts": "2026-11-29T16:17:33.816293-05:00",
-   "odds": {}
+   "ts": "2026-12-02T01:17:54.428129-05:00",
+   "odds": {
+    "jonah coleman": {
+     "name": "Jonah Coleman",
+     "FD": -260
+    },
+    "ollie gordon": {
+     "name": "Ollie Gordon II",
+     "FD": 240
+    },
+    "jaylen waddle": {
+     "name": "Jaylen Waddle",
+     "FD": 240
+    },
+    "courtland sutton": {
+     "name": "Courtland Sutton",
+     "FD": 290
+    },
+    "pat bryant": {
+     "name": "Pat Bryant",
+     "FD": 360
+    },
+    "evan engram": {
+     "name": "Evan Engram",
+     "FD": 440
+    },
+    "denver defense": {
+     "name": "Denver Defense",
+     "FD": 470
+    },
+    "caleb douglas": {
+     "name": "Caleb Douglas",
+     "FD": 490
+    },
+    "bo nix": {
+     "name": "Bo Nix",
+     "FD": 550
+    },
+    "jk dobbins": {
+     "name": "J.K. Dobbins",
+     "FD": 550
+    },
+    "greg dulcich": {
+     "name": "Greg Dulcich",
+     "FD": 750
+    },
+    "marvin mims": {
+     "name": "Marvin Mims Jr.",
+     "FD": 800
+    },
+    "adam trautman": {
+     "name": "Adam Trautman",
+     "FD": 800
+    },
+    "chris bell": {
+     "name": "Chris Bell",
+     "FD": 850
+    },
+    "miami defense": {
+     "name": "Miami Defense",
+     "FD": 1100
+    },
+    "tyler badie": {
+     "name": "Tyler Badie",
+     "FD": 1100
+    },
+    "kevin coleman": {
+     "name": "Kevin Coleman Jr.",
+     "FD": 1300
+    },
+    "troy franklin": {
+     "name": "Troy Franklin",
+     "FD": 1300
+    },
+    "liljordan humphrey": {
+     "name": "Lil'Jordan Humphrey",
+     "FD": 1300
+    },
+    "jaylen wright": {
+     "name": "Jaylen Wright",
+     "FD": 1600
+    },
+    "kyle mccord": {
+     "name": "Kyle McCord",
+     "FD": 1600
+    },
+    "nate adkins": {
+     "name": "Nate Adkins",
+     "FD": 1600
+    },
+    "will kacmarek": {
+     "name": "Will Kacmarek",
+     "FD": 2200
+    },
+    "adam prentice": {
+     "name": "Adam Prentice",
+     "FD": 2200
+    },
+    "jalen tolbert": {
+     "name": "Jalen Tolbert",
+     "FD": 2700
+    },
+    "jared wayne": {
+     "name": "Jared Wayne",
+     "FD": 4000
+    },
+    "kaytron allen": {
+     "name": "Kaytron Allen",
+     "FD": 4500
+    },
+    "dj herman": {
+     "name": "DJ Herman",
+     "FD": 5000
+    }
+   }
   },
   "291018": {
    "ts": "2026-12-01T23:17:33.590757-05:00",
