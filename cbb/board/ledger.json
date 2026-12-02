@@ -51706,13 +51706,17 @@
   "opener": 4.0,
   "grp": "low-major",
   "limit": 2.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 33,
   "bets": 696,
   "moved": 1.5,
-  "mins": 317
+  "mins": 317,
+  "close": 2.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "UMBC 72 - Army 58"
  },
  {
   "id": "rlm|401920078|spread|2272",
