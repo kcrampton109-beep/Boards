@@ -51656,5 +51656,31 @@
   "limit": -6.0,
   "status": "open",
   "gap_open": 1.8
+ },
+ {
+  "id": "401928469|spread|326",
+  "base": "401928469|spread|326",
+  "flagged": "2026-12-02T01:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401928469,
+  "matchup": "Louisiana Tech @ Texas State",
+  "kickoff": "2026-12-02T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 326,
+  "pick": "Texas State -10.5",
+  "book": "FD",
+  "line": -10.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.0,
+  "model": 13.5,
+  "opener": -12.5,
+  "grp": "mid-major",
+  "limit": -10.5,
+  "status": "open",
+  "gap_open": 1.0
  }
 ]
