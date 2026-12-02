@@ -8357,7 +8357,7 @@
    }
   },
   "291011": {
-   "ts": "2026-12-02T08:47:38.981463-05:00",
+   "ts": "2026-12-02T12:47:41.993700-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -8381,19 +8381,19 @@
     },
     "kc concepcion": {
      "name": "KC Concepcion",
-     "FD": 270
+     "FD": 250
     },
     "harold fannin": {
      "name": "Harold Fannin Jr.",
-     "FD": 280
+     "FD": 290
     },
     "andrei iosivas": {
      "name": "Andrei Iosivas",
-     "FD": 350
+     "FD": 340
     },
     "jerry jeudy": {
      "name": "Jerry Jeudy",
-     "FD": 360
+     "FD": 340
     },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
@@ -8403,69 +8403,69 @@
      "name": "Colbie Young",
      "FD": 500
     },
+    "dylan sampson": {
+     "name": "Dylan Sampson",
+     "FD": 500
+    },
     "joe burrow": {
      "name": "Joe Burrow",
      "FD": 550
     },
     "shedeur sanders": {
      "name": "Shedeur Sanders",
-     "FD": 550
+     "FD": 600
     },
-    "dylan sampson": {
-     "name": "Dylan Sampson",
-     "FD": 550
+    "jack endries": {
+     "name": "Jack Endries",
+     "FD": 650
     },
     "cleveland defense": {
      "name": "Cleveland Defense",
      "FD": 700
     },
-    "jack endries": {
-     "name": "Jack Endries",
+    "blake whiteheart": {
+     "name": "Blake Whiteheart",
+     "FD": 700
+    },
+    "tylan wallace": {
+     "name": "Tylan Wallace",
      "FD": 700
     },
     "drew sample": {
      "name": "Drew Sample",
      "FD": 950
     },
-    "tylan wallace": {
-     "name": "Tylan Wallace",
-     "FD": 950
-    },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
      "FD": 1000
     },
-    "blake whiteheart": {
-     "name": "Blake Whiteheart",
-     "FD": 1300
+    "isaiah bond": {
+     "name": "Isaiah Bond",
+     "FD": 1100
     },
     "malachi corley": {
      "name": "Malachi Corley",
+     "FD": 1100
+    },
+    "carsen ryan": {
+     "name": "Carsen Ryan",
      "FD": 1700
     },
-    "isaiah bond": {
-     "name": "Isaiah Bond",
-     "FD": 1800
+    "zaire mitchell-paden": {
+     "name": "Zaire Mitchell-Paden",
+     "FD": 1900
+    },
+    "mitchell tinsley": {
+     "name": "Mitchell Tinsley",
+     "FD": 2200
     },
     "cam grandy": {
      "name": "Cam Grandy",
      "FD": 2500
     },
-    "mitchell tinsley": {
-     "name": "Mitchell Tinsley",
-     "FD": 2500
-    },
     "tahj brooks": {
      "name": "Tahj Brooks",
      "FD": 3000
-    },
-    "zaire mitchell-paden": {
-     "name": "Zaire Mitchell-Paden",
-     "FD": 4000
-    },
-    "carsen ryan": {
-     "name": "Carsen Ryan",
-     "FD": 5000
     }
    }
   },
