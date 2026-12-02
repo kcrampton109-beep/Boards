@@ -8852,27 +8852,51 @@
    }
   },
   "291009": {
-   "ts": "2026-12-02T13:47:48.469076-05:00",
+   "ts": "2026-12-02T17:17:39.664248-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
-     "FD": -200
+     "FD": -210
     },
     "omarion hampton": {
      "name": "Omarion Hampton",
-     "FD": 135
+     "FD": 140
     },
-    "kenneth gainwell": {
-     "name": "Kenneth Gainwell",
-     "FD": 240
+    "emeka egbuka": {
+     "name": "Emeka Egbuka",
+     "FD": 210
     },
-    "baker mayfield": {
-     "name": "Baker Mayfield",
-     "FD": 430
+    "sean tucker": {
+     "name": "Sean Tucker",
+     "FD": 310
+    },
+    "ladd mcconkey": {
+     "name": "Ladd McConkey",
+     "FD": 320
+    },
+    "cade otton": {
+     "name": "Cade Otton",
+     "FD": 350
+    },
+    "chris godwin": {
+     "name": "Chris Godwin",
+     "FD": 370
+    },
+    "ted hurst": {
+     "name": "Ted Hurst III",
+     "FD": 400
+    },
+    "tre harris": {
+     "name": "Tre Harris",
+     "FD": 440
     },
     "justin herbert": {
      "name": "Justin Herbert",
      "FD": 500
+    },
+    "baker mayfield": {
+     "name": "Baker Mayfield",
+     "FD": 550
     },
     "tampa bay defense": {
      "name": "Tampa Bay Defense",
@@ -8882,9 +8906,53 @@
      "name": "Kimani Vidal",
      "FD": 600
     },
+    "tez johnson": {
+     "name": "Tez Johnson",
+     "FD": 650
+    },
     "la chargers defense": {
      "name": "LA Chargers Defense",
      "FD": 700
+    },
+    "charlie kolar": {
+     "name": "Charlie Kolar",
+     "FD": 700
+    },
+    "david njoku": {
+     "name": "David Njoku",
+     "FD": 700
+    },
+    "quentin johnston": {
+     "name": "Quentin Johnston",
+     "FD": 700
+    },
+    "oronde gadsden": {
+     "name": "Oronde Gadsden",
+     "FD": 850
+    },
+    "bauer sharp": {
+     "name": "Bauer Sharp",
+     "FD": 1400
+    },
+    "derius davis": {
+     "name": "Derius Davis",
+     "FD": 1600
+    },
+    "keandre lambert-smith": {
+     "name": "KeAndre Lambert-Smith",
+     "FD": 1900
+    },
+    "payne durham": {
+     "name": "Payne Durham",
+     "FD": 2500
+    },
+    "ko kieft": {
+     "name": "Ko Kieft",
+     "FD": 2500
+    },
+    "scott matlock": {
+     "name": "Scott Matlock",
+     "FD": 4000
     }
    }
   },
