@@ -8834,8 +8834,41 @@
    }
   },
   "291009": {
-   "ts": "2026-11-29T13:17:37.578181-05:00",
-   "odds": {}
+   "ts": "2026-12-02T13:47:48.469076-05:00",
+   "odds": {
+    "bucky irving": {
+     "name": "Bucky Irving",
+     "FD": -200
+    },
+    "omarion hampton": {
+     "name": "Omarion Hampton",
+     "FD": 135
+    },
+    "kenneth gainwell": {
+     "name": "Kenneth Gainwell",
+     "FD": 240
+    },
+    "baker mayfield": {
+     "name": "Baker Mayfield",
+     "FD": 430
+    },
+    "justin herbert": {
+     "name": "Justin Herbert",
+     "FD": 500
+    },
+    "tampa bay defense": {
+     "name": "Tampa Bay Defense",
+     "FD": 600
+    },
+    "kimani vidal": {
+     "name": "Kimani Vidal",
+     "FD": 600
+    },
+    "la chargers defense": {
+     "name": "LA Chargers Defense",
+     "FD": 700
+    }
+   }
   },
   "291014": {
    "ts": "2026-11-29T13:17:37.578181-05:00",

@@ -14154,5 +14154,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_13_CAR_MIN:STRONG:spread:away",
+  "tier": "STRONG",
+  "market": "spread",
+  "side": "away",
+  "team": "CAR",
+  "pid": null,
+  "game_id": "2026_13_CAR_MIN",
+  "week": 13,
+  "matchup": "CAR @ MIN",
+  "kickoff": "Sun Dec 6, 4:25 PM ET",
+  "pick": "CAR +7",
+  "line": 7,
+  "odds": -110,
+  "book": "MGM",
+  "stake": 1.0,
+  "edge": 3.4,
+  "note": null,
+  "limit": 6.5,
+  "model_line": -3.6,
+  "flagged": "2026-12-02T13:47:48.469076-05:00",
+  "kickoff_iso": "2026-12-06T16:25:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
