@@ -51630,5 +51630,31 @@
   "limit": 134.5,
   "status": "open",
   "gap_open": 4.4
+ },
+ {
+  "id": "401921647|spread|238",
+  "base": "401921647|spread|238",
+  "flagged": "2026-12-02T00:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401921647,
+  "matchup": "Vanderbilt @ Notre Dame",
+  "kickoff": "2026-12-02T19:15:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 238,
+  "pick": "Vanderbilt -5.5",
+  "book": "MGM",
+  "line": -5.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 3.8,
+  "model": 9.3,
+  "opener": -7.5,
+  "grp": "power 6",
+  "limit": -6.0,
+  "status": "open",
+  "gap_open": 1.8
  }
 ]
