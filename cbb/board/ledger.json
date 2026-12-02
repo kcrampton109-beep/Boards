@@ -49956,8 +49956,12 @@
   "opener": 6.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": 5.5,
+  "clv": 2.0,
+  "units": 0.862,
+  "final": "Hawai'i 68 - San Diego 69"
  },
  {
   "id": "401911339|total|under",
@@ -50012,8 +50016,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 0.4
+  "status": "W",
+  "gap_open": 0.4,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": 0.952,
+  "final": "Ole Miss 72 - Virginia Tech 66"
  },
  {
   "id": "401917178|spread|213",
@@ -50438,13 +50446,17 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 77,
   "money": 44,
   "bets": 1393,
   "moved": 3.0,
-  "mins": 917
+  "mins": 917,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Ole Miss 72 - Virginia Tech 66"
  },
  {
   "id": "rlm|401919830|spread|277",
@@ -50534,8 +50546,12 @@
   "opener": 155.5,
   "grp": "power 6",
   "limit": 150.5,
-  "status": "open",
-  "gap_open": 0.3
+  "status": "W",
+  "gap_open": 0.3,
+  "close": 149.0,
+  "clv": -1.5,
+  "units": 0.87,
+  "final": "Wake Forest 80 - LSU 84"
  },
  {
   "id": "401918973|spread|2567",
@@ -50685,8 +50701,12 @@
   "opener": 139.5,
   "grp": "mid-major",
   "limit": 140.0,
-  "status": "open",
-  "gap_open": 5.9
+  "status": "L",
+  "gap_open": 5.9,
+  "close": 140.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Hawai'i 68 - San Diego 69"
  },
  {
   "id": "rlm|401921874|spread|2509",
@@ -50816,13 +50836,17 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 81,
   "money": 52,
   "bets": 2721,
   "moved": 3.0,
-  "mins": 617
+  "mins": 617,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Ole Miss 72 - Virginia Tech 66"
  },
  {
   "id": "rlm|401920978|spread|2010",
@@ -50912,13 +50936,17 @@
   "opener": -4.0,
   "grp": "power 6",
   "limit": -4.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 69,
   "money": 54,
   "bets": 6472,
   "moved": 1.5,
-  "mins": 407
+  "mins": 407,
+  "close": -5.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Texas 77 - Louisville 64"
  },
  {
   "id": "401917555|total|over|TOTAL",
@@ -50943,8 +50971,12 @@
   "opener": 139.5,
   "grp": "mid-major",
   "limit": 139.5,
-  "status": "open",
-  "gap_open": 6.0
+  "status": "L",
+  "gap_open": 6.0,
+  "close": 140.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Hawai'i 68 - San Diego 69"
  },
  {
   "id": "401920811|total|over",
@@ -51079,8 +51111,8 @@
   "limit": 144.5,
   "status": "L",
   "gap_open": 0.4,
-  "close": 137.5,
-  "clv": -7.0,
+  "close": 145.0,
+  "clv": 0.5,
   "units": -1.0,
   "final": "Portland 66 - UC Davis 60"
  },
@@ -51572,5 +51604,31 @@
   "limit": 160.5,
   "status": "open",
   "gap_open": 1.5
+ },
+ {
+  "id": "401911037|total|over",
+  "base": "401911037|total|over",
+  "flagged": "2026-12-01T23:42-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401911037,
+  "matchup": "Massachusetts @ Eastern Michigan",
+  "kickoff": "2026-12-02T18:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 134.5",
+  "book": "DK",
+  "line": 134.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 5.4,
+  "model": 139.9,
+  "opener": 135.5,
+  "grp": "low-major",
+  "limit": 134.5,
+  "status": "open",
+  "gap_open": 4.4
  }
 ]
