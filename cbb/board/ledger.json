@@ -51744,5 +51744,31 @@
   "bets": 484,
   "moved": 1.0,
   "mins": 677
+ },
+ {
+  "id": "401920239|spread|2166",
+  "base": "401920239|spread|2166",
+  "flagged": "2026-12-02T08:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920239,
+  "matchup": "Dartmouth @ Davidson",
+  "kickoff": "2026-12-02T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2166,
+  "pick": "Davidson -13.5",
+  "book": "FD",
+  "line": -13.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": 17.0,
+  "opener": -14.5,
+  "grp": "mid-major",
+  "limit": -13.5,
+  "status": "open",
+  "gap_open": 2.5
  }
 ]
