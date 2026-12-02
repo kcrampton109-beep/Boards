@@ -8801,7 +8801,7 @@
    "odds": {}
   },
   "291016": {
-   "ts": "2026-12-02T08:17:44.034136-05:00",
+   "ts": "2026-12-02T11:47:35.316719-05:00",
    "odds": {
     "jonah coleman": {
      "name": "Jonah Coleman",
@@ -9285,7 +9285,7 @@
    }
   },
   "291021": {
-   "ts": "2026-12-02T08:17:44.034136-05:00",
+   "ts": "2026-12-02T11:47:35.316719-05:00",
    "odds": {
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
@@ -9297,7 +9297,7 @@
     },
     "javonte williams": {
      "name": "Javonte Williams",
-     "FD": -150
+     "FD": -145
     },
     "ceedee lamb": {
      "name": "CeeDee Lamb",
@@ -9313,7 +9313,7 @@
     },
     "jadarian price": {
      "name": "Jadarian Price",
-     "FD": 185
+     "FD": 180
     },
     "cooper kupp": {
      "name": "Cooper Kupp",
@@ -9355,13 +9355,13 @@
      "name": "Jashaun Corbin",
      "FD": 950
     },
+    "sam darnold": {
+     "name": "Sam Darnold",
+     "FD": 1000
+    },
     "eric saubert": {
      "name": "Eric Saubert",
      "FD": 1000
-    },
-    "sam darnold": {
-     "name": "Sam Darnold",
-     "FD": 1100
     },
     "luke schoonmaker": {
      "name": "Luke Schoonmaker",
@@ -9369,7 +9369,7 @@
     },
     "hunter luepke": {
      "name": "Hunter Luepke",
-     "FD": 1500
+     "FD": 1600
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
