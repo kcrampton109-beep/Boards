@@ -49914,8 +49914,12 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -12.5,
-  "status": "open",
-  "gap_open": 1.4
+  "status": "W",
+  "gap_open": 1.4,
+  "close": -10.5,
+  "clv": -2.0,
+  "units": 0.901,
+  "final": "Brown 63 - Rhode Island 78"
  },
  {
   "id": "401917555|spread|62",
@@ -50160,8 +50164,12 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 8.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "L",
+  "gap_open": 3.0,
+  "close": 7.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Belmont 62 - Western Kentucky 74"
  },
  {
   "id": "401925689|spread|66",
@@ -50238,8 +50246,12 @@
   "opener": 36.5,
   "grp": "power 6",
   "limit": 36.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": 33.5,
+  "clv": 3.0,
+  "units": 0.98,
+  "final": "Wagner 47 - Marquette 73"
  },
  {
   "id": "401925734|total|under",
@@ -50355,13 +50367,17 @@
   "opener": 6.5,
   "grp": "power 6",
   "limit": 5.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 75,
   "money": 85,
   "bets": 1252,
   "moved": 1.0,
-  "mins": 1068
+  "mins": 1068,
+  "close": 5.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Florida State 75 - Tennessee 87"
  },
  {
   "id": "rlm|401920383|spread|259",
@@ -50685,8 +50701,8 @@
   "bets": 706,
   "moved": 1.0,
   "mins": 497,
-  "close": -4.5,
-  "clv": -1.0,
+  "close": -5.5,
+  "clv": 0.0,
   "units": 0.943,
   "final": "Wofford 86 - La Salle 93"
  },
