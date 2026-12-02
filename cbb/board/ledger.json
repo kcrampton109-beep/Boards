@@ -49831,8 +49831,12 @@
   "opener": 137.5,
   "grp": "power 6",
   "limit": 137.5,
-  "status": "open",
-  "gap_open": 5.0
+  "status": "W",
+  "gap_open": 5.0,
+  "close": 140.0,
+  "clv": 2.5,
+  "units": 0.909,
+  "final": "Wisconsin 82 - Northwestern 73"
  },
  {
   "id": "401929177|total|under",
@@ -49857,8 +49861,12 @@
   "opener": 153.5,
   "grp": "mid-major",
   "limit": 153.0,
-  "status": "open",
-  "gap_open": 6.5
+  "status": "L",
+  "gap_open": 6.5,
+  "close": 152.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "UT Arlington 74 - Colorado State 95"
  },
  {
   "id": "rlm|401925881|spread|147",
@@ -49974,8 +49982,12 @@
   "opener": 160.5,
   "grp": "mid-major",
   "limit": 163.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "W",
+  "gap_open": 2.0,
+  "close": 160.5,
+  "clv": 3.0,
+  "units": 0.893,
+  "final": "Denver 87 - Air Force 75"
  },
  {
   "id": "401920383|spread|145",
@@ -50116,8 +50128,12 @@
   "opener": -33.5,
   "grp": "power 6",
   "limit": -35.0,
-  "status": "open",
-  "gap_open": 4.8
+  "status": "L",
+  "gap_open": 4.8,
+  "close": -35.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "LSU New Orleans 63 - Arizona 97"
  },
  {
   "id": "401921778|spread|222",
@@ -50232,8 +50248,12 @@
   "opener": -9.0,
   "grp": "power 6",
   "limit": -8.0,
-  "status": "open",
-  "gap_open": 2.4
+  "status": "W",
+  "gap_open": 2.4,
+  "close": -8.5,
+  "clv": 1.0,
+  "units": 0.926,
+  "final": "UTEP 56 - Colorado 88"
  },
  {
   "id": "401909528|spread|2681",
@@ -50484,8 +50504,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 3.0,
-  "status": "open",
-  "gap_open": 1.9
+  "status": "W",
+  "gap_open": 1.9,
+  "close": 3.5,
+  "clv": 0.0,
+  "units": 0.98,
+  "final": "Denver 87 - Air Force 75"
  },
  {
   "id": "401909731|total|over",
@@ -51053,8 +51077,12 @@
   "opener": 150.5,
   "grp": "mid-major",
   "limit": 144.5,
-  "status": "open",
-  "gap_open": 0.4
+  "status": "L",
+  "gap_open": 0.4,
+  "close": 137.5,
+  "clv": -7.0,
+  "units": -1.0,
+  "final": "Portland 66 - UC Davis 60"
  },
  {
   "id": "401919204|spread|2754",
@@ -51325,13 +51353,17 @@
   "opener": -12.5,
   "grp": "mid-major",
   "limit": -13.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 65,
   "money": 68,
   "bets": 1524,
   "moved": 1.0,
-  "mins": 48
+  "mins": 48,
+  "close": -13.5,
+  "clv": 0.0,
+  "units": 0.917,
+  "final": "UT Arlington 74 - Colorado State 95"
  },
  {
   "id": "401919205|total|over",
@@ -51514,5 +51546,31 @@
   "limit": 14.5,
   "status": "open",
   "gap_open": 2.1
+ },
+ {
+  "id": "401909546|total|under",
+  "base": "401909546|total|under",
+  "flagged": "2026-12-01T23:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401909546,
+  "matchup": "Texas Southern @ Xavier",
+  "kickoff": "2026-12-02T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 160.5",
+  "book": "FD",
+  "line": 160.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.5,
+  "model": 155.0,
+  "opener": 156.5,
+  "grp": "power 6",
+  "limit": 160.5,
+  "status": "open",
+  "gap_open": 1.5
  }
 ]
