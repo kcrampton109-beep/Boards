@@ -49801,8 +49801,12 @@
   "opener": 2.5,
   "grp": "mid-major",
   "limit": 2.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "L",
+  "gap_open": 3.6,
+  "close": 2.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Tennessee Tech 81 - Middle Tennessee 73"
  },
  {
   "id": "401921876|total|over",
@@ -50194,8 +50198,12 @@
   "opener": -40.5,
   "grp": "power 6",
   "limit": -41.5,
-  "status": "open",
-  "gap_open": 5.1
+  "status": "W",
+  "gap_open": 5.1,
+  "close": -43.5,
+  "clv": 3.0,
+  "units": 0.909,
+  "final": "Alcorn State 50 - Iowa State 96"
  },
  {
   "id": "401909764|spread|38",
@@ -50576,8 +50584,12 @@
   "opener": 151.5,
   "grp": "power 6",
   "limit": 151.5,
-  "status": "open",
-  "gap_open": 5.2
+  "status": "W",
+  "gap_open": 5.2,
+  "close": 152.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "Alcorn State 50 - Iowa State 96"
  },
  {
   "id": "rlm|401925689|spread|66",
@@ -50602,13 +50614,17 @@
   "opener": -40.5,
   "grp": "power 6",
   "limit": -42.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 86,
   "money": 73,
   "bets": 459,
   "moved": 2.0,
-  "mins": 587
+  "mins": 587,
+  "close": -43.5,
+  "clv": 1.0,
+  "units": 0.909,
+  "final": "Alcorn State 50 - Iowa State 96"
  },
  {
   "id": "401917555|total|over",
@@ -50729,13 +50745,17 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 67,
   "money": 79,
   "bets": 3488,
   "moved": 3.0,
-  "mins": 527
+  "mins": 527,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Arkansas 83 - North Carolina 82"
  },
  {
   "id": "rlm|401920383|spread|259|RLM_80",
@@ -50991,8 +51011,12 @@
   "opener": 165.5,
   "grp": "mid-major",
   "limit": 165.5,
-  "status": "open",
-  "gap_open": 5.3
+  "status": "W",
+  "gap_open": 5.3,
+  "close": 167.5,
+  "clv": -2.0,
+  "units": 0.87,
+  "final": "Tennessee Tech 81 - Middle Tennessee 73"
  },
  {
   "id": "401911525|total|over",
@@ -51233,8 +51257,12 @@
   "opener": 152.5,
   "grp": "power 6",
   "limit": 151.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "W",
+  "gap_open": 3.7,
+  "close": 151.0,
+  "clv": 0.5,
+  "units": 0.885,
+  "final": "Arkansas 83 - North Carolina 82"
  },
  {
   "id": "401920860|spread|276",
@@ -51422,5 +51450,31 @@
   "limit": -7.5,
   "status": "open",
   "gap_open": 3.3
+ },
+ {
+  "id": "401917985|total|under",
+  "base": "401917985|total|under",
+  "flagged": "2026-12-01T22:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401917985,
+  "matchup": "UL Monroe @ Lamar",
+  "kickoff": "2026-12-02T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 162.5",
+  "book": "DK",
+  "line": 162.5,
+  "odds": -108.0,
+  "stake": 1.0,
+  "edge": 5.1,
+  "model": 157.4,
+  "opener": 160.5,
+  "grp": "mid-major",
+  "limit": 162.5,
+  "status": "open",
+  "gap_open": 3.1
  }
 ]
