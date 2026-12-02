@@ -49741,8 +49741,12 @@
   "opener": 29.5,
   "grp": "power 6",
   "limit": 29.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "L",
+  "gap_open": 3.3,
+  "close": 26.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Columbia 57 - St. John's 92"
  },
  {
   "id": "401926784|spread|55",
@@ -49767,8 +49771,12 @@
   "opener": -3.5,
   "grp": "mid-major",
   "limit": -4.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": -3.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Little Rock 59 - Jacksonville State 73"
  },
  {
   "id": "401926219|spread|2393",
@@ -50010,8 +50018,12 @@
   "opener": -21.5,
   "grp": "power 6",
   "limit": -20.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": -18.5,
+  "clv": -2.0,
+  "units": 0.909,
+  "final": "UAlbany 64 - Penn State 97"
  },
  {
   "id": "401920880|spread|2116",
@@ -50036,8 +50048,12 @@
   "opener": -19.5,
   "grp": "power 6",
   "limit": -20.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": -19.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "Jacksonville 72 - UCF 97"
  },
  {
   "id": "401909790|spread|2460",
@@ -50114,8 +50130,12 @@
   "opener": -10.5,
   "grp": "power 6",
   "limit": -8.5,
-  "status": "open",
-  "gap_open": 1.5
+  "status": "L",
+  "gap_open": 1.5,
+  "close": -10.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Villanova 82 - Temple 76"
  },
  {
   "id": "401920762|spread|2057",
@@ -50244,8 +50264,12 @@
   "opener": 161.5,
   "grp": "power 6",
   "limit": 162.0,
-  "status": "open",
-  "gap_open": 4.8
+  "status": "W",
+  "gap_open": 4.8,
+  "close": 159.5,
+  "clv": 3.0,
+  "units": 0.87,
+  "final": "Mississippi Valley State 67 - Michigan 90"
  },
  {
   "id": "401909790|total|under",
@@ -50296,13 +50320,17 @@
   "opener": -5.5,
   "grp": "power 6",
   "limit": -7.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 71,
   "money": 31,
   "bets": 1186,
   "moved": 2.0,
-  "mins": 1097
+  "mins": 1097,
+  "close": -7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Pittsburgh 74 - Missouri 61"
  },
  {
   "id": "rlm|401906854|spread|52",
@@ -50389,13 +50417,17 @@
   "opener": -29.5,
   "grp": "power 6",
   "limit": -30.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 70,
   "money": 67,
   "bets": 333,
   "moved": 1.0,
-  "mins": 738
+  "mins": 738,
+  "close": -29.0,
+  "clv": -1.5,
+  "units": 0.926,
+  "final": "Mercyhurst 46 - West Virginia 87"
  },
  {
   "id": "401911339|spread|2172",
@@ -50498,8 +50530,12 @@
   "opener": -20.5,
   "grp": "mid-major",
   "limit": -19.0,
-  "status": "open",
-  "gap_open": 1.5
+  "status": "L",
+  "gap_open": 1.5,
+  "close": -19.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "SE Louisiana 61 - George Washington 78"
  },
  {
   "id": "401925689|total|under",
@@ -50607,13 +50643,17 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 67,
   "money": 54,
   "bets": 2640,
   "moved": 1.0,
-  "mins": 497
+  "mins": 497,
+  "close": -2.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Iowa 67 - Purdue 66"
  },
  {
   "id": "rlm|401925814|spread|2325",
@@ -50638,13 +50678,17 @@
   "opener": -4.5,
   "grp": "mid-major",
   "limit": -5.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 67,
   "money": 49,
   "bets": 706,
   "moved": 1.0,
-  "mins": 497
+  "mins": 497,
+  "close": -4.5,
+  "clv": -1.0,
+  "units": 0.943,
+  "final": "Wofford 86 - La Salle 93"
  },
  {
   "id": "rlm|401912712|spread|8",
@@ -50731,13 +50775,17 @@
   "opener": 12.5,
   "grp": "low-major",
   "limit": 12.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 59,
   "bets": 636,
   "moved": 1.0,
-  "mins": 438
+  "mins": 438,
+  "close": 12.5,
+  "clv": 0.0,
+  "units": 0.862,
+  "final": "Alabama A&M 85 - Chattanooga 74"
  },
  {
   "id": "401925734|spread|130",
@@ -50762,8 +50810,12 @@
   "opener": -41.5,
   "grp": "power 6",
   "limit": -39.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "L",
+  "gap_open": 1.2,
+  "close": -40.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Mississippi Valley State 67 - Michigan 90"
  },
  {
   "id": "rlm|401906870|spread|97",
@@ -51105,8 +51157,12 @@
   "opener": 150.5,
   "grp": "power 6",
   "limit": 154.0,
-  "status": "open",
-  "gap_open": 1.7
+  "status": "L",
+  "gap_open": 1.7,
+  "close": 156.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "UAlbany 64 - Penn State 97"
  },
  {
   "id": "401920978|total|over",
@@ -51131,8 +51187,12 @@
   "opener": 147.5,
   "grp": "low-major",
   "limit": 143.0,
-  "status": "open",
-  "gap_open": 0.5
+  "status": "W",
+  "gap_open": 0.5,
+  "close": 142.0,
+  "clv": -0.5,
+  "units": 0.877,
+  "final": "Alabama A&M 85 - Chattanooga 74"
  },
  {
   "id": "401912712|total|over",
@@ -51268,5 +51328,83 @@
   "limit": 2.5,
   "status": "open",
   "gap_open": -0.6
+ },
+ {
+  "id": "401925842|spread|2379",
+  "base": "401925842|spread|2379",
+  "flagged": "2026-12-01T21:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401925842,
+  "matchup": "Maryland Eastern Shore @ Stony Brook",
+  "kickoff": "2026-12-02T18:30:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2379,
+  "pick": "Maryland Eastern Shore +20.5",
+  "book": "DK",
+  "line": 20.5,
+  "odds": -117.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": -17.4,
+  "opener": 20.5,
+  "grp": "low-major",
+  "limit": 20.5,
+  "status": "open",
+  "gap_open": 3.1
+ },
+ {
+  "id": "401918997|spread|58",
+  "base": "401918997|spread|58",
+  "flagged": "2026-12-01T21:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401918997,
+  "matchup": "West Florida @ South Florida",
+  "kickoff": "2026-12-02T19:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 58,
+  "pick": "South Florida -19.5",
+  "book": "DK",
+  "line": -19.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": 23.0,
+  "opener": -19.5,
+  "grp": "mid-major",
+  "limit": -19.5,
+  "status": "open",
+  "gap_open": 3.5
+ },
+ {
+  "id": "401920907|spread|48",
+  "base": "401920907|spread|48",
+  "flagged": "2026-12-01T21:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920907,
+  "matchup": "Bucknell @ Delaware",
+  "kickoff": "2026-12-02T19:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 48,
+  "pick": "Delaware -7.5",
+  "book": "DK",
+  "line": -7.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": 10.8,
+  "opener": -7.5,
+  "grp": "mid-major",
+  "limit": -7.5,
+  "status": "open",
+  "gap_open": 3.3
  }
 ]
