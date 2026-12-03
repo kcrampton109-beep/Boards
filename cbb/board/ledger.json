@@ -52460,5 +52460,31 @@
   "bets": 1004,
   "moved": 1.0,
   "mins": 587
+ },
+ {
+  "id": "401921193|total|over",
+  "base": "401921193|total|over",
+  "flagged": "2026-12-03T14:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401921193,
+  "matchup": "Quinnipiac @ Iona",
+  "kickoff": "2026-12-04T19:00:00-05:00",
+  "tier": "TOTAL_LEAN",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 132.5",
+  "book": "FD",
+  "line": 132.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.5,
+  "model": 138.0,
+  "opener": 132.5,
+  "grp": "low-major",
+  "limit": 132.5,
+  "status": "open",
+  "gap_open": 5.5
  }
 ]
