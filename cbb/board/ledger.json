@@ -52301,5 +52301,31 @@
   "limit": 1.5,
   "status": "open",
   "gap_open": 3.0
+ },
+ {
+  "id": "401922225|spread|233",
+  "base": "401922225|spread|233",
+  "flagged": "2026-12-02T22:42-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401922225,
+  "matchup": "South Dakota @ North Florida",
+  "kickoff": "2026-12-03T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 233,
+  "pick": "South Dakota +2.5",
+  "book": "DK",
+  "line": 2.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": 0.8,
+  "opener": 1.5,
+  "grp": "low-major",
+  "limit": 2.5,
+  "status": "open",
+  "gap_open": 2.3
  }
 ]
