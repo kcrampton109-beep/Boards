@@ -51027,8 +51027,12 @@
   "opener": 150.5,
   "grp": "low-major",
   "limit": 151.0,
-  "status": "open",
-  "gap_open": 6.6
+  "status": "W",
+  "gap_open": 6.6,
+  "close": 149.5,
+  "clv": -1.0,
+  "units": 0.87,
+  "final": "Northern Kentucky 84 - Oakland 75"
  },
  {
   "id": "401926146|spread|282",
@@ -51053,8 +51057,12 @@
   "opener": -4.5,
   "grp": "mid-major",
   "limit": -4.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "W",
+  "gap_open": 3.5,
+  "close": -4.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "SIU Edwardsville 55 - Indiana State 69"
  },
  {
   "id": "401926219|total|under",
@@ -51191,8 +51199,12 @@
   "opener": 147.5,
   "grp": "low-major",
   "limit": 147.0,
-  "status": "open",
-  "gap_open": 4.5
+  "status": "W",
+  "gap_open": 4.5,
+  "close": 145.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "Bowling Green 74 - Kent State 82"
  },
  {
   "id": "401911036|spread|2084",
@@ -51217,8 +51229,12 @@
   "opener": 9.5,
   "grp": "low-major",
   "limit": 9.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "L",
+  "gap_open": 3.1,
+  "close": 6.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Buffalo 64 - Western Michigan 75"
  },
  {
   "id": "401918058|spread|25",
@@ -51359,8 +51375,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 3.0,
-  "status": "open",
-  "gap_open": 1.7
+  "status": "L",
+  "gap_open": 1.7,
+  "close": 2.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "UNC Wilmington 86 - Marshall 75"
  },
  {
   "id": "rlm|401929177|spread|36",
@@ -51420,8 +51440,12 @@
   "opener": 151.5,
   "grp": "low-major",
   "limit": 149.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "L",
+  "gap_open": 3.1,
+  "close": 150.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Robert Morris 67 - IU Indianapolis 69"
  },
  {
   "id": "401921066|spread|2439",
@@ -51472,8 +51496,12 @@
   "opener": 20.5,
   "grp": "low-major",
   "limit": 20.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "W",
+  "gap_open": 3.1,
+  "close": 16.5,
+  "clv": 4.0,
+  "units": 0.855,
+  "final": "Maryland Eastern Shore 47 - Stony Brook 62"
  },
  {
   "id": "401918997|spread|58",
@@ -51524,8 +51552,12 @@
   "opener": -7.5,
   "grp": "mid-major",
   "limit": -7.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "W",
+  "gap_open": 3.3,
+  "close": -6.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "Bucknell 54 - Delaware 79"
  },
  {
   "id": "401917985|total|under",
@@ -51550,8 +51582,12 @@
   "opener": 160.5,
   "grp": "mid-major",
   "limit": 162.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "L",
+  "gap_open": 3.1,
+  "close": 163.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "UL Monroe 78 - Lamar 95"
  },
  {
   "id": "401920430|spread|96",
@@ -51602,8 +51638,12 @@
   "opener": 156.5,
   "grp": "power 6",
   "limit": 160.5,
-  "status": "open",
-  "gap_open": 1.5
+  "status": "L",
+  "gap_open": 1.5,
+  "close": 157.0,
+  "clv": 3.5,
+  "units": -1.0,
+  "final": "Texas Southern 68 - Xavier 96"
  },
  {
   "id": "401911037|total|over",
@@ -51628,8 +51668,12 @@
   "opener": 135.5,
   "grp": "low-major",
   "limit": 134.5,
-  "status": "open",
-  "gap_open": 4.4
+  "status": "L",
+  "gap_open": 4.4,
+  "close": 134.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Massachusetts 64 - Eastern Michigan 68"
  },
  {
   "id": "401921647|spread|238",
@@ -51654,8 +51698,12 @@
   "opener": -7.5,
   "grp": "power 6",
   "limit": -6.0,
-  "status": "open",
-  "gap_open": 1.8
+  "status": "W",
+  "gap_open": 1.8,
+  "close": -15.5,
+  "clv": 10.0,
+  "units": 0.87,
+  "final": "Vanderbilt 82 - Notre Dame 67"
  },
  {
   "id": "401928469|spread|326",
@@ -51741,13 +51789,17 @@
   "opener": -3.5,
   "grp": "mid-major",
   "limit": -4.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 65,
   "money": 58,
   "bets": 484,
   "moved": 1.0,
-  "mins": 677
+  "mins": 677,
+  "close": -4.0,
+  "clv": -0.5,
+  "units": 0.952,
+  "final": "George Mason 49 - High Point 72"
  },
  {
   "id": "401920239|spread|2166",
@@ -51772,8 +51824,12 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -13.5,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": -14.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "Dartmouth 59 - Davidson 74"
  },
  {
   "id": "401919810|spread|172",
@@ -51798,8 +51854,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 0.4
+  "status": "W",
+  "gap_open": 0.4,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "Cornell 92 - Long Island University 81"
  },
  {
   "id": "401920870|spread|2426",
@@ -51824,8 +51884,12 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 4.0
+  "status": "L",
+  "gap_open": 4.0,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Navy 58 - NJIT 74"
  },
  {
   "id": "rlm|401919203|spread|2870",
@@ -51850,13 +51914,17 @@
   "opener": -11.5,
   "grp": "low-major",
   "limit": -11.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 79,
   "money": 87,
   "bets": 772,
   "moved": 1.0,
-  "mins": 527
+  "mins": 527,
+  "close": -11.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Detroit Mercy 65 - Purdue Fort Wayne 58"
  },
  {
   "id": "rlm|401926735|spread|2630",
@@ -51881,13 +51949,17 @@
   "opener": -3.5,
   "grp": "mid-major",
   "limit": -4.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 73,
   "money": 51,
   "bets": 863,
   "moved": 1.0,
-  "mins": 438
+  "mins": 438,
+  "close": -4.0,
+  "clv": -0.5,
+  "units": 0.98,
+  "final": "UT Martin 72 - Eastern Kentucky 67"
  },
  {
   "id": "rlm|401918058|spread|254",
@@ -51943,13 +52015,17 @@
   "opener": 5.0,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 71,
   "money": 40,
   "bets": 762,
   "moved": 1.5,
-  "mins": 167
+  "mins": 167,
+  "close": 4.0,
+  "clv": 0.5,
+  "units": 0.909,
+  "final": "Georgia Southern 81 - South Carolina Upstate 88"
  },
  {
   "id": "401916292|spread|84",
@@ -52026,13 +52102,17 @@
   "opener": 20.0,
   "grp": "power 6",
   "limit": 18.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 79,
   "bets": 1125,
   "moved": 1.5,
-  "mins": 107
+  "mins": 107,
+  "close": 17.5,
+  "clv": 1.0,
+  "units": 0.909,
+  "final": "Presbyterian 70 - Butler 74"
  },
  {
   "id": "401902283|spread|2086",
@@ -52057,8 +52137,12 @@
   "opener": -20.0,
   "grp": "power 6",
   "limit": -18.0,
-  "status": "open",
-  "gap_open": 1.3
+  "status": "L",
+  "gap_open": 1.3,
+  "close": -17.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Presbyterian 70 - Butler 74"
  },
  {
   "id": "rlm|401921066|spread|2539",
@@ -52142,5 +52226,30 @@
   "limit": 150.5,
   "status": "open",
   "gap_open": 2.0
+ },
+ {
+  "id": "401920696|spread|163",
+  "base": "401920696|spread|163",
+  "flagged": "2026-12-02T21:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920696,
+  "matchup": "Princeton @ Vermont",
+  "kickoff": "2026-12-03T18:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 163,
+  "pick": "Princeton +1.5",
+  "book": "MGM",
+  "line": 1.5,
+  "odds": -125.0,
+  "stake": 1.0,
+  "edge": 3.0,
+  "model": 1.5,
+  "opener": null,
+  "grp": "mid-major",
+  "limit": 1.5,
+  "status": "open"
  }
 ]
