@@ -51147,8 +51147,12 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": 2.0,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": 1.5,
+  "clv": 1.0,
+  "units": 0.87,
+  "final": "Youngstown State 87 - Cleveland State 77"
  },
  {
   "id": "401919204|total|over",
@@ -51173,8 +51177,12 @@
   "opener": 146.5,
   "grp": "low-major",
   "limit": 145.5,
-  "status": "open",
-  "gap_open": 4.0
+  "status": "W",
+  "gap_open": 4.0,
+  "close": 145.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Youngstown State 87 - Cleveland State 77"
  },
  {
   "id": "401911035|total|over",
@@ -51526,8 +51534,12 @@
   "opener": -19.5,
   "grp": "mid-major",
   "limit": -19.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "W",
+  "gap_open": 3.5,
+  "close": -18.0,
+  "clv": -1.5,
+  "units": 0.909,
+  "final": "West Florida 60 - South Florida 94"
  },
  {
   "id": "401920907|spread|48",
@@ -51612,8 +51624,12 @@
   "opener": 13.5,
   "grp": "power 6",
   "limit": 14.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": 13.0,
+  "clv": 1.5,
+  "units": 0.855,
+  "final": "Kentucky 76 - Virginia 73"
  },
  {
   "id": "401909546|total|under",
@@ -51700,8 +51716,8 @@
   "limit": -6.0,
   "status": "W",
   "gap_open": 1.8,
-  "close": -15.5,
-  "clv": 10.0,
+  "close": -5.5,
+  "clv": 0.0,
   "units": 0.87,
   "final": "Vanderbilt 82 - Notre Dame 67"
  },
@@ -52109,8 +52125,8 @@
   "bets": 1125,
   "moved": 1.5,
   "mins": 107,
-  "close": 17.5,
-  "clv": 1.0,
+  "close": 18.0,
+  "clv": 0.5,
   "units": 0.909,
   "final": "Presbyterian 70 - Butler 74"
  },
@@ -52139,8 +52155,8 @@
   "limit": -18.0,
   "status": "L",
   "gap_open": 1.3,
-  "close": -17.5,
-  "clv": 0.0,
+  "close": -18.0,
+  "clv": 0.5,
   "units": -1.0,
   "final": "Presbyterian 70 - Butler 74"
  },
@@ -52251,5 +52267,31 @@
   "grp": "mid-major",
   "limit": 1.5,
   "status": "open"
+ },
+ {
+  "id": "401920696|spread|163|SPREAD_LEAN",
+  "base": "401920696|spread|163",
+  "flagged": "2026-12-02T21:42-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920696,
+  "matchup": "Princeton @ Vermont",
+  "kickoff": "2026-12-03T18:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 163,
+  "pick": "Princeton +1.5",
+  "book": "MGM",
+  "line": 1.5,
+  "odds": -125.0,
+  "stake": 1.0,
+  "edge": 3.0,
+  "model": 1.5,
+  "opener": 1.5,
+  "grp": "mid-major",
+  "limit": 1.5,
+  "status": "open",
+  "gap_open": 3.0
  }
 ]
