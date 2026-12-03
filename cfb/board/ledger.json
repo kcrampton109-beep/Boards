@@ -21107,5 +21107,28 @@
   "grp": "FCS-FCS",
   "limit": -164,
   "status": "open"
+ },
+ {
+  "id": "401869542|total|under|wx",
+  "base": "401869542|total|under|wx",
+  "flagged": "2026-12-03T03:07-05:00",
+  "season": 2026,
+  "week": 14,
+  "game_id": 401869542,
+  "matchup": "San Diego State @ Boise State",
+  "kickoff": "2026-12-04 20:00:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "under",
+  "pick": "Under 57.5 (wind 15 mph)",
+  "book": "MGM",
+  "line": 57.5,
+  "odds": -108.0,
+  "stake": 0.5,
+  "edge": 15.2,
+  "model": null,
+  "grp": "FBS",
+  "limit": null,
+  "status": "open"
  }
 ]
