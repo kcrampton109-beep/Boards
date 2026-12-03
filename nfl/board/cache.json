@@ -9099,7 +9099,7 @@
    }
   },
   "291017": {
-   "ts": "2026-12-03T07:47:38.598241-05:00",
+   "ts": "2026-12-03T10:47:41.433108-05:00",
    "odds": {
     "saquon barkley": {
      "name": "Saquon Barkley",
@@ -9107,27 +9107,23 @@
     },
     "tyler allgeier": {
      "name": "Tyler Allgeier",
-     "FD": 130
+     "FD": 125
     },
     "makai lemon": {
      "name": "Makai Lemon",
-     "FD": 160
+     "FD": 155
     },
     "devonta smith": {
      "name": "DeVonta Smith",
-     "FD": 160
+     "FD": 155
     },
     "trey mcbride": {
      "name": "Trey McBride",
-     "FD": 220
+     "FD": 210
     },
     "joe milton": {
      "name": "Joe Milton III",
      "FD": 270
-    },
-    "zach ertz": {
-     "name": "Zach Ertz",
-     "FD": 390
     },
     "darius cooper": {
      "name": "Darius Cooper",
@@ -9141,16 +9137,20 @@
      "name": "Will Shipley",
      "FD": 410
     },
+    "zach ertz": {
+     "name": "Zach Ertz",
+     "FD": 420
+    },
     "harrison wallace": {
      "name": "Harrison Wallace III",
      "FD": 600
     },
-    "philadelphia defense": {
-     "name": "Philadelphia Defense",
-     "FD": 600
-    },
     "simi fehoko": {
      "name": "Simi Fehoko",
+     "FD": 650
+    },
+    "philadelphia defense": {
+     "name": "Philadelphia Defense",
      "FD": 650
     },
     "evan hull": {
@@ -9167,7 +9167,7 @@
     },
     "eli stowers": {
      "name": "Eli Stowers",
-     "FD": 950
+     "FD": 900
     },
     "kedon slovis": {
      "name": "Kedon Slovis",
@@ -9179,7 +9179,7 @@
     },
     "britain covey": {
      "name": "Britain Covey",
-     "FD": 1300
+     "FD": 1200
     },
     "reggie virgil": {
      "name": "Reggie Virgil",
@@ -9189,20 +9189,20 @@
      "name": "Hunter Long",
      "FD": 1500
     },
-    "johnny mundt": {
-     "name": "Johnny Mundt",
-     "FD": 1900
-    },
     "grant calcaterra": {
      "name": "Grant Calcaterra",
      "FD": 2000
     },
-    "keshawn williams": {
-     "name": "Ke'Shawn Williams",
+    "johnny mundt": {
+     "name": "Johnny Mundt",
      "FD": 2000
     },
     "teagan quitoriano": {
      "name": "Teagan Quitoriano",
+     "FD": 2200
+    },
+    "keshawn williams": {
+     "name": "Ke'Shawn Williams",
      "FD": 2200
     }
    }
