@@ -51453,7 +51453,7 @@
   "close": 150.5,
   "clv": 1.0,
   "units": -1.0,
-  "final": "Robert Morris 67 - IU Indianapolis 69"
+  "final": "Robert Morris 67 - IU Indianapolis 70"
  },
  {
   "id": "401921066|spread|2439",
@@ -51744,8 +51744,12 @@
   "opener": -12.5,
   "grp": "mid-major",
   "limit": -10.5,
-  "status": "open",
-  "gap_open": 1.0
+  "status": "W",
+  "gap_open": 1.0,
+  "close": -9.0,
+  "clv": -1.5,
+  "units": 0.833,
+  "final": "Louisiana Tech 54 - Texas State 82"
  },
  {
   "id": "rlm|401912233|spread|2378",
@@ -52214,8 +52218,12 @@
   "opener": 44.5,
   "grp": "mid-major",
   "limit": 45.0,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": 44.5,
+  "clv": 1.0,
+  "units": 0.862,
+  "final": "Arkansas-Pine Bluff 65 - Saint Louis 110"
  },
  {
   "id": "401917955|total|under",
