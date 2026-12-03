@@ -21130,5 +21130,28 @@
   "grp": "FBS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401872642|total|under|wx",
+  "base": "401872642|total|under|wx",
+  "flagged": "2026-12-03T14:07-05:00",
+  "season": 2026,
+  "week": 14,
+  "game_id": 401872642,
+  "matchup": "Alabama A&M @ Prairie View A&M",
+  "kickoff": "2026-12-05 14:00:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "under",
+  "pick": "Under 49.5 (wind 15 mph)",
+  "book": "FD",
+  "line": 49.5,
+  "odds": -110.0,
+  "stake": 0.5,
+  "edge": 15.3,
+  "model": null,
+  "grp": "FCS-FCS",
+  "limit": null,
+  "status": "open"
  }
 ]
