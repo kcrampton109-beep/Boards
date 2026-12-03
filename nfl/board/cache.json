@@ -9103,19 +9103,15 @@
    }
   },
   "291017": {
-   "ts": "2026-12-03T10:47:41.433108-05:00",
+   "ts": "2026-12-03T13:47:48.321498-05:00",
    "odds": {
     "saquon barkley": {
      "name": "Saquon Barkley",
-     "FD": 100
+     "FD": 105
     },
     "tyler allgeier": {
      "name": "Tyler Allgeier",
-     "FD": 125
-    },
-    "makai lemon": {
-     "name": "Makai Lemon",
-     "FD": 155
+     "FD": 110
     },
     "devonta smith": {
      "name": "DeVonta Smith",
@@ -9123,43 +9119,47 @@
     },
     "trey mcbride": {
      "name": "Trey McBride",
-     "FD": 210
+     "FD": 185
     },
-    "joe milton": {
-     "name": "Joe Milton III",
-     "FD": 270
+    "makai lemon": {
+     "name": "Makai Lemon",
+     "FD": 250
     },
     "darius cooper": {
      "name": "Darius Cooper",
-     "FD": 390
+     "FD": 250
+    },
+    "joe milton": {
+     "name": "Joe Milton III",
+     "FD": 260
     },
     "tank bigsby": {
      "name": "Tank Bigsby",
-     "FD": 410
+     "FD": 380
     },
     "will shipley": {
      "name": "Will Shipley",
-     "FD": 410
-    },
-    "zach ertz": {
-     "name": "Zach Ertz",
-     "FD": 420
-    },
-    "harrison wallace": {
-     "name": "Harrison Wallace III",
-     "FD": 600
+     "FD": 380
     },
     "simi fehoko": {
      "name": "Simi Fehoko",
-     "FD": 650
+     "FD": 460
+    },
+    "zach ertz": {
+     "name": "Zach Ertz",
+     "FD": 500
+    },
+    "harrison wallace": {
+     "name": "Harrison Wallace III",
+     "FD": 550
     },
     "philadelphia defense": {
      "name": "Philadelphia Defense",
-     "FD": 650
+     "FD": 600
     },
-    "evan hull": {
-     "name": "Evan Hull",
-     "FD": 650
+    "eli stowers": {
+     "name": "Eli Stowers",
+     "FD": 700
     },
     "arizona defense": {
      "name": "Arizona Defense",
@@ -9167,11 +9167,7 @@
     },
     "elijah higgins": {
      "name": "Elijah Higgins",
-     "FD": 750
-    },
-    "eli stowers": {
-     "name": "Eli Stowers",
-     "FD": 900
+     "FD": 950
     },
     "kedon slovis": {
      "name": "Kedon Slovis",
@@ -9181,17 +9177,21 @@
      "name": "Elijah Moore",
      "FD": 1100
     },
+    "evan hull": {
+     "name": "Evan Hull",
+     "FD": 1200
+    },
     "britain covey": {
      "name": "Britain Covey",
-     "FD": 1200
+     "FD": 1300
     },
     "reggie virgil": {
      "name": "Reggie Virgil",
-     "FD": 1400
+     "FD": 1800
     },
     "hunter long": {
      "name": "Hunter Long",
-     "FD": 1500
+     "FD": 1900
     },
     "grant calcaterra": {
      "name": "Grant Calcaterra",
@@ -9201,13 +9201,13 @@
      "name": "Johnny Mundt",
      "FD": 2000
     },
-    "teagan quitoriano": {
-     "name": "Teagan Quitoriano",
-     "FD": 2200
-    },
     "keshawn williams": {
      "name": "Ke'Shawn Williams",
      "FD": 2200
+    },
+    "teagan quitoriano": {
+     "name": "Teagan Quitoriano",
+     "FD": 4500
     }
    }
   },
