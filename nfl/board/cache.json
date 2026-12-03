@@ -9083,8 +9083,113 @@
    }
   },
   "291017": {
-   "ts": "2026-11-29T16:17:33.816293-05:00",
-   "odds": {}
+   "ts": "2026-12-02T22:17:33.719298-05:00",
+   "odds": {
+    "saquon barkley": {
+     "name": "Saquon Barkley",
+     "FD": 100
+    },
+    "tyler allgeier": {
+     "name": "Tyler Allgeier",
+     "FD": 130
+    },
+    "makai lemon": {
+     "name": "Makai Lemon",
+     "FD": 160
+    },
+    "devonta smith": {
+     "name": "DeVonta Smith",
+     "FD": 160
+    },
+    "trey mcbride": {
+     "name": "Trey McBride",
+     "FD": 220
+    },
+    "joe milton": {
+     "name": "Joe Milton III",
+     "FD": 270
+    },
+    "zach ertz": {
+     "name": "Zach Ertz",
+     "FD": 390
+    },
+    "darius cooper": {
+     "name": "Darius Cooper",
+     "FD": 390
+    },
+    "tank bigsby": {
+     "name": "Tank Bigsby",
+     "FD": 410
+    },
+    "will shipley": {
+     "name": "Will Shipley",
+     "FD": 410
+    },
+    "harrison wallace": {
+     "name": "Harrison Wallace III",
+     "FD": 600
+    },
+    "philadelphia defense": {
+     "name": "Philadelphia Defense",
+     "FD": 600
+    },
+    "simi fehoko": {
+     "name": "Simi Fehoko",
+     "FD": 650
+    },
+    "evan hull": {
+     "name": "Evan Hull",
+     "FD": 650
+    },
+    "arizona defense": {
+     "name": "Arizona Defense",
+     "FD": 700
+    },
+    "elijah higgins": {
+     "name": "Elijah Higgins",
+     "FD": 750
+    },
+    "eli stowers": {
+     "name": "Eli Stowers",
+     "FD": 950
+    },
+    "kedon slovis": {
+     "name": "Kedon Slovis",
+     "FD": 1000
+    },
+    "elijah moore": {
+     "name": "Elijah Moore",
+     "FD": 1100
+    },
+    "britain covey": {
+     "name": "Britain Covey",
+     "FD": 1300
+    },
+    "reggie virgil": {
+     "name": "Reggie Virgil",
+     "FD": 1400
+    },
+    "hunter long": {
+     "name": "Hunter Long",
+     "FD": 1500
+    },
+    "johnny mundt": {
+     "name": "Johnny Mundt",
+     "FD": 1900
+    },
+    "grant calcaterra": {
+     "name": "Grant Calcaterra",
+     "FD": 2000
+    },
+    "keshawn williams": {
+     "name": "Ke'Shawn Williams",
+     "FD": 2000
+    },
+    "teagan quitoriano": {
+     "name": "Teagan Quitoriano",
+     "FD": 2200
+    }
+   }
   },
   "291016": {
    "ts": "2026-12-02T21:17:35.449659-05:00",
