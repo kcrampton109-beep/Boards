@@ -51001,8 +51001,12 @@
   "opener": 151.5,
   "grp": "power 6",
   "limit": 152.0,
-  "status": "open",
-  "gap_open": 5.8
+  "status": "L",
+  "gap_open": 5.8,
+  "close": 154.0,
+  "clv": 2.5,
+  "units": -1.0,
+  "final": "Stanford 72 - Texas A&M 75"
  },
  {
   "id": "401919202|total|over",
@@ -51267,8 +51271,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 0.5
+  "status": "W",
+  "gap_open": 0.5,
+  "close": -1.5,
+  "clv": 3.0,
+  "units": 0.909,
+  "final": "California 78 - Utah 74"
  },
  {
   "id": "401917178|total|under",
@@ -52004,13 +52012,17 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 85,
   "money": 99,
   "bets": 3296,
   "moved": 3.0,
-  "mins": 407
+  "mins": 407,
+  "close": 1.5,
+  "clv": -3.0,
+  "units": -1.0,
+  "final": "California 78 - Utah 74"
  },
  {
   "id": "rlm|401921032|spread|2908",
@@ -52248,8 +52260,12 @@
   "opener": 147.5,
   "grp": "mid-major",
   "limit": 150.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "L",
+  "gap_open": 2.0,
+  "close": 149.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Austin Peay 67 - Wyoming 93"
  },
  {
   "id": "401920696|spread|163",
