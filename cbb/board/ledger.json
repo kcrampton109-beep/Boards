@@ -52090,5 +52090,31 @@
   "bets": 2605,
   "moved": 3.0,
   "mins": 287
+ },
+ {
+  "id": "401911256|spread|2029",
+  "base": "401911256|spread|2029",
+  "flagged": "2026-12-02T19:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401911256,
+  "matchup": "Arkansas-Pine Bluff @ Saint Louis",
+  "kickoff": "2026-12-02T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2029,
+  "pick": "Arkansas-Pine Bluff +45.5",
+  "book": "DK",
+  "line": 45.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": -42.0,
+  "opener": 44.5,
+  "grp": "mid-major",
+  "limit": 45.0,
+  "status": "open",
+  "gap_open": 2.5
  }
 ]
