@@ -51486,8 +51486,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": 2.5,
-  "status": "open",
-  "gap_open": -0.6
+  "status": "W",
+  "gap_open": -0.6,
+  "close": -2.0,
+  "clv": 4.5,
+  "units": 0.87,
+  "final": "UNLV 75 - San Francisco 58"
  },
  {
   "id": "401925842|spread|2379",
@@ -52199,13 +52203,17 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 68,
   "money": 80,
   "bets": 2605,
   "moved": 3.0,
-  "mins": 287
+  "mins": 287,
+  "close": 2.0,
+  "clv": -3.5,
+  "units": -1.0,
+  "final": "UNLV 75 - San Francisco 58"
  },
  {
   "id": "401911256|spread|2029",
