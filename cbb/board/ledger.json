@@ -52116,5 +52116,31 @@
   "limit": 45.0,
   "status": "open",
   "gap_open": 2.5
+ },
+ {
+  "id": "401917955|total|under",
+  "base": "401917955|total|under",
+  "flagged": "2026-12-02T20:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401917955,
+  "matchup": "Austin Peay @ Wyoming",
+  "kickoff": "2026-12-02T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 150.5",
+  "book": "DK",
+  "line": 150.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 145.5,
+  "opener": 147.5,
+  "grp": "mid-major",
+  "limit": 150.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
