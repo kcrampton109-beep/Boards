@@ -8442,11 +8442,11 @@
    }
   },
   "291011": {
-   "ts": "2026-12-04T04:17:37.680653-05:00",
+   "ts": "2026-12-04T07:17:43.388836-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
-     "FD": 105
+     "FD": 110
     },
     "chase brown": {
      "name": "Chase Brown",
@@ -8454,11 +8454,11 @@
     },
     "quinshon judkins": {
      "name": "Quinshon Judkins",
-     "FD": 155
+     "FD": 160
     },
     "tee higgins": {
      "name": "Tee Higgins",
-     "FD": 185
+     "FD": 190
     },
     "samaje perine": {
      "name": "Samaje Perine",
@@ -8474,7 +8474,7 @@
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
-     "FD": 290
+     "FD": 300
     },
     "jerry jeudy": {
      "name": "Jerry Jeudy",
@@ -8482,7 +8482,7 @@
     },
     "andrei iosivas": {
      "name": "Andrei Iosivas",
-     "FD": 420
+     "FD": 440
     },
     "joe burrow": {
      "name": "Joe Burrow",
@@ -8490,26 +8490,26 @@
     },
     "dylan sampson": {
      "name": "Dylan Sampson",
-     "FD": 550
+     "FD": 600
     },
     "shedeur sanders": {
      "name": "Shedeur Sanders",
      "FD": 650
     },
-    "cleveland defense": {
-     "name": "Cleveland Defense",
-     "FD": 700
-    },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
      "FD": 700
     },
-    "blake whiteheart": {
-     "name": "Blake Whiteheart",
-     "FD": 800
-    },
     "jack endries": {
      "name": "Jack Endries",
+     "FD": 700
+    },
+    "cleveland defense": {
+     "name": "Cleveland Defense",
+     "FD": 750
+    },
+    "blake whiteheart": {
+     "name": "Blake Whiteheart",
      "FD": 800
     },
     "tylan wallace": {
@@ -8518,10 +8518,6 @@
     },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
-     "FD": 950
-    },
-    "colbie young": {
-     "name": "Colbie Young",
      "FD": 1000
     },
     "drew sample": {
@@ -8532,9 +8528,13 @@
      "name": "Isaiah Bond",
      "FD": 1200
     },
+    "colbie young": {
+     "name": "Colbie Young",
+     "FD": 1200
+    },
     "carsen ryan": {
      "name": "Carsen Ryan",
-     "FD": 1700
+     "FD": 1800
     },
     "dillon bell": {
      "name": "Dillon Bell",
@@ -9370,7 +9370,7 @@
    }
   },
   "291018": {
-   "ts": "2026-12-04T04:17:37.680653-05:00",
+   "ts": "2026-12-04T07:17:43.388836-05:00",
    "odds": {
     "james cook": {
      "name": "James Cook",
@@ -9608,7 +9608,7 @@
    }
   },
   "291020": {
-   "ts": "2026-12-04T04:17:37.680653-05:00",
+   "ts": "2026-12-04T07:17:43.388836-05:00",
    "odds": {
     "jaylen warren": {
      "name": "Jaylen Warren",
