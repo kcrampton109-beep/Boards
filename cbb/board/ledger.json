@@ -52116,8 +52116,12 @@
   "opener": 141.5,
   "grp": "low-major",
   "limit": 142.0,
-  "status": "open",
-  "gap_open": 5.7
+  "status": "W",
+  "gap_open": 5.7,
+  "close": 142.0,
+  "clv": 0.5,
+  "units": 0.87,
+  "final": "Northern Illinois 74 - Green Bay 71"
  },
  {
   "id": "rlm|401902283|spread|2506",
@@ -52391,8 +52395,12 @@
   "opener": 141.5,
   "grp": "low-major",
   "limit": 141.5,
-  "status": "open",
-  "gap_open": 6.1
+  "status": "W",
+  "gap_open": 6.1,
+  "close": 142.0,
+  "clv": 1.5,
+  "units": 0.87,
+  "final": "Northern Illinois 74 - Green Bay 71"
  },
  {
   "id": "401917375|total|over",
