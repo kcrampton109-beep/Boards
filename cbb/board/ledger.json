@@ -52670,5 +52670,31 @@
   "limit": 8.0,
   "status": "open",
   "gap_open": 0.8
+ },
+ {
+  "id": "401911708|spread|2755",
+  "base": "401911708|spread|2755",
+  "flagged": "2026-12-04T10:42-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401911708,
+  "matchup": "Grambling vs Tennessee State",
+  "kickoff": "2026-12-04T18:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2755,
+  "pick": "Grambling +8.5",
+  "book": "DK",
+  "line": 8.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": -5.4,
+  "opener": 7.5,
+  "grp": "low-major",
+  "limit": 8.5,
+  "status": "open",
+  "gap_open": 2.1
  }
 ]
