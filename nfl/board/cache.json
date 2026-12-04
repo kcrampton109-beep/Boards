@@ -8442,7 +8442,7 @@
    }
   },
   "291011": {
-   "ts": "2026-12-03T21:47:33.132803-05:00",
+   "ts": "2026-12-04T00:47:40.387490-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -9374,7 +9374,7 @@
    }
   },
   "291018": {
-   "ts": "2026-12-03T21:47:33.132803-05:00",
+   "ts": "2026-12-04T00:47:40.387490-05:00",
    "odds": {
     "james cook": {
      "name": "James Cook",
@@ -9382,7 +9382,7 @@
     },
     "josh allen": {
      "name": "Josh Allen",
-     "FD": -155
+     "FD": -150
     },
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
@@ -9390,7 +9390,7 @@
     },
     "dj moore": {
      "name": "D.J. Moore",
-     "FD": 240
+     "FD": 230
     },
     "dalton kincaid": {
      "name": "Dalton Kincaid",
@@ -9406,7 +9406,7 @@
     },
     "demario douglas": {
      "name": "Demario Douglas",
-     "FD": 470
+     "FD": 480
     },
     "corey kiner": {
      "name": "Corey Kiner",
@@ -9428,21 +9428,21 @@
      "name": "Ty Johnson",
      "FD": 550
     },
-    "romeo doubs": {
-     "name": "Romeo Doubs",
-     "FD": 600
-    },
-    "mack hollins": {
-     "name": "Mack Hollins",
-     "FD": 600
-    },
     "buffalo defense": {
      "name": "Buffalo Defense",
      "FD": 650
     },
+    "romeo doubs": {
+     "name": "Romeo Doubs",
+     "FD": 650
+    },
+    "mack hollins": {
+     "name": "Mack Hollins",
+     "FD": 650
+    },
     "tommy devito": {
      "name": "Tommy DeVito",
-     "FD": 800
+     "FD": 850
     },
     "new england defense": {
      "name": "New England Defense",
@@ -9462,7 +9462,7 @@
     },
     "tyrell shavers": {
      "name": "Tyrell Shavers",
-     "FD": 1500
+     "FD": 1600
     },
     "jackson hawes": {
      "name": "Jackson Hawes",
@@ -9474,7 +9474,7 @@
     },
     "greg dortch": {
      "name": "Greg Dortch",
-     "FD": 2700
+     "FD": 2200
     },
     "keleki latu": {
      "name": "Keleki Latu",
@@ -9612,7 +9612,7 @@
    }
   },
   "291020": {
-   "ts": "2026-12-03T21:47:33.132803-05:00",
+   "ts": "2026-12-04T00:47:40.387490-05:00",
    "odds": {
     "jaylen warren": {
      "name": "Jaylen Warren",
