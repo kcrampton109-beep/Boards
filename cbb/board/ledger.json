@@ -52451,8 +52451,12 @@
   "opener": 141.5,
   "grp": "low-major",
   "limit": 137.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "W",
+  "gap_open": 1.1,
+  "close": 140.0,
+  "clv": 2.5,
+  "units": 0.909,
+  "final": "Montana 80 - Northern Arizona 62"
  },
  {
   "id": "rlm|401919207|spread|270",
