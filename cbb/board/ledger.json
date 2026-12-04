@@ -52696,5 +52696,31 @@
   "limit": 8.5,
   "status": "open",
   "gap_open": 2.1
+ },
+ {
+  "id": "401924812|total|under",
+  "base": "401924812|total|under",
+  "flagged": "2026-12-04T13:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401924812,
+  "matchup": "Merrimack @ Siena",
+  "kickoff": "2026-12-04T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 152.5",
+  "book": "FD",
+  "line": 152.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 147.5,
+  "opener": 149.5,
+  "grp": "low-major",
+  "limit": 152.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
