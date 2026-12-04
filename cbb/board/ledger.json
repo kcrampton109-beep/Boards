@@ -52361,8 +52361,12 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": 2.5,
-  "status": "open",
-  "gap_open": 2.3
+  "status": "W",
+  "gap_open": 2.3,
+  "close": 1.5,
+  "clv": 1.0,
+  "units": 0.901,
+  "final": "South Dakota 78 - North Florida 67"
  },
  {
   "id": "401919206|total|over|TOTAL",
@@ -52560,5 +52564,31 @@
   "bets": 2589,
   "moved": 1.0,
   "mins": 197
+ },
+ {
+  "id": "401920416|spread|2681",
+  "base": "401920416|spread|2681",
+  "flagged": "2026-12-03T21:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920416,
+  "matchup": "Wagner @ High Point",
+  "kickoff": "2026-12-04T19:00:00-05:00",
+  "tier": "SPREAD",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2681,
+  "pick": "Wagner +29.5",
+  "book": "MGM",
+  "line": 29.5,
+  "odds": -102.0,
+  "stake": 1.0,
+  "edge": 4.4,
+  "model": -25.1,
+  "opener": 29.5,
+  "grp": "low-major",
+  "limit": 29.5,
+  "status": "open",
+  "gap_open": 4.4
  }
 ]
