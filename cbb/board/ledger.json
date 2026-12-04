@@ -52425,8 +52425,12 @@
   "opener": 145.5,
   "grp": "mid-major",
   "limit": 145.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "W",
+  "gap_open": 4.6,
+  "close": 145.5,
+  "clv": 1.0,
+  "units": 0.909,
+  "final": "Utah Valley 68 - Long Beach State 80"
  },
  {
   "id": "401913419|total|over",
@@ -52542,13 +52546,17 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 65,
   "money": 73,
   "bets": 1408,
   "moved": 1.0,
-  "mins": 348
+  "mins": 348,
+  "close": 8.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Sacramento State 84 - Cal State Fullerton 94"
  },
  {
   "id": "rlm|401917378|spread|2934",
@@ -52573,13 +52581,17 @@
   "opener": 10.5,
   "grp": "mid-major",
   "limit": 9.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 65,
   "money": 66,
   "bets": 2589,
   "moved": 1.0,
-  "mins": 197
+  "mins": 197,
+  "close": 9.5,
+  "clv": 0.0,
+  "units": 0.893,
+  "final": "UC Santa Barbara 67 - Cal State Bakersfield 72"
  },
  {
   "id": "401920416|spread|2681",
