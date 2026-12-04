@@ -622,11 +622,11 @@
    }
   },
   "2026_13_LAC_TB": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "wx": {
-    "wind": 9.7,
+    "wind": 9.6,
     "gust": 12.3,
-    "temp": 86.0,
+    "temp": 85.0,
     "precip": 0
    }
   },
@@ -685,21 +685,21 @@
    }
   },
   "2026_13_HOU_PIT": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "wx": {
-    "wind": 15.7,
+    "wind": 13.8,
     "gust": 46.3,
-    "temp": 63.0,
-    "precip": 99
+    "temp": 62.0,
+    "precip": 95
    }
   },
   "2026_13_DAL_SEA": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "wx": {
-    "wind": 5.3,
+    "wind": 5.5,
     "gust": 14.3,
-    "temp": 48.0,
-    "precip": 7
+    "temp": 47.0,
+    "precip": 19
    }
   }
  },
@@ -8325,7 +8325,7 @@
    }
   },
   "291010": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -8333,7 +8333,7 @@
     },
     "tony pollard": {
      "name": "Tony Pollard",
-     "FD": -125
+     "FD": -120
     },
     "stefon diggs": {
      "name": "Stefon Diggs",
@@ -8373,7 +8373,7 @@
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
-     "FD": 420
+     "FD": 440
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
@@ -8397,15 +8397,11 @@
     },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
-     "FD": 850
+     "FD": 900
     },
     "washington defense": {
      "name": "Washington Defense",
      "FD": 1000
-    },
-    "ben sinnott": {
-     "name": "Ben Sinnott",
-     "FD": 1100
     },
     "nicholas singleton": {
      "name": "Nicholas Singleton",
@@ -8413,6 +8409,10 @@
     },
     "van jefferson": {
      "name": "Van Jefferson",
+     "FD": 1200
+    },
+    "ben sinnott": {
+     "name": "Ben Sinnott",
      "FD": 1200
     },
     "john bates": {
@@ -8423,12 +8423,12 @@
      "name": "Robert Henry",
      "FD": 1600
     },
-    "julius chestnut": {
-     "name": "Julius Chestnut",
-     "FD": 2200
-    },
     "colson yankoff": {
      "name": "Colson Yankoff",
+     "FD": 2200
+    },
+    "julius chestnut": {
+     "name": "Julius Chestnut",
      "FD": 2500
     },
     "kylen granson": {
@@ -8563,7 +8563,7 @@
    }
   },
   "291012": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -8668,7 +8668,7 @@
    }
   },
   "291015": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "josh jacobs": {
      "name": "Josh Jacobs",
@@ -8789,7 +8789,7 @@
    }
   },
   "291013": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "dandre swift": {
      "name": "D'Andre Swift",
@@ -8902,7 +8902,7 @@
    }
   },
   "291009": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
@@ -9015,7 +9015,7 @@
    }
   },
   "291014": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
@@ -9140,7 +9140,7 @@
    }
   },
   "291017": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "tyler allgeier": {
      "name": "Tyler Allgeier",
@@ -9182,12 +9182,12 @@
      "name": "Simi Fehoko",
      "FD": 460
     },
-    "zach ertz": {
-     "name": "Zach Ertz",
-     "FD": 500
-    },
     "harrison wallace": {
      "name": "Harrison Wallace III",
+     "FD": 550
+    },
+    "zach ertz": {
+     "name": "Zach Ertz",
      "FD": 550
     },
     "philadelphia defense": {
@@ -9224,7 +9224,7 @@
     },
     "reggie virgil": {
      "name": "Reggie Virgil",
-     "FD": 1800
+     "FD": 1700
     },
     "britain covey": {
      "name": "Britain Covey",
@@ -9249,7 +9249,7 @@
    }
   },
   "291016": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "jonah coleman": {
      "name": "Jonah Coleman",
@@ -9487,7 +9487,7 @@
    }
   },
   "291019": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -9737,7 +9737,7 @@
    }
   },
   "291021": {
-   "ts": "2026-12-04T03:17:35.827803-05:00",
+   "ts": "2026-12-04T06:47:38.820143-05:00",
    "odds": {
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
