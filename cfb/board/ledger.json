@@ -21406,5 +21406,28 @@
   "grp": "FCS-FCS",
   "limit": 11.0,
   "status": "open"
+ },
+ {
+  "id": "401934105|spread|away|m|FCS",
+  "base": "401934105|spread|away|m",
+  "flagged": "2026-12-04T16:07-05:00",
+  "season": 2026,
+  "week": 14,
+  "game_id": 401934105,
+  "matchup": "Harvard @ Montana State",
+  "kickoff": "2026-12-05 15:00:00-05:00",
+  "tier": "FCS",
+  "market": "spread",
+  "side": "away",
+  "pick": "Harvard +19.5",
+  "book": "DK",
+  "line": 19.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 4.7,
+  "model": 14.8,
+  "grp": "FCS-FCS",
+  "limit": 19.0,
+  "status": "open"
  }
 ]
