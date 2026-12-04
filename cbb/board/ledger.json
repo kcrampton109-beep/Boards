@@ -52086,8 +52086,12 @@
   "opener": -35.5,
   "grp": "power 6",
   "limit": -35.0,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "L",
+  "gap_open": 2.5,
+  "close": -38.0,
+  "clv": 3.5,
+  "units": -1.0,
+  "final": "Western Illinois 57 - Indiana 88"
  },
  {
   "id": "401919206|total|over",
@@ -52298,7 +52302,11 @@
   "opener": null,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open"
+  "status": "W",
+  "close": -4.0,
+  "clv": 5.5,
+  "units": 0.8,
+  "final": "Princeton 78 - Vermont 73"
  },
  {
   "id": "401920696|spread|163|SPREAD_LEAN",
@@ -52323,8 +52331,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": -4.0,
+  "clv": 5.5,
+  "units": 0.8,
+  "final": "Princeton 78 - Vermont 73"
  },
  {
   "id": "401922225|spread|233",
