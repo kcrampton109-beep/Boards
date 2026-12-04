@@ -14238,5 +14238,33 @@
   "close": 1.5,
   "clv": 0.0,
   "final": "KC 17 - LA 10"
+ },
+ {
+  "id": "2026_13_WAS_TEN:RLM:spread:home",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team": "TEN",
+  "pid": null,
+  "game_id": "2026_13_WAS_TEN",
+  "week": 13,
+  "matchup": "WAS @ TEN",
+  "kickoff": "Sun Dec 6, 1:00 PM ET",
+  "pick": "TEN +3.5",
+  "line": 3.5,
+  "odds": -106,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "79% of bets on WAS, line moved -4.5 \u2192 -3.5 for WAS",
+  "limit": null,
+  "model_line": 5.5,
+  "flagged": "2026-12-04T11:17:39.929981-05:00",
+  "kickoff_iso": "2026-12-06T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
