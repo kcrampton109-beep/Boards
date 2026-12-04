@@ -52477,13 +52477,17 @@
   "opener": 4.5,
   "grp": "low-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 65,
   "money": 84,
   "bets": 1004,
   "moved": 1.0,
-  "mins": 587
+  "mins": 587,
+  "close": 3.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Wright State 86 - Milwaukee 67"
  },
  {
   "id": "401921193|total|over",
