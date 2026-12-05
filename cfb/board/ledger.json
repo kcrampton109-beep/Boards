@@ -21589,5 +21589,28 @@
   "grp": "FCS-FCS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401869534|spread|away|m",
+  "base": "401869534|spread|away|m",
+  "flagged": "2026-12-05T18:07-05:00",
+  "season": 2026,
+  "week": 14,
+  "game_id": 401869534,
+  "matchup": "UCLA vs Indiana",
+  "kickoff": "2026-12-05 20:00:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "away",
+  "pick": "UCLA +14.5",
+  "book": "FD",
+  "line": 14.5,
+  "odds": -116.0,
+  "stake": 0.5,
+  "edge": 5.0,
+  "model": 9.5,
+  "grp": "FBS",
+  "limit": 14.5,
+  "status": "open"
  }
 ]
