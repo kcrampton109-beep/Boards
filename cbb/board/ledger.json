@@ -22657,9 +22657,11 @@
   "opener": 144.5,
   "grp": "power 6",
   "limit": 145.0,
-  "status": "void",
-  "note": "no result (postponed or cancelled)",
-  "auto_void": true
+  "status": "L",
+  "close": 140.0,
+  "clv": -3.5,
+  "units": -1.0,
+  "final": "Washington 67 - Utah 76"
  },
  {
   "id": "401911347|spread|2433",
@@ -52920,8 +52922,12 @@
   "opener": 148.5,
   "grp": "power 6",
   "limit": 150.0,
-  "status": "open",
-  "gap_open": 6.6
+  "status": "L",
+  "gap_open": 6.6,
+  "close": 153.0,
+  "clv": 3.5,
+  "units": -1.0,
+  "final": "Oral Roberts 69 - Arkansas 80"
  },
  {
   "id": "401926147|spread|2172",
@@ -52946,8 +52952,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 4.1
+  "status": "L",
+  "gap_open": 4.1,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Denver 56 - SIU Edwardsville 58"
  },
  {
   "id": "401929374|total|over|TOTAL",
@@ -52972,8 +52982,12 @@
   "opener": 148.5,
   "grp": "power 6",
   "limit": 149.0,
-  "status": "open",
-  "gap_open": 6.6
+  "status": "W",
+  "gap_open": 6.6,
+  "close": 153.0,
+  "clv": 4.5,
+  "units": 0.87,
+  "final": "Oral Roberts 69 - Arkansas 80"
  },
  {
   "id": "401925704|spread|248",
@@ -54143,13 +54157,17 @@
   "opener": -6.5,
   "grp": "power 6",
   "limit": -7.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 84,
   "money": 87,
   "bets": 1999,
   "moved": 1.0,
-  "mins": 182
+  "mins": 182,
+  "close": -7.5,
+  "clv": 0.0,
+  "units": 0.952,
+  "final": "Saint Mary's 65 - Oklahoma State 87"
  },
  {
   "id": "rlm|401919209|spread|2739",
@@ -54274,13 +54292,17 @@
   "opener": 15.5,
   "grp": "power 6",
   "limit": 14.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 68,
   "money": 82,
   "bets": 1741,
   "moved": 1.0,
-  "mins": 167
+  "mins": 167,
+  "close": 15.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Northwestern 57 - BYU 91"
  },
  {
   "id": "401924878|spread|2612",
@@ -54333,5 +54355,57 @@
   "limit": 170.5,
   "status": "open",
   "gap_open": 5.2
+ },
+ {
+  "id": "401921067|total|over",
+  "base": "401921067|total|over",
+  "flagged": "2026-12-05T18:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401921067,
+  "matchup": "South Dakota @ San Francisco",
+  "kickoff": "2026-12-05T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 141.5",
+  "book": "FD",
+  "line": 141.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.6,
+  "model": 147.1,
+  "opener": 144.5,
+  "grp": "mid-major",
+  "limit": 142.0,
+  "status": "open",
+  "gap_open": 2.6
+ },
+ {
+  "id": "401919009|spread|2655",
+  "base": "401919009|spread|2655",
+  "flagged": "2026-12-05T18:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401919009,
+  "matchup": "Louisiana @ Tulane",
+  "kickoff": "2026-12-06T14:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2655,
+  "pick": "Tulane -4.5",
+  "book": "DK",
+  "line": -4.5,
+  "odds": -119.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 8.1,
+  "opener": -6.0,
+  "grp": "mid-major",
+  "limit": -5.0,
+  "status": "open",
+  "gap_open": 2.1
  }
 ]
