@@ -14322,5 +14322,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_13_DAL_SEA:TD:td:00-0038797",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "SEA",
+  "pid": "00-0038797",
+  "game_id": "2026_13_DAL_SEA",
+  "week": 13,
+  "matchup": "DAL @ SEA",
+  "kickoff": "Mon Dec 7, 8:15 PM ET",
+  "pick": "Emanuel Wilson anytime TD",
+  "line": null,
+  "odds": 270,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.121,
+  "note": "model 39% vs FD 27%",
+  "limit": null,
+  "model_line": -4.4,
+  "flagged": "2026-12-04T19:47:54.534748-05:00",
+  "kickoff_iso": "2026-12-07T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
