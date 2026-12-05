@@ -21248,7 +21248,11 @@
   "model": 3.2,
   "grp": "FCS-FCS",
   "limit": 6.5,
-  "status": "open"
+  "status": "W",
+  "clv": 0.0,
+  "close": 7.0,
+  "units": 0.455,
+  "final": "North Dakota 14 - Mercer 55"
  },
  {
   "id": "401934105|spread|away|m",
@@ -21409,7 +21413,11 @@
   "model": 7.8,
   "grp": "FCS-FCS",
   "limit": 11.0,
-  "status": "open"
+  "status": "W",
+  "clv": -0.5,
+  "close": 12.0,
+  "units": 0.455,
+  "final": "Tennessee Tech 35 - Youngstown State 38"
  },
  {
   "id": "401934105|spread|away|m|FCS",
@@ -21505,7 +21513,11 @@
   "model": 7.8,
   "grp": "FCS-FCS",
   "limit": 12.0,
-  "status": "open"
+  "status": "W",
+  "clv": 0.5,
+  "close": 12.0,
+  "units": 0.909,
+  "final": "Tennessee Tech 35 - Youngstown State 38"
  },
  {
   "id": "401934110|moneyline|away|m",
@@ -21528,7 +21540,9 @@
   "model": 30.7,
   "grp": "FCS-FCS",
   "limit": 246,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "Tennessee Tech 35 - Youngstown State 38"
  },
  {
   "id": "401934109|total|under|rain",
