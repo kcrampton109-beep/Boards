@@ -21552,5 +21552,28 @@
   "grp": "FCS-FCS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401934106|total|under|wx",
+  "base": "401934106|total|under|wx",
+  "flagged": "2026-12-05T06:37-05:00",
+  "season": 2026,
+  "week": 14,
+  "game_id": 401934106,
+  "matchup": "Montana @ Tarleton State",
+  "kickoff": "2026-12-05 16:00:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "under",
+  "pick": "Under 68.5 (wind 16 mph)",
+  "book": "MGM",
+  "line": 68.5,
+  "odds": -105.0,
+  "stake": 0.5,
+  "edge": 15.9,
+  "model": null,
+  "grp": "FCS-FCS",
+  "limit": null,
+  "status": "open"
  }
 ]
