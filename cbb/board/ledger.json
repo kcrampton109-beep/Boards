@@ -52680,8 +52680,12 @@
   "opener": 5.5,
   "grp": "low-major",
   "limit": 8.0,
-  "status": "open",
-  "gap_open": 0.8
+  "status": "L",
+  "gap_open": 0.8,
+  "close": 9.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Florida A&M 59 - Norfolk State 70"
  },
  {
   "id": "401911708|spread|2755",
