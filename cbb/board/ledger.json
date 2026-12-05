@@ -53889,5 +53889,31 @@
   "limit": 142.0,
   "status": "open",
   "gap_open": 3.5
+ },
+ {
+  "id": "401919211|spread|85",
+  "base": "401919211|spread|85",
+  "flagged": "2026-12-05T10:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401919211,
+  "matchup": "Oakland @ IU Indianapolis",
+  "kickoff": "2026-12-05T14:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 85,
+  "pick": "IU Indianapolis +1.5",
+  "book": "MGM",
+  "line": 1.5,
+  "odds": -118.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 2.1,
+  "opener": -1.5,
+  "grp": "low-major",
+  "limit": 1.0,
+  "status": "open",
+  "gap_open": 0.6
  }
 ]
