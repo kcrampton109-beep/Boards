@@ -52796,8 +52796,12 @@
   "opener": 140.5,
   "grp": "power 6",
   "limit": 142.0,
-  "status": "open",
-  "gap_open": 6.7
+  "status": "L",
+  "gap_open": 6.7,
+  "close": 144.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Arizona State 59 - Oklahoma 54"
  },
  {
   "id": "401909497|spread|158",
@@ -53576,13 +53580,17 @@
   "opener": -9.5,
   "grp": "power 6",
   "limit": -10.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 85,
   "money": 97,
   "bets": 1029,
   "moved": 1.0,
-  "mins": 617
+  "mins": 617,
+  "close": -16.0,
+  "clv": 5.5,
+  "units": 0.943,
+  "final": "Memphis 76 - Baylor 90"
  },
  {
   "id": "rlm|401925758|spread|2181",
