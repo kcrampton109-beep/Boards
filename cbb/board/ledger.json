@@ -53500,5 +53500,31 @@
   "limit": -17.0,
   "status": "open",
   "gap_open": 2.7
+ },
+ {
+  "id": "401921067|spread|2539",
+  "base": "401921067|spread|2539",
+  "flagged": "2026-12-04T23:42-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401921067,
+  "matchup": "South Dakota @ San Francisco",
+  "kickoff": "2026-12-05T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2539,
+  "pick": "San Francisco -7.5",
+  "book": "FD",
+  "line": -7.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.8,
+  "model": 11.3,
+  "opener": -8.5,
+  "grp": "mid-major",
+  "limit": -8.0,
+  "status": "open",
+  "gap_open": 2.8
  }
 ]
