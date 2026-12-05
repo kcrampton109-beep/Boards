@@ -53526,5 +53526,31 @@
   "limit": -8.0,
   "status": "open",
   "gap_open": 2.8
+ },
+ {
+  "id": "401911824|total|under|TOTAL_LEAN",
+  "base": "401911824|total|under",
+  "flagged": "2026-12-05T00:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401911824,
+  "matchup": "Samford @ Tennessee Tech",
+  "kickoff": "2026-12-05T17:00:00-05:00",
+  "tier": "TOTAL_LEAN",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 171.5",
+  "book": "FD",
+  "line": 171.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 166.5,
+  "opener": 171.5,
+  "grp": "low-major",
+  "limit": 171.5,
+  "status": "open",
+  "gap_open": 5.0
  }
 ]
