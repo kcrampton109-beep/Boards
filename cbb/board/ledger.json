@@ -52860,8 +52860,12 @@
   "opener": -5.5,
   "grp": "low-major",
   "limit": -4.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "L",
+  "gap_open": 2.2,
+  "close": -4.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Cleveland State 68 - Purdue Fort Wayne 67"
  },
  {
   "id": "401919211|total|over",
@@ -53070,8 +53074,8 @@
   "limit": 10.0,
   "status": "L",
   "gap_open": 2.5,
-  "close": 7.5,
-  "clv": 3.0,
+  "close": 8.0,
+  "clv": 2.5,
   "units": -1.0,
   "final": "Queens University 86 - Gardner-Webb 75"
  },
@@ -53098,8 +53102,12 @@
   "opener": 143.5,
   "grp": "low-major",
   "limit": 142.5,
-  "status": "open",
-  "gap_open": 6.1
+  "status": "W",
+  "gap_open": 6.1,
+  "close": 142.5,
+  "clv": 0.0,
+  "units": 0.952,
+  "final": "Holy Cross 68 - Stonehill 70"
  },
  {
   "id": "401919739|spread|2287",
@@ -53150,8 +53158,12 @@
   "opener": -10.5,
   "grp": "low-major",
   "limit": -11.0,
-  "status": "open",
-  "gap_open": 3.9
+  "status": "W",
+  "gap_open": 3.9,
+  "close": -11.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "Norfolk State 72 - Campbell 84"
  },
  {
   "id": "401926759|spread|2405",
@@ -53202,8 +53214,12 @@
   "opener": 3.5,
   "grp": "mid-major",
   "limit": 6.5,
-  "status": "open",
-  "gap_open": 0.1
+  "status": "L",
+  "gap_open": 0.1,
+  "close": 4.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Cornell 74 - Colgate 82"
  },
  {
   "id": "401911824|total|under",
@@ -53310,8 +53326,12 @@
   "opener": 131.5,
   "grp": "low-major",
   "limit": 132.0,
-  "status": "open",
-  "gap_open": 5.8
+  "status": "W",
+  "gap_open": 5.8,
+  "close": 133.5,
+  "clv": 3.0,
+  "units": 0.909,
+  "final": "Eastern Illinois 71 - Bellarmine 79"
  },
  {
   "id": "401928362|spread|278",
@@ -53780,8 +53800,12 @@
   "opener": 140.5,
   "grp": "mid-major",
   "limit": 138.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "L",
+  "gap_open": 2.9,
+  "close": 137.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Richmond 59 - Old Dominion 66"
  },
  {
   "id": "rlm|401911040|spread|189",
@@ -53837,8 +53861,12 @@
   "opener": -1.5,
   "grp": "low-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 0.2
+  "status": "L",
+  "gap_open": 0.2,
+  "close": 0.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "Omaha 84 - Lindenwood 71"
  },
  {
   "id": "401909547|spread|2132",
@@ -53889,8 +53917,12 @@
   "opener": -6.5,
   "grp": "low-major",
   "limit": -4.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "L",
+  "gap_open": 1.1,
+  "close": -1.5,
+  "clv": -3.0,
+  "units": -1.0,
+  "final": "Wright State 75 - Green Bay 83"
  },
  {
   "id": "401929621|total|over",
@@ -54090,13 +54122,17 @@
   "opener": 6.5,
   "grp": "low-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 68,
   "money": 67,
   "bets": 1893,
   "moved": 1.0,
-  "mins": 77
+  "mins": 77,
+  "close": 1.5,
+  "clv": 4.0,
+  "units": 0.909,
+  "final": "Wright State 75 - Green Bay 83"
  },
  {
   "id": "rlm|401921812|spread|2275",
@@ -54121,13 +54157,17 @@
   "opener": 24.5,
   "grp": "power 6",
   "limit": 23.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 77,
   "money": 70,
   "bets": 1337,
   "moved": 1.0,
-  "mins": 47
+  "mins": 47,
+  "close": 24.5,
+  "clv": -1.0,
+  "units": 0.926,
+  "final": "Hofstra 63 - LSU 86"
  },
  {
   "id": "401921812|spread|99",
@@ -54152,8 +54192,12 @@
   "opener": -24.5,
   "grp": "power 6",
   "limit": -22.5,
-  "status": "open",
-  "gap_open": 1.3
+  "status": "W",
+  "gap_open": 1.3,
+  "close": -24.5,
+  "clv": 2.0,
+  "units": 0.833,
+  "final": "Hofstra 63 - LSU 86"
  },
  {
   "id": "rlm|401920738|spread|77",
