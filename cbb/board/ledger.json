@@ -52890,8 +52890,12 @@
   "opener": 151.5,
   "grp": "low-major",
   "limit": 153.5,
-  "status": "open",
-  "gap_open": 8.0
+  "status": "W",
+  "gap_open": 8.0,
+  "close": 155.0,
+  "clv": 2.5,
+  "units": 0.909,
+  "final": "Oakland 101 - IU Indianapolis 104"
  },
  {
   "id": "401929374|total|over",
@@ -53132,8 +53136,12 @@
   "opener": -10.5,
   "grp": "mid-major",
   "limit": -12.5,
-  "status": "open",
-  "gap_open": 6.4
+  "status": "L",
+  "gap_open": 6.4,
+  "close": -15.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Illinois State 54 - Chicago State 63"
  },
  {
   "id": "401920744|spread|2097",
@@ -53188,8 +53196,12 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "L",
+  "gap_open": 3.3,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Monmouth 71 - Lehigh 74"
  },
  {
   "id": "401920777|spread|172",
@@ -53356,8 +53368,12 @@
   "opener": -10.5,
   "grp": "mid-major",
   "limit": -11.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "W",
+  "gap_open": 4.6,
+  "close": -12.5,
+  "clv": 2.0,
+  "units": 0.952,
+  "final": "Southern 69 - Fresno State 87"
  },
  {
   "id": "401919208|total|over",
@@ -53382,8 +53398,12 @@
   "opener": 145.5,
   "grp": "low-major",
   "limit": 145.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "W",
+  "gap_open": 4.6,
+  "close": 142.5,
+  "clv": -2.0,
+  "units": 0.87,
+  "final": "Milwaukee 66 - Northern Illinois 84"
  },
  {
   "id": "401911709|spread|50",
@@ -53460,8 +53480,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "L",
+  "gap_open": 3.6,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "La Salle 74 - Drexel 64"
  },
  {
   "id": "401929290|spread|2261",
@@ -53651,13 +53675,17 @@
   "opener": 25.5,
   "grp": "power 6",
   "limit": 23.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 79,
   "money": 82,
   "bets": 252,
   "moved": 2.0,
-  "mins": 647
+  "mins": 647,
+  "close": 22.0,
+  "clv": 1.5,
+  "units": 0.909,
+  "final": "Drake 67 - Michigan State 77"
  },
  {
   "id": "rlm|401919210|spread|94",
@@ -53717,13 +53745,17 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 80,
   "money": 78,
   "bets": 949,
   "moved": 3.0,
-  "mins": 497
+  "mins": 497,
+  "close": 0.0,
+  "clv": -1.5,
+  "units": -1.0,
+  "final": "TCU 76 - Notre Dame 73"
  },
  {
   "id": "401925758|spread|127",
@@ -53748,8 +53780,12 @@
   "opener": -25.5,
   "grp": "power 6",
   "limit": -22.5,
-  "status": "open",
-  "gap_open": 0.3
+  "status": "L",
+  "gap_open": 0.3,
+  "close": -22.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Drake 67 - Michigan State 77"
  },
  {
   "id": "401917382|spread|3084",
@@ -53830,13 +53866,17 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 69,
   "money": 70,
   "bets": 489,
   "moved": 3.0,
-  "mins": 317
+  "mins": 317,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 1.07,
+  "final": "Western Michigan 64 - Bowling Green 84"
  },
  {
   "id": "401929041|spread|2815",
@@ -53919,8 +53959,8 @@
   "limit": -4.5,
   "status": "L",
   "gap_open": 1.1,
-  "close": -1.5,
-  "clv": -3.0,
+  "close": -4.5,
+  "clv": 0.0,
   "units": -1.0,
   "final": "Wright State 75 - Green Bay 83"
  },
@@ -53947,8 +53987,12 @@
   "opener": 143.5,
   "grp": "mid-major",
   "limit": 142.0,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "L",
+  "gap_open": 3.5,
+  "close": 143.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "UTSA 65 - South Alabama 75"
  },
  {
   "id": "401919211|spread|85",
@@ -53973,8 +54017,12 @@
   "opener": -1.5,
   "grp": "low-major",
   "limit": 1.0,
-  "status": "open",
-  "gap_open": 0.6
+  "status": "W",
+  "gap_open": 0.6,
+  "close": 2.5,
+  "clv": -1.0,
+  "units": 0.847,
+  "final": "Oakland 101 - IU Indianapolis 104"
  },
  {
   "id": "rlm|401909711|spread|2627",
@@ -53999,13 +54047,17 @@
   "opener": 22.5,
   "grp": "power 6",
   "limit": 22.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 76,
   "money": 67,
   "bets": 636,
   "moved": 1.0,
-  "mins": 258
+  "mins": 258,
+  "close": 22.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "Tarleton State 50 - Pittsburgh 70"
  },
  {
   "id": "401911039|spread|2649",
@@ -54129,8 +54181,8 @@
   "bets": 1893,
   "moved": 1.0,
   "mins": 77,
-  "close": 1.5,
-  "clv": 4.0,
+  "close": 4.5,
+  "clv": 1.0,
   "units": 0.909,
   "final": "Wright State 75 - Green Bay 83"
  },
@@ -54229,5 +54281,57 @@
   "bets": 1741,
   "moved": 1.0,
   "mins": 167
+ },
+ {
+  "id": "401924878|spread|2612",
+  "base": "401924878|spread|2612",
+  "flagged": "2026-12-05T17:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401924878,
+  "matchup": "Sacred Heart @ Saint Peter's",
+  "kickoff": "2026-12-06T14:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2612,
+  "pick": "Saint Peter's +1.5",
+  "book": "DK",
+  "line": 1.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 2.1,
+  "opener": 1.5,
+  "grp": "low-major",
+  "limit": 1.0,
+  "status": "open",
+  "gap_open": 3.6
+ },
+ {
+  "id": "401929382|total|under",
+  "base": "401929382|total|under",
+  "flagged": "2026-12-05T17:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401929382,
+  "matchup": "Little Rock @ Arkansas State",
+  "kickoff": "2026-12-06T15:00:00-05:00",
+  "tier": "TOTAL_LEAN",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 170.5",
+  "book": "DK",
+  "line": 170.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 5.2,
+  "model": 165.3,
+  "opener": 170.5,
+  "grp": "mid-major",
+  "limit": 170.5,
+  "status": "open",
+  "gap_open": 5.2
  }
 ]
