@@ -21129,7 +21129,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 2.0,
+  "close": 55.5,
+  "units": 0.463,
+  "final": "San Diego State 17 - Boise State 28"
  },
  {
   "id": "401872642|total|under|wx",
@@ -21451,7 +21455,11 @@
   "model": 46.7,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 0.0,
+  "close": 37.5,
+  "units": 0.455,
+  "final": "North Dakota State 27 - New Mexico 30"
  },
  {
   "id": "401934107|total|under|m",
