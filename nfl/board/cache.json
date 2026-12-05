@@ -622,12 +622,12 @@
    }
   },
   "2026_13_LAC_TB": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "wx": {
     "wind": 7.4,
     "gust": 13.6,
     "temp": 80.0,
-    "precip": 2
+    "precip": 1
    }
   },
   "2026_13_CIN_CLE": {
@@ -685,7 +685,7 @@
    }
   },
   "2026_13_HOU_PIT": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "wx": {
     "wind": 10.8,
     "gust": 29.1,
@@ -694,10 +694,10 @@
    }
   },
   "2026_13_DAL_SEA": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "wx": {
-    "wind": 10.0,
-    "gust": 24.2,
+    "wind": 8.8,
+    "gust": 22.1,
     "temp": 48.0,
     "precip": 36
    }
@@ -8325,7 +8325,7 @@
    }
   },
   "291010": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "tony pollard": {
      "name": "Tony Pollard",
@@ -8442,7 +8442,7 @@
    }
   },
   "291011": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -8563,7 +8563,7 @@
    }
   },
   "291012": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -8664,7 +8664,7 @@
    }
   },
   "291015": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "josh jacobs": {
      "name": "Josh Jacobs",
@@ -8785,7 +8785,7 @@
    }
   },
   "291013": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "dandre swift": {
      "name": "D'Andre Swift",
@@ -8793,11 +8793,11 @@
     },
     "chris rodriguez": {
      "name": "Chris Rodriguez Jr.",
-     "FD": 140
+     "FD": 145
     },
     "kyle monangai": {
      "name": "Kyle Monangai",
-     "FD": 180
+     "FD": 185
     },
     "rome odunze": {
      "name": "Rome Odunze",
@@ -8817,19 +8817,19 @@
     },
     "josh cameron": {
      "name": "Josh Cameron",
-     "FD": 300
+     "FD": 310
     },
     "nate boerkircher": {
      "name": "Nate Boerkircher",
-     "FD": 360
+     "FD": 370
     },
     "brian thomas": {
      "name": "Brian Thomas Jr.",
-     "FD": 380
+     "FD": 390
     },
     "caleb williams": {
      "name": "Caleb Williams",
-     "FD": 410
+     "FD": 420
     },
     "kalif raymond": {
      "name": "Kalif Raymond",
@@ -8859,13 +8859,13 @@
      "name": "Chicago Defense",
      "FD": 1000
     },
-    "quintin morris": {
-     "name": "Quintin Morris",
-     "FD": 1200
-    },
     "lequint allen": {
      "name": "LeQuint Allen Jr.",
      "FD": 1200
+    },
+    "quintin morris": {
+     "name": "Quintin Morris",
+     "FD": 1300
     },
     "tanner koziol": {
      "name": "Tanner Koziol",
@@ -8873,28 +8873,28 @@
     },
     "roschon johnson": {
      "name": "Roschon Johnson",
-     "FD": 1400
-    },
-    "zavion thomas": {
-     "name": "Zavion Thomas",
-     "FD": 1400
+     "FD": 1500
     },
     "salvon ahmed": {
      "name": "Salvon Ahmed",
-     "FD": 1400
+     "FD": 1500
+    },
+    "zavion thomas": {
+     "name": "Zavion Thomas",
+     "FD": 1600
     },
     "cj williams": {
      "name": "C.J. Williams",
-     "FD": 1500
+     "FD": 1600
     },
     "jahdae walker": {
      "name": "Jahdae Walker",
-     "FD": 2200
+     "FD": 2700
     }
    }
   },
   "291009": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "bucky irving": {
      "name": "Bucky Irving",
@@ -9011,7 +9011,7 @@
    }
   },
   "291014": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
@@ -9132,7 +9132,7 @@
    }
   },
   "291017": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "tyler allgeier": {
      "name": "Tyler Allgeier",
@@ -9237,7 +9237,7 @@
    }
   },
   "291016": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "jonah coleman": {
      "name": "Jonah Coleman",
@@ -9354,7 +9354,7 @@
    }
   },
   "291018": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "james cook": {
      "name": "James Cook",
@@ -9471,7 +9471,7 @@
    }
   },
   "291019": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -9592,7 +9592,7 @@
    }
   },
   "291020": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "jaylen warren": {
      "name": "Jaylen Warren",
@@ -9721,7 +9721,7 @@
    }
   },
   "291021": {
-   "ts": "2026-12-05T05:47:40.500236-05:00",
+   "ts": "2026-12-05T08:47:44.187194-05:00",
    "odds": {
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
