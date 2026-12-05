@@ -52770,8 +52770,12 @@
   "opener": 3.5,
   "grp": "power 6",
   "limit": 5.5,
-  "status": "open",
-  "gap_open": 1.4
+  "status": "W",
+  "gap_open": 1.4,
+  "close": 4.0,
+  "clv": 1.5,
+  "units": 0.909,
+  "final": "Louisville 74 - Michigan 91"
  },
  {
   "id": "401906809|total|over",
@@ -52826,8 +52830,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 0.2
+  "status": "W",
+  "gap_open": 0.2,
+  "close": 2.5,
+  "clv": -1.0,
+  "units": 0.926,
+  "final": "Nebraska 78 - Creighton 73"
  },
  {
   "id": "401919212|spread|2870",
@@ -53060,8 +53068,12 @@
   "opener": 9.5,
   "grp": "low-major",
   "limit": 10.0,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "L",
+  "gap_open": 2.5,
+  "close": 7.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Queens University 86 - Gardner-Webb 75"
  },
  {
   "id": "401919852|total|under",
@@ -53268,8 +53280,12 @@
   "opener": 166.5,
   "grp": "power 6",
   "limit": 167.5,
-  "status": "open",
-  "gap_open": 4.0
+  "status": "W",
+  "gap_open": 4.0,
+  "close": 166.5,
+  "clv": 1.0,
+  "units": 0.943,
+  "final": "Arizona 62 - St. John's 64"
  },
  {
   "id": "401921109|total|over",
@@ -53587,8 +53603,8 @@
   "bets": 1029,
   "moved": 1.0,
   "mins": 617,
-  "close": -16.0,
-  "clv": 5.5,
+  "close": -10.0,
+  "clv": -0.5,
   "units": 0.943,
   "final": "Memphis 76 - Baylor 90"
  },
@@ -53646,13 +53662,17 @@
   "opener": -3.5,
   "grp": "low-major",
   "limit": -3.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 65,
   "money": 72,
   "bets": 282,
   "moved": 1.0,
-  "mins": 437
+  "mins": 437,
+  "close": -3.0,
+  "clv": -0.5,
+  "units": 0.847,
+  "final": "Northern Kentucky 69 - Detroit Mercy 63"
  },
  {
   "id": "rlm|401919051|spread|87",
@@ -54004,13 +54024,17 @@
   "opener": -4.5,
   "grp": "power 6",
   "limit": -5.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 65,
   "money": 44,
   "bets": 3513,
   "moved": 1.0,
-  "mins": 18
+  "mins": 18,
+  "close": -6.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Providence 71 - Rhode Island 75"
  },
  {
   "id": "rlm|401917558|spread|197",
