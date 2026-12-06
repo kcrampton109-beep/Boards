@@ -20995,7 +20995,11 @@
   "model": 62.4,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 5.0,
+  "close": 57.5,
+  "units": 0.472,
+  "final": "North Texas 38 - UTSA 39"
  },
  {
   "id": "401869532|spread|away|m",
@@ -21018,7 +21022,11 @@
   "model": 3.4,
   "grp": "FBS",
   "limit": 8.5,
-  "status": "open"
+  "status": "W",
+  "clv": 4.0,
+  "close": 4.5,
+  "units": 0.962,
+  "final": "North Texas 38 - UTSA 39"
  },
  {
   "id": "401869532|moneyline|away|m",
@@ -21041,7 +21049,9 @@
   "model": 41.2,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "North Texas 38 - UTSA 39"
  },
  {
   "id": "401869534|spread|home|m",
@@ -21064,7 +21074,11 @@
   "model": 9.4,
   "grp": "FBS",
   "limit": 14.5,
-  "status": "open"
+  "status": "W",
+  "clv": 28.5,
+  "close": -14.0,
+  "units": 0.862,
+  "final": "UCLA 21 - Indiana 31"
  },
  {
   "id": "401872642|spread|home|m|FCS",
@@ -21667,7 +21681,11 @@
   "model": 9.5,
   "grp": "FBS",
   "limit": 14.5,
-  "status": "open"
+  "status": "W",
+  "clv": 0.5,
+  "close": 14.0,
+  "units": 0.431,
+  "final": "UCLA 21 - Indiana 31"
  },
  {
   "id": "401862844|total|over|m",
