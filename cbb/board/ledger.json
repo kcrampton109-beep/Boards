@@ -54657,5 +54657,31 @@
   "limit": -14.5,
   "status": "open",
   "gap_open": 2.2
+ },
+ {
+  "id": "401920311|total|under",
+  "base": "401920311|total|under",
+  "flagged": "2026-12-06T00:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920311,
+  "matchup": "Murray State vs Georgia Tech",
+  "kickoff": "2026-12-06T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 168.5",
+  "book": "DK",
+  "line": 168.5,
+  "odds": -114.0,
+  "stake": 1.0,
+  "edge": 5.1,
+  "model": 163.4,
+  "opener": 167.5,
+  "grp": "power 6",
+  "limit": 168.5,
+  "status": "open",
+  "gap_open": 4.1
  }
 ]
