@@ -53574,8 +53574,12 @@
   "opener": 152.5,
   "grp": "low-major",
   "limit": 154.0,
-  "status": "open",
-  "gap_open": 3.9
+  "status": "W",
+  "gap_open": 3.9,
+  "close": 150.0,
+  "clv": 4.5,
+  "units": 0.87,
+  "final": "Northwestern State 70 - Lamar 69"
  },
  {
   "id": "401929193|spread|204",
@@ -53626,8 +53630,12 @@
   "opener": -8.5,
   "grp": "mid-major",
   "limit": -8.0,
-  "status": "open",
-  "gap_open": 2.8
+  "status": "W",
+  "gap_open": 2.8,
+  "close": -8.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "South Dakota 58 - San Francisco 79"
  },
  {
   "id": "401911824|total|under|TOTAL_LEAN",
@@ -54415,8 +54423,12 @@
   "opener": 144.5,
   "grp": "mid-major",
   "limit": 142.0,
-  "status": "open",
-  "gap_open": 2.6
+  "status": "L",
+  "gap_open": 2.6,
+  "close": 141.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "South Dakota 58 - San Francisco 79"
  },
  {
   "id": "401919009|spread|2655",
