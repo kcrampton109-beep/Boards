@@ -685,21 +685,21 @@
    }
   },
   "2026_13_HOU_PIT": {
-   "ts": "2026-12-06T14:47:34.511552-05:00",
+   "ts": "2026-12-06T18:17:30.320023-05:00",
    "wx": {
-    "wind": 16.4,
-    "gust": 42.7,
+    "wind": 15.3,
+    "gust": 39.6,
     "temp": 57.0,
-    "precip": 93
+    "precip": 92
    }
   },
   "2026_13_DAL_SEA": {
-   "ts": "2026-12-06T14:47:34.511552-05:00",
+   "ts": "2026-12-06T18:17:30.320023-05:00",
    "wx": {
-    "wind": 10.6,
-    "gust": 29.3,
+    "wind": 11.5,
+    "gust": 30.9,
     "temp": 48.0,
-    "precip": 41
+    "precip": 24
    }
   }
  },
@@ -9616,7 +9616,7 @@
    }
   },
   "291020": {
-   "ts": "2026-12-06T14:47:34.511552-05:00",
+   "ts": "2026-12-06T18:17:30.320023-05:00",
    "odds": {
     "jaylen warren": {
      "name": "Jaylen Warren",
@@ -9636,7 +9636,7 @@
     },
     "woody marks": {
      "name": "Woody Marks",
-     "FD": 360
+     "FD": 340
     },
     "dk metcalf": {
      "name": "DK Metcalf",
@@ -9644,7 +9644,7 @@
     },
     "xavier hutchinson": {
      "name": "Xavier Hutchinson",
-     "FD": 480
+     "FD": 490
     },
     "pat freiermuth": {
      "name": "Pat Freiermuth",
@@ -9702,10 +9702,6 @@
      "name": "Marlin Klein",
      "FD": 1800
     },
-    "emari demercado": {
-     "name": "Emari Demercado",
-     "FD": 2200
-    },
     "max hurleman": {
      "name": "Max Hurleman",
      "FD": 2500
@@ -9716,6 +9712,10 @@
     },
     "brevin jordan": {
      "name": "Brevin Jordan",
+     "FD": 2700
+    },
+    "emari demercado": {
+     "name": "Emari Demercado",
      "FD": 2700
     },
     "cade stover": {
@@ -9737,7 +9737,7 @@
    }
   },
   "291021": {
-   "ts": "2026-12-06T14:47:34.511552-05:00",
+   "ts": "2026-12-06T18:17:30.320023-05:00",
    "odds": {
     "zach charbonnet": {
      "name": "Zach Charbonnet",
