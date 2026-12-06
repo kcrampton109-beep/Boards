@@ -20968,7 +20968,11 @@
   "model": -6.3,
   "grp": "FCS-FCS",
   "limit": -3.0,
-  "status": "open"
+  "status": "W",
+  "clv": 0.5,
+  "close": -2.0,
+  "units": 0.943,
+  "final": "Alabama A&M 57 - Prairie View A&M 59"
  },
  {
   "id": "401869532|total|over|m",
@@ -21083,7 +21087,11 @@
   "model": -6.3,
   "grp": "FCS-FCS",
   "limit": -2.0,
-  "status": "open"
+  "status": "W",
+  "clv": 0.5,
+  "close": -2.0,
+  "units": 0.943,
+  "final": "Alabama A&M 57 - Prairie View A&M 59"
  },
  {
   "id": "401872642|moneyline|home|m",
@@ -21106,7 +21114,9 @@
   "model": 65.8,
   "grp": "FCS-FCS",
   "limit": -164,
-  "status": "open"
+  "status": "W",
+  "units": 0.217,
+  "final": "Alabama A&M 57 - Prairie View A&M 59"
  },
  {
   "id": "401869542|total|under|wx",
@@ -21156,7 +21166,11 @@
   "model": null,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": -1.0,
+  "close": 50.5,
+  "units": -0.5,
+  "final": "Alabama A&M 57 - Prairie View A&M 59"
  },
  {
   "id": "401872642|total|under|rain",
@@ -21179,7 +21193,11 @@
   "model": null,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": -1.0,
+  "close": 50.5,
+  "units": -0.5,
+  "final": "Alabama A&M 57 - Prairie View A&M 59"
  },
  {
   "id": "401934103|spread|away|m",
@@ -21275,7 +21293,11 @@
   "model": 14.8,
   "grp": "FCS-FCS",
   "limit": 18.0,
-  "status": "open"
+  "status": "L",
+  "clv": -2.0,
+  "close": 20.5,
+  "units": -0.5,
+  "final": "Harvard 19 - Montana State 48"
  },
  {
   "id": "401934106|spread|away|m",
@@ -21298,7 +21320,11 @@
   "model": 3.8,
   "grp": "FCS-FCS",
   "limit": 7.0,
-  "status": "open"
+  "status": "L",
+  "clv": 0.5,
+  "close": 7.0,
+  "units": -0.5,
+  "final": "Montana 14 - Tarleton State 49"
  },
  {
   "id": "401934107|spread|away|m",
@@ -21321,7 +21347,11 @@
   "model": 12.6,
   "grp": "FCS-FCS",
   "limit": 17.0,
-  "status": "open"
+  "status": "L",
+  "clv": 0.0,
+  "close": 20.5,
+  "units": -1.5,
+  "final": "Weber State 27 - South Dakota State 62"
  },
  {
   "id": "401934108|spread|home|m",
@@ -21344,7 +21374,11 @@
   "model": -3.3,
   "grp": "FCS-FCS",
   "limit": 1.0,
-  "status": "open"
+  "status": "L",
+  "clv": 2.5,
+  "close": -1.0,
+  "units": -1.0,
+  "final": "Austin Peay 43 - Lamar 37"
  },
  {
   "id": "401934108|moneyline|home|m",
@@ -21367,7 +21401,9 @@
   "model": 58.6,
   "grp": "FCS-FCS",
   "limit": -123,
-  "status": "open"
+  "status": "L",
+  "units": -0.25,
+  "final": "Austin Peay 43 - Lamar 37"
  },
  {
   "id": "401934109|total|over|m",
@@ -21390,7 +21426,11 @@
   "model": 56.2,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 0.0,
+  "close": 50.5,
+  "units": 0.463,
+  "final": "Lehigh 7 - Stephen F. Austin 52"
  },
  {
   "id": "401934110|spread|away|m",
@@ -21440,7 +21480,11 @@
   "model": 14.8,
   "grp": "FCS-FCS",
   "limit": 19.0,
-  "status": "open"
+  "status": "L",
+  "clv": -1.0,
+  "close": 20.5,
+  "units": -1.0,
+  "final": "Harvard 19 - Montana State 48"
  },
  {
   "id": "401874049|total|over|m",
@@ -21490,7 +21534,11 @@
   "model": 56.7,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 1.0,
+  "close": 61.5,
+  "units": -1.0,
+  "final": "Weber State 27 - South Dakota State 62"
  },
  {
   "id": "401934110|spread|away|m|FCS",
@@ -21565,7 +21613,11 @@
   "model": null,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 0.0,
+  "close": 50.5,
+  "units": -0.5,
+  "final": "Lehigh 7 - Stephen F. Austin 52"
  },
  {
   "id": "401934106|total|under|wx",
@@ -21588,7 +21640,11 @@
   "model": null,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": -1.0,
+  "close": 69.5,
+  "units": 0.476,
+  "final": "Montana 14 - Tarleton State 49"
  },
  {
   "id": "401869534|spread|away|m",
