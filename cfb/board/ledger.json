@@ -21234,7 +21234,11 @@
   "model": 2.4,
   "grp": "FCS-FCS",
   "limit": 6.5,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 7.5,
+  "units": 0.909,
+  "final": "Northern Arizona 28 - South Dakota 35"
  },
  {
   "id": "401934103|moneyline|away|m",
@@ -21257,7 +21261,9 @@
   "model": 43.9,
   "grp": "FCS-FCS",
   "limit": 142,
-  "status": "open"
+  "status": "L",
+  "units": -0.5,
+  "final": "Northern Arizona 28 - South Dakota 35"
  },
  {
   "id": "401934104|spread|home|m",
