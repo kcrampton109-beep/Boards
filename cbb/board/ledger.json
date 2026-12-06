@@ -53042,8 +53042,12 @@
   "opener": 2.5,
   "grp": "mid-major",
   "limit": 2.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "W",
+  "gap_open": 3.3,
+  "close": 1.5,
+  "clv": 1.0,
+  "units": 0.98,
+  "final": "South Dakota State 75 - Abilene Christian 58"
  },
  {
   "id": "401929280|spread|222",
@@ -53484,8 +53488,12 @@
   "opener": 135.5,
   "grp": "power 6",
   "limit": 131.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "W",
+  "gap_open": 1.1,
+  "close": 137.0,
+  "clv": 5.5,
+  "units": 0.952,
+  "final": "UMass Lowell 59 - Boston College 75"
  },
  {
   "id": "401929278|spread|2182",
