@@ -54473,8 +54473,12 @@
   "opener": -6.0,
   "grp": "mid-major",
   "limit": -5.0,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": -5.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Louisiana 78 - Tulane 73"
  },
  {
   "id": "401911350|total|under",
@@ -54926,13 +54930,17 @@
   "opener": 6.0,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 70,
   "money": 83,
   "bets": 721,
   "moved": 1.5,
-  "mins": 197
+  "mins": 197,
+  "close": 5.5,
+  "clv": -1.0,
+  "units": 0.98,
+  "final": "Louisiana 78 - Tulane 73"
  },
  {
   "id": "rlm|401920800|spread|2",
