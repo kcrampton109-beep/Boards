@@ -53012,8 +53012,12 @@
   "opener": -21.5,
   "grp": "power 6",
   "limit": -21.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "W",
+  "gap_open": 3.5,
+  "close": -23.5,
+  "clv": 2.0,
+  "units": 0.893,
+  "final": "Texas State 51 - Houston 73"
  },
  {
   "id": "401917970|spread|2571",
@@ -53270,8 +53274,12 @@
   "opener": 171.5,
   "grp": "low-major",
   "limit": 172.0,
-  "status": "open",
-  "gap_open": 4.8
+  "status": "L",
+  "gap_open": 4.8,
+  "close": 171.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "Samford 101 - Tennessee Tech 108"
  },
  {
   "id": "401921724|spread|2390",
@@ -53446,8 +53454,12 @@
   "opener": 16.5,
   "grp": "low-major",
   "limit": 18.0,
-  "status": "open",
-  "gap_open": 1.9
+  "status": "L",
+  "gap_open": 1.9,
+  "close": 19.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Tennessee State 93 - Florida A&M 56"
  },
  {
   "id": "401909557|total|over",
@@ -53632,8 +53644,12 @@
   "opener": 171.5,
   "grp": "low-major",
   "limit": 171.5,
-  "status": "open",
-  "gap_open": 5.0
+  "status": "L",
+  "gap_open": 5.0,
+  "close": 171.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Samford 101 - Tennessee Tech 108"
  },
  {
   "id": "rlm|401909754|spread|239",
@@ -54104,8 +54120,12 @@
   "opener": -3.5,
   "grp": "low-major",
   "limit": -1.5,
-  "status": "open",
-  "gap_open": 1.4
+  "status": "L",
+  "gap_open": 1.4,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Kent State 72 - Toledo 56"
  },
  {
   "id": "rlm|401909538|spread|2507",
@@ -54519,5 +54539,57 @@
   "limit": 157.5,
   "status": "open",
   "gap_open": 4.0
+ },
+ {
+  "id": "401920282|spread|2099",
+  "base": "401920282|spread|2099",
+  "flagged": "2026-12-05T20:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920282,
+  "matchup": "Mount St. Mary's @ Canisius",
+  "kickoff": "2026-12-06T13:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2099,
+  "pick": "Canisius +3.5",
+  "book": "MGM",
+  "line": 3.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": -0.3,
+  "opener": 2.5,
+  "grp": "low-major",
+  "limit": 3.5,
+  "status": "open",
+  "gap_open": 2.2
+ },
+ {
+  "id": "401925776|total|under",
+  "base": "401925776|total|under",
+  "flagged": "2026-12-05T20:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401925776,
+  "matchup": "Davidson @ Charleston",
+  "kickoff": "2026-12-06T14:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 149.5",
+  "book": "DK",
+  "line": 149.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 5.3,
+  "model": 144.2,
+  "opener": 147.5,
+  "grp": "mid-major",
+  "limit": 149.5,
+  "status": "open",
+  "gap_open": 3.3
  }
 ]
