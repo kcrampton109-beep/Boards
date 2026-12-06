@@ -53072,8 +53072,12 @@
   "opener": -9.5,
   "grp": "power 6",
   "limit": -10.0,
-  "status": "open",
-  "gap_open": 4.8
+  "status": "L",
+  "gap_open": 4.8,
+  "close": -9.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Villanova 74 - Saint Joseph's 68"
  },
  {
   "id": "401911397|spread|2241",
