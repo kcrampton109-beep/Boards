@@ -53552,8 +53552,12 @@
   "opener": 4.5,
   "grp": "low-major",
   "limit": 7.5,
-  "status": "open",
-  "gap_open": 0.3
+  "status": "W",
+  "gap_open": 0.3,
+  "close": 6.5,
+  "clv": 1.0,
+  "units": 0.87,
+  "final": "Hampton 60 - Howard 64"
  },
  {
   "id": "401925015|total|under",
@@ -53608,8 +53612,12 @@
   "opener": -17.5,
   "grp": "mid-major",
   "limit": -17.0,
-  "status": "open",
-  "gap_open": 2.7
+  "status": "L",
+  "gap_open": 2.7,
+  "close": -14.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Southern Miss 85 - Oregon State 99"
  },
  {
   "id": "401921067|spread|2539",
@@ -54623,5 +54631,31 @@
   "limit": 149.5,
   "status": "open",
   "gap_open": 3.3
+ },
+ {
+  "id": "401912217|spread|2116",
+  "base": "401912217|spread|2116",
+  "flagged": "2026-12-05T23:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401912217,
+  "matchup": "American University @ UCF",
+  "kickoff": "2026-12-06T13:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2116,
+  "pick": "UCF -14.5",
+  "book": "MGM",
+  "line": -14.5,
+  "odds": -118.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": 17.7,
+  "opener": -15.5,
+  "grp": "power 6",
+  "limit": -14.5,
+  "status": "open",
+  "gap_open": 2.2
  }
 ]
