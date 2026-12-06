@@ -54525,8 +54525,12 @@
   "opener": 145.5,
   "grp": "power 6",
   "limit": 141.0,
-  "status": "open",
-  "gap_open": 1.7
+  "status": "L",
+  "gap_open": 1.7,
+  "close": 141.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "Vermont 47 - Florida 87"
  },
  {
   "id": "401921822|spread|2579",
@@ -54551,8 +54555,12 @@
   "opener": -13.5,
   "grp": "power 6",
   "limit": -13.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "L",
+  "gap_open": 3.1,
+  "close": -12.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "UT Martin 57 - South Carolina 64"
  },
  {
   "id": "401922050|total|under",
@@ -54733,13 +54741,17 @@
   "opener": 34.5,
   "grp": "power 6",
   "limit": 32.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 65,
   "money": 66,
   "bets": 328,
   "moved": 2.0,
-  "mins": 558
+  "mins": 558,
+  "close": 31.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Vermont 47 - Florida 87"
  },
  {
   "id": "rlm|401918078|spread|228",
@@ -54795,8 +54807,12 @@
   "opener": -34.5,
   "grp": "power 6",
   "limit": -31.5,
-  "status": "open",
-  "gap_open": 0.3
+  "status": "W",
+  "gap_open": 0.3,
+  "close": -31.5,
+  "clv": 0.0,
+  "units": 0.877,
+  "final": "Vermont 47 - Florida 87"
  },
  {
   "id": "rlm|401924766|spread|2771",
