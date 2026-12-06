@@ -53989,8 +53989,12 @@
   "opener": -5.5,
   "grp": "power 6",
   "limit": -2.5,
-  "status": "open",
-  "gap_open": 0.5
+  "status": "W",
+  "gap_open": 0.5,
+  "close": -3.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "Xavier 81 - Cincinnati 95"
  },
  {
   "id": "401919209|spread|2750",
@@ -54483,8 +54487,12 @@
   "opener": 163.5,
   "grp": "mid-major",
   "limit": 167.0,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": 166.5,
+  "clv": 1.0,
+  "units": 0.87,
+  "final": "Santa Clara 78 - Grand Canyon 83"
  },
  {
   "id": "401906776|total|over",
