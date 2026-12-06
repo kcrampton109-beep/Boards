@@ -54611,8 +54611,12 @@
   "opener": 2.5,
   "grp": "low-major",
   "limit": 3.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "W",
+  "gap_open": 2.2,
+  "close": 5.5,
+  "clv": -2.0,
+  "units": 0.909,
+  "final": "Mount St. Mary's 68 - Canisius 65"
  },
  {
   "id": "401925776|total|under",
@@ -54663,8 +54667,12 @@
   "opener": -15.5,
   "grp": "power 6",
   "limit": -14.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "W",
+  "gap_open": 2.2,
+  "close": -14.5,
+  "clv": 0.0,
+  "units": 0.847,
+  "final": "American University 58 - UCF 86"
  },
  {
   "id": "401920311|total|under",
@@ -54776,13 +54784,17 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -26.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 72,
   "money": 86,
   "bets": 267,
   "moved": 4.0,
-  "mins": 288
+  "mins": 288,
+  "close": -26.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Le Moyne 40 - Clemson 64"
  },
  {
   "id": "401906776|spread|57",
@@ -54837,13 +54849,17 @@
   "opener": -6.5,
   "grp": "low-major",
   "limit": -7.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 72,
   "money": 82,
   "bets": 651,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": -6.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Fairfield 60 - Merrimack 67"
  },
  {
   "id": "401911257|spread|139",
@@ -54963,5 +54979,31 @@
   "bets": 1120,
   "moved": 3.0,
   "mins": 78
+ },
+ {
+  "id": "401920311|spread|59",
+  "base": "401920311|spread|59",
+  "flagged": "2026-12-06T15:12-05:00",
+  "season": 2026,
+  "week": 5,
+  "game_id": 401920311,
+  "matchup": "Murray State vs Georgia Tech",
+  "kickoff": "2026-12-06T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 59,
+  "pick": "Georgia Tech +10.5",
+  "book": "DK",
+  "line": 10.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 3.8,
+  "model": -6.7,
+  "opener": 8.0,
+  "grp": "power 6",
+  "limit": 10.0,
+  "status": "open",
+  "gap_open": 1.3
  }
 ]
