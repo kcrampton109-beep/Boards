@@ -54717,8 +54717,12 @@
   "opener": 167.5,
   "grp": "power 6",
   "limit": 168.5,
-  "status": "open",
-  "gap_open": 4.1
+  "status": "W",
+  "gap_open": 4.1,
+  "close": 170.0,
+  "clv": -1.5,
+  "units": 0.877,
+  "final": "Murray State 88 - Georgia Tech 77"
  },
  {
   "id": "401924860|total|under",
@@ -54973,13 +54977,17 @@
   "opener": -29.0,
   "grp": "power 6",
   "limit": -29.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 69,
   "money": 61,
   "bets": 514,
   "moved": 1.5,
-  "mins": 317
+  "mins": 317,
+  "close": -31.5,
+  "clv": 2.0,
+  "units": 0.847,
+  "final": "Eastern Kentucky 60 - Auburn 95"
  },
  {
   "id": "rlm|401924878|spread|2612",
@@ -55039,8 +55047,12 @@
   "opener": 8.0,
   "grp": "power 6",
   "limit": 10.0,
-  "status": "open",
-  "gap_open": 1.3
+  "status": "L",
+  "gap_open": 1.3,
+  "close": 10.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Murray State 88 - Georgia Tech 77"
  },
  {
   "id": "401909791|total|over",
@@ -55065,7 +55077,11 @@
   "opener": 154.5,
   "grp": "power 6",
   "limit": 150.5,
-  "status": "open",
-  "gap_open": 1.0
+  "status": "W",
+  "gap_open": 1.0,
+  "close": 151.0,
+  "clv": 0.5,
+  "units": 0.901,
+  "final": "Kansas 97 - Missouri 64"
  }
 ]
