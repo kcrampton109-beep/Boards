@@ -694,12 +694,12 @@
    }
   },
   "2026_13_DAL_SEA": {
-   "ts": "2026-12-07T00:47:39.113329-05:00",
+   "ts": "2026-12-07T04:17:49.587446-05:00",
    "wx": {
-    "wind": 12.0,
-    "gust": 30.9,
+    "wind": 11.3,
+    "gust": 29.5,
     "temp": 48.0,
-    "precip": 38
+    "precip": 33
    }
   },
   "2026_14_MIN_NE": {
@@ -9746,7 +9746,7 @@
    }
   },
   "291021": {
-   "ts": "2026-12-07T00:47:39.113329-05:00",
+   "ts": "2026-12-07T04:17:49.587446-05:00",
    "odds": {
     "zach charbonnet": {
      "name": "Zach Charbonnet",
@@ -9754,11 +9754,11 @@
     },
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
-     "FD": -180
+     "FD": -185
     },
     "javonte williams": {
      "name": "Javonte Williams",
-     "FD": -130
+     "FD": -135
     },
     "ceedee lamb": {
      "name": "CeeDee Lamb",
@@ -9766,7 +9766,7 @@
     },
     "george pickens": {
      "name": "George Pickens",
-     "FD": 170
+     "FD": 165
     },
     "aj barner": {
      "name": "AJ Barner",
@@ -9786,15 +9786,11 @@
     },
     "ryan flournoy": {
      "name": "Ryan Flournoy",
-     "FD": 400
+     "FD": 390
     },
     "brevyn spann-ford": {
      "name": "Brevyn Spann-Ford",
-     "FD": 500
-    },
-    "tory horton": {
-     "name": "Tory Horton",
-     "FD": 600
+     "FD": 490
     },
     "seattle defense": {
      "name": "Seattle Defense",
@@ -9804,13 +9800,17 @@
      "name": "Dak Prescott",
      "FD": 650
     },
+    "tory horton": {
+     "name": "Tory Horton",
+     "FD": 650
+    },
     "dallas defense": {
      "name": "Dallas Defense",
      "FD": 700
     },
     "velus jones": {
      "name": "Velus Jones Jr.",
-     "FD": 700
+     "FD": 750
     },
     "jashaun corbin": {
      "name": "Jashaun Corbin",
@@ -9818,7 +9818,7 @@
     },
     "luke schoonmaker": {
      "name": "Luke Schoonmaker",
-     "FD": 1100
+     "FD": 1000
     },
     "sam darnold": {
      "name": "Sam Darnold",
@@ -9826,19 +9826,19 @@
     },
     "eric saubert": {
      "name": "Eric Saubert",
-     "FD": 1200
+     "FD": 1300
     },
     "camden brown": {
      "name": "Camden Brown",
-     "FD": 1200
+     "FD": 1300
     },
     "hunter luepke": {
      "name": "Hunter Luepke",
-     "FD": 1600
+     "FD": 1500
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
-     "FD": 2000
+     "FD": 1900
     },
     "james mitchell": {
      "name": "James Mitchell",
@@ -9850,12 +9850,12 @@
     },
     "irv charles": {
      "name": "Irv Charles",
-     "FD": 3300
+     "FD": 3000
     }
    }
   },
   "291022": {
-   "ts": "2026-12-07T01:17:49.388999-05:00",
+   "ts": "2026-12-07T04:17:49.587446-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
