@@ -15218,5 +15218,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_MIN_NE:RLM:spread:home",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team": "NE",
+  "pid": null,
+  "game_id": "2026_14_MIN_NE",
+  "week": 14,
+  "matchup": "MIN @ NE",
+  "kickoff": "Thu Dec 10, 8:15 PM ET",
+  "pick": "NE +5.5",
+  "line": 5.5,
+  "odds": -110,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "57% of bets on MIN, line moved -6.5 \u2192 -5.5 for MIN",
+  "limit": null,
+  "model_line": 2.6,
+  "flagged": "2026-12-07T00:47:39.113329-05:00",
+  "kickoff_iso": "2026-12-10T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
