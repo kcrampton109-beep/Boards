@@ -15246,5 +15246,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_NO_CAR:RLM:spread:away",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team": "NO",
+  "pid": null,
+  "game_id": "2026_14_NO_CAR",
+  "week": 14,
+  "matchup": "NO @ CAR",
+  "kickoff": "Sun Dec 13, 1:00 PM ET",
+  "pick": "NO +5.5",
+  "line": 5.5,
+  "odds": -105,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "58% of bets on CAR, line moved -6.5 \u2192 -5.5",
+  "limit": null,
+  "model_line": -6.2,
+  "flagged": "2026-12-07T03:47:29.878375-05:00",
+  "kickoff_iso": "2026-12-13T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
