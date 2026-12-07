@@ -10016,8 +10016,125 @@
    "odds": {}
   },
   "291032": {
-   "ts": "2026-12-06T16:47:41.864123-05:00",
-   "odds": {}
+   "ts": "2026-12-07T18:17:36.261358-05:00",
+   "odds": {
+    "christian mccaffrey": {
+     "name": "Christian McCaffrey",
+     "FD": -185
+    },
+    "blake corum": {
+     "name": "Blake Corum",
+     "FD": -135
+    },
+    "george kittle": {
+     "name": "George Kittle",
+     "FD": 120
+    },
+    "mike evans": {
+     "name": "Mike Evans",
+     "FD": 140
+    },
+    "kyren williams": {
+     "name": "Kyren Williams",
+     "FD": 185
+    },
+    "keenan allen": {
+     "name": "Keenan Allen",
+     "FD": 240
+    },
+    "deebo samuel": {
+     "name": "Deebo Samuel",
+     "FD": 240
+    },
+    "konata mumpfield": {
+     "name": "Konata Mumpfield",
+     "FD": 310
+    },
+    "tyler higbee": {
+     "name": "Tyler Higbee",
+     "FD": 340
+    },
+    "colby parkinson": {
+     "name": "Colby Parkinson",
+     "FD": 400
+    },
+    "jordan watkins": {
+     "name": "Jordan Watkins",
+     "FD": 450
+    },
+    "brock purdy": {
+     "name": "Brock Purdy",
+     "FD": 490
+    },
+    "kaelon black": {
+     "name": "Kaelon Black",
+     "FD": 500
+    },
+    "los angeles rams defense": {
+     "name": "Los Angeles Rams Defense",
+     "FD": 700
+    },
+    "max klare": {
+     "name": "Max Klare",
+     "FD": 850
+    },
+    "san francisco defense": {
+     "name": "San Francisco Defense",
+     "FD": 900
+    },
+    "cj daniels": {
+     "name": "CJ Daniels",
+     "FD": 950
+    },
+    "kyle juszczyk": {
+     "name": "Kyle Juszczyk",
+     "FD": 1000
+    },
+    "demarcus robinson": {
+     "name": "DeMarcus Robinson",
+     "FD": 1000
+    },
+    "luke farrell": {
+     "name": "Luke Farrell",
+     "FD": 1000
+    },
+    "xavier smith": {
+     "name": "Xavier Smith",
+     "FD": 1100
+    },
+    "tutu atwell": {
+     "name": "Tutu Atwell",
+     "FD": 1400
+    },
+    "matthew stafford": {
+     "name": "Matthew Stafford",
+     "FD": 1800
+    },
+    "jacob cowing": {
+     "name": "Jacob Cowing",
+     "FD": 1900
+    },
+    "ronnie rivers": {
+     "name": "Ronnie Rivers",
+     "FD": 3300
+    },
+    "jack stoll": {
+     "name": "Jack Stoll",
+     "FD": 3500
+    },
+    "brennan presley": {
+     "name": "Brennan Presley",
+     "FD": 3500
+    },
+    "jordan james": {
+     "name": "Jordan James",
+     "FD": 4000
+    },
+    "brayden willis": {
+     "name": "Brayden Willis",
+     "FD": 4500
+    }
+   }
   },
   "291033": {
    "ts": "2026-12-06T16:47:41.864123-05:00",
