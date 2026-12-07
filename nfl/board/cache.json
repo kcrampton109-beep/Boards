@@ -694,12 +694,12 @@
    }
   },
   "2026_13_DAL_SEA": {
-   "ts": "2026-12-07T07:47:33.351629-05:00",
+   "ts": "2026-12-07T10:47:37.434458-05:00",
    "wx": {
-    "wind": 12.1,
-    "gust": 33.8,
-    "temp": 49.0,
-    "precip": 40
+    "wind": 12.2,
+    "gust": 31.8,
+    "temp": 48.0,
+    "precip": 31
    }
   },
   "2026_14_MIN_NE": {
@@ -9746,15 +9746,15 @@
    }
   },
   "291021": {
-   "ts": "2026-12-07T07:47:33.351629-05:00",
+   "ts": "2026-12-07T10:47:37.434458-05:00",
    "odds": {
     "zach charbonnet": {
      "name": "Zach Charbonnet",
-     "FD": -195
+     "FD": -185
     },
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
-     "FD": -185
+     "FD": -175
     },
     "javonte williams": {
      "name": "Javonte Williams",
@@ -9762,11 +9762,11 @@
     },
     "ceedee lamb": {
      "name": "CeeDee Lamb",
-     "FD": 105
+     "FD": 110
     },
     "george pickens": {
      "name": "George Pickens",
-     "FD": 160
+     "FD": 165
     },
     "aj barner": {
      "name": "AJ Barner",
@@ -9778,7 +9778,7 @@
     },
     "rashid shaheed": {
      "name": "Rashid Shaheed",
-     "FD": 260
+     "FD": 270
     },
     "emanuel wilson": {
      "name": "Emanuel Wilson",
@@ -9786,11 +9786,15 @@
     },
     "ryan flournoy": {
      "name": "Ryan Flournoy",
-     "FD": 390
+     "FD": 400
     },
     "brevyn spann-ford": {
      "name": "Brevyn Spann-Ford",
      "FD": 480
+    },
+    "tory horton": {
+     "name": "Tory Horton",
+     "FD": 600
     },
     "seattle defense": {
      "name": "Seattle Defense",
@@ -9798,10 +9802,6 @@
     },
     "dak prescott": {
      "name": "Dak Prescott",
-     "FD": 650
-    },
-    "tory horton": {
-     "name": "Tory Horton",
      "FD": 650
     },
     "dallas defense": {
@@ -9816,17 +9816,17 @@
      "name": "Jashaun Corbin",
      "FD": 950
     },
-    "sam darnold": {
-     "name": "Sam Darnold",
-     "FD": 1100
-    },
     "luke schoonmaker": {
      "name": "Luke Schoonmaker",
      "FD": 1100
     },
+    "sam darnold": {
+     "name": "Sam Darnold",
+     "FD": 1200
+    },
     "eric saubert": {
      "name": "Eric Saubert",
-     "FD": 1200
+     "FD": 1300
     },
     "camden brown": {
      "name": "Camden Brown",
@@ -9834,7 +9834,7 @@
     },
     "hunter luepke": {
      "name": "Hunter Luepke",
-     "FD": 1500
+     "FD": 1600
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
@@ -9850,12 +9850,12 @@
     },
     "irv charles": {
      "name": "Irv Charles",
-     "FD": 3000
+     "FD": 3500
     }
    }
   },
   "291022": {
-   "ts": "2026-12-07T07:47:33.351629-05:00",
+   "ts": "2026-12-07T10:47:37.434458-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
@@ -9879,11 +9879,11 @@
     },
     "jordan addison": {
      "name": "Jordan Addison",
-     "FD": 320
+     "FD": 310
     },
     "hunter henry": {
      "name": "Hunter Henry",
-     "FD": 400
+     "FD": 410
     },
     "eli raridon": {
      "name": "Eli Raridon",
@@ -9933,17 +9933,25 @@
      "name": "Kirk Cousins",
      "FD": 1100
     },
-    "gavin bartholomew": {
-     "name": "Gavin Bartholomew",
-     "FD": 1400
-    },
     "kyle williams": {
      "name": "Kyle Williams",
+     "FD": 1300
+    },
+    "gavin bartholomew": {
+     "name": "Gavin Bartholomew",
      "FD": 1400
     },
     "ben yurosek": {
      "name": "Ben Yurosek",
      "FD": 1900
+    },
+    "jeshaun jones": {
+     "name": "Jeshaun Jones",
+     "FD": 2500
+    },
+    "efton chism": {
+     "name": "Efton Chism III",
+     "FD": 2500
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
@@ -9953,25 +9961,17 @@
      "name": "Lan Larison",
      "FD": 2700
     },
-    "jeshaun jones": {
-     "name": "Jeshaun Jones",
-     "FD": 2700
-    },
-    "efton chism": {
-     "name": "Efton Chism III",
-     "FD": 2700
-    },
     "max bredeson": {
      "name": "Max Bredeson",
      "FD": 3500
     },
     "cameron latu": {
      "name": "Cameron Latu",
-     "FD": 4500
+     "FD": 4000
     },
     "reggie gilliam": {
      "name": "Reggie Gilliam",
-     "FD": 4500
+     "FD": 4000
     }
    }
   },
