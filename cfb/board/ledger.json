@@ -22106,5 +22106,28 @@
   "grp": "FBS",
   "limit": 4.0,
   "status": "open"
+ },
+ {
+  "id": "401874403|spread|home|m",
+  "base": "401874403|spread|home|m",
+  "flagged": "2026-12-07T16:07-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874403,
+  "matchup": "Kennesaw State vs Tulsa",
+  "kickoff": "2026-12-15 17:30:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "pick": "Tulsa -5.5",
+  "book": "FD",
+  "line": -5.5,
+  "odds": -114.0,
+  "stake": 0.5,
+  "edge": 5.8,
+  "model": -11.3,
+  "grp": "FBS",
+  "limit": -6.0,
+  "status": "open"
  }
 ]
