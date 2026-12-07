@@ -54539,8 +54539,8 @@
   "limit": 141.0,
   "status": "L",
   "gap_open": 1.7,
-  "close": null,
-  "clv": null,
+  "close": 141.0,
+  "clv": 1.5,
   "units": -1.0,
   "final": "Vermont 47 - Florida 87"
  },
@@ -54569,8 +54569,8 @@
   "limit": -13.5,
   "status": "L",
   "gap_open": 3.1,
-  "close": null,
-  "clv": null,
+  "close": -12.5,
+  "clv": -1.0,
   "units": -1.0,
   "final": "UT Martin 57 - South Carolina 64"
  },
@@ -54784,8 +54784,8 @@
   "bets": 328,
   "moved": 2.0,
   "mins": 558,
-  "close": null,
-  "clv": null,
+  "close": 31.5,
+  "clv": 1.0,
   "units": -1.0,
   "final": "Vermont 47 - Florida 87"
  },
@@ -54849,8 +54849,8 @@
   "limit": -31.5,
   "status": "W",
   "gap_open": 0.3,
-  "close": null,
-  "clv": null,
+  "close": -31.5,
+  "clv": 0.0,
   "units": 0.877,
   "final": "Vermont 47 - Florida 87"
  },
