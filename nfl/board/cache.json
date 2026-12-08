@@ -10016,15 +10016,15 @@
    "odds": {}
   },
   "291032": {
-   "ts": "2026-12-07T18:17:36.261358-05:00",
+   "ts": "2026-12-07T21:17:40.255670-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
-     "FD": -185
+     "FD": -180
     },
     "blake corum": {
      "name": "Blake Corum",
-     "FD": -135
+     "FD": -125
     },
     "george kittle": {
      "name": "George Kittle",
@@ -10032,7 +10032,7 @@
     },
     "mike evans": {
      "name": "Mike Evans",
-     "FD": 140
+     "FD": 145
     },
     "kyren williams": {
      "name": "Kyren Williams",
@@ -10052,15 +10052,15 @@
     },
     "tyler higbee": {
      "name": "Tyler Higbee",
-     "FD": 340
+     "FD": 360
     },
     "colby parkinson": {
      "name": "Colby Parkinson",
-     "FD": 400
+     "FD": 410
     },
     "jordan watkins": {
      "name": "Jordan Watkins",
-     "FD": 450
+     "FD": 460
     },
     "brock purdy": {
      "name": "Brock Purdy",
@@ -10078,17 +10078,21 @@
      "name": "Max Klare",
      "FD": 850
     },
-    "san francisco defense": {
-     "name": "San Francisco Defense",
+    "kyle juszczyk": {
+     "name": "Kyle Juszczyk",
      "FD": 900
     },
     "cj daniels": {
      "name": "CJ Daniels",
-     "FD": 950
+     "FD": 900
     },
-    "kyle juszczyk": {
-     "name": "Kyle Juszczyk",
-     "FD": 1000
+    "san francisco defense": {
+     "name": "San Francisco Defense",
+     "FD": 900
+    },
+    "xavier smith": {
+     "name": "Xavier Smith",
+     "FD": 950
     },
     "demarcus robinson": {
      "name": "DeMarcus Robinson",
@@ -10098,36 +10102,32 @@
      "name": "Luke Farrell",
      "FD": 1000
     },
-    "xavier smith": {
-     "name": "Xavier Smith",
-     "FD": 1100
-    },
     "tutu atwell": {
      "name": "Tutu Atwell",
-     "FD": 1400
+     "FD": 1300
     },
     "matthew stafford": {
      "name": "Matthew Stafford",
-     "FD": 1800
+     "FD": 1900
     },
     "jacob cowing": {
      "name": "Jacob Cowing",
-     "FD": 1900
-    },
-    "ronnie rivers": {
-     "name": "Ronnie Rivers",
-     "FD": 3300
-    },
-    "jack stoll": {
-     "name": "Jack Stoll",
-     "FD": 3500
+     "FD": 2000
     },
     "brennan presley": {
      "name": "Brennan Presley",
-     "FD": 3500
+     "FD": 2700
+    },
+    "ronnie rivers": {
+     "name": "Ronnie Rivers",
+     "FD": 3000
     },
     "jordan james": {
      "name": "Jordan James",
+     "FD": 3500
+    },
+    "jack stoll": {
+     "name": "Jack Stoll",
      "FD": 4000
     },
     "brayden willis": {
