@@ -15554,5 +15554,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_SF_LAC:STRONG:spread:home",
+  "tier": "STRONG",
+  "market": "spread",
+  "side": "home",
+  "team": "LAC",
+  "pid": null,
+  "game_id": "2026_15_SF_LAC",
+  "week": 15,
+  "matchup": "SF @ LAC",
+  "kickoff": "Thu Dec 17, 8:15 PM ET",
+  "pick": "LAC +13.5",
+  "line": 13.5,
+  "odds": -100,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 3.4,
+  "note": null,
+  "limit": 13.0,
+  "model_line": 10.1,
+  "flagged": "2026-12-08T15:32:32.808378-05:00",
+  "kickoff_iso": "2026-12-17T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
