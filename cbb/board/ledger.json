@@ -55836,5 +55836,31 @@
   "bets": 787,
   "moved": 3.0,
   "mins": 618
+ },
+ {
+  "id": "401909802|spread|2306",
+  "base": "401909802|spread|2306",
+  "flagged": "2026-12-08T09:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401909802,
+  "matchup": "IU Indianapolis @ Kansas State",
+  "kickoff": "2026-12-08T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2306,
+  "pick": "Kansas State -14.5",
+  "book": "MGM",
+  "line": -14.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.0,
+  "model": 17.5,
+  "opener": -15.5,
+  "grp": "power 6",
+  "limit": -14.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
