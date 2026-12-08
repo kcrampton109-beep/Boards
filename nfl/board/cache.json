@@ -10440,8 +10440,25 @@
    }
   },
   "291036": {
-   "ts": "2026-12-07T20:17:35.544489-05:00",
-   "odds": {}
+   "ts": "2026-12-08T12:47:39.411913-05:00",
+   "odds": {
+    "trevor lawrence": {
+     "name": "Trevor Lawrence",
+     "FD": 410
+    },
+    "jacksonville defense": {
+     "name": "Jacksonville Defense",
+     "FD": 700
+    },
+    "pittsburgh defense": {
+     "name": "Pittsburgh Defense",
+     "FD": 700
+    },
+    "mason rudolph": {
+     "name": "Mason Rudolph",
+     "FD": 1400
+    }
+   }
   }
  }
 }
