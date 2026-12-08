@@ -55137,8 +55137,12 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -15.0,
-  "status": "open",
-  "gap_open": 4.0
+  "status": "L",
+  "gap_open": 4.0,
+  "close": -17.0,
+  "clv": 2.5,
+  "units": -1.0,
+  "final": "Fairleigh Dickinson 88 - Fordham 89"
  },
  {
   "id": "rlm|401918458|spread|2729",
@@ -55194,13 +55198,17 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -15.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 69,
   "money": 69,
   "bets": 333,
   "moved": 1.0,
-  "mins": 737
+  "mins": 737,
+  "close": -17.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "Fairleigh Dickinson 88 - Fordham 89"
  },
  {
   "id": "rlm|401906796|spread|344",
@@ -55347,8 +55355,12 @@
   "opener": 140.5,
   "grp": "mid-major",
   "limit": 142.0,
-  "status": "open",
-  "gap_open": 3.9
+  "status": "L",
+  "gap_open": 3.9,
+  "close": 144.0,
+  "clv": -1.5,
+  "units": -1.0,
+  "final": "Fairleigh Dickinson 88 - Fordham 89"
  },
  {
   "id": "401921012|spread|2172",
@@ -55505,5 +55517,31 @@
   "limit": -11.5,
   "status": "open",
   "gap_open": 3.0
+ },
+ {
+  "id": "401918974|spread|2567",
+  "base": "401918974|spread|2567",
+  "flagged": "2026-12-07T21:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401918974,
+  "matchup": "UTSA @ SMU",
+  "kickoff": "2026-12-08T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2567,
+  "pick": "SMU -18.5",
+  "book": "DK",
+  "line": -18.5,
+  "odds": -112.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": 21.6,
+  "opener": -19.5,
+  "grp": "power 6",
+  "limit": -18.5,
+  "status": "open",
+  "gap_open": 2.1
  }
 ]
