@@ -15610,5 +15610,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_NYG_SEA:TD:td:00-0035250",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "NYG",
+  "pid": "00-0035250",
+  "game_id": "2026_14_NYG_SEA",
+  "week": 14,
+  "matchup": "NYG @ SEA",
+  "kickoff": "Sun Dec 13, 4:25 PM ET",
+  "pick": "Devin Singletary anytime TD",
+  "line": null,
+  "odds": 550,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.057,
+  "note": "model 21% vs FD 15%",
+  "limit": null,
+  "model_line": -9.9,
+  "flagged": "2026-12-08T18:47:37.648338-05:00",
+  "kickoff_iso": "2026-12-13T16:25:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
