@@ -10097,8 +10097,93 @@
    "odds": {}
   },
   "291026": {
-   "ts": "2026-12-06T13:17:34.348193-05:00",
-   "odds": {}
+   "ts": "2026-12-08T12:17:28.304757-05:00",
+   "odds": {
+    "amon-ra st brown": {
+     "name": "Amon-Ra St. Brown",
+     "FD": -155
+    },
+    "tony pollard": {
+     "name": "Tony Pollard",
+     "FD": -150
+    },
+    "jameson williams": {
+     "name": "Jameson Williams",
+     "FD": 130
+    },
+    "carnell tate": {
+     "name": "Carnell Tate",
+     "FD": 140
+    },
+    "sam laporta": {
+     "name": "Sam LaPorta",
+     "FD": 160
+    },
+    "elic ayomanor": {
+     "name": "Elic Ayomanor",
+     "FD": 270
+    },
+    "isaac teslaa": {
+     "name": "Isaac TeSlaa",
+     "FD": 300
+    },
+    "gunnar helm": {
+     "name": "Gunnar Helm",
+     "FD": 340
+    },
+    "cam ward": {
+     "name": "Cam Ward",
+     "FD": 440
+    },
+    "xavier restrepo": {
+     "name": "Xavier Restrepo",
+     "FD": 450
+    },
+    "calvin ridley": {
+     "name": "Calvin Ridley",
+     "FD": 550
+    },
+    "detroit defense": {
+     "name": "Detroit Defense",
+     "FD": 550
+    },
+    "brock wright": {
+     "name": "Brock Wright",
+     "FD": 650
+    },
+    "daniel bellinger": {
+     "name": "Daniel Bellinger",
+     "FD": 650
+    },
+    "tennessee defense": {
+     "name": "Tennessee Defense",
+     "FD": 700
+    },
+    "tyler conklin": {
+     "name": "Tyler Conklin",
+     "FD": 900
+    },
+    "jared goff": {
+     "name": "Jared Goff",
+     "FD": 950
+    },
+    "nicholas singleton": {
+     "name": "Nicholas Singleton",
+     "FD": 1000
+    },
+    "tay martin": {
+     "name": "Tay Martin",
+     "FD": 1600
+    },
+    "julius chestnut": {
+     "name": "Julius Chestnut",
+     "FD": 1900
+    },
+    "david martin-robinson": {
+     "name": "David Martin-Robinson",
+     "FD": 2700
+    }
+   }
   },
   "291031": {
    "ts": "2026-12-06T16:17:36.017313-05:00",
