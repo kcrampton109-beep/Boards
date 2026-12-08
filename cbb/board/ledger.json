@@ -55441,8 +55441,12 @@
   "opener": 139.5,
   "grp": "power 6",
   "limit": 137.0,
-  "status": "open",
-  "gap_open": 3.9
+  "status": "L",
+  "gap_open": 3.9,
+  "close": 135.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Alabama State 45 - Oklahoma 86"
  },
  {
   "id": "401928815|total|over|TOTAL",
