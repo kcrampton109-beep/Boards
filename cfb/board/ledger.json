@@ -22129,5 +22129,28 @@
   "grp": "FBS",
   "limit": -6.0,
   "status": "open"
+ },
+ {
+  "id": "401874409|spread|home|m",
+  "base": "401874409|spread|home|m",
+  "flagged": "2026-12-08T15:37-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874409,
+  "matchup": "Delaware vs Miami (OH)",
+  "kickoff": "2026-12-22 13:30:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "pick": "Miami (OH) +3",
+  "book": "DK",
+  "line": 3.0,
+  "odds": -115.0,
+  "stake": 0.5,
+  "edge": 7.8,
+  "model": -4.8,
+  "grp": "FBS",
+  "limit": 0.5,
+  "status": "open"
  }
 ]
