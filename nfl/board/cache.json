@@ -10125,59 +10125,59 @@
    "odds": {}
   },
   "291026": {
-   "ts": "2026-12-08T12:17:28.304757-05:00",
+   "ts": "2026-12-08T15:17:42.464328-05:00",
    "odds": {
-    "amon-ra st brown": {
-     "name": "Amon-Ra St. Brown",
-     "FD": -155
+    "jahmyr gibbs": {
+     "name": "Jahmyr Gibbs",
+     "FD": -600
     },
     "tony pollard": {
      "name": "Tony Pollard",
      "FD": -150
     },
-    "jameson williams": {
-     "name": "Jameson Williams",
-     "FD": 130
+    "amon-ra st brown": {
+     "name": "Amon-Ra St. Brown",
+     "FD": -140
     },
     "carnell tate": {
      "name": "Carnell Tate",
+     "FD": 135
+    },
+    "jameson williams": {
+     "name": "Jameson Williams",
      "FD": 140
     },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 160
+     "FD": 175
     },
     "elic ayomanor": {
      "name": "Elic Ayomanor",
-     "FD": 270
+     "FD": 260
     },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
-     "FD": 300
+     "FD": 330
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
-     "FD": 340
-    },
-    "cam ward": {
-     "name": "Cam Ward",
-     "FD": 440
+     "FD": 330
     },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
-     "FD": 450
+     "FD": 410
+    },
+    "cam ward": {
+     "name": "Cam Ward",
+     "FD": 480
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
-     "FD": 550
+     "FD": 500
     },
     "detroit defense": {
      "name": "Detroit Defense",
      "FD": 550
-    },
-    "brock wright": {
-     "name": "Brock Wright",
-     "FD": 650
     },
     "daniel bellinger": {
      "name": "Daniel Bellinger",
@@ -10187,28 +10187,40 @@
      "name": "Tennessee Defense",
      "FD": 700
     },
-    "tyler conklin": {
-     "name": "Tyler Conklin",
-     "FD": 900
+    "brock wright": {
+     "name": "Brock Wright",
+     "FD": 750
     },
     "jared goff": {
      "name": "Jared Goff",
      "FD": 950
     },
+    "tyler conklin": {
+     "name": "Tyler Conklin",
+     "FD": 950
+    },
     "nicholas singleton": {
      "name": "Nicholas Singleton",
-     "FD": 1000
+     "FD": 1100
     },
     "tay martin": {
      "name": "Tay Martin",
      "FD": 1600
     },
-    "julius chestnut": {
-     "name": "Julius Chestnut",
+    "deandre carter": {
+     "name": "DeAndre Carter",
+     "FD": 1600
+    },
+    "kylen granson": {
+     "name": "Kylen Granson",
      "FD": 1900
     },
     "david martin-robinson": {
      "name": "David Martin-Robinson",
+     "FD": 1900
+    },
+    "julius chestnut": {
+     "name": "Julius Chestnut",
      "FD": 2700
     }
    }
