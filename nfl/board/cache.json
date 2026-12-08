@@ -9980,8 +9980,97 @@
    "odds": {}
   },
   "291034": {
-   "ts": "2026-12-06T13:17:34.348193-05:00",
-   "odds": {}
+   "ts": "2026-12-07T21:47:39.222333-05:00",
+   "odds": {
+    "kenneth walker": {
+     "name": "Kenneth Walker III",
+     "FD": -175
+    },
+    "jamarr chase": {
+     "name": "Ja'Marr Chase",
+     "FD": -110
+    },
+    "tee higgins": {
+     "name": "Tee Higgins",
+     "FD": 155
+    },
+    "chase brown": {
+     "name": "Chase Brown",
+     "FD": 180
+    },
+    "rashee rice": {
+     "name": "Rashee Rice",
+     "FD": 200
+    },
+    "travis kelce": {
+     "name": "Travis Kelce",
+     "FD": 210
+    },
+    "samaje perine": {
+     "name": "Samaje Perine",
+     "FD": 230
+    },
+    "josh downs": {
+     "name": "Josh Downs",
+     "FD": 250
+    },
+    "emmett johnson": {
+     "name": "Emmett Johnson",
+     "FD": 280
+    },
+    "mike gesicki": {
+     "name": "Mike Gesicki",
+     "FD": 290
+    },
+    "xavier worthy": {
+     "name": "Xavier Worthy",
+     "FD": 360
+    },
+    "patrick mahomes": {
+     "name": "Patrick Mahomes",
+     "FD": 600
+    },
+    "cincinnati defense": {
+     "name": "Cincinnati Defense",
+     "FD": 700
+    },
+    "kansas city defense": {
+     "name": "Kansas City Defense",
+     "FD": 700
+    },
+    "noah gray": {
+     "name": "Noah Gray",
+     "FD": 700
+    },
+    "drew sample": {
+     "name": "Drew Sample",
+     "FD": 700
+    },
+    "joe burrow": {
+     "name": "Joe Burrow",
+     "FD": 750
+    },
+    "cyrus allen": {
+     "name": "Cyrus Allen",
+     "FD": 1000
+    },
+    "andrew armstrong": {
+     "name": "Andrew Armstrong",
+     "FD": 1800
+    },
+    "jake briningstool": {
+     "name": "Jake Briningstool",
+     "FD": 2200
+    },
+    "brashard smith": {
+     "name": "Brashard Smith",
+     "FD": 2200
+    },
+    "tahj brooks": {
+     "name": "Tahj Brooks",
+     "FD": 3500
+    }
+   }
   },
   "291028": {
    "ts": "2026-12-06T13:17:34.348193-05:00",
