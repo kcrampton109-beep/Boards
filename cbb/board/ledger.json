@@ -56157,5 +56157,31 @@
   "limit": -10.0,
   "status": "open",
   "gap_open": 2.9
+ },
+ {
+  "id": "401926108|total|over",
+  "base": "401926108|total|over",
+  "flagged": "2026-12-08T17:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401926108,
+  "matchup": "Presbyterian @ East Tennessee State",
+  "kickoff": "2026-12-08T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 132.5",
+  "book": "MGM",
+  "line": 132.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.2,
+  "model": 137.7,
+  "opener": 138.5,
+  "grp": "low-major",
+  "limit": 132.5,
+  "status": "open",
+  "gap_open": -0.8
  }
 ]
