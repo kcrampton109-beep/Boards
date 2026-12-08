@@ -9855,7 +9855,7 @@
    }
   },
   "291022": {
-   "ts": "2026-12-08T03:47:40.651770-05:00",
+   "ts": "2026-12-08T07:17:39.138295-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
@@ -9905,12 +9905,12 @@
      "name": "Minnesota Defense",
      "FD": 650
     },
-    "tai felton": {
-     "name": "Tai Felton",
-     "FD": 700
-    },
     "tommy devito": {
      "name": "Tommy DeVito",
+     "FD": 650
+    },
+    "tai felton": {
+     "name": "Tai Felton",
      "FD": 700
     },
     "corey kiner": {
@@ -10105,7 +10105,7 @@
    "odds": {}
   },
   "291032": {
-   "ts": "2026-12-08T03:47:40.651770-05:00",
+   "ts": "2026-12-08T07:17:39.138295-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
@@ -10230,7 +10230,7 @@
    "odds": {}
   },
   "291035": {
-   "ts": "2026-12-08T03:47:40.651770-05:00",
+   "ts": "2026-12-08T07:17:39.138295-05:00",
    "odds": {
     "josh allen": {
      "name": "Josh Allen",
@@ -10258,7 +10258,7 @@
     },
     "tucker kraft": {
      "name": "Tucker Kraft",
-     "FD": 240
+     "FD": 230
     },
     "dalton kincaid": {
      "name": "Dalton Kincaid",
@@ -10276,16 +10276,16 @@
      "name": "Keon Coleman",
      "FD": 600
     },
-    "dawson knox": {
-     "name": "Dawson Knox",
-     "FD": 600
-    },
     "tyrell shavers": {
      "name": "Tyrell Shavers",
      "FD": 600
     },
     "ty johnson": {
      "name": "Ty Johnson",
+     "FD": 650
+    },
+    "dawson knox": {
+     "name": "Dawson Knox",
      "FD": 650
     },
     "kaleb johnson": {
@@ -10314,11 +10314,11 @@
     },
     "jordan love": {
      "name": "Jordan Love",
-     "FD": 1000
+     "FD": 1100
     },
     "skyler bell": {
      "name": "Skyler Bell",
-     "FD": 1200
+     "FD": 1300
     },
     "mark redman": {
      "name": "Mark Redman",
@@ -10326,18 +10326,18 @@
     },
     "jackson hawes": {
      "name": "Jackson Hawes",
-     "FD": 1800
-    },
-    "ray davis": {
-     "name": "Ray Davis",
-     "FD": 2000
+     "FD": 1900
     },
     "j michael sturdivant": {
      "name": "J. Michael Sturdivant",
-     "FD": 2200
+     "FD": 2000
     },
     "skyy moore": {
      "name": "Skyy Moore",
+     "FD": 2000
+    },
+    "ray davis": {
+     "name": "Ray Davis",
      "FD": 2200
     },
     "jonnu smith": {
@@ -10350,7 +10350,7 @@
     },
     "keleki latu": {
      "name": "Keleki Latu",
-     "FD": 3500
+     "FD": 3000
     }
    }
   },
