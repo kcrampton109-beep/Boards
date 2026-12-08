@@ -10125,7 +10125,7 @@
    "odds": {}
   },
   "291026": {
-   "ts": "2026-12-08T15:17:42.464328-05:00",
+   "ts": "2026-12-08T18:18:03.522008-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -10149,23 +10149,23 @@
     },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 175
+     "FD": 170
     },
     "elic ayomanor": {
      "name": "Elic Ayomanor",
      "FD": 260
     },
+    "gunnar helm": {
+     "name": "Gunnar Helm",
+     "FD": 320
+    },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
      "FD": 330
     },
-    "gunnar helm": {
-     "name": "Gunnar Helm",
-     "FD": 330
-    },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
-     "FD": 410
+     "FD": 400
     },
     "cam ward": {
      "name": "Cam Ward",
@@ -10183,21 +10183,21 @@
      "name": "Daniel Bellinger",
      "FD": 650
     },
+    "brock wright": {
+     "name": "Brock Wright",
+     "FD": 700
+    },
     "tennessee defense": {
      "name": "Tennessee Defense",
      "FD": 700
     },
-    "brock wright": {
-     "name": "Brock Wright",
-     "FD": 750
-    },
-    "jared goff": {
-     "name": "Jared Goff",
-     "FD": 950
-    },
     "tyler conklin": {
      "name": "Tyler Conklin",
      "FD": 950
+    },
+    "jared goff": {
+     "name": "Jared Goff",
+     "FD": 1000
     },
     "nicholas singleton": {
      "name": "Nicholas Singleton",
@@ -10213,15 +10213,15 @@
     },
     "kylen granson": {
      "name": "Kylen Granson",
-     "FD": 1900
+     "FD": 2000
     },
     "david martin-robinson": {
      "name": "David Martin-Robinson",
-     "FD": 1900
+     "FD": 2000
     },
     "julius chestnut": {
      "name": "Julius Chestnut",
-     "FD": 2700
+     "FD": 2500
     }
    }
   },

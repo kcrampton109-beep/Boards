@@ -15582,5 +15582,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_IND_PHI:RLM:spread:away",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team": "IND",
+  "pid": null,
+  "game_id": "2026_14_IND_PHI",
+  "week": 14,
+  "matchup": "IND @ PHI",
+  "kickoff": "Sun Dec 13, 1:00 PM ET",
+  "pick": "IND +3",
+  "line": 3,
+  "odds": -117,
+  "book": "DK",
+  "stake": 1.0,
+  "edge": null,
+  "note": "65% of bets on PHI, line moved -3.5 \u2192 -2.5",
+  "limit": null,
+  "model_line": -1.9,
+  "flagged": "2026-12-08T18:18:03.522008-05:00",
+  "kickoff_iso": "2026-12-13T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
