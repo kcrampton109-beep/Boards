@@ -10125,7 +10125,7 @@
    "odds": {}
   },
   "291026": {
-   "ts": "2026-12-08T18:18:03.522008-05:00",
+   "ts": "2026-12-08T21:47:39.018847-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -10133,7 +10133,7 @@
     },
     "tony pollard": {
      "name": "Tony Pollard",
-     "FD": -150
+     "FD": -145
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
@@ -10155,17 +10155,17 @@
      "name": "Elic Ayomanor",
      "FD": 260
     },
-    "gunnar helm": {
-     "name": "Gunnar Helm",
-     "FD": 320
-    },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
      "FD": 330
     },
+    "gunnar helm": {
+     "name": "Gunnar Helm",
+     "FD": 330
+    },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
-     "FD": 400
+     "FD": 420
     },
     "cam ward": {
      "name": "Cam Ward",
@@ -10351,7 +10351,7 @@
    }
   },
   "291033": {
-   "ts": "2026-12-08T18:47:37.648338-05:00",
+   "ts": "2026-12-08T21:47:39.018847-05:00",
    "odds": {
     "zach charbonnet": {
      "name": "Zach Charbonnet",
@@ -10371,34 +10371,30 @@
     },
     "malik nabers": {
      "name": "Malik Nabers",
-     "FD": 270
+     "FD": 280
     },
     "isaiah likely": {
      "name": "Isaiah Likely",
-     "FD": 290
+     "FD": 300
     },
     "rashid shaheed": {
      "name": "Rashid Shaheed",
-     "FD": 350
-    },
-    "jameis winston": {
-     "name": "Jameis Winston",
-     "FD": 430
+     "FD": 370
     },
     "cooper kupp": {
      "name": "Cooper Kupp",
      "FD": 430
     },
+    "jameis winston": {
+     "name": "Jameis Winston",
+     "FD": 440
+    },
     "malachi fields": {
      "name": "Malachi Fields",
-     "FD": 460
+     "FD": 480
     },
     "devin singletary": {
      "name": "Devin Singletary",
-     "FD": 550
-    },
-    "ny giants defense": {
-     "name": "NY Giants Defense",
      "FD": 550
     },
     "tyrone tracy": {
@@ -10409,13 +10405,17 @@
      "name": "Emanuel Wilson",
      "FD": 550
     },
+    "ny giants defense": {
+     "name": "NY Giants Defense",
+     "FD": 600
+    },
     "seattle defense": {
      "name": "Seattle Defense",
-     "FD": 750
+     "FD": 800
     },
     "darnell mooney": {
      "name": "Darnell Mooney",
-     "FD": 900
+     "FD": 1000
     },
     "jj mccarthy": {
      "name": "J.J McCarthy",
@@ -10431,11 +10431,11 @@
     },
     "theo johnson": {
      "name": "Theo Johnson",
-     "FD": 1400
+     "FD": 1500
     },
     "thomas fidone": {
      "name": "Thomas Fidone II",
-     "FD": 1400
+     "FD": 1500
     },
     "xavier gipson": {
      "name": "Xavier Gipson",
@@ -10447,11 +10447,11 @@
     },
     "eric saubert": {
      "name": "Eric Saubert",
-     "FD": 2200
+     "FD": 2000
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
-     "FD": 3000
+     "FD": 3300
     },
     "chris manhertz": {
      "name": "Chris Manhertz",
@@ -10467,7 +10467,7 @@
     },
     "brady russell": {
      "name": "Brady Russell",
-     "FD": 5500
+     "FD": 6000
     }
    }
   },

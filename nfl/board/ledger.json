@@ -15666,5 +15666,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_TB_BAL:RLM:spread:home",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team": "BAL",
+  "pid": null,
+  "game_id": "2026_14_TB_BAL",
+  "week": 14,
+  "matchup": "TB @ BAL",
+  "kickoff": "Sun Dec 13, 1:00 PM ET",
+  "pick": "BAL -2.5",
+  "line": -2.5,
+  "odds": -105,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "57% of bets on TB, line moved +1.5 \u2192 +2.5 for TB",
+  "limit": null,
+  "model_line": -0.8,
+  "flagged": "2026-12-08T21:47:39.018847-05:00",
+  "kickoff_iso": "2026-12-13T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
