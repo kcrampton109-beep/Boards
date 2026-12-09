@@ -15638,5 +15638,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_IND_PHI:TEASER:teaser:away",
+  "tier": "TEASER",
+  "market": "teaser",
+  "side": "away",
+  "team": "IND",
+  "pid": null,
+  "game_id": "2026_14_IND_PHI",
+  "week": 14,
+  "matchup": "IND @ PHI",
+  "kickoff": "Sun Dec 13, 1:00 PM ET",
+  "pick": "IND +2.5 \u2192 +8.5",
+  "line": 2.5,
+  "odds": -120,
+  "book": "DK",
+  "stake": 1.0,
+  "edge": null,
+  "note": "total 41.5",
+  "limit": null,
+  "model_line": -1.9,
+  "flagged": "2026-12-08T20:17:39.988316-05:00",
+  "kickoff_iso": "2026-12-13T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
