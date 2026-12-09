@@ -57208,5 +57208,31 @@
   "limit": -17.5,
   "status": "open",
   "gap_open": 0.3
+ },
+ {
+  "id": "401921886|total|over",
+  "base": "401921886|total|over",
+  "flagged": "2026-12-09T17:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401921886,
+  "matchup": "Michigan State @ Maryland",
+  "kickoff": "2026-12-09T20:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 142.5",
+  "book": "FD",
+  "line": 142.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.1,
+  "model": 147.6,
+  "opener": 143.5,
+  "grp": "power 6",
+  "limit": 142.5,
+  "status": "open",
+  "gap_open": 4.1
  }
 ]
