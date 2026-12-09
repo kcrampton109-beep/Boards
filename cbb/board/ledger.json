@@ -55561,8 +55561,12 @@
   "opener": -19.5,
   "grp": "power 6",
   "limit": -18.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": -34.0,
+  "clv": 15.5,
+  "units": 0.893,
+  "final": "UTSA 46 - SMU 103"
  },
  {
   "id": "401921806|spread|96",
@@ -55682,13 +55686,17 @@
   "opener": 8.5,
   "grp": "power 6",
   "limit": 8.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 72,
   "money": 73,
   "bets": 686,
   "moved": 1.0,
-  "mins": 918
+  "mins": 918,
+  "close": 26.5,
+  "clv": -18.0,
+  "units": -1.0,
+  "final": "Nebraska 98 - Penn State 69"
  },
  {
   "id": "rlm|401909539|spread|2507",
@@ -56376,5 +56384,31 @@
   "limit": 132.5,
   "status": "open",
   "gap_open": 4.1
+ },
+ {
+  "id": "401927384|spread|2029",
+  "base": "401927384|spread|2029",
+  "flagged": "2026-12-08T22:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401927384,
+  "matchup": "Arkansas-Pine Bluff @ Murray State",
+  "kickoff": "2026-12-09T20:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2029,
+  "pick": "Arkansas-Pine Bluff +44.5",
+  "book": "MGM",
+  "line": 44.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": -40.9,
+  "opener": 44.5,
+  "grp": "mid-major",
+  "limit": 44.0,
+  "status": "open",
+  "gap_open": 3.6
  }
 ]
