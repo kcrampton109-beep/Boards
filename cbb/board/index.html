@@ -160,7 +160,7 @@ const TIER = {
   TOTAL: { name: "Totals 6+", code: "T", note: "December on: the corrected total differs from the best book total by 6+ points. Backtest: CLV +2.86, beat the close 79%, 57.6%, +9.9% ROI." },
   SPREAD_LEAN: { name: "Spreads 3-4", code: "s", note: "December on, a gap of 3 to 4 points. Backtest (all gaps 3+): CLV +1.40, beat the close 71%, 57.6%, +9.8% ROI (+11.6 / +7.2 / +10.4)." },
   TOTAL_LEAN: { name: "Totals 5-6", code: "t", note: "December on, a gap of 5 to 6 points. Backtest (all gaps 5+): CLV +2.42, beat the close 76%, 56.3%, +7.5% ROI (+3.6 / +7.1 / +11.2)." },
-  RLM: { name: "RLM 65-79% (1u)", code: "L", note: "65-79% of tickets on one side and the DK / FD / BetMGM line moved 1+ point the other way from the opener: backs the other side at the best price when the signal fires. 1 unit. Backtest at that price 51.9% (about break-even)." },
+  RLM: { name: "RLM 65-79% (0.5u)", code: "L", note: "65-79% of tickets on one side and the DK / FD / BetMGM line moved 1+ point the other way from the opener: backs the other side at the best price when the signal fires. Half a unit since Dec 9 (1u before): backtest at that price 51.9%, about break-even." },
   RLM_80: { name: "RLM 80-89% (2u)", code: "X", note: "80-89% of tickets on one side, line moved 1+ the other way. 2 units since Dec 9 (before that this tier held every 80%+ play at 1u). Backtest at the price when it fires 54.7%." },
   RLM_90: { name: "RLM 90%+ (3u)", code: "N", note: "90%+ of tickets on one side, line moved 1+ the other way. 3 units. Backtest at the price when it fires 57.0%, and the only band that also won at the closing number (53.7%)." },
   RLM_T: { name: "RLM totals (stopped)", code: "U", note: "Stopped Nov 23 (owner's call) after 145-167, -34.5u: the total kept moving the RLM way after the signal (CLV +0.6) but the plays still lost. Logged Nov 9-23; no new plays." },
@@ -207,7 +207,7 @@ async function load() {
 // ---------------------------------------------------------------- RLM tab (Dec 9 2026, owner's request)
 function renderRLM(S, games, plays, full) {
   const R = S.rules || {}, BT = (S.backtest || {}).rlm_bands || [];
-  const U = R.rlm_units || { RLM: 1, RLM_80: 2, RLM_90: 3 };
+  const U = R.rlm_units || { RLM: 0.5, RLM_80: 2, RLM_90: 3 };
   const FROM = R.rlm_ladder_from || "9999";
   const TOP = R.rlm_top || 90, MID = R.rlm_strict || 80, LOW = R.rlm_tickets || 65;
   const band = t => t >= TOP ? "RLM_90" : t >= MID ? "RLM_80" : "RLM";
@@ -274,11 +274,30 @@ function renderRLM(S, games, plays, full) {
         return tile(`${BANDN[k]} of tickets · ${U[k]}u`, wl(r), `win ${winp(r)} · flat 1u ${sgn(r.u1, 1)}u`, `at ${U[k]}u: ${um(r.uL)}`); }).join("")
     + tile("RLM totals (stopped Nov 23)", wl(tt), um(tt.u), "no new plays");
 
-  // ladder table: backtest + live by band
-  const ladder = RLMS.map(k => { const b = BT.find(x => x.tier === k) || {}, r = rec(sp.filter(e => band(e.tix) === k));
-    return `<tr><td><b>${esc(BANDN[k])}</b></td><td class="r hl"><b>${U[k]}u</b></td><td class="r">${esc(b.fire || "–")}</td><td class="r"><b>${b.fire_win ?? "–"}%</b></td>
-      <td class="r ${cls(b.fire_roi)}">${b.fire_roi == null ? "–" : sgn(b.fire_roi, 1) + "%"}</td><td class="r">${esc(b.close || "–")}</td><td class="r">${b.close_win ?? "–"}%</td>
-      <td class="r">${(b.seasons || []).map(v => v + "%").join(" / ")}</td><td class="r">${wl(r)}</td><td class="r">${winp(r)}</td><td class="r ${cls(r.u1)}">${sgn(r.u1, 1)}u</td></tr>`; }).join("");
+  // ladder table: backtest (at -110) and live, in units at the current unit sizes
+  const W110 = 100 / 110;
+  const bt = (k, kind, season) => { const b = BT.find(x => x.tier === k) || {}, c = (season ? (b.seasons || {})[season] || {} : b)[kind];
+    if (!Array.isArray(c)) return null; const [w, l, p] = c; return { w, l, p, u1: w * W110 - l, u: (w * W110 - l) * U[k], risk: (w + l + p) * U[k] }; };
+  const wlpTxt = r => r ? `${r.w}-${r.l}${r.p ? "-" + r.p : ""}` : "–";
+  const pctTxt = r => r && r.w + r.l ? (100 * r.w / (r.w + r.l)).toFixed(1) + "%" : "–";
+  const uCell = u => u == null ? `<td class="r">–</td><td class="r">–</td>` : `<td class="r ${cls(u)}"><b>${sgn(u, 1)}u</b></td><td class="r ${cls(u)}">${usd(u)}</td>`;
+  const liveB = k => { const r = rec(sp.filter(e => band(e.tix) === k)); return { w: r.w, l: r.l, p: r.p, u: r.uL, u1: r.u1 }; };
+  const sum = (rs, f) => rs.reduce((a, r) => a + (r ? f(r) : 0), 0);
+  const ladder = RLMS.slice().reverse().map(k => { const f = bt(k, "fire"), c = bt(k, "close"), lv = liveB(k);
+    return `<tr><td><b>${esc(BANDN[k])}</b></td><td class="r hl"><b>${U[k]}u</b></td>
+      <td class="r">${wlpTxt(f)}</td><td class="r">${pctTxt(f)}</td>${uCell(f && f.u)}
+      <td class="r">${wlpTxt(c)}</td><td class="r">${pctTxt(c)}</td>${uCell(c && c.u)}
+      <td class="r">${wlpTxt(lv)}</td><td class="r">${pctTxt(lv)}</td>${uCell(lv.u)}</tr>`; }).join("");
+  const F = RLMS.map(k => bt(k, "fire")), C = RLMS.map(k => bt(k, "close")), LV = RLMS.map(liveB);
+  const totOf = (rs, key) => ({ w: sum(rs, r => r.w), l: sum(rs, r => r.l), p: sum(rs, r => r.p), u: sum(rs, r => r[key]) });
+  const totRow = (lab, key, unitTxt) => { const f = totOf(F, key), c = totOf(C, key), lv = totOf(LV, key);
+    return `<tr><td><b>${lab}</b></td><td class="r">${unitTxt}</td><td class="r">${wlpTxt(f)}</td><td class="r">${pctTxt(f)}</td>${uCell(f.u)}
+      <td class="r">${wlpTxt(c)}</td><td class="r">${pctTxt(c)}</td>${uCell(c.u)}<td class="r">${wlpTxt(lv)}</td><td class="r">${pctTxt(lv)}</td>${uCell(lv.u)}</tr>`; };
+  const ladderTot = totRow("All bands, these sizes", "u", "") + totRow("Same plays, flat 1u", "u1", "1u");
+  const seasons = [["2023", "2023-24"], ["2024", "2024-25"], ["2025", "2025-26"]].map(([s, lab]) => {
+    const f = RLMS.map(k => bt(k, "fire", s)), c = RLMS.map(k => bt(k, "close", s));
+    const fu = sum(f, r => r.u), cu = sum(c, r => r.u), f1 = sum(f, r => r.u1);
+    return `<tr><td>${lab}</td><td class="r">${sum(f, r => r.w + r.l + r.p).toLocaleString()}</td>${uCell(fu)}${uCell(cu)}<td class="r ${cls(f1)}">${sgn(f1, 1)}u</td></tr>`; }).join("");
 
   // results calendar (shared ../track.js): RLM only, bands by the ticket share when the play fired
   const rows = sp.concat(tot).filter(e => e.status !== "void").map(e => ({ id: e.id, date: etDate(e.kickoff), kickoff: etTxt(e.kickoff), sortKey: String(e.kickoff),
@@ -302,14 +321,17 @@ function renderRLM(S, games, plays, full) {
   document.getElementById("p-rlm").innerHTML = `<div class="rlm-intro">
       <h2>Reverse line movement</h2>
       <p><b>The signal:</b> at least ${LOW}% of the bets (tickets) are on one team, but the DraftKings / FanDuel / BetMGM line has moved ${R.rlm_move || 1}+ point toward the other team since it opened. The board takes the other team at the best of the three books the moment that shows up (checked every 30 minutes) and sends a phone alert.</p>
-      <p><b>Units:</b> the heavier the public side, the more often the other team covered at that price in 2023-26, so the units go up with it: ${BANDN.RLM} 1u, ${BANDN.RLM_80} 2u, ${BANDN.RLM_90} 3u. If the share later climbs into a higher band, the play is topped up to that band's units at the new price (another alert). Judged on the record at the price when it fired, not on closing-line value.</p>
+      <p><b>Units:</b> the heavier the public side, the more often the other team covered at that price in 2023-26, so the units go up with it: ${RLMS.slice().reverse().map(k => `${BANDN[k]} ${U[k]}u`).join(", ")}. If the share later climbs into a higher band, the play is topped up to that band's units at the new price (another alert). Judged on the record at the price when it fired, not on closing-line value.</p>
     </div>
     <div class="records">${tiles}</div>
     <div class="group"><div class="group-head"><h2>Open RLM plays</h2><span class="muted num">${n}</span></div>
       ${n ? `<div class="cards">${groups.map(rcard).join("")}${notLogged.map(pending).join("")}</div>` : `<div class="muted">None right now. Alerts go to your phone the moment one fires.</div>`}</div>
-    <div class="group"><div class="group-head"><h2>Unit ladder</h2><p>Backtest: 2023-24 to 2025-26 spreads, at -110. "When it fires" grades at the number when the move first reached 1 point (the best case: past games only keep the opener, the close and the ticket share at tip); "at the close" at the closing number (the worst case). Live: every RLM spread logged since Nov 9, by the ticket share when it fired, at 1 unit each.</p></div>
-      <div class="tbl"><table><thead><tr><th>Tickets on the public side</th><th class="r">Units</th><th class="r">Backtest W-L</th><th class="r">Win %</th><th class="r">ROI</th><th class="r">At the close</th><th class="r">Win %</th><th class="r">By season (fires)</th><th class="r">Live W-L</th><th class="r">Live win %</th><th class="r">Live units (1u)</th></tr></thead>
-      <tbody>${ladder}</tbody></table></div>
+    <div class="group"><div class="group-head"><h2>Unit ladder</h2><p>Backtest: 2023-24 to 2025-26 spreads, at -110. "When it fires" grades at the number when the move first reached 1 point (the best case: past games only keep the opener, the close and the ticket share at tip); "at the close" at the closing number (the worst case). Units and $ use each band's current size ($${UNIT} a unit); live plays logged before the sizes existed are counted at them too, by the ticket share when they fired.</p></div>
+      <div class="tbl"><table><thead><tr><th rowspan="2">Tickets on the public side</th><th class="r" rowspan="2">Units</th><th colspan="4">Backtest, bet when it fires</th><th colspan="4">Backtest, bet at the close</th><th colspan="4">Live since Nov 9 (when it fired)</th></tr>
+        <tr><th class="r">W-L</th><th class="r">Win %</th><th class="r">Units</th><th class="r">$</th><th class="r">W-L</th><th class="r">Win %</th><th class="r">Units</th><th class="r">$</th><th class="r">W-L</th><th class="r">Win %</th><th class="r">Units</th><th class="r">$</th></tr></thead>
+      <tbody>${ladder}${ladderTot}</tbody></table></div>
+      <div class="tbl"><table><thead><tr><th>Backtest by season, these sizes</th><th class="r">Plays</th><th class="r">Units (fires)</th><th class="r">$ (fires)</th><th class="r">Units (close)</th><th class="r">$ (close)</th><th class="r">Flat 1u (fires)</th></tr></thead>
+      <tbody>${seasons}</tbody></table></div>
       <p class="muted" style="margin:0">Break-even at -110 is 52.4%. Move size didn't matter once the line had moved 1+ point; money share, the CBB model agreeing, home/away and conference didn't help either. Totals RLM lost (stopped Nov 23).</p></div>
     <div class="group"><div class="group-head"><h2>Results</h2></div><div id="rlm-results"></div></div>
     <div class="group"><div class="group-head"><h2>Recent RLM spreads</h2><p>Tickets and money are the public side's shares when the play fired; units won include the stake.</p></div>
@@ -495,7 +517,7 @@ function render(S) {
       <li>Spread gaps of ${R.max_spread}+ and total gaps of ${R.max_total}+ are not logged (usually news the model can't see). No prices worse than ${R.worst_odds}. A book ${R.stale_spread}+ points off the market (spread) or ${R.stale_total}+ (total) is ignored as stale.</li>
       <li>A play logged in a lower tier that later clears a higher one is logged again at the new price.</li>
       <li>Opener rule (since Nov 18): a model play keeps its tier only if the gap also clears it against Action's opener (DraftKings' first number 89% of the time); otherwise it logs as a Late gap.</li>
-      <li>RLM (its own tab, phone alerts since Dec 9): ${R.rlm_tickets}%+ of tickets on one side (at least ${R.rlm_min_bets} bets counted) and the DK / FD / BetMGM line moved ${R.rlm_move}+ point the other way from the opener. Units by the ticket share when it fires: ${R.rlm_tickets}-${R.rlm_strict - 1}% 1u, ${R.rlm_strict}-${R.rlm_top - 1}% 2u, ${R.rlm_top}%+ 3u. Tracked separately from the model's plays.</li></ul>
+      <li>RLM (its own tab, phone alerts since Dec 9): ${R.rlm_tickets}%+ of tickets on one side (at least ${R.rlm_min_bets} bets counted) and the DK / FD / BetMGM line moved ${R.rlm_move}+ point the other way from the opener. Units by the ticket share when it fires: ${R.rlm_tickets}-${R.rlm_strict - 1}% ${(R.rlm_units || {}).RLM ?? 0.5}u, ${R.rlm_strict}-${R.rlm_top - 1}% ${(R.rlm_units || {}).RLM_80 ?? 2}u, ${R.rlm_top}%+ ${(R.rlm_units || {}).RLM_90 ?? 3}u. Tracked separately from the model's plays.</li></ul>
     <h2>What the backtest found (corrected model, 2023-24 to 2025-26, research/EDGE.md)</h2>
     <ul><li>${esc(B.spread)}</li><li>${esc(B.total)}</li><li>${esc(B.nov)}</li><li>${esc(B.rlm)}</li><li>${esc(B.opener)}</li></ul>
     <p>${esc(B.caveat)}</p>

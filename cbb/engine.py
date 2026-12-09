@@ -50,7 +50,9 @@ RULES = dict(spread_lean=3.0, spread=4.0, total_lean=5.0, total=6.0,
              # the price when it fired, not CLV). research/rlm2.py, 2023-26 at that price: 65-79% of tickets 51.9%,
              # 80-89% 54.7%, 90%+ 57.0% (the only band that also won at the close). A play that later climbs a band is
              # topped up to the new band's units at the then-current price. Plays logged before rlm_ladder_from stay 1u.
-             rlm_units={"RLM": 1.0, "RLM_80": 2.0, "RLM_90": 3.0}, rlm_ladder_from="2026-12-09T10:00",
+             # Dec 9 PM (owner: "do what is recommended"): 65-79% halved to 0.5u, since its backtest is break-even (51.9%,
+             # -0.9% ROI at the fire price); still alerted and tracked. 1u entries logged earlier stay as logged.
+             rlm_units={"RLM": 0.5, "RLM_80": 2.0, "RLM_90": 3.0}, rlm_ladder_from="2026-12-09T10:00",
              rlm_alert_from="2026-12-09T00:00",   # phone alerts (sync_prep.py): open plays from this time on
              # Nov 18 2026 (owner's call, research/season.py): a model play keeps its tier only if the gap also holds against
              # Action's opener (= DK's first number 89% of the time); one that clears only after the line moved is LATE
@@ -58,7 +60,7 @@ RULES = dict(spread_lean=3.0, spread=4.0, total_lean=5.0, total=6.0,
 TIERS = {
     "SPREAD": "Spread 4+", "SPREAD_LEAN": "Spread 3-4", "TOTAL": "Total 6+", "TOTAL_LEAN": "Total 5-6",
     "NOV_FAV": "Nov favourites 4+", "NOV_OVER": "Nov overs 5+", "NOV": "November research",
-    "RLM": "RLM 65-79% (1u)", "RLM_80": "RLM 80-89% (2u)", "RLM_90": "RLM 90%+ (3u)", "RLM_T": "RLM totals", "LATE": "Late gaps",
+    "RLM": "RLM 65-79% (0.5u)", "RLM_80": "RLM 80-89% (2u)", "RLM_90": "RLM 90%+ (3u)", "RLM_T": "RLM totals", "LATE": "Late gaps",
 }
 TIER_RANK = {"NOV": 1, "SPREAD_LEAN": 1, "TOTAL_LEAN": 1, "SPREAD": 2, "TOTAL": 2, "NOV_FAV": 2, "NOV_OVER": 2, "RLM": 1, "RLM_T": 1,
              "RLM_80": 2, "RLM_90": 3, "LATE": 0}
@@ -70,9 +72,13 @@ BACKTEST = {   # corrected blend, against the opener at -110, 2023-24 / 2024-25 
     "total": "Totals, December-March: gap 5+ CLV +2.42, beat the close 76%, 56.3% ATS, +7.5% ROI (+3.6 / +7.1 / +11.2, about 2 a day); gap 6+ +9.9% ROI",
     "nov": "November: favourites at a spread gap of 4+ (+7.7% ROI; CLV +1.32, but only +0.68 beyond the normal November drift toward favourites) and overs at a total gap of 5+ (+8.2% ROI, CLV +1.82) were the only cuts that made money, and both were chosen after seeing those same seasons; underdogs beat the close 45% of the time and unders lost every season",
     "rlm": "Reverse line movement on spreads (research/rlm2.py, 2023-24 to 2025-26, -110): the more of the tickets on the public side, the better. Graded at the number when the signal fires (the best case: history only has the opener, the close and the ticket share at tip), 65-79% won 51.9%, 80-89% 54.7%, 90%+ 57.0%; at the closing number 49.2%, 51.3% and 53.7%. Totals RLM lost at the close and live (130-153 Nov 12-23)",
-    "rlm_bands": [dict(band="65-79%", tier="RLM", units=1, fire="802-743", fire_win=51.9, fire_roi=-0.9, close="762-786", close_win=49.2, seasons=[51.2, 53.6, 51.1]),
-                  dict(band="80-89%", tier="RLM_80", units=2, fire="316-262", fire_win=54.7, fire_roi=4.3, close="297-282", close_win=51.3, seasons=[52.4, 56.8, 52.2]),
-                  dict(band="90%+", tier="RLM_90", units=3, fire="269-203", fire_win=57.0, fire_roi=8.8, close="253-218", close_win=53.7, seasons=[66.7, 56.6, 57.1])],
+    # backtest counts by band (research/rlm2.py, 2023-24..2025-26 spreads, -110): [W, L, P] at the number when the signal
+    # fires and at the close, overall and by season; the page turns them into units at the current unit sizes
+    "rlm_bands": [
+        dict(band="65-79%", tier="RLM", fire=[802, 743, 6], close=[762, 786, 3], seasons={"2023": {"fire": [230, 219, 1], "close": [220, 227, 3]}, "2024": {"fire": [252, 218, 2], "close": [239, 233, 0]}, "2025": {"fire": [320, 306, 3], "close": [303, 326, 0]}}),
+        dict(band="80-89%", tier="RLM_80", fire=[316, 262, 3], close=[297, 282, 2], seasons={"2023": {"fire": [44, 40, 1], "close": [43, 41, 1]}, "2024": {"fire": [176, 134, 2], "close": [166, 145, 1]}, "2025": {"fire": [96, 88, 0], "close": [88, 96, 0]}}),
+        dict(band="90%+", tier="RLM_90", fire=[269, 203, 1], close=[253, 218, 2], seasons={"2023": {"fire": [8, 4, 0], "close": [8, 4, 0]}, "2024": {"fire": [185, 142, 1], "close": [174, 152, 2]}, "2025": {"fire": [76, 57, 0], "close": [71, 62, 0]}}),
+    ],
     "opener": "Live, Nov 4-17: model plays whose gap was already there at the opener made money on totals (76-59, +9.7u; overs 29-20) and plays that only qualified after the line moved against the model did not (totals 75-70, -2.1u; overs 27-32). Since Nov 18 only opener plays count as main plays",
     "caveat": "ROI assumes -110 at the opener. DraftKings' first number equals Action's opener 89% of the time (Openers tab); FanDuel and BetMGM 40-48%, so bet the DK number when you can.",
 }

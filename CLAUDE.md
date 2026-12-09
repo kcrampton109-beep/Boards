@@ -153,9 +153,10 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   Dec 9 (owner's call; owner judges RLM on the record at the price when it fired, not CLV):
   - **RLM tab and alerts.** The RLM tab is the page's default and `#rlm` opens it. The workflow runs every 30 min all day.
     `sync_prep.py` sends an ntfy alert for each new open RLM entry from `rlm_alert_from` (`board/notified.json`).
-  - **Units by the ticket share when the signal fires** (`rlm_units`, from `rlm_ladder_from` Dec 9 10 AM ET): RLM 65-79% 1u,
-    RLM_80 80-89% 2u, RLM_90 90%+ 3u. Backtest at the fire price: 51.9% / 54.7% / 57.0%. The owner's example was 85% = 3u,
-    but 85-89% did no better than 80-84%. A play that climbs a band gets a top-up entry (`base|TIER`, stake = band units
+  - **Units by the ticket share when the signal fires** (`rlm_units`, from `rlm_ladder_from` Dec 9 10 AM ET): RLM 65-79% 0.5u
+    (1u until Dec 9 PM: halved on the owner's "do what is recommended", as its backtest is break-even), RLM_80 80-89% 2u,
+    RLM_90 90%+ 3u. Backtest at the fire price: 51.9% / 54.7% / 57.0%. The owner's example was 85% = 3u, but 85-89% did
+    no better than 80-84%. A play that climbs a band gets a top-up entry (`base|TIER`, stake = band units
     minus what is already staked, `total_stake`), and that alerts as "ADD".
   - **Recorder** (`cbb/rlm_rec.py`): each run saves ticket / money shares plus DK/FD/MGM/opener lines per game
     (`data/rlm_live/snap_<day>.jsonl`). It also saves each game's full line history 2-60 h after tip (`hist_<day>.jsonl`).
