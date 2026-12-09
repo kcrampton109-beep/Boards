@@ -50,6 +50,45 @@ Halfway between open and close the same plays win 53-56%, but that assumes knowi
 history has only open and close, so the number when the signal first fires can't be tested here. The board's RLM tiers
 log exactly that number from Nov 8 (the v1 feed lost ticket shares in 2026; the engine reads them from v2).
 
+## RLM deep dive (Dec 9 2026, `rlm2.py`, workbook `rlm_book.py` → `cbb/data/RLM_backtest.xlsx`, local only)
+
+**Source.** Action Network is the only free source with both. Its scoreboard gives the consensus ticket and money shares,
+and `web/v2/markets/event/<id>/history` (no login) gives every book's line moves with timestamps. That history lasts only
+about 3 days after a game: on Dec 9, Dec 6 games had it, but Dec 5 games and every older game checked back to Jan 2025 were
+empty. Past games keep only the final ticket share, and ESPN's odds-movement feed is empty. So history gives the opener,
+the close and the share at tip, which brackets the truth:
+- **When it fires** (best case): the opener moved by exactly the threshold, counting only games still past it at the close.
+- **At the close** (worst case): the closing number.
+
+2023-24 to 2025-26, 250+ bets counted, -110:
+
+| rule (tickets on the public side / move against them) | bets | when it fires | at the close | seasons won (fires / close) |
+|---|---:|---|---|---|
+| spreads 65% / 1 pt (board's RLM tier) | 2605 | 53.4%, +52.9u | 50.5%, -93.3u | 1 / 0 |
+| spreads 75% / 1 pt | 1464 | 54.1%, +47.5u | 51.1%, -36.7u | 1 / 1 |
+| spreads 80% / 1 pt | 1054 | 55.7%, +66.8u | 52.4%, 0.0u | 3 / 2 |
+| spreads 85% / 1 pt | 754 | 56.2%, +54.5u | 53.2%, +11.6u | 3 / 3 |
+| spreads 60% / 3 pt | 616 | 48.7%, -43.2u | 46.5%, -69.0u | 0 / 0 |
+| totals 65% / 1 pt | 3476 | 53.9%, +99.4u | 50.7%, -108.1u | 2 / 0 |
+| totals 60% / 3 pt | 1473 | 54.7%, +64.9u | 52.5%, +2.8u | 3 / 2 |
+
+- **Heavier public share helps.** Win % when it fires rises from about 53% at 55-65% tickets to 56-58% at 80-90%, at every
+  move size.
+- **Bigger moves don't help.** 3+ points against 55-65% of tickets lost.
+- **Model agreement doesn't help.** Plays where the CBB model agreed did worse.
+- **Money share: little help.** Money agreeing (public's money share 10+ below its tickets) helped only at 80%+: 59.3% / 55.1%
+  on 318 bets. It was found after the fact.
+
+**Live (the board's RLM tiers, at the real price when the signal fired, Nov 12 - Dec 8):**
+- Spreads went 102-75, +18.3u, but CLV was +0.25 and only 45% of plays beat the close. 80%+ went 16-14.
+- Totals went 130-153, -34.0u (stopped Nov 23).
+- On the same dates, the history method came out at 56.8% for spreads (live 57.6%) and 48.1% for totals (live 45.9%). The
+  best-case column is a fair guide for spreads and too rosy for totals.
+- Only 92 of 167 live spread signals still showed at the close.
+
+**Verdict.** RLM alone is a thin edge in CBB. The only candidate is heavy public (80-85%+) with a 1+ point move on spreads,
+bet as it fires. Stays paper.
+
 ## What went wrong live
 
 | live Nov 1-3 (205 plays) | plays | record | CLV | beat close |

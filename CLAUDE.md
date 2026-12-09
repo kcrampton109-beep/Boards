@@ -146,6 +146,9 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   the current price and Action's opener (`gap_open`); otherwise tier LATE (research). Live Nov 4-17: opener-qualified totals
   76-59 +9.7u, late ones 75-70 -2.1u. The page's Main record counts from `MAIN_FROM` (Nov 18 1 PM ET, when the rule went live) only.
   Nov 23 (owner's call): RLM totals stopped (`RULES["rlm_totals"] = False`) after 145-167, -34.5u; its history stays on the page.
+  Dec 9 RLM deep dive (`research/rlm2.py`, EDGE.md; workbook from `rlm2.py xlsx cbb/data/RLM_backtest.xlsx`, kept out of git
+  because it holds Action's shares): Action's line history (`web/v2/markets/event/<id>/history`) lasts only ~3 days after a game,
+  so past seasons give open / close / share at tip. Only heavy public (80-85%+, 1+ pt) spreads held up.
 
 ## Social post (faceless picks account, started Nov 4 2026)
 - Owner is building an audience for a possible paid early-alert tier next season: free game-day posts now, no selling yet.
