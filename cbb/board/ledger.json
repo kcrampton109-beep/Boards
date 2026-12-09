@@ -56580,5 +56580,31 @@
   "limit": 133.0,
   "status": "open",
   "gap_open": 3.6
+ },
+ {
+  "id": "401920346|spread|254",
+  "base": "401920346|spread|254",
+  "flagged": "2026-12-09T04:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401920346,
+  "matchup": "California Baptist @ Utah",
+  "kickoff": "2026-12-09T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 254,
+  "pick": "Utah -12.5",
+  "book": "FD",
+  "line": -12.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 16.1,
+  "opener": -14.5,
+  "grp": "power 6",
+  "limit": -13.0,
+  "status": "open",
+  "gap_open": 1.6
  }
 ]
