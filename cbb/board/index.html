@@ -101,6 +101,9 @@ td.hl { background: var(--nov-soft) }
 <link rel="stylesheet" href="../bets.css?v=__V__">
 <link rel="stylesheet" href="../track.css?v=__V__">
 <script src="../track.js?v=__V__"></script>
+<script src="../mybets.js?v=__V__"></script>
+<link rel="stylesheet" href="../logbet.css?v=__V__">
+<script src="../logbet.js?v=__V__"></script>
 
 <div class="wrap">
   <header>
@@ -129,6 +132,7 @@ td.hl { background: var(--nov-soft) }
 
   <nav class="tabs" role="tablist" aria-label="Board sections">
     <button class="tab" role="tab" id="t-rlm" aria-selected="true" data-tab="rlm">RLM</button>
+    <button class="tab" role="tab" id="t-mine" aria-selected="false" data-tab="mine">My bets</button>
     <button class="tab" role="tab" id="t-plays" aria-selected="false" data-tab="plays">Model plays</button>
     <button class="tab" role="tab" id="t-today" aria-selected="false" data-tab="today">Today</button>
     <button class="tab" role="tab" id="t-results" aria-selected="false" data-tab="results">Results</button>
@@ -140,6 +144,7 @@ td.hl { background: var(--nov-soft) }
   </nav>
 
   <section class="panel" id="p-rlm" role="tabpanel" aria-labelledby="t-rlm"></section>
+  <section class="panel" id="p-mine" role="tabpanel" aria-labelledby="t-mine" hidden></section>
   <section class="panel" id="p-plays" role="tabpanel" aria-labelledby="t-plays" hidden></section>
   <section class="panel" id="p-today" role="tabpanel" aria-labelledby="t-today" hidden></section>
   <section class="panel" id="p-results" role="tabpanel" aria-labelledby="t-results" hidden></section>
@@ -201,11 +206,13 @@ async function load() {
     b.textContent = `The board's data couldn't be read (${bad}). Refresh in a few minutes; if it stays blank, the engine needs a fix.`;
   }
   try { const r = await fetch("ledger.json", { cache: "no-store" }); if (r.ok) S.fullLedger = await r.json(); } catch (e) {}
+  try { const r = await fetch("mybets.json", { cache: "no-store" }); if (r.ok) S.myBets = await r.json(); } catch (e) {}
+  try { const r = await fetch("scores.json", { cache: "no-store" }); if (r.ok) S.scores = await r.json(); } catch (e) {}
   return S;
 }
 
 // ---------------------------------------------------------------- RLM tab (Dec 9 2026, owner's request)
-function renderRLM(S, games, plays, full) {
+function renderRLM(S, games, plays, full, H) {
   const R = S.rules || {}, BT = (S.backtest || {}).rlm_bands || [];
   const U = R.rlm_units || { RLM: 0.5, RLM_80: 2, RLM_90: 3 };
   const FROM = R.rlm_ladder_from || "9999";
@@ -237,6 +244,9 @@ function renderRLM(S, games, plays, full) {
     .sort((a, b) => String(a.kick).localeCompare(b.kick));
   const rcard = x => {
     const e0 = x.es[0], last = x.es[x.es.length - 1], p = firing[x.base];
+    const mine = x.es.flatMap(e => H.mineOf(e.id));
+    const take = `${mine.length ? `<div class="b-mine">✓ You bet ${mine.map(esc).join("; ")}</div>` : ""}
+      <div class="b-acts"><button class="b-take" type="button" data-take="${esc(H.takeFor(e0, p, x.units))}">${mine.length ? "Log another bet on this" : `Log bet (${x.units}u = $${Math.round(x.units * UNIT)})`}</button></div>`;
     const ups = x.es.slice(1).map(e => `<div class="logline">Topped up +${e.stake}u at ${esc(e.pick)} ${odds(e.odds)} ${esc(BOOKN[e.book] || e.book)} (${esc(etTxt(e.flagged))}) when ${e.tix}% of tickets were on the other side</div>`).join("");
     const state = p ? `<div class="state ok">Still firing now: ${p.tix}% of tickets on the other side, best now ${esc(p.pick)} ${odds(p.odds)} at ${esc(BOOKN[p.book] || p.book)}</div>`
       : `<div class="state gone">Not firing at the moment (line moved back or the ticket share fell). The logged bet stands.</div>`;
@@ -249,7 +259,7 @@ function renderRLM(S, games, plays, full) {
         <div><span>Opener</span><span class="num">${line(e0.opener)}</span></div>
         <div><span>Bets counted</span><span class="num">${last.bets ? Number(last.bets).toLocaleString() : "–"}</span></div>
         <div><span>Band</span><span class="num">${esc(BANDN[band(last.tix)])}</span></div></div>
-      ${ups}${String(e0.flagged) < FROM && x.es.length === 1 ? `<div class="logline">Logged before the unit ladder started (Dec 9, 10 AM ET), so it is 1u; if it fires again in a higher band it is topped up to that band's units.</div>` : ""}${state}</article>`;
+      ${ups}${take}${String(e0.flagged) < FROM && x.es.length === 1 ? `<div class="logline">Logged before the unit ladder started (Dec 9, 10 AM ET), so it is 1u; if it fires again in a higher band it is topped up to that band's units.</div>` : ""}${state}</article>`;
   };
   const pending = p => { const g = games[p.game_id];
     return `<article class="card rlm"><div class="top"><span class="match">${esc(g.away)} ${g.neutral ? "vs" : "@"} ${esc(g.home)}<br>Tips ${esc(etTxt(g.kickoff_iso))}</span><span class="ucount">${p.stake}u</span></div>
@@ -304,7 +314,9 @@ function renderRLM(S, games, plays, full) {
     week: e.week, tier: e.market === "total" ? "RLM_T" : band(e.tix), label: e.market === "total" ? "RLM totals" : `RLM ${BANDN[band(e.tix)]}`,
     money: e.market === "spread", inAll: true, status: e.status, units: e.units, stake: e.stake, clv: e.clv, pick: e.pick, matchup: e.matchup,
     odds: odds(e.odds), app: BOOKN[e.book] || e.book, final: e.final, logged: etTxt(e.flagged), playTo: `${e.pick}`,
-    now: e.status === "open" ? (firing[e.base || e.id] ? { kind: "ok", text: "Still firing" } : { kind: "gone", text: "Not firing now; the logged bet stands" }) : null }));
+    now: e.status === "open" ? (firing[e.base || e.id] ? { kind: "ok", text: "Still firing" } : { kind: "gone", text: "Not firing now; the logged bet stands" }) : null,
+    mine: H.mineOf(e.id) }));
+  rows.push(...MyBets.rows(H.myBets, S.scores || {}, UNIT, null));
 
   // recent plays
   const recent = sp.filter(e => e.status !== "void").slice().sort((a, b) => String(b.flagged).localeCompare(a.flagged)).slice(0, 60);
@@ -340,7 +352,7 @@ function renderRLM(S, games, plays, full) {
     <div class="group"><div class="group-head"><h2>Data recorder</h2><p>${recTxt} No free source keeps intraday ticket shares, so the board saves them every check, plus each game's full line history before Action Network deletes it (about 3 days after the game). In a few weeks that tests any ticket / move rule at the exact moment it fired.</p></div></div>`;
   const todayET = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
   Track.renderResults(document.getElementById("rlm-results"), { rows, unit: UNIT, today: todayET, week: S.week || 1,
-    tiers: [["money", "All RLM spreads"], ["RLM_90", BANDN.RLM_90], ["RLM_80", BANDN.RLM_80], ["RLM", BANDN.RLM], ["RLM_T", "Totals (stopped)"]] });
+    tiers: [["money", "All RLM spreads"], ["MINE", "My bets"], ["RLM_90", BANDN.RLM_90], ["RLM_80", BANDN.RLM_80], ["RLM", BANDN.RLM], ["RLM_T", "Totals (stopped)"]] });
 }
 
 function render(S) {
@@ -382,7 +394,32 @@ function render(S) {
   const counters = {};
   plays.forEach(p => { counters[p.tier] = (counters[p.tier] || 0) + 1; p.code = TIER[p.tier].code + counters[p.tier]; });
   const mplays = plays.filter(p => !isRlm(p.tier));
-  renderRLM(S, games, plays, full);
+  // My bets hooks (shared ../logbet.js + ../mybets.js, same as CFB / NFL): the owner's bets (published + saved on this
+  // phone but not recorded yet, minus ones just removed), a "Log bet" panel registered per play, a redraw after a save
+  const goneIds = LogBet.removed();
+  const myBets = (S.myBets || []).filter(b => !goneIds.has(b.id)).concat(LogBet.pending("CBB", S.myBets || []));
+  const mineBy = {};
+  myBets.forEach(b => (mineBy[b.play] = mineBy[b.play] || []).push(`$${b.amount} at ${b.line != null ? line(b.line) + " " : ""}${odds(b.odds)} ${b.book}${b.syncing ? " (saving)" : ""}`));
+  const takes = window.__takes = {}, edits = window.__edits = {};
+  let nKey = 0;
+  window.__afterLog = () => render(S);
+  const H = {
+    myBets, mineOf: id => mineBy[id] || [],
+    editKey: b => { const k = "e" + (++nKey); edits[k] = b; return k; },
+    takeFor: (e, p, units) => {   // p: the play firing now (its price), else the logged one
+      const g = games[e.game_id], k = "t" + (++nKey);
+      const [away, home] = g ? [g.away, g.home] : String(e.matchup || "").split(/ @ | vs /);
+      const side = g && e.team_eid != null ? (+e.team_eid === +g.home_eid ? "home" : "away") : e.side;
+      const x = p || e;
+      takes[k] = { board: "CBB", play: e.id, game_id: e.game_id, matchup: e.matchup, away, home, kickoff: e.kickoff, kickoffTxt: etTxt(e.kickoff),
+                   market: e.market, side, line: x.line, odds: x.odds, book: x.book, amount: Math.round((units || e.stake || 1) * UNIT),
+                   pickLabel: x.pick, boardLine: e.line, boardTxt: `${e.pick} ${odds(e.odds)} ${BOOKN[e.book] || e.book}` };
+      return k;
+    },
+  };
+  renderRLM(S, games, plays, full, H);
+  MyBets.render(document.getElementById("p-mine"), { bets: myBets, scores: S.scores || {}, unit: UNIT, board: "CBB", editKey: H.editKey,
+    where: "each open play on the RLM tab" });
   document.getElementById("bandcount").textContent = `${mplays.length} play${mplays.length === 1 ? "" : "s"}`;
   document.getElementById("bandgrid").innerHTML = mplays.length ? mplays.map(p => { const g = games[p.game_id];
     return `<a class="cell" href="#${esc(p.code)}"><span class="code ${p.tier}">${p.code}</span><span class="pk">${esc(p.pick)}${p.market === "total" ? ` <span class="muted">${esc(g.away)}/${esc(g.home)}</span>` : ""}</span>

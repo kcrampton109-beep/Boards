@@ -10,7 +10,7 @@ ledger entry (game, market, side) and graded on the page from the published fina
 import datetime as dt, glob, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-FOLDER = {"CFB": "cfb", "NFL": "nfl"}
+FOLDER = {"CFB": "cfb", "NFL": "nfl", "CBB": "cbb"}
 LABELS = {"Board": "board", "Bet": "bet", "Line you got": "line", "Odds you got": "odds", "Sportsbook": "book",
           "Amount bet ($)": "amount", "Game": "game", "Kickoff": "kickoff", "Board play (leave as is)": "play",
           "Bet type (only for a bet that is not a board play)": "type", "Notes": "notes"}
@@ -64,7 +64,7 @@ def record(issue):
     v = parse_form(issue.get("body"))
     board = (v.get("board") or "").strip().upper()
     if board not in FOLDER:
-        raise ValueError("Board must be CFB or NFL")
+        raise ValueError("Board must be CFB, NFL or CBB")
     folder = FOLDER[board]
     odds = num(v.get("odds"), "Odds")
     if abs(odds) < 100:
@@ -93,6 +93,8 @@ def record(issue):
                                   kickoff=x.get("kickoff_iso") or x.get("kickoff")) for x in ents])
         else:
             bet.update(market=e["market"], side=e["side"])
+            if e.get("team_eid") is not None:   # CBB: graded by the backed team (scores.json has home_eid / away_eid)
+                bet["team_eid"] = e["team_eid"]
             bet["line"] = num(v.get("line"), "Line", required=e["market"] in ("spread", "total"))
     elif play.startswith("look:"):
         # a bet on an NFL look-ahead play (next week's line, shown on the board but never in its ledger):

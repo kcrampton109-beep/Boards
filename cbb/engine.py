@@ -779,6 +779,29 @@ def update_ledger(plays, games, g, season, now):
     return led
 
 
+def write_scores(g):
+    """Final scores + closing lines of finished games the owner logged a bet on (board/mybets/*.json, .github/workflows/
+    mybets.yml): the page's My bets tab grades each bet at the owner's own line with them (site/mybets.js). ESPN team ids
+    are included because home / away can swap after a game is listed."""
+    ids = set()
+    for f in (BOARD / "mybets").glob("*.json"):
+        b = load_json(f, {})
+        for x in [b] + list(b.get("legs") or []):
+            try:
+                ids.add(int(x["game_id"]))
+            except (KeyError, TypeError, ValueError):
+                pass
+    out = {}
+    done = g[g["completed"].fillna(False).astype(bool) & g["espn_id"].isin(ids)].drop_duplicates("espn_id")
+    for r in done.itertuples():
+        if pd.isna(r.home_pts):
+            continue
+        out[str(int(r.espn_id))] = dict(away=r.away_loc or r.away_name, home=r.home_loc or r.home_name, away_pts=int(r.away_pts),
+                                        home_pts=int(r.home_pts), away_eid=int(r.away_eid), home_eid=int(r.home_eid),
+                                        close_spread=num(getattr(r, "close", None)), close_total=num(getattr(r, "tclose", None)))
+    save_json(BOARD / "scores.json", out)
+
+
 def summary(led):
     out = {}
     for tier in TIERS:
@@ -879,6 +902,7 @@ def main():
             if complete:
                 track_seen(games, g, now)
                 led = update_ledger(plays, games, g, season, now)
+                write_scores(g)
             else:   # still catching up on this season's files: ratings are incomplete, so nothing is logged yet
                 led = load_json(LEDGER, [])
                 log(f"catching up on season files (fetched {fetched}); plays not logged this run")

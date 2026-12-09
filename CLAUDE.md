@@ -120,7 +120,7 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   CLV +1.83, beat close 71%); unit stays $10, sizes unchanged (1u, 1.5u at 4+, 2u at 6+). `tools/checkin.py` scorecards track
   NFL Strong and CFB FCS unders; raise graduation as the owner's decision, never change stakes.
 - **CBB board** (built Oct 28 2026, `/cbb/`): model plays paper, flat 1u, no alerts; RLM spreads alerted with units since Dec 9
-  (below); no Bets/My Bets tab. Model = blend of
+  (below), with Log bet + a My bets tab (no Bets tab). Model = blend of
   a results ridge and a market-ratings ridge (fit to earlier games' closing lines), `cbb/research/REPORT.md`. Tiers
   (`RULES`): spreads 3-4 / 4+, totals 5-6 / 6+, November games in their own tier; spread gaps 12+ not logged. ESPN
   supplies the game list, neutral flag and conferences (Action's conference labels are current, not historical).
@@ -163,6 +163,11 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
     `rlm_live` is cached every run (`cbb-rlm-<season>-<run id>`). Days 4+ old move gzipped to `data/season/rlm/` (season
     cache, saved daily) and leave `rlm_live` only once a run has restored them from there. This is third-party data: never
     commit it. Use it to re-test RLM rules at the real moment they fire (a few weeks of data).
+  - **Log bet on open RLM cards** (owner's request, Dec 9). Same `site/logbet.js` panel and issue flow as CFB/NFL, board
+    "CBB"; `tools/log_bet.py` knows `cbb` and stores the entry's `team_eid`.
+  - **My bets tab.** The engine's `write_scores` writes `board/scores.json` for games with a logged bet only, with
+    `home_eid` / `away_eid`. `site/mybets.js` grades a bet by its `team_eid` when the scores carry team ids, because ESPN
+    can swap home/away. `sync_prep.py` publishes `mybets.json`, and the RLM Results calendar has a "My bets" chip.
 
 ## Social post (faceless picks account, started Nov 4 2026)
 - Owner is building an audience for a possible paid early-alert tier next season: free game-day posts now, no selling yet.

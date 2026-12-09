@@ -36,19 +36,21 @@
   function grade(b, scores) {
     if (!b.market) return { status: "open", unlinked: true };
     const teaser = b.market === "teaser";
-    const legs = teaser ? (b.legs || []).map(l => Object.assign({ market: "spread" }, l)) : [{ game_id: b.game_id, market: b.market, side: b.side, line: b.line }];
+    const legs = teaser ? (b.legs || []).map(l => Object.assign({ market: "spread" }, l)) : [{ game_id: b.game_id, market: b.market, side: b.side, line: b.line, team_eid: b.team_eid }];
+    // CBB: ESPN can swap home / away after a game is listed, so a bet that names its team is graded by that team
+    const sideOf = (l, s) => l.team_eid != null && s.home_eid != null && l.market !== "total" ? (+l.team_eid === +s.home_eid ? "home" : "away") : l.side;
     const res = [], finals = [];
     for (const l of legs) {
       const s = scores[String(l.game_id)];
       if (!s) return { status: "open" };
-      res.push(legResult(l, s, teaser));
+      res.push(legResult(Object.assign({}, l, { side: sideOf(l, s) }), s, teaser));
       finals.push(`${s.away} ${s.away_pts} - ${s.home} ${s.home_pts}`);
     }
     const status = res.includes("L") ? "L" : res.every(r => r === "W") ? "W" : "P";
     const profit = status === "W" ? b.amount * payout(b.odds) : status === "L" ? -b.amount : 0;
     let clv = null;
     const s = scores[String(b.game_id)];
-    if (s && b.market === "spread" && s.close_spread != null) clv = b.line - (b.side === "home" ? s.close_spread : -s.close_spread);
+    if (s && b.market === "spread" && s.close_spread != null) clv = b.line - (sideOf(legs[0], s) === "home" ? s.close_spread : -s.close_spread);
     if (s && b.market === "total" && s.close_total != null) clv = b.side === "under" ? b.line - s.close_total : s.close_total - b.line;
     return { status, profit, clv, final: finals.join(" · ") };
   }
@@ -96,7 +98,7 @@
         <div class="now ${status.kind}">${esc(status.text)}</div></article>`;
     };
     el.innerHTML = `<div class="bets">
-      <p>Your own bets, logged with the <b>Log bet</b> button on the Bets and Today tabs: pick the line, odds, app and amount you
+      <p>Your own bets, logged with the <b>Log bet</b> button on ${d.where || "the Bets and Today tabs"}: pick the line, odds, app and amount you
          actually got and save. Each bet is graded at <b>your</b> line and odds. ${typeof LogBet !== "undefined" && LogBet.connected()
          ? 'This phone is connected to GitHub. <button class="b-link" type="button" data-disconnect="1">Disconnect</button>'
          : "The first time you log a bet, the board walks you through connecting it to GitHub."}</p>

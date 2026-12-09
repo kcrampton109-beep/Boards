@@ -45,9 +45,13 @@ def alerts(led, rules, now, seen):
 
 def main(out):
     out.mkdir(parents=True, exist_ok=True)
-    for f in ("index.html", "state.json", "ledger.json"):
+    for f in ("index.html", "state.json", "ledger.json", "scores.json"):
         if (B / f).exists():
             shutil.copy(B / f, out / f)
+    # My bets: the owner's logged bets (one file per bet, .github/workflows/mybets.yml)
+    bets = sorted((json.loads(p.read_text(encoding="utf-8")) for p in (B / "mybets").glob("*.json")),
+                  key=lambda b: (b.get("logged") or "", b.get("id") or 0))
+    (out / "mybets.json").write_text(json.dumps(bets), encoding="utf-8")
     st = json.loads((B / "state.json").read_text()) if (B / "state.json").exists() else {}
     led = json.loads((B / "ledger.json").read_text()) if (B / "ledger.json").exists() else []
     memo_p = B / "notified.json"
