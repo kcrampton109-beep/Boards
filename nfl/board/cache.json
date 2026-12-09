@@ -10214,8 +10214,133 @@
    "odds": {}
   },
   "291025": {
-   "ts": "2026-12-06T13:17:34.348193-05:00",
-   "odds": {}
+   "ts": "2026-12-09T10:47:42.489293-05:00",
+   "odds": {
+    "derrick henry": {
+     "name": "Derrick Henry",
+     "FD": -170
+    },
+    "bucky irving": {
+     "name": "Bucky Irving",
+     "FD": -160
+    },
+    "zay flowers": {
+     "name": "Zay Flowers",
+     "FD": 190
+    },
+    "emeka egbuka": {
+     "name": "Emeka Egbuka",
+     "FD": 260
+    },
+    "jakobi lane": {
+     "name": "Ja'Kobi Lane",
+     "FD": 350
+    },
+    "justice hill": {
+     "name": "Justice Hill",
+     "FD": 360
+    },
+    "mark andrews": {
+     "name": "Mark Andrews",
+     "FD": 390
+    },
+    "chris godwin": {
+     "name": "Chris Godwin",
+     "FD": 420
+    },
+    "ted hurst": {
+     "name": "Ted Hurst III",
+     "FD": 440
+    },
+    "rashod bateman": {
+     "name": "Rashod Bateman",
+     "FD": 460
+    },
+    "cade otton": {
+     "name": "Cade Otton",
+     "FD": 480
+    },
+    "baker mayfield": {
+     "name": "Baker Mayfield",
+     "FD": 600
+    },
+    "sean tucker": {
+     "name": "Sean Tucker",
+     "FD": 650
+    },
+    "jacoby brissett": {
+     "name": "Jacoby Brissett",
+     "FD": 650
+    },
+    "tampa bay defense": {
+     "name": "Tampa Bay Defense",
+     "FD": 700
+    },
+    "jalen mcmillan": {
+     "name": "Jalen McMillan",
+     "FD": 750
+    },
+    "tez johnson": {
+     "name": "Tez Johnson",
+     "FD": 800
+    },
+    "baltimore defense": {
+     "name": "Baltimore Defense",
+     "FD": 800
+    },
+    "josh cuevas": {
+     "name": "Josh Cuevas",
+     "FD": 1000
+    },
+    "devontez walker": {
+     "name": "Devontez Walker",
+     "FD": 1200
+    },
+    "bauer sharp": {
+     "name": "Bauer Sharp",
+     "FD": 1300
+    },
+    "matthew hibner": {
+     "name": "Matthew Hibner",
+     "FD": 1400
+    },
+    "gage larvadain": {
+     "name": "Gage Larvadain",
+     "FD": 2000
+    },
+    "rasheen ali": {
+     "name": "Rasheen Ali",
+     "FD": 2200
+    },
+    "nick vannett": {
+     "name": "Nick Vannett",
+     "FD": 3000
+    },
+    "josh williams": {
+     "name": "Josh Williams",
+     "FD": 3000
+    },
+    "elijah sarratt": {
+     "name": "Elijah Sarratt",
+     "FD": 3000
+    },
+    "payne durham": {
+     "name": "Payne Durham",
+     "FD": 3500
+    },
+    "kameron johnson": {
+     "name": "Kameron Johnson",
+     "FD": 4000
+    },
+    "adam randall": {
+     "name": "Adam Randall",
+     "FD": 5000
+    },
+    "ko kieft": {
+     "name": "Ko Kieft",
+     "FD": 5500
+    }
+   }
   },
   "291023": {
    "ts": "2026-12-09T08:17:36.888281-05:00",
