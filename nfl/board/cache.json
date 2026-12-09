@@ -10304,7 +10304,7 @@
    "odds": {}
   },
   "291025": {
-   "ts": "2026-12-09T13:47:54.448312-05:00",
+   "ts": "2026-12-09T17:17:41.150272-05:00",
    "odds": {
     "derrick henry": {
      "name": "Derrick Henry",
@@ -10320,11 +10320,11 @@
     },
     "emeka egbuka": {
      "name": "Emeka Egbuka",
-     "FD": 270
+     "FD": 260
     },
     "justice hill": {
      "name": "Justice Hill",
-     "FD": 310
+     "FD": 290
     },
     "jakobi lane": {
      "name": "Ja'Kobi Lane",
@@ -10336,7 +10336,7 @@
     },
     "chris godwin": {
      "name": "Chris Godwin",
-     "FD": 430
+     "FD": 440
     },
     "cade otton": {
      "name": "Cade Otton",
@@ -10366,12 +10366,12 @@
      "name": "Tampa Bay Defense",
      "FD": 700
     },
-    "tez johnson": {
-     "name": "Tez Johnson",
-     "FD": 800
-    },
     "jalen mcmillan": {
      "name": "Jalen McMillan",
+     "FD": 750
+    },
+    "tez johnson": {
+     "name": "Tez Johnson",
      "FD": 800
     },
     "baltimore defense": {
@@ -10384,7 +10384,7 @@
     },
     "bauer sharp": {
      "name": "Bauer Sharp",
-     "FD": 1300
+     "FD": 1200
     },
     "matthew hibner": {
      "name": "Matthew Hibner",
@@ -10394,16 +10394,20 @@
      "name": "Devontez Walker",
      "FD": 1400
     },
+    "josh williams": {
+     "name": "Josh Williams",
+     "FD": 2200
+    },
     "rasheen ali": {
      "name": "Rasheen Ali",
      "FD": 2200
     },
+    "adam randall": {
+     "name": "Adam Randall",
+     "FD": 2200
+    },
     "nick vannett": {
      "name": "Nick Vannett",
-     "FD": 3000
-    },
-    "josh williams": {
-     "name": "Josh Williams",
      "FD": 3000
     },
     "gage larvadain": {
@@ -10414,6 +10418,10 @@
      "name": "Elijah Sarratt",
      "FD": 3000
     },
+    "ko kieft": {
+     "name": "Ko Kieft",
+     "FD": 3500
+    },
     "payne durham": {
      "name": "Payne Durham",
      "FD": 3500
@@ -10421,14 +10429,6 @@
     "kameron johnson": {
      "name": "Kameron Johnson",
      "FD": 4000
-    },
-    "ko kieft": {
-     "name": "Ko Kieft",
-     "FD": 5500
-    },
-    "adam randall": {
-     "name": "Adam Randall",
-     "FD": 7000
     }
    }
   },
