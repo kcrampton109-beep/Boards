@@ -55587,8 +55587,12 @@
   "opener": -25.5,
   "grp": "power 6",
   "limit": -25.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "W",
+  "gap_open": 2.9,
+  "close": -23.5,
+  "clv": -1.0,
+  "units": 0.87,
+  "final": "Bryant 42 - Kentucky 75"
  },
  {
   "id": "rlm|401906764|spread|333",
@@ -56084,13 +56088,17 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 70,
   "money": 91,
   "bets": 1004,
   "moved": 3.0,
-  "mins": 318
+  "mins": 318,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 0.926,
+  "final": "Binghamton 57 - Delaware State 74"
  },
  {
   "id": "rlm|401920198|spread|104",
@@ -56245,8 +56253,12 @@
   "opener": 138.5,
   "grp": "low-major",
   "limit": 132.5,
-  "status": "open",
-  "gap_open": -0.8
+  "status": "W",
+  "gap_open": -0.8,
+  "close": 133.5,
+  "clv": 1.0,
+  "units": 0.87,
+  "final": "Presbyterian 82 - East Tennessee State 88"
  },
  {
   "id": "401920079|total|under",
