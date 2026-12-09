@@ -28,6 +28,7 @@ permissions:
 env:
   TZ: America/New_York   # naive local times in the engine are Eastern, as on the laptop
   NTFY_TOPIC: boards-pk9lpcuxti4v
+  NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}   # owner's ntfy.sh account (tools/ntfy.sh); blank = anonymous
   BOARD_URL: https://kcrampton109-beep.github.io/Boards/nfl/
 jobs:
   gate:   # a scheduled run is only a backup while ticker.yml starts the board (a stale scheduled run collides on save)
@@ -115,8 +116,8 @@ jobs:
       - name: Phone alert
         run: |
           if [ -s ../notify.txt ] && [ -n "$(tr -d '[:space:]' < ../notify.txt)" ]; then
-            curl -fsS -H "Title: NFL board" -H "Tags: football" -H "Priority: high" -H "Click: $BOARD_URL" \
-              --data-binary @../notify.txt "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+            bash "$GITHUB_WORKSPACE/tools/ntfy.sh" -H "Title: NFL board" -H "Tags: football" -H "Priority: high" -H "Click: $BOARD_URL" \
+              --data-binary @../notify.txt
             echo "sent: $(cat ../notify.txt)"
           else
             echo "nothing new"

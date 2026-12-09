@@ -28,6 +28,7 @@ permissions:
 env:
   TZ: America/New_York
   NTFY_TOPIC: boards-pk9lpcuxti4v
+  NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}   # owner's ntfy.sh account (tools/ntfy.sh); blank = anonymous
   POST_URL: https://kcrampton109-beep.github.io/Boards/social/
 jobs:
   gate:   # the cron that matches today's Eastern offset runs; the other exits (manual and push runs always go)
@@ -90,6 +91,6 @@ jobs:
         if: steps.make.outputs.post == 'true' && (github.event_name == 'schedule' || inputs.notify)
         run: |
           msg=$(python -c "import json; print(json.load(open('post.json'))['notify'])")
-          curl -fsS -T _social/post_1.png -H "Filename: post_1.png" -H "Title: Today's post" -H "Tags: camera" \
-            -H "Click: $POST_URL" -H "Message: $msg" "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          bash "$GITHUB_WORKSPACE/tools/ntfy.sh" -T _social/post_1.png -H "Filename: post_1.png" -H "Title: Today's post" -H "Tags: camera" \
+            -H "Click: $POST_URL" -H "Message: $msg"
           echo "sent: $msg"

@@ -15,6 +15,7 @@ permissions:
 env:
   TZ: America/New_York
   NTFY_TOPIC: boards-pk9lpcuxti4v
+  NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}   # owner's ntfy.sh account (tools/ntfy.sh); blank = anonymous
   BOARD_URL: https://kcrampton109-beep.github.io/Boards/cfb/
 jobs:
   gate:   # the cron that matches today's Eastern offset runs; the other exits (manual runs always go)
@@ -89,6 +90,6 @@ jobs:
         run: bash ../tools/publish_site.sh cfb ../_site_cfb
       - name: Send weekly report
         run: |
-          curl -fsS -H "Title: CFB weekly report" -H "Tags: football" -H "Click: $BOARD_URL" \
+          bash "$GITHUB_WORKSPACE/tools/ntfy.sh" -H "Title: CFB weekly report" -H "Tags: football" -H "Click: $BOARD_URL" \
             -H "Actions: view, Workbook, ${BOARD_URL}CFB_Model_2026.xlsx" \
-            --data-binary @../report.txt "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+            --data-binary @../report.txt

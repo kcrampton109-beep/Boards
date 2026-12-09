@@ -10,7 +10,10 @@ matter more than win-loss; judge changes by CLV first. Ask the owner before chan
   are backups; their Windows tasks and Claude sync tasks are being retired.
 - Site (GitHub Pages, branch `site`, single force-pushed commit): https://kcrampton109-beep.github.io/Boards/
   (`/cfb/`, `/nfl/`, workbooks `cfb/CFB_Model_2026.xlsx`, `nfl/NFL_weekly.xlsx`).
-- Alerts: ntfy topic `boards-pk9lpcuxti4v` (owner's phone). Strategy doc (Claude Docs):
+- Alerts: ntfy topic `boards-pk9lpcuxti4v` (owner's phone), sent by `tools/ntfy.sh` from every workflow. With the
+  `NTFY_TOKEN` secret (owner's free ntfy.sh account) set, alerts count against that account. Without it they come from GitHub's
+  shared runner IPs, where ntfy.sh sometimes stops phone pushes for 10 minutes: the alert is stored but never pushed
+  (Dec 9: 2 of 4 CBB alerts lost). A refused token falls back to an anonymous send. Strategy doc (Claude Docs):
   "College Football and NFL Models: What We Tested and What Works" https://claude.ai/code/artifact/e92915ad-1ea5-45e1-9337-adadb2a3c904
 
 | Workflow | When (cron is UTC) | What |
