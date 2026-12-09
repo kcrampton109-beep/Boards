@@ -56830,5 +56830,31 @@
   "limit": 150.0,
   "status": "open",
   "gap_open": 2.9
+ },
+ {
+  "id": "401927384|total|under",
+  "base": "401927384|total|under",
+  "flagged": "2026-12-09T10:30-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401927384,
+  "matchup": "Arkansas-Pine Bluff @ Murray State",
+  "kickoff": "2026-12-09T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 163.5",
+  "book": "FD",
+  "line": 163.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 158.5,
+  "opener": 161.5,
+  "grp": "mid-major",
+  "limit": 163.5,
+  "status": "open",
+  "gap_open": 3.0
  }
 ]
