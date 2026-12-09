@@ -55389,8 +55389,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 2.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "W",
+  "gap_open": 2.2,
+  "close": 3.5,
+  "clv": -1.0,
+  "units": 0.935,
+  "final": "Denver 77 - Kansas City 74"
  },
  {
   "id": "401909733|total|under",
@@ -55415,8 +55419,12 @@
   "opener": 141.5,
   "grp": "power 6",
   "limit": 142.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "L",
+  "gap_open": 4.6,
+  "close": 142.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Hampton 64 - Wake Forest 106"
  },
  {
   "id": "401906810|total|over",
@@ -55497,8 +55505,12 @@
   "opener": -13.5,
   "grp": "power 6",
   "limit": -13.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "W",
+  "gap_open": 3.4,
+  "close": -13.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Colgate 57 - Syracuse 81"
  },
  {
   "id": "401922234|spread|36",
@@ -55601,13 +55613,17 @@
   "opener": 11.5,
   "grp": "power 6",
   "limit": 10.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 65,
   "money": 66,
   "bets": 1272,
   "moved": 1.0,
-  "mins": 1068
+  "mins": 1068,
+  "close": 11.5,
+  "clv": -1.0,
+  "units": 0.98,
+  "final": "Alabama 78 - Houston 84"
  },
  {
   "id": "401906764|spread|333",
@@ -55632,8 +55648,12 @@
   "opener": 11.5,
   "grp": "power 6",
   "limit": 11.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "W",
+  "gap_open": 3.4,
+  "close": 11.5,
+  "clv": 0.0,
+  "units": 0.885,
+  "final": "Alabama 78 - Houston 84"
  },
  {
   "id": "rlm|401921884|spread|213",
@@ -55689,13 +55709,17 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -23.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 68,
   "money": 54,
   "bets": 782,
   "moved": 1.0,
-  "mins": 737
+  "mins": 737,
+  "close": -24.5,
+  "clv": 1.0,
+  "units": 0.877,
+  "final": "Fairfield 56 - Providence 93"
  },
  {
   "id": "rlm|401924707|spread|2275",
@@ -55720,13 +55744,17 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 76,
   "money": 50,
   "bets": 752,
   "moved": 3.0,
-  "mins": 648
+  "mins": 648,
+  "close": 5.0,
+  "clv": 0.5,
+  "units": 0.87,
+  "final": "Hofstra 69 - Columbia 59"
  },
  {
   "id": "401911475|total|over",
@@ -55803,8 +55831,12 @@
   "opener": 5.5,
   "grp": "mid-major",
   "limit": 6.0,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": 6.5,
+  "clv": 0.0,
+  "units": 0.98,
+  "final": "Belmont 68 - UAB 62"
  },
  {
   "id": "rlm|401924707|spread|2275|RLM_80",
@@ -55829,13 +55861,17 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 83,
   "money": 52,
   "bets": 787,
   "moved": 3.0,
-  "mins": 618
+  "mins": 618,
+  "close": 5.0,
+  "clv": 0.5,
+  "units": 0.87,
+  "final": "Hofstra 69 - Columbia 59"
  },
  {
   "id": "401909802|spread|2306",
@@ -55978,13 +56014,17 @@
   "opener": 33.5,
   "grp": "power 6",
   "limit": 32.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 40,
   "bets": 893,
   "moved": 2.0,
-  "mins": 378
+  "mins": 378,
+  "close": 31.5,
+  "clv": 1.0,
+  "units": 0.87,
+  "final": "Bethune-Cookman 42 - Virginia 70"
  },
  {
   "id": "rlm|401909733|spread|2261",
@@ -56009,13 +56049,17 @@
   "opener": 24.5,
   "grp": "power 6",
   "limit": 23.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 65,
   "money": 68,
   "bets": 1630,
   "moved": 1.0,
-  "mins": 288
+  "mins": 288,
+  "close": 22.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Hampton 64 - Wake Forest 106"
  },
  {
   "id": "rlm|401911283|spread|2169",
@@ -56071,13 +56115,17 @@
   "opener": 9.5,
   "grp": "mid-major",
   "limit": 8.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 65,
   "money": 50,
   "bets": 1201,
   "moved": 1.0,
-  "mins": 167
+  "mins": 167,
+  "close": 9.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Boston University 63 - Saint Joseph's 74"
  },
  {
   "id": "rlm|401925815|spread|2325",
@@ -56102,13 +56150,17 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 66,
   "money": 22,
   "bets": 2165,
   "moved": 3.0,
-  "mins": 167
+  "mins": 167,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 0.962,
+  "final": "La Salle 73 - Monmouth 68"
  },
  {
   "id": "401920688|spread|41",
@@ -56133,8 +56185,12 @@
   "opener": -44.5,
   "grp": "power 6",
   "limit": -41.5,
-  "status": "open",
-  "gap_open": 0.1
+  "status": "L",
+  "gap_open": 0.1,
+  "close": -41.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Mississippi Valley State 50 - UConn 86"
  },
  {
   "id": "401923318|spread|172",
@@ -56159,8 +56215,12 @@
   "opener": -10.5,
   "grp": "mid-major",
   "limit": -10.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "W",
+  "gap_open": 2.9,
+  "close": -9.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "UAlbany 70 - Cornell 89"
  },
  {
   "id": "401926108|total|over",
@@ -56211,8 +56271,12 @@
   "opener": 139.5,
   "grp": "mid-major",
   "limit": 143.5,
-  "status": "open",
-  "gap_open": 1.5
+  "status": "L",
+  "gap_open": 1.5,
+  "close": 143.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Morgan State 64 - George Mason 93"
  },
  {
   "id": "401923318|total|under",
@@ -56237,8 +56301,12 @@
   "opener": 158.5,
   "grp": "mid-major",
   "limit": 162.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "W",
+  "gap_open": 1.2,
+  "close": 162.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "UAlbany 70 - Cornell 89"
  },
  {
   "id": "rlm|401911475|spread|299",
