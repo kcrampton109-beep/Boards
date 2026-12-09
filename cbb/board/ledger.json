@@ -55272,8 +55272,12 @@
   "opener": 151.5,
   "grp": "power 6",
   "limit": 152.0,
-  "status": "open",
-  "gap_open": 6.0
+  "status": "W",
+  "gap_open": 6.0,
+  "close": 151.0,
+  "clv": -0.5,
+  "units": 0.909,
+  "final": "Oakland 64 - Arkansas 91"
  },
  {
   "id": "401917563|spread|30",
@@ -55479,8 +55483,12 @@
   "opener": 151.5,
   "grp": "power 6",
   "limit": 151.5,
-  "status": "open",
-  "gap_open": 6.0
+  "status": "W",
+  "gap_open": 6.0,
+  "close": 151.0,
+  "clv": -0.5,
+  "units": 0.909,
+  "final": "Oakland 64 - Arkansas 91"
  },
  {
   "id": "401909721|spread|183",
@@ -55535,8 +55543,12 @@
   "opener": -11.5,
   "grp": "mid-major",
   "limit": -11.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "L",
+  "gap_open": 3.0,
+  "close": -10.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Queens University 85 - Colorado State 88"
  },
  {
   "id": "401918974|spread|2567",
@@ -55908,8 +55920,12 @@
   "opener": -15.5,
   "grp": "power 6",
   "limit": -14.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "W",
+  "gap_open": 2.0,
+  "close": -16.0,
+  "clv": 1.5,
+  "units": 0.909,
+  "final": "IU Indianapolis 66 - Kansas State 81"
  },
  {
   "id": "401922034|total|over",
@@ -55934,8 +55950,12 @@
   "opener": 144.5,
   "grp": "low-major",
   "limit": 141.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": 130.5,
+  "clv": -11.0,
+  "units": -1.0,
+  "final": "South Dakota 65 - Montana 58"
  },
  {
   "id": "rlm|401909509|spread|305",
@@ -55960,13 +55980,17 @@
   "opener": -29.5,
   "grp": "power 6",
   "limit": -30.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 68,
   "money": 26,
   "bets": 318,
   "moved": 1.0,
-  "mins": 588
+  "mins": 588,
+  "close": -28.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Maine 52 - DePaul 74"
  },
  {
   "id": "rlm|401921090|spread|2083",
@@ -56436,5 +56460,31 @@
   "limit": 142.5,
   "status": "open",
   "gap_open": 4.1
+ },
+ {
+  "id": "401917564|spread|2608",
+  "base": "401917564|spread|2608",
+  "flagged": "2026-12-08T23:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401917564,
+  "matchup": "New Mexico State @ Saint Mary's",
+  "kickoff": "2026-12-09T22:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2608,
+  "pick": "Saint Mary's -16.5",
+  "book": "DK",
+  "line": -16.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": 20.0,
+  "opener": -19.5,
+  "grp": "mid-major",
+  "limit": -16.5,
+  "status": "open",
+  "gap_open": 0.5
  }
 ]
