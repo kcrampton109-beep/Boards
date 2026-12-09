@@ -15694,5 +15694,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_DEN_NYJ:TD:td:00-0040730",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "DEN",
+  "pid": "00-0040730",
+  "game_id": "2026_14_DEN_NYJ",
+  "week": 14,
+  "matchup": "DEN @ NYJ",
+  "kickoff": "Sun Dec 13, 1:00 PM ET",
+  "pick": "RJ Harvey anytime TD",
+  "line": null,
+  "odds": 320,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.055,
+  "note": "model 29% vs FD 24%",
+  "limit": null,
+  "model_line": 6.8,
+  "flagged": "2026-12-09T04:47:45.121592-05:00",
+  "kickoff_iso": "2026-12-13T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
