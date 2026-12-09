@@ -703,12 +703,12 @@
    }
   },
   "2026_14_MIN_NE": {
-   "ts": "2026-12-09T06:47:49.298171-05:00",
+   "ts": "2026-12-09T10:17:33.709654-05:00",
    "wx": {
-    "wind": 4.6,
-    "gust": 9.8,
-    "temp": 37.0,
-    "precip": 4
+    "wind": 3.3,
+    "gust": 8.7,
+    "temp": 39.0,
+    "precip": 2
    }
   }
  },
@@ -10456,8 +10456,133 @@
    }
   },
   "291031": {
-   "ts": "2026-12-06T16:17:36.017313-05:00",
-   "odds": {}
+   "ts": "2026-12-09T10:17:33.709654-05:00",
+   "odds": {
+    "ashton jeanty": {
+     "name": "Ashton Jeanty",
+     "FD": -115
+    },
+    "omarion hampton": {
+     "name": "Omarion Hampton",
+     "FD": 115
+    },
+    "brock bowers": {
+     "name": "Brock Bowers",
+     "FD": 130
+    },
+    "ladd mcconkey": {
+     "name": "Ladd McConkey",
+     "FD": 195
+    },
+    "tre tucker": {
+     "name": "Tre Tucker",
+     "FD": 270
+    },
+    "david njoku": {
+     "name": "David Njoku",
+     "FD": 280
+    },
+    "fernando mendoza": {
+     "name": "Fernando Mendoza",
+     "FD": 300
+    },
+    "tre harris": {
+     "name": "Tre Harris",
+     "FD": 330
+    },
+    "mike washington": {
+     "name": "Mike Washington Jr.",
+     "FD": 340
+    },
+    "michael mayer": {
+     "name": "Michael Mayer",
+     "FD": 360
+    },
+    "jack bech": {
+     "name": "Jack Bech",
+     "FD": 470
+    },
+    "quentin johnston": {
+     "name": "Quentin Johnston",
+     "FD": 490
+    },
+    "keaton mitchell": {
+     "name": "Keaton Mitchell",
+     "FD": 550
+    },
+    "justin herbert": {
+     "name": "Justin Herbert",
+     "FD": 550
+    },
+    "jalen nailor": {
+     "name": "Jalen Nailor",
+     "FD": 550
+    },
+    "la chargers defense": {
+     "name": "LA Chargers Defense",
+     "FD": 700
+    },
+    "las vegas defense": {
+     "name": "Las Vegas Defense",
+     "FD": 800
+    },
+    "oronde gadsden": {
+     "name": "Oronde Gadsden",
+     "FD": 900
+    },
+    "charlie kolar": {
+     "name": "Charlie Kolar",
+     "FD": 900
+    },
+    "connor heyward": {
+     "name": "Connor Heyward",
+     "FD": 1200
+    },
+    "keandre lambert-smith": {
+     "name": "KeAndre Lambert-Smith",
+     "FD": 1800
+    },
+    "dylan laube": {
+     "name": "Dylan Laube",
+     "FD": 2000
+    },
+    "carter runyon": {
+     "name": "Carter Runyon",
+     "FD": 2200
+    },
+    "derius davis": {
+     "name": "Derius Davis",
+     "FD": 2200
+    },
+    "ian thomas": {
+     "name": "Ian Thomas",
+     "FD": 2200
+    },
+    "theo wease": {
+     "name": "Theo Wease Jr.",
+     "FD": 2200
+    },
+    "jaleel mclaughlin": {
+     "name": "Jaleel McLaughlin",
+     "FD": 2700
+    },
+    "donte thornton": {
+     "name": "Dont'e Thornton Jr.",
+     "FD": 3000
+    },
+    "malik benson": {
+     "name": "Malik Benson",
+     "FD": 3000
+    },
+    "dareke young": {
+     "name": "Dareke Young",
+     "FD": 3000
+    },
+    "scott matlock": {
+     "name": "Scott Matlock",
+     "FD": 4000
+    }
+   }
   },
   "291032": {
    "ts": "2026-12-09T08:47:36.617289-05:00",

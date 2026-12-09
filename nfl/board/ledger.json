@@ -15750,5 +15750,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_LAC_LV:TD:td:00-0040729",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "LV",
+  "pid": "00-0040729",
+  "game_id": "2026_14_LAC_LV",
+  "week": 14,
+  "matchup": "LAC @ LV",
+  "kickoff": "Sun Dec 13, 4:05 PM ET",
+  "pick": "Jack Bech anytime TD",
+  "line": null,
+  "odds": 470,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.056,
+  "note": "model 23% vs FD 18%",
+  "limit": null,
+  "model_line": -1.5,
+  "flagged": "2026-12-09T10:17:33.709654-05:00",
+  "kickoff_iso": "2026-12-13T16:05:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
