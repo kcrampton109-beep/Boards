@@ -1,4 +1,4 @@
-# Boards: CFB + NFL betting models (paper + small real stakes), CBB paper board
+# Boards: CFB + NFL betting models (paper + small real stakes), CBB board (RLM alerts, model on paper)
 
 Owner bets $10 units at DraftKings / FanDuel / BetMGM on NFL STRONG + WEATHER and CFB FCS, FCS_UNDER, FCS_ML, WEATHER plays
 (CFB STRONG paper-only since Dec 1); every other tier
@@ -20,7 +20,7 @@ matter more than win-loss; judge changes by CLV first. Ask the owner before chan
 | `nfl.yml` | :17 and :47 + :02/:32 Tue 18-21 UTC (FanDuel posts next week ~2:40 PM ET Tuesday) | snapshot, engine, ledger commit, publish, ntfy |
 | `nfl-weekly.yml` | Tue 9:30 AM ET (13:30 / 14:30 UTC, gate) | recap + workbook, ntfy |
 | `workbooks.yml` | Mon 9 AM ET (13:00 / 14:00 UTC, gate) | both workbooks rebuilt from the published boards |
-| `cbb.yml` | :12 and :42, but :42 skipped 1-9 PM ET; Oct 25 - Apr 12 only | CBB paper board: fetch, refit, ledger commit, publish (no ntfy) |
+| `cbb.yml` | :12 and :42 all day (since Dec 9); Oct 25 - Apr 12 only | CBB board: fetch, refit, ledger commit, publish, ntfy for new RLM plays, RLM recorder |
 | `post.yml` | 9 AM ET daily (13:00 / 14:00 UTC, gate) | social post images + caption → site `/social/`, first image to ntfy |
 | `ticker.yml` | chain of half-hour runs (+ cron :25/:55 restart) | starts cfb/nfl/cbb at their cron slots via workflow_dispatch (input `slot`) |
 | `net-check.yml` | manual | can GitHub reach every data source? |
@@ -119,7 +119,8 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   moved to paper only Dec 1 (owner's call). NFL Strong graduated Nov 17 (owner's call: 42 plays, 28-14,
   CLV +1.83, beat close 71%); unit stays $10, sizes unchanged (1u, 1.5u at 4+, 2u at 6+). `tools/checkin.py` scorecards track
   NFL Strong and CFB FCS unders; raise graduation as the owner's decision, never change stakes.
-- **CBB paper board** (built Oct 28 2026, `/cbb/`): paper only, flat 1u, no alerts, no Bets/My Bets tab. Model = blend of
+- **CBB board** (built Oct 28 2026, `/cbb/`): model plays paper, flat 1u, no alerts; RLM spreads alerted with units since Dec 9
+  (below); no Bets/My Bets tab. Model = blend of
   a results ridge and a market-ratings ridge (fit to earlier games' closing lines), `cbb/research/REPORT.md`. Tiers
   (`RULES`): spreads 3-4 / 4+, totals 5-6 / 6+, November games in their own tier; spread gaps 12+ not logged. ESPN
   supplies the game list, neutral flag and conferences (Action's conference labels are current, not historical).
@@ -149,6 +150,18 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   Dec 9 RLM deep dive (`research/rlm2.py`, EDGE.md; workbook from `rlm2.py xlsx cbb/data/RLM_backtest.xlsx`, kept out of git
   because it holds Action's shares): Action's line history (`web/v2/markets/event/<id>/history`) lasts only ~3 days after a game,
   so past seasons give open / close / share at tip. Only heavy public (80-85%+, 1+ pt) spreads held up.
+  Dec 9 (owner's call; owner judges RLM on the record at the price when it fired, not CLV):
+  - **RLM tab and alerts.** The RLM tab is the page's default and `#rlm` opens it. The workflow runs every 30 min all day.
+    `sync_prep.py` sends an ntfy alert for each new open RLM entry from `rlm_alert_from` (`board/notified.json`).
+  - **Units by the ticket share when the signal fires** (`rlm_units`, from `rlm_ladder_from` Dec 9 10 AM ET): RLM 65-79% 1u,
+    RLM_80 80-89% 2u, RLM_90 90%+ 3u. Backtest at the fire price: 51.9% / 54.7% / 57.0%. The owner's example was 85% = 3u,
+    but 85-89% did no better than 80-84%. A play that climbs a band gets a top-up entry (`base|TIER`, stake = band units
+    minus what is already staked, `total_stake`), and that alerts as "ADD".
+  - **Recorder** (`cbb/rlm_rec.py`): each run saves ticket / money shares plus DK/FD/MGM/opener lines per game
+    (`data/rlm_live/snap_<day>.jsonl`). It also saves each game's full line history 2-60 h after tip (`hist_<day>.jsonl`).
+    `rlm_live` is cached every run (`cbb-rlm-<season>-<run id>`). Days 4+ old move gzipped to `data/season/rlm/` (season
+    cache, saved daily) and leave `rlm_live` only once a run has restored them from there. This is third-party data: never
+    commit it. Use it to re-test RLM rules at the real moment they fire (a few weeks of data).
 
 ## Social post (faceless picks account, started Nov 4 2026)
 - Owner is building an audience for a possible paid early-alert tier next season: free game-day posts now, no selling yet.

@@ -1,6 +1,7 @@
-# CBB paper board: fetch the day's lines and scores, refit the ratings, log paper plays, publish /cbb/. No phone alerts.
-# Every 30 min from 9 PM to 1 PM Eastern (lines for the next day's games post about 11 PM to midnight ET), hourly in
-# the afternoon and evening. Runs Oct 25 - Apr 12 only. Cron is UTC; Eastern-time rules are applied in "plan".
+# CBB board: fetch the day's lines, scores and ticket shares, refit the ratings, log plays, publish /cbb/, and send a
+# phone alert for every new RLM play (Dec 9 2026, owner's request; model plays stay paper, no alerts). Every 30 min,
+# all day (RLM signals fire close to tip). Each run also records ticket shares and line histories for RLM research
+# (cbb/rlm_rec.py). Runs Oct 25 - Apr 12 only. Cron is UTC; Eastern-time rules are applied in "plan".
 name: CBB board
 on:
   schedule:
@@ -23,6 +24,8 @@ permissions:
   actions: read   # the gate job reads the ticker's runs
 env:
   TZ: America/New_York   # naive local times are Eastern
+  NTFY_TOPIC: boards-pk9lpcuxti4v
+  BOARD_URL: https://kcrampton109-beep.github.io/Boards/cbb/#rlm
 jobs:
   gate:   # a scheduled run is only a backup while ticker.yml starts the board (a stale scheduled run collides on save)
     runs-on: ubuntu-latest
@@ -60,7 +63,7 @@ jobs:
           engine=true
           if [ -n "$sched" ]; then
             if [ "$md" -gt 0412 ] && [ "$md" -lt 1025 ]; then engine=false; fi                # off-season
-            if [ "$half" = "true" ] && [ "$hour" -ge 13 ] && [ "$hour" -lt 21 ]; then engine=false; fi   # afternoon: hourly
+            # every 30 min all day since Dec 9 2026 (RLM alerts); the afternoon used to be hourly
           fi
           season=$year; [ "$month" -lt 7 ] && season=$((year - 1))
           # the season's daily files are cached once a day (first run after 6 AM) so the repo's 10 GB cache doesn't churn
@@ -113,6 +116,13 @@ jobs:
           path: cbb/data/season
           key: cbb-season-${{ steps.plan.outputs.season }}-${{ github.run_id }}
           restore-keys: cbb-season-${{ steps.plan.outputs.season }}-
+      # 3. the RLM recorder's last few days (rlm_rec.py), saved every run; finished days move into the season cache
+      - if: steps.plan.outputs.engine == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: cbb/data/rlm_live
+          key: cbb-rlm-${{ steps.plan.outputs.season }}-${{ github.run_id }}
+          restore-keys: cbb-rlm-${{ steps.plan.outputs.season }}-
       - name: Run engine
         if: steps.plan.outputs.engine == 'true'
         run: |
@@ -124,9 +134,14 @@ jobs:
             echo "::error title=CBB engine::$msg"
             exit 1
           fi
-      - name: Stage board
+      - id: stage
+        name: Stage board + RLM alert text
         if: steps.plan.outputs.engine == 'true'
-        run: python sync_prep.py ../_site_cbb
+        run: |
+          python sync_prep.py ../_site_cbb | tail -n 1 > ../sync.json
+          cat ../sync.json
+          python -c "import json;print(json.load(open('../sync.json'))['notify_text'])" > ../notify.txt
+          python -c "import json;print(json.load(open('../sync.json'))['notify_title'])" > ../notify_title.txt
       - name: Save ledger and first-seen lines
         if: steps.plan.outputs.engine == 'true'
         run: |
@@ -140,6 +155,12 @@ jobs:
               [ "$i" = 5 ] && exit 1; sleep $((i * 5))
             done
           fi
+      - name: Keep the RLM recorder's recent days
+        if: always() && steps.plan.outputs.engine == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: cbb/data/rlm_live
+          key: cbb-rlm-${{ steps.plan.outputs.season }}-${{ github.run_id }}
       - name: Keep this season's scoreboards
         if: steps.plan.outputs.engine == 'true' && (steps.plan.outputs.save == 'true' || steps.season.outputs.cache-matched-key == '')
         uses: actions/cache/save@v4
@@ -151,3 +172,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: bash ../tools/publish_site.sh cbb ../_site_cbb
+      - name: Phone alert (new RLM plays)
+        if: steps.plan.outputs.engine == 'true'
+        run: |
+          if [ -s ../notify.txt ] && [ -n "$(tr -d '[:space:]' < ../notify.txt)" ]; then
+            title=$(cat ../notify_title.txt)
+            curl -fsS -H "Title: $title" -H "Tags: basketball" -H "Priority: high" -H "Click: $BOARD_URL" --data-binary @../notify.txt "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+            echo "sent: $(cat ../notify.txt)"
+          else
+            echo "nothing new"
+          fi

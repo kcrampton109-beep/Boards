@@ -11,7 +11,9 @@ Backtest, Dec-Mar 2023-24 to 2025-26, against Action's opener (research/REPORT.m
   spreads, blend gap 3+: CLV +1.32, beat the close 68%, 55.7% ATS   (gap 4+: +1.87, 74%, 59.8%)
   totals,  blend gap 5+: CLV +2.29, beat the close 77%, 56.2% ATS   (gap 6+: +2.90, 82%, 59.1%)
   November is weak for every model (CLV about +0.5), so November plays are their own tier.
-Paper only: no money tiers, no phone alerts, flat 1u stakes. Money tiers are the owner's call once live CLV is in.
+Model plays: paper, flat 1u. RLM spreads (Dec 9 2026, owner's call): phone alerts and units by the ticket share when
+the signal fires (rules below; alerts are sent by sync_prep.py). Every run also records ticket shares and line histories
+for future RLM research (rlm_rec.py).
 
 Usage: python engine.py [--asof "YYYY-MM-DD HH:MM"]   --asof replays a past date from the saved history (no fetching;
 the "live" prices are then closing lines, so it only tests the plumbing). Set CBB_BOARD to write somewhere else.
@@ -26,6 +28,7 @@ import requests
 ROOT = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "research"))
 import build, model, fetch as fetchmod  # noqa: E402  (research code: parsers, ridge, prior, URLs)
+import rlm_rec  # noqa: E402
 
 DATA = ROOT / "data"
 SEASON_DIR = DATA / "season"
@@ -41,17 +44,24 @@ RULES = dict(spread_lean=3.0, spread=4.0, total_lean=5.0, total=6.0,
              # measured against the market's level: minus the average (model - opening total) over the last 7 days + today
              margin_scale=1.063, level_days=7,
              # RLM research (Nov 8 2026, owner's request, research/rlm.py): tickets on one side, line moved the other way
-             rlm_tickets=65, rlm_strict=80, rlm_move=1.0, rlm_min_bets=250,
+             rlm_tickets=65, rlm_strict=80, rlm_top=90, rlm_move=1.0, rlm_min_bets=250,
              rlm_totals=False,   # Nov 23 (owner's call): RLM totals stopped after 145-167, -34.5u (CLV +0.6 never paid)
+             # Dec 9 2026 (owner's call: more units where the data says a play is more likely to hit; judged on the record at
+             # the price when it fired, not CLV). research/rlm2.py, 2023-26 at that price: 65-79% of tickets 51.9%,
+             # 80-89% 54.7%, 90%+ 57.0% (the only band that also won at the close). A play that later climbs a band is
+             # topped up to the new band's units at the then-current price. Plays logged before rlm_ladder_from stay 1u.
+             rlm_units={"RLM": 1.0, "RLM_80": 2.0, "RLM_90": 3.0}, rlm_ladder_from="2026-12-09T10:00",
+             rlm_alert_from="2026-12-09T00:00",   # phone alerts (sync_prep.py): open plays from this time on
              # Nov 18 2026 (owner's call, research/season.py): a model play keeps its tier only if the gap also holds against
              # Action's opener (= DK's first number 89% of the time); one that clears only after the line moved is LATE
              opener_rule_from="2026-11-18T13:00")
 TIERS = {
     "SPREAD": "Spread 4+", "SPREAD_LEAN": "Spread 3-4", "TOTAL": "Total 6+", "TOTAL_LEAN": "Total 5-6",
     "NOV_FAV": "Nov favourites 4+", "NOV_OVER": "Nov overs 5+", "NOV": "November research",
-    "RLM": "RLM spreads", "RLM_80": "RLM spreads 80%+", "RLM_T": "RLM totals", "LATE": "Late gaps",
+    "RLM": "RLM 65-79% (1u)", "RLM_80": "RLM 80-89% (2u)", "RLM_90": "RLM 90%+ (3u)", "RLM_T": "RLM totals", "LATE": "Late gaps",
 }
-TIER_RANK = {"NOV": 1, "SPREAD_LEAN": 1, "TOTAL_LEAN": 1, "SPREAD": 2, "TOTAL": 2, "NOV_FAV": 2, "NOV_OVER": 2, "RLM": 1, "RLM_T": 1, "RLM_80": 2, "LATE": 0}
+TIER_RANK = {"NOV": 1, "SPREAD_LEAN": 1, "TOTAL_LEAN": 1, "SPREAD": 2, "TOTAL": 2, "NOV_FAV": 2, "NOV_OVER": 2, "RLM": 1, "RLM_T": 1,
+             "RLM_80": 2, "RLM_90": 3, "LATE": 0}
 P6 = {"2", "4", "7", "8", "23"}   # ESPN conference ids: ACC, Big East, Big Ten, Big 12, SEC (the Pac-12 left in 2024)
 D1_CONF = {str(k) for k in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
                             29, 30, 44, 45, 46, 49, 62)}
@@ -59,7 +69,10 @@ BACKTEST = {   # corrected blend, against the opener at -110, 2023-24 / 2024-25 
     "spread": "Spreads, December-March: gap 3+ CLV +1.40, beat the close 71%, 57.6% ATS, +9.8% ROI (+11.6 / +7.2 / +10.4 by season, about 3 a day); gap 4+ CLV +2.03, 82%, 62.5%, +19.3% ROI (+22.9 / +11.1 / +22.1, about 1 a day)",
     "total": "Totals, December-March: gap 5+ CLV +2.42, beat the close 76%, 56.3% ATS, +7.5% ROI (+3.6 / +7.1 / +11.2, about 2 a day); gap 6+ +9.9% ROI",
     "nov": "November: favourites at a spread gap of 4+ (+7.7% ROI; CLV +1.32, but only +0.68 beyond the normal November drift toward favourites) and overs at a total gap of 5+ (+8.2% ROI, CLV +1.82) were the only cuts that made money, and both were chosen after seeing those same seasons; underdogs beat the close 45% of the time and unders lost every season",
-    "rlm": "Reverse line movement (65%+ of tickets on one side, line moved 1+ the other way), graded at the closing number: 2023-25 51.4% and 2025-26 48.8% on spreads (needs 52.4%), totals about 50%. It can only pay at the number when the signal first fires, which history can't show, so the RLM tiers log that number live",
+    "rlm": "Reverse line movement on spreads (research/rlm2.py, 2023-24 to 2025-26, -110): the more of the tickets on the public side, the better. Graded at the number when the signal fires (the best case: history only has the opener, the close and the ticket share at tip), 65-79% won 51.9%, 80-89% 54.7%, 90%+ 57.0%; at the closing number 49.2%, 51.3% and 53.7%. Totals RLM lost at the close and live (130-153 Nov 12-23)",
+    "rlm_bands": [dict(band="65-79%", tier="RLM", units=1, fire="802-743", fire_win=51.9, fire_roi=-0.9, close="762-786", close_win=49.2, seasons=[51.2, 53.6, 51.1]),
+                  dict(band="80-89%", tier="RLM_80", units=2, fire="316-262", fire_win=54.7, fire_roi=4.3, close="297-282", close_win=51.3, seasons=[52.4, 56.8, 52.2]),
+                  dict(band="90%+", tier="RLM_90", units=3, fire="269-203", fire_win=57.0, fire_roi=8.8, close="253-218", close_win=53.7, seasons=[66.7, 56.6, 57.1])],
     "opener": "Live, Nov 4-17: model plays whose gap was already there at the opener made money on totals (76-59, +9.7u; overs 29-20) and plays that only qualified after the line moved against the model did not (totals 75-70, -2.1u; overs 27-32). Since Nov 18 only opener plays count as main plays",
     "caveat": "ROI assumes -110 at the opener. DraftKings' first number equals Action's opener 89% of the time (Openers tab); FanDuel and BetMGM 40-48%, so bet the DK number when you can.",
 }
@@ -391,14 +404,19 @@ def total_level(raw, now):
     return float(np.sum(d)), len(d)
 
 
+PUBLIC_RAW = []   # the scoreboards fetch_public read this run, for the RLM recorder (rlm_rec.py)
+
+
 def fetch_public(days):
     """Consensus ticket and money shares by Action game id, on Action's home team / the over."""
     out = {}
+    PUBLIC_RAW.clear()
     for d in days:
-        r = requests.get(AN2, params={"bookIds": "15", "periods": "event", "division": "D1", "date": f"{d:%Y%m%d}"},
+        r = requests.get(AN2, params={"bookIds": "15,30,68,69,75", "periods": "event", "division": "D1", "date": f"{d:%Y%m%d}"},
                          headers={"User-Agent": "Mozilla/5.0"}, timeout=(10, 20))
         r.raise_for_status()
-        for g in r.json().get("games", []):
+        PUBLIC_RAW.append((d, r.json().get("games", [])))
+        for g in PUBLIC_RAW[-1][1]:
             ev_ = ((g.get("markets") or {}).get("15") or {}).get("event") or {}
             rec = dict(bets=g.get("num_bets"))
             for o in ev_.get("spread") or []:
@@ -442,7 +460,8 @@ def rlm_plays(gm, pub, same, margin, total, now):
             if share >= T and moved >= m:
                 b = best(gm["books"], side)
                 if b:
-                    add("spread", side, share, money, moved, "RLM_80" if share >= RULES["rlm_strict"] else "RLM", *b)
+                    tier = "RLM_90" if share >= RULES["rlm_top"] else ("RLM_80" if share >= RULES["rlm_strict"] else "RLM")
+                    add("spread", side, share, money, moved, tier, *b)
     tt = [v["tot"] for v in gm["books"].values() if v["tot"] is not None] if RULES["rlm_totals"] else []
     if tt and gm["open_total"] is not None and pub.get("tot_tix") is not None:
         mv = float(np.median(tt)) - gm["open_total"]
@@ -683,11 +702,12 @@ def update_ledger(plays, games, g, season, now):
             e.pop("auto_void", None)
         else:
             first[k] = e["id"]
-    have = {}
+    have, staked = {}, {}
     for e in led:
         if e["status"] != "void":
             b = play_id(e, gidx)
             have[b] = max(have.get(b, -1), TIER_RANK.get(e["tier"], 0))
+            staked[b] = staked.get(b, 0.0) + e.get("stake", RULES["stake"])
     gmap = {x["game_id"]: x for x in games}
     ts = now.isoformat(timespec="minutes")
     for f in plays:
@@ -695,6 +715,14 @@ def update_ledger(plays, games, g, season, now):
         rank = TIER_RANK[f["tier"]]
         if base in have and rank <= have[base]:
             continue
+        stake, extra = RULES["stake"], {}
+        if f.get("signal") == "rlm" and ts >= RULES["rlm_ladder_from"]:
+            full = RULES["rlm_units"].get(f["tier"], RULES["stake"])
+            stake = round(full - staked.get(base, 0.0), 2)   # a play that climbs a band is topped up to the band's units
+            if stake <= 0:
+                have[base] = rank
+                continue
+            extra = dict(total_stake=full)
         gm = gmap[f["game_id"]]
         kick = pd.Timestamp(gm["kickoff_iso"])
         led.append(dict(id=base if base not in have else f"{base}|{f['tier']}", base=base, flagged=ts, season=season,
@@ -702,10 +730,11 @@ def update_ledger(plays, games, g, season, now):
                         matchup=f"{gm['away']} {'vs' if gm['neutral'] else '@'} {gm['home']}", kickoff=gm["kickoff_iso"],
                         tier=f["tier"], market=f["market"], side=f["side"], team_eid=f.get("team_eid"), pick=f["pick"],
                         book=f["book"], line=f["line"],
-                        odds=f["odds"], stake=RULES["stake"], edge=f["edge"], model=f["model"], opener=f["opener"],
-                        grp=f["grp"], limit=f["limit"], status="open",
+                        odds=f["odds"], stake=stake, edge=f["edge"], model=f["model"], opener=f["opener"],
+                        grp=f["grp"], limit=f["limit"], status="open", **extra,
                         **{k: f[k] for k in ("signal", "tix", "money", "bets", "moved", "mins", "gap_open") if f.get(k) is not None}))
         have[base] = rank
+        staked[base] = staked.get(base, 0.0) + stake
     # grade: final score, and the DK/FD/MGM median closing number (Action consensus if none) for CLV. Every settled
     # play is re-graded each run (cheap), so a fix to grading or a late score correction reaches the whole record.
     res = g[g["completed"].fillna(False).astype(bool)].drop_duplicates("espn_id").set_index("espn_id")
@@ -760,7 +789,7 @@ def summary(led):
 
 
 # ---------------------------------------------------------------- 6. state
-def write_state(games, plays, led, rts, tm, season, live_ok, now):
+def write_state(games, plays, led, rts, tm, season, live_ok, now, rec=None):
     lid = {}
     for e in led:
         if e["status"] != "void":
@@ -769,7 +798,7 @@ def write_state(games, plays, led, rts, tm, season, live_ok, now):
     for f in plays:
         f["id"] = play_id(f)
         f["ledger_id"] = lid.get((f["id"], f["tier"])) or lid.get((f["id"], None))
-        f["stake"] = RULES["stake"]
+        f["stake"] = RULES["rlm_units"].get(f["tier"], RULES["stake"]) if f.get("signal") == "rlm" else RULES["stake"]
     # ratings: blend net rating (points better than an average D1 team on a neutral floor)
     net = {}
     for t, rt in rts.items():
@@ -784,7 +813,7 @@ def write_state(games, plays, led, rts, tm, season, live_ok, now):
     st = dict(generated=now.strftime("%a %b %d %Y %I:%M %p ET"), generated_iso=now.isoformat(timespec="minutes"),
               season=season, season_label=f"{season}-{str(season + 1)[2:]}", week=week_of(today, season), live_ok=live_ok,
               rules=RULES, tiers=TIERS, backtest=BACKTEST, plays=plays, games=games, ledger=led[-400:],
-              summary=summary(led), ratings=ratings, seen=seen_stats(),
+              summary=summary(led), ratings=ratings, seen=seen_stats(), recorder=rec,
               model=dict(games_used=rts["pts"]["n_done"], home_court=round(2 * rts["pts"]["h"], 1),
                          margin_scale=load_json(DATA / "hist.json", {}).get("margin_scale", RULES["margin_scale"]),
                          total_level=round(float(np.mean([x["total_level"] for x in games])), 1) if games else None))
@@ -810,6 +839,7 @@ def main():
     BOARD.mkdir(parents=True, exist_ok=True)
     try:
         now = now_et()
+        rlm_rec.start()
         season = season_of(now.date())
         hist = load_json(DATA / "hist.json", {})
         GROUP_MID.update(str(k) for k, v in CONF_NAME.items() if v in hist.get("mid", []))
@@ -831,13 +861,22 @@ def main():
                 except Exception as e:   # RLM research only: prices and model plays go on without it
                     log(f"public shares fetch failed: {str(e)[:120]}")
             games, plays = price(g, rts, now, publics)
+            rec = None
+            if not ASOF:   # RLM data recorder: never stops the board
+                try:
+                    n_snap = rlm_rec.snapshot(PUBLIC_RAW, now)
+                    n_hist = rlm_rec.histories(g[g["d1"]], now)
+                    rlm_rec.roll(now.date())
+                    rec = dict(rlm_rec.status(now), last=now.isoformat(timespec="minutes"), run_rows=n_snap, run_hist=n_hist)
+                except Exception as e:
+                    log(f"rlm recorder failed: {str(e)[:160]}")
             if complete:
                 track_seen(games, g, now)
                 led = update_ledger(plays, games, g, season, now)
             else:   # still catching up on this season's files: ratings are incomplete, so nothing is logged yet
                 led = load_json(LEDGER, [])
                 log(f"catching up on season files (fetched {fetched}); plays not logged this run")
-            write_state(games, plays, led, rts, tm, season, live_ok, now)
+            write_state(games, plays, led, rts, tm, season, live_ok, now, rec)
             msg = (f"ok games={len(games)} plays={len(plays)} finished={rts['pts']['n_done']} fetched={fetched} "
                    f"live_ok={live_ok} ({time.time() - t0:.0f}s)")
     except Exception:

@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CBB Paper Board</title>
+<title>CBB Board</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap">
@@ -49,7 +49,7 @@ header .meta { display: grid; gap: 2px; text-align: right; font-size: 13px }
 .cell { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; padding: 8px 12px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); text-decoration: none; color: inherit; min-width: 0 }
 .cell:hover, .cell:focus-visible { background: var(--soft); outline: none }
 .code { grid-row: span 2; font: 700 22px/1 var(--display); align-self: center; min-width: 30px }
-.code.RLM, .code.RLM_80, .code.RLM_T { color: var(--nov) } .code.SPREAD, .code.NOV_FAV { color: var(--gold) } .code.TOTAL, .code.NOV_OVER { color: var(--tot) } .code.NOV { color: var(--nov) } .code.SPREAD_LEAN, .code.TOTAL_LEAN { color: var(--lean) }
+.code.RLM, .code.RLM_80, .code.RLM_90, .code.RLM_T { color: var(--nov) } .code.SPREAD, .code.NOV_FAV { color: var(--gold) } .code.TOTAL, .code.NOV_OVER { color: var(--tot) } .code.NOV { color: var(--nov) } .code.SPREAD_LEAN, .code.TOTAL_LEAN { color: var(--lean) }
 .cell .pk { font-weight: 600; overflow-wrap: anywhere } .cell .px { font-size: 12px; color: var(--muted) }
 .empty { padding: 16px; color: var(--muted) }
 .tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--rule); padding-bottom: 8px }
@@ -72,7 +72,7 @@ section.panel { display: grid; gap: 16px }
 .kv div { display: grid } .kv span:first-child { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em }
 .pill { display: inline-block; font: 600 11px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; padding: 4px 7px; border-radius: 3px; white-space: nowrap }
 .pill.SPREAD { background: var(--gold-soft); color: var(--gold) } .pill.TOTAL { background: var(--tot-soft); color: var(--tot) }
-.pill.RLM, .pill.RLM_80, .pill.RLM_T { background: var(--nov-soft); color: var(--nov) } .pill.NOV_FAV { background: var(--soft); color: var(--lean) } .pill.NOV_OVER { background: var(--tot-soft); color: var(--tot) }
+.pill.RLM, .pill.RLM_80, .pill.RLM_90, .pill.RLM_T { background: var(--nov-soft); color: var(--nov) } .pill.NOV_FAV { background: var(--soft); color: var(--lean) } .pill.NOV_OVER { background: var(--tot-soft); color: var(--tot) }
 .pill.NOV { background: var(--nov-soft); color: var(--nov) } .pill.SPREAD_LEAN, .pill.TOTAL_LEAN { background: var(--soft); color: var(--lean) }
 .pill.W { background: var(--win-soft); color: var(--win) } .pill.L { background: var(--loss-soft); color: var(--loss) } .pill.P, .pill.open, .pill.void { background: var(--soft); color: var(--muted) }
 .pill.void { text-decoration: line-through }
@@ -89,6 +89,12 @@ tr.flag td:first-child { box-shadow: inset 3px 0 0 var(--gold) }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px }
 .prose { max-width: 72ch; display: grid; gap: 10px } .prose p { margin: 0 } .prose ul { margin: 0; padding-left: 20px; display: grid; gap: 4px }
 .pos { color: var(--win) } .neg { color: var(--loss) }
+.band.rlm { border-color: var(--nov) } .band.rlm .band-head { background: var(--nov) }
+.ucount { font: 700 30px/1 var(--display); color: var(--nov); white-space: nowrap }
+.card.rlm { border-color: var(--nov); border-width: 2px }
+.card .state { font-size: 12.5px } .card .state.gone { color: var(--loss) } .card .state.ok { color: var(--win) }
+.rlm-intro { max-width: 78ch; display: grid; gap: 8px } .rlm-intro p { margin: 0 }
+td.hl { background: var(--nov-soft) }
 @media (max-width: 520px) { h1 { font-size: 28px } header .meta { text-align: left } .card .pick { font-size: 23px } }
 @media (prefers-reduced-motion: no-preference) { .cell, .chip, .tab { transition: background-color .15s } }
 </style>
@@ -99,8 +105,8 @@ tr.flag td:first-child { box-shadow: inset 3px 0 0 var(--gold) }
 <div class="wrap">
   <header>
     <div>
-      <div class="eyebrow">College basketball · D1 · paper tracking only</div>
-      <h1>CBB Paper Board</h1>
+      <div class="eyebrow">College basketball · D1 · RLM alerts on · model plays on paper</div>
+      <h1>CBB Board</h1>
     </div>
     <div class="meta">
       <span id="slate" class="num"></span>
@@ -111,13 +117,19 @@ tr.flag td:first-child { box-shadow: inset 3px 0 0 var(--gold) }
   <div id="banner" class="banner" hidden></div>
   <div class="records" id="records"></div>
 
+  <div class="band rlm" id="rband">
+    <div class="band-head"><h2>RLM plays · phone alerts</h2><span class="mono" id="rbandcount"></span></div>
+    <div class="band-grid" id="rbandgrid"></div>
+  </div>
+
   <div class="band" id="band">
-    <div class="band-head"><h2>Open plays</h2><span class="mono" id="bandcount"></span></div>
+    <div class="band-head"><h2>Model plays · paper</h2><span class="mono" id="bandcount"></span></div>
     <div class="band-grid" id="bandgrid"></div>
   </div>
 
   <nav class="tabs" role="tablist" aria-label="Board sections">
-    <button class="tab" role="tab" id="t-plays" aria-selected="true" data-tab="plays">Plays</button>
+    <button class="tab" role="tab" id="t-rlm" aria-selected="true" data-tab="rlm">RLM</button>
+    <button class="tab" role="tab" id="t-plays" aria-selected="false" data-tab="plays">Model plays</button>
     <button class="tab" role="tab" id="t-today" aria-selected="false" data-tab="today">Today</button>
     <button class="tab" role="tab" id="t-results" aria-selected="false" data-tab="results">Results</button>
     <button class="tab" role="tab" id="t-games" aria-selected="false" data-tab="games">All games</button>
@@ -127,7 +139,8 @@ tr.flag td:first-child { box-shadow: inset 3px 0 0 var(--gold) }
     <button class="tab" role="tab" id="t-how" aria-selected="false" data-tab="how">How it works</button>
   </nav>
 
-  <section class="panel" id="p-plays" role="tabpanel" aria-labelledby="t-plays"></section>
+  <section class="panel" id="p-rlm" role="tabpanel" aria-labelledby="t-rlm"></section>
+  <section class="panel" id="p-plays" role="tabpanel" aria-labelledby="t-plays" hidden></section>
   <section class="panel" id="p-today" role="tabpanel" aria-labelledby="t-today" hidden></section>
   <section class="panel" id="p-results" role="tabpanel" aria-labelledby="t-results" hidden></section>
   <section class="panel" id="p-games" role="tabpanel" aria-labelledby="t-games" hidden></section>
@@ -147,19 +160,22 @@ const TIER = {
   TOTAL: { name: "Totals 6+", code: "T", note: "December on: the corrected total differs from the best book total by 6+ points. Backtest: CLV +2.86, beat the close 79%, 57.6%, +9.9% ROI." },
   SPREAD_LEAN: { name: "Spreads 3-4", code: "s", note: "December on, a gap of 3 to 4 points. Backtest (all gaps 3+): CLV +1.40, beat the close 71%, 57.6%, +9.8% ROI (+11.6 / +7.2 / +10.4)." },
   TOTAL_LEAN: { name: "Totals 5-6", code: "t", note: "December on, a gap of 5 to 6 points. Backtest (all gaps 5+): CLV +2.42, beat the close 76%, 56.3%, +7.5% ROI (+3.6 / +7.1 / +11.2)." },
-  RLM: { name: "RLM spreads", code: "L", note: "Research since Nov 9. 65%+ of tickets on one side and the DK / FD / BetMGM line has moved 1+ point the other way from the opener: backs the other side at the best price when the signal first fires. At the closing number this went 51.4% in 2023-25 and 48.8% in 2025-26 (52.4% breaks even), so this tier tests whether the number when the signal fires is better." },
-  RLM_80: { name: "RLM spreads 80%+", code: "X", note: "Research since Nov 9. The same signal with 80%+ of tickets on one side. At the closing number: 53.2% in 2023-25, 50.2% in 2025-26." },
+  RLM: { name: "RLM 65-79% (1u)", code: "L", note: "65-79% of tickets on one side and the DK / FD / BetMGM line moved 1+ point the other way from the opener: backs the other side at the best price when the signal fires. 1 unit. Backtest at that price 51.9% (about break-even)." },
+  RLM_80: { name: "RLM 80-89% (2u)", code: "X", note: "80-89% of tickets on one side, line moved 1+ the other way. 2 units since Dec 9 (before that this tier held every 80%+ play at 1u). Backtest at the price when it fires 54.7%." },
+  RLM_90: { name: "RLM 90%+ (3u)", code: "N", note: "90%+ of tickets on one side, line moved 1+ the other way. 3 units. Backtest at the price when it fires 57.0%, and the only band that also won at the closing number (53.7%)." },
   RLM_T: { name: "RLM totals (stopped)", code: "U", note: "Stopped Nov 23 (owner's call) after 145-167, -34.5u: the total kept moving the RLM way after the signal (CLV +0.6) but the plays still lost. Logged Nov 9-23; no new plays." },
   LATE: { name: "Late gaps (research)", code: "Z", note: "Since Nov 18. The model's gap clears its tier at the current price but did not at the opener: the line moved against the model first. Live Nov 4-17 these lost (totals 75-70, -2.1u; overs 27-32) while gaps already there at the opener made money (totals 76-59, +9.7u), and the backtest only ever bet opener gaps." },
   NOV: { name: "November research", code: "R", note: "Every other November gap (underdogs, unders, spreads of 3-4): logged to learn from, not to bet. In the backtest November underdogs beat the close only 45% of the time and unders lost every season. Plays logged Nov 1-4 under the old model are here too." },
 };
-const ORDER = ["NOV_OVER", "SPREAD", "TOTAL", "SPREAD_LEAN", "TOTAL_LEAN", "LATE", "RLM", "RLM_80", "RLM_T", "NOV_FAV", "NOV"];
+const ORDER = ["NOV_OVER", "SPREAD", "TOTAL", "SPREAD_LEAN", "TOTAL_LEAN", "LATE", "RLM_90", "RLM_80", "RLM", "RLM_T", "NOV_FAV", "NOV"];
+const RLMS = ["RLM_90", "RLM_80", "RLM"];   // RLM spread tiers (alerts + units since Dec 9 2026); RLM_T = totals, stopped Nov 23
+const isRlm = t => RLMS.includes(t) || t === "RLM_T";
 const MAIN = ["NOV_OVER", "SPREAD", "TOTAL"];   // "Main plays" (Nov favourites moved to research Nov 8 after 21-32)
 const MAIN_FROM = "2026-11-18T13:00";   // the opener rule went live: the Main record starts here, a clean out-of-sample count
 const isMain = e => MAIN.includes(e.tier) && String(e.flagged || "") >= MAIN_FROM;
 const DT = e => e.tier;
 const dtName = k => TIER[k] ? TIER[k].name : k;
-const SHOW = ["NOV_OVER", "SPREAD", "TOTAL", "SPREAD_LEAN", "TOTAL_LEAN", "LATE", "RLM", "RLM_80", "RLM_T", "NOV_FAV", "NOV"];
+const SHOW = ["NOV_OVER", "SPREAD", "TOTAL", "SPREAD_LEAN", "TOTAL_LEAN", "LATE", "RLM_90", "RLM_80", "RLM", "RLM_T", "NOV_FAV", "NOV"];
 const UNIT = 10;   // $ per unit, for the paper dollars on Today / Results
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const sgn = (v, d = 1) => v == null || isNaN(v) ? "–" : (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d).replace(/\.0$/, "");
@@ -186,6 +202,123 @@ async function load() {
   }
   try { const r = await fetch("ledger.json", { cache: "no-store" }); if (r.ok) S.fullLedger = await r.json(); } catch (e) {}
   return S;
+}
+
+// ---------------------------------------------------------------- RLM tab (Dec 9 2026, owner's request)
+function renderRLM(S, games, plays, full) {
+  const R = S.rules || {}, BT = (S.backtest || {}).rlm_bands || [];
+  const U = R.rlm_units || { RLM: 1, RLM_80: 2, RLM_90: 3 };
+  const FROM = R.rlm_ladder_from || "9999";
+  const TOP = R.rlm_top || 90, MID = R.rlm_strict || 80, LOW = R.rlm_tickets || 65;
+  const band = t => t >= TOP ? "RLM_90" : t >= MID ? "RLM_80" : "RLM";
+  const BANDN = { RLM_90: `${TOP}%+`, RLM_80: `${MID}-${TOP - 1}%`, RLM: `${LOW}-${MID - 1}%` };
+  const sp = full.filter(e => e.signal === "rlm" && e.market === "spread");
+  const tot = full.filter(e => e.signal === "rlm" && e.market === "total");
+  const done = rows => rows.filter(e => ["W", "L", "P"].includes(e.status));
+  const per1 = e => e.stake ? (e.units || 0) / e.stake : 0;          // result per unit staked
+  const rec = rows => { rows = done(rows); const w = rows.filter(e => e.status === "W").length, l = rows.filter(e => e.status === "L").length;
+    return { w, l, p: rows.length - w - l, u: rows.reduce((a, e) => a + (e.units || 0), 0), u1: rows.reduce((a, e) => a + per1(e), 0),
+             uL: rows.reduce((a, e) => a + per1(e) * (U[band(e.tix)] || 1), 0) }; };
+  const wl = r => `${r.w}-${r.l}${r.p ? "-" + r.p : ""}`;
+  const winp = r => r.w + r.l ? (100 * r.w / (r.w + r.l)).toFixed(1) + "%" : "–";
+  const cls = u => u > 0 ? "pos" : u < 0 ? "neg" : "";
+  const usd = u => `${u < 0 ? "−" : u > 0 ? "+" : ""}$${Math.abs(Math.round(u * UNIT)).toLocaleString()}`;
+  const um = u => `<span class="${cls(u)}">${sgn(u, 1)}u · ${usd(u)}</span>`;
+
+  // open plays: logged RLM spreads on games that haven't tipped, one card per team backed (top-ups added together)
+  const now = Date.now();
+  const openE = sp.filter(e => e.status === "open" && new Date(e.kickoff).getTime() > now);
+  const byBase = {};
+  openE.forEach(e => { (byBase[e.base || e.id] = byBase[e.base || e.id] || []).push(e); });
+  const firing = Object.fromEntries(plays.filter(p => p.signal === "rlm").map(p => [p.id, p]));
+  const notLogged = plays.filter(p => p.signal === "rlm" && p.market === "spread" && !p.ledger_id && !byBase[p.id]);
+  const groups = Object.entries(byBase).map(([base, es]) => ({ base, es: es.sort((a, b) => String(a.flagged).localeCompare(b.flagged)),
+    units: es.reduce((a, e) => a + (e.stake || 0), 0), g: games[es[0].game_id], kick: es[0].kickoff }))
+    .sort((a, b) => String(a.kick).localeCompare(b.kick));
+  const rcard = x => {
+    const e0 = x.es[0], last = x.es[x.es.length - 1], p = firing[x.base];
+    const ups = x.es.slice(1).map(e => `<div class="logline">Topped up +${e.stake}u at ${esc(e.pick)} ${odds(e.odds)} ${esc(BOOKN[e.book] || e.book)} (${esc(etTxt(e.flagged))}) when ${e.tix}% of tickets were on the other side</div>`).join("");
+    const state = p ? `<div class="state ok">Still firing now: ${p.tix}% of tickets on the other side, best now ${esc(p.pick)} ${odds(p.odds)} at ${esc(BOOKN[p.book] || p.book)}</div>`
+      : `<div class="state gone">Not firing at the moment (line moved back or the ticket share fell). The logged bet stands.</div>`;
+    return `<article class="card rlm" id="rlm-${esc(x.base)}">
+      <div class="top"><span class="match">${esc(e0.matchup)} · ${esc(e0.grp || "")}<br>Tips ${esc(etTxt(x.kick))}</span><span class="ucount">${x.units}u</span></div>
+      <div><div class="pick">${esc(e0.pick)}</div><div class="price num">${odds(e0.odds)} at ${esc(BOOKN[e0.book] || e0.book)} · fired ${esc(etTxt(e0.flagged))}</div></div>
+      <div class="kv"><div><span>Tickets on the other side</span><span class="num">${last.tix}%</span></div>
+        <div><span>Money on the other side</span><span class="num">${last.money ?? "–"}%</span></div>
+        <div><span>Line moved toward this team</span><span class="num">${last.moved} pt${last.moved === 1 ? "" : "s"}</span></div>
+        <div><span>Opener</span><span class="num">${line(e0.opener)}</span></div>
+        <div><span>Bets counted</span><span class="num">${last.bets ? Number(last.bets).toLocaleString() : "–"}</span></div>
+        <div><span>Band</span><span class="num">${esc(BANDN[band(last.tix)])}</span></div></div>
+      ${ups}${String(e0.flagged) < FROM && x.es.length === 1 ? `<div class="logline">Logged before the unit ladder started (Dec 9, 10 AM ET), so it is 1u; if it fires again in a higher band it is topped up to that band's units.</div>` : ""}${state}</article>`;
+  };
+  const pending = p => { const g = games[p.game_id];
+    return `<article class="card rlm"><div class="top"><span class="match">${esc(g.away)} ${g.neutral ? "vs" : "@"} ${esc(g.home)}<br>Tips ${esc(etTxt(g.kickoff_iso))}</span><span class="ucount">${p.stake}u</span></div>
+      <div><div class="pick">${esc(p.pick)}</div><div class="price num">${odds(p.odds)} at ${esc(BOOKN[p.book] || p.book)}</div></div>
+      <div class="state">Firing now: ${p.tix}% of tickets on the other side, line moved ${p.moved} pt${p.moved === 1 ? "" : "s"}. Logs (and alerts) on the next check.</div></article>`; };
+
+  // top band
+  const n = groups.length + notLogged.length;
+  document.getElementById("rbandcount").textContent = `${n} open · ${groups.reduce((a, x) => a + x.units, 0)}u`;
+  document.getElementById("rbandgrid").innerHTML = n ? groups.map(x => { const e = x.es[0];
+      return `<a class="cell" href="#rlm-${esc(x.base)}" onclick="showTab('rlm')"><span class="code RLM_90">${x.units}u</span><span class="pk">${esc(e.pick)}</span>
+        <span class="px num">${odds(e.odds)} ${BOOKN[e.book] || e.book} · ${esc(etTxt(x.kick))}</span></a>`; }).join("")
+      + notLogged.map(p => `<a class="cell" href="#rlm" onclick="showTab('rlm')"><span class="code RLM_90">${p.stake}u</span><span class="pk">${esc(p.pick)}</span><span class="px num">logs on the next check</span></a>`).join("")
+    : `<div class="empty">No open RLM plays. The board checks ticket shares and lines every 30 minutes and sends a phone alert the moment one fires.</div>`;
+
+  // records
+  const lad = rec(sp.filter(e => String(e.flagged) >= FROM)), all = rec(sp), tt = rec(tot);
+  const tile = (lab, wlTxt, l2, l3) => `<div class="rec"><span class="lab">${lab}</span><span class="wl num">${wlTxt}</span><span class="sub num">${l2}</span>${l3 ? `<span class="sub num">${l3}</span>` : ""}</div>`;
+  const tiles = tile("Since the unit ladder (Dec 9)", wl(lad), um(lad.u), `win ${winp(lad)} · real units`)
+    + tile("All RLM spreads (Nov 9 on)", wl(all), um(all.u), `win ${winp(all)} · units as logged`)
+    + RLMS.map(k => { const r = rec(sp.filter(e => band(e.tix) === k));
+        return tile(`${BANDN[k]} of tickets · ${U[k]}u`, wl(r), `win ${winp(r)} · flat 1u ${sgn(r.u1, 1)}u`, `at ${U[k]}u: ${um(r.uL)}`); }).join("")
+    + tile("RLM totals (stopped Nov 23)", wl(tt), um(tt.u), "no new plays");
+
+  // ladder table: backtest + live by band
+  const ladder = RLMS.map(k => { const b = BT.find(x => x.tier === k) || {}, r = rec(sp.filter(e => band(e.tix) === k));
+    return `<tr><td><b>${esc(BANDN[k])}</b></td><td class="r hl"><b>${U[k]}u</b></td><td class="r">${esc(b.fire || "–")}</td><td class="r"><b>${b.fire_win ?? "–"}%</b></td>
+      <td class="r ${cls(b.fire_roi)}">${b.fire_roi == null ? "–" : sgn(b.fire_roi, 1) + "%"}</td><td class="r">${esc(b.close || "–")}</td><td class="r">${b.close_win ?? "–"}%</td>
+      <td class="r">${(b.seasons || []).map(v => v + "%").join(" / ")}</td><td class="r">${wl(r)}</td><td class="r">${winp(r)}</td><td class="r ${cls(r.u1)}">${sgn(r.u1, 1)}u</td></tr>`; }).join("");
+
+  // results calendar (shared ../track.js): RLM only, bands by the ticket share when the play fired
+  const rows = sp.concat(tot).filter(e => e.status !== "void").map(e => ({ id: e.id, date: etDate(e.kickoff), kickoff: etTxt(e.kickoff), sortKey: String(e.kickoff),
+    week: e.week, tier: e.market === "total" ? "RLM_T" : band(e.tix), label: e.market === "total" ? "RLM totals" : `RLM ${BANDN[band(e.tix)]}`,
+    money: e.market === "spread", inAll: true, status: e.status, units: e.units, stake: e.stake, clv: e.clv, pick: e.pick, matchup: e.matchup,
+    odds: odds(e.odds), app: BOOKN[e.book] || e.book, final: e.final, logged: etTxt(e.flagged), playTo: `${e.pick}`,
+    now: e.status === "open" ? (firing[e.base || e.id] ? { kind: "ok", text: "Still firing" } : { kind: "gone", text: "Not firing now; the logged bet stands" }) : null }));
+
+  // recent plays
+  const recent = sp.filter(e => e.status !== "void").slice().sort((a, b) => String(b.flagged).localeCompare(a.flagged)).slice(0, 60);
+  const recentRows = recent.map(e => `<tr><td><span class="pill ${e.status}">${e.status === "open" ? "Pending" : e.status}</span></td><td>${esc(etTxt(e.flagged))}</td>
+      <td>${esc(e.matchup)}</td><td><b>${esc(e.pick)}</b></td><td class="r">${odds(e.odds)} ${esc(e.book || "")}</td><td class="r">${e.tix}%</td><td class="r">${e.money ?? "–"}%</td>
+      <td class="r">${e.moved}</td><td class="r">${e.stake}u</td><td class="r ${cls(e.units)}">${e.units == null ? "–" : sgn(e.units, 2)}</td>
+      <td class="r ${cls(e.units)}">${e.units == null ? "–" : usd(e.units)}</td><td class="muted">${esc(e.final || "")}</td></tr>`).join("");
+
+  const rc = S.recorder;
+  const recTxt = rc ? `Recording since ${esc(rc.since ? rc.since.slice(4, 6) + "/" + rc.since.slice(6, 8) : "today")}: ${Number(rc.snapshot_rows || 0).toLocaleString()} ticket-share snapshots
+      (${Number(rc.rows_today || 0).toLocaleString()} today, ${rc.run_rows} on the last check) and ${Number(rc.histories || 0).toLocaleString()} full line histories (${rc.run_hist} on the last check).`
+    : "Starts with the next check.";
+
+  document.getElementById("p-rlm").innerHTML = `<div class="rlm-intro">
+      <h2>Reverse line movement</h2>
+      <p><b>The signal:</b> at least ${LOW}% of the bets (tickets) are on one team, but the DraftKings / FanDuel / BetMGM line has moved ${R.rlm_move || 1}+ point toward the other team since it opened. The board takes the other team at the best of the three books the moment that shows up (checked every 30 minutes) and sends a phone alert.</p>
+      <p><b>Units:</b> the heavier the public side, the more often the other team covered at that price in 2023-26, so the units go up with it: ${BANDN.RLM} 1u, ${BANDN.RLM_80} 2u, ${BANDN.RLM_90} 3u. If the share later climbs into a higher band, the play is topped up to that band's units at the new price (another alert). Judged on the record at the price when it fired, not on closing-line value.</p>
+    </div>
+    <div class="records">${tiles}</div>
+    <div class="group"><div class="group-head"><h2>Open RLM plays</h2><span class="muted num">${n}</span></div>
+      ${n ? `<div class="cards">${groups.map(rcard).join("")}${notLogged.map(pending).join("")}</div>` : `<div class="muted">None right now. Alerts go to your phone the moment one fires.</div>`}</div>
+    <div class="group"><div class="group-head"><h2>Unit ladder</h2><p>Backtest: 2023-24 to 2025-26 spreads, at -110. "When it fires" grades at the number when the move first reached 1 point (the best case: past games only keep the opener, the close and the ticket share at tip); "at the close" at the closing number (the worst case). Live: every RLM spread logged since Nov 9, by the ticket share when it fired, at 1 unit each.</p></div>
+      <div class="tbl"><table><thead><tr><th>Tickets on the public side</th><th class="r">Units</th><th class="r">Backtest W-L</th><th class="r">Win %</th><th class="r">ROI</th><th class="r">At the close</th><th class="r">Win %</th><th class="r">By season (fires)</th><th class="r">Live W-L</th><th class="r">Live win %</th><th class="r">Live units (1u)</th></tr></thead>
+      <tbody>${ladder}</tbody></table></div>
+      <p class="muted" style="margin:0">Break-even at -110 is 52.4%. Move size didn't matter once the line had moved 1+ point; money share, the CBB model agreeing, home/away and conference didn't help either. Totals RLM lost (stopped Nov 23).</p></div>
+    <div class="group"><div class="group-head"><h2>Results</h2></div><div id="rlm-results"></div></div>
+    <div class="group"><div class="group-head"><h2>Recent RLM spreads</h2><p>Tickets and money are the public side's shares when the play fired; units won include the stake.</p></div>
+      <div class="tbl"><table><thead><tr><th>Result</th><th>Fired</th><th>Game</th><th>Bet</th><th class="r">Price</th><th class="r">Tickets</th><th class="r">Money</th><th class="r">Moved</th><th class="r">Stake</th><th class="r">Units</th><th class="r">$</th><th>Final</th></tr></thead>
+      <tbody>${recentRows || `<tr><td colspan="12" class="muted">No RLM plays yet.</td></tr>`}</tbody></table></div></div>
+    <div class="group"><div class="group-head"><h2>Data recorder</h2><p>${recTxt} No free source keeps intraday ticket shares, so the board saves them every check, plus each game's full line history before Action Network deletes it (about 3 days after the game). In a few weeks that tests any ticket / move rule at the exact moment it fired.</p></div></div>`;
+  const todayET = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  Track.renderResults(document.getElementById("rlm-results"), { rows, unit: UNIT, today: todayET, week: S.week || 1,
+    tiers: [["money", "All RLM spreads"], ["RLM_90", BANDN.RLM_90], ["RLM_80", BANDN.RLM_80], ["RLM", BANDN.RLM], ["RLM_T", "Totals (stopped)"]] });
 }
 
 function render(S) {
@@ -217,18 +350,22 @@ function render(S) {
       <span class="sub num"><span class="${r.u > 0 ? "pos" : r.u < 0 ? "neg" : ""}">${sgn(r.u, 2)}u</span> · ROI ${r.roi == null ? "–" : sgn(r.roi * 100, 1) + "%"} · ${r.open} pending</span>
       <span class="sub num">${note || `CLV ${r.clv == null ? "–" : sgn(r.clv, 2) + " pts"} · beat close ${pct(r.beat)}`}</span></div>`;
   const groups = SHOW.map(k => [k, full.filter(e => DT(e) === k)]).sort((a, b) => (b[1].length > 0) - (a[1].length > 0));
-  document.getElementById("records").innerHTML = box("Main plays since Nov 18, 1 PM", rec(full.filter(isMain))) + box("All plays", rec(full)) + groups.map(([k, rows]) =>
+  const rlmSp = full.filter(e => e.signal === "rlm" && e.market === "spread");
+  document.getElementById("records").innerHTML = box("RLM spreads (alerts on)", rec(rlmSp), `${sgn(rec(rlmSp).u * UNIT, 0).replace(/^([+−])/, "$1$")} at $${UNIT} a unit · units as logged`)
+    + box("Model main plays since Nov 18, 1 PM", rec(full.filter(isMain))) + box("All plays", rec(full)) + groups.map(([k, rows]) =>
     box(dtName(k), rec(rows), !rows.length && ["SPREAD", "TOTAL", "SPREAD_LEAN", "TOTAL_LEAN"].includes(k) && inNov ? "Starts December 1"
-      : !rows.length && ["RLM", "RLM_80", "RLM_T"].includes(k) ? "New since Nov 9" : null)).join("");
+      : !rows.length && k === "RLM_90" ? "New since Dec 9" : null)).join("");
 
-  // card of open plays
+  // card of open plays: RLM (alerts) on the RLM tab, the model's paper plays here
   const counters = {};
   plays.forEach(p => { counters[p.tier] = (counters[p.tier] || 0) + 1; p.code = TIER[p.tier].code + counters[p.tier]; });
-  document.getElementById("bandcount").textContent = `${plays.length} play${plays.length === 1 ? "" : "s"}`;
-  document.getElementById("bandgrid").innerHTML = plays.length ? plays.map(p => { const g = games[p.game_id];
+  const mplays = plays.filter(p => !isRlm(p.tier));
+  renderRLM(S, games, plays, full);
+  document.getElementById("bandcount").textContent = `${mplays.length} play${mplays.length === 1 ? "" : "s"}`;
+  document.getElementById("bandgrid").innerHTML = mplays.length ? mplays.map(p => { const g = games[p.game_id];
     return `<a class="cell" href="#${esc(p.code)}"><span class="code ${p.tier}">${p.code}</span><span class="pk">${esc(p.pick)}${p.market === "total" ? ` <span class="muted">${esc(g.away)}/${esc(g.home)}</span>` : ""}</span>
       <span class="px num">${odds(p.odds)} ${BOOKN[p.book] || p.book} · ${esc(etTxt(g.kickoff_iso))}</span></a>`; }).join("")
-    : `<div class="empty">No plays at current prices. Lines for the next day's games usually post between 11 PM and midnight ET; the board checks every 30 minutes.</div>`;
+    : `<div class="empty">No model plays at current prices. Lines for the next day's games usually post between 11 PM and midnight ET; the board checks every 30 minutes.</div>`;
 
   // plays panel
   const le = p => ledger[p.ledger_id || p.id];
@@ -266,7 +403,7 @@ function render(S) {
       <div class="kv">${mk}</div>
       <div class="logline">${log}</div></article>`;
   };
-  document.getElementById("p-plays").innerHTML = ORDER.slice().sort((a, b) => plays.some(p => p.tier === b) - plays.some(p => p.tier === a)).map(t => {
+  document.getElementById("p-plays").innerHTML = ORDER.filter(t => !isRlm(t)).sort((a, b) => plays.some(p => p.tier === b) - plays.some(p => p.tier === a)).map(t => {
     const ps = plays.filter(p => p.tier === t);
     return `<div class="group"><div class="group-head"><h2>${TIER[t].name}</h2><span class="muted num">${ps.length}</span><p>${TIER[t].note}</p></div>
       ${ps.length ? `<div class="cards">${ps.map(card).join("")}</div>` : `<div class="muted">None at current prices.</div>`}</div>`;
@@ -358,7 +495,7 @@ function render(S) {
       <li>Spread gaps of ${R.max_spread}+ and total gaps of ${R.max_total}+ are not logged (usually news the model can't see). No prices worse than ${R.worst_odds}. A book ${R.stale_spread}+ points off the market (spread) or ${R.stale_total}+ (total) is ignored as stale.</li>
       <li>A play logged in a lower tier that later clears a higher one is logged again at the new price.</li>
       <li>Opener rule (since Nov 18): a model play keeps its tier only if the gap also clears it against Action's opener (DraftKings' first number 89% of the time); otherwise it logs as a Late gap.</li>
-      <li>RLM (research): ${R.rlm_tickets}%+ of tickets on one side (at least ${R.rlm_min_bets} bets counted) and the DK / FD / BetMGM line moved ${R.rlm_move}+ point the other way from the opener; ${R.rlm_strict}%+ is its own tier. Tracked separately from the model's plays.</li></ul>
+      <li>RLM (its own tab, phone alerts since Dec 9): ${R.rlm_tickets}%+ of tickets on one side (at least ${R.rlm_min_bets} bets counted) and the DK / FD / BetMGM line moved ${R.rlm_move}+ point the other way from the opener. Units by the ticket share when it fires: ${R.rlm_tickets}-${R.rlm_strict - 1}% 1u, ${R.rlm_strict}-${R.rlm_top - 1}% 2u, ${R.rlm_top}%+ 3u. Tracked separately from the model's plays.</li></ul>
     <h2>What the backtest found (corrected model, 2023-24 to 2025-26, research/EDGE.md)</h2>
     <ul><li>${esc(B.spread)}</li><li>${esc(B.total)}</li><li>${esc(B.nov)}</li><li>${esc(B.rlm)}</li><li>${esc(B.opener)}</li></ul>
     <p>${esc(B.caveat)}</p>
@@ -366,9 +503,14 @@ function render(S) {
   </div>`;
 }
 
-document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
+function showTab(name) {
+  const t = document.querySelector(`.tab[data-tab="${name}"]`);
+  if (!t) return false;
   document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", x === t));
-  document.querySelectorAll("section.panel").forEach(p => { p.hidden = p.id !== "p-" + t.dataset.tab; });
-}));
+  document.querySelectorAll("section.panel").forEach(p => { p.hidden = p.id !== "p-" + name; });
+  return true;
+}
+document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => showTab(t.dataset.tab)));
+showTab((location.hash || "").slice(1)) || showTab("rlm");   // the phone alert links to #rlm
 load().then(render);
 </script>
