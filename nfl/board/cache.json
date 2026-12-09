@@ -10597,67 +10597,67 @@
    }
   },
   "291036": {
-   "ts": "2026-12-08T15:47:43.093701-05:00",
+   "ts": "2026-12-08T19:17:34.484960-05:00",
    "odds": {
     "jaylen warren": {
      "name": "Jaylen Warren",
-     "FD": 145
+     "FD": 155
     },
     "jakobi meyers": {
      "name": "Jakobi Meyers",
-     "FD": 150
-    },
-    "josh cameron": {
-     "name": "Josh Cameron",
-     "FD": 270
+     "FD": 160
     },
     "brenton strange": {
      "name": "Brenton Strange",
-     "FD": 280
+     "FD": 290
+    },
+    "josh cameron": {
+     "name": "Josh Cameron",
+     "FD": 290
     },
     "dk metcalf": {
      "name": "DK Metcalf",
-     "FD": 320
+     "FD": 330
     },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
-     "FD": 430
-    },
-    "travis hunter": {
-     "name": "Travis Hunter",
      "FD": 460
     },
-    "pat freiermuth": {
-     "name": "Pat Freiermuth",
+    "nate boerkircher": {
+     "name": "Nate Boerkircher",
      "FD": 460
     },
     "brian thomas": {
      "name": "Brian Thomas Jr.",
-     "FD": 470
+     "FD": 480
     },
-    "nate boerkircher": {
-     "name": "Nate Boerkircher",
-     "FD": 470
+    "travis hunter": {
+     "name": "Travis Hunter",
+     "FD": 480
+    },
+    "pat freiermuth": {
+     "name": "Pat Freiermuth",
+     "FD": 490
     },
     "germie bernard": {
      "name": "Germie Bernard",
-     "FD": 480
+     "FD": 500
     },
     "darnell washington": {
      "name": "Darnell Washington",
-     "FD": 550
+     "FD": 600
     },
     "jacksonville defense": {
      "name": "Jacksonville Defense",
-     "FD": 700
+     "FD": 750
     },
     "pittsburgh defense": {
      "name": "Pittsburgh Defense",
-     "FD": 700
+     "FD": 750
     },
     "michael pittman": {
      "name": "Michael Pittman Jr.",
-     "FD": 700
+     "FD": 750
     },
     "quintin morris": {
      "name": "Quintin Morris",
@@ -10685,7 +10685,7 @@
     },
     "robert tonyan": {
      "name": "Robert Tonyan",
-     "FD": 2500
+     "FD": 2700
     },
     "kaden wetjen": {
      "name": "Kaden Wetjen",
@@ -10697,7 +10697,7 @@
     },
     "riley nowakowski": {
      "name": "Riley Nowakowski",
-     "FD": 3500
+     "FD": 4000
     }
    }
   }
