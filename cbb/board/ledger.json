@@ -57058,14 +57058,18 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 89,
   "money": 53,
   "bets": 2009,
   "moved": 1.0,
-  "mins": 168
+  "mins": 168,
+  "close": 6.5,
+  "clv": 1.0,
+  "units": -2.0,
+  "final": "Sam Houston 77 - Denver 64"
  },
  {
   "id": "rlm|401920745|spread|2097",
@@ -57292,5 +57296,31 @@
   "limit": 167.5,
   "status": "open",
   "gap_open": 2.4
+ },
+ {
+  "id": "401911461|total|under",
+  "base": "401911461|total|under",
+  "flagged": "2026-12-09T18:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401911461,
+  "matchup": "Loyola Marymount @ Nevada",
+  "kickoff": "2026-12-09T22:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 149.5",
+  "book": "DK",
+  "line": 149.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 5.4,
+  "model": 144.1,
+  "opener": 145.5,
+  "grp": "mid-major",
+  "limit": 149.5,
+  "status": "open",
+  "gap_open": 1.4
  }
 ]
