@@ -37,9 +37,12 @@
       "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" }, body: body ? JSON.stringify(body) : undefined });
     if (!r.ok) {
       let msg = ""; try { msg = (await r.json()).message || ""; } catch (e) {}
-      throw new Error(r.status === 401 ? "GitHub didn't accept the key (expired or pasted wrong). Connect again."
-        : r.status === 403 || r.status === 404 ? "The key can't create issues on Boards: give it Issues read and write on that repository."
+      if (r.status === 401) store.set(TOKEN_KEY, "");   // a dead key (expired, deleted, cut short): forget it so the board asks for a new one
+      const e = new Error(r.status === 401 ? `GitHub didn't accept the key (GitHub says: ${msg || "401"}). It has expired, was deleted, or part of it is missing.`
+        : r.status === 403 || r.status === 404 ? `The key can't create issues on Boards (GitHub says: ${r.status}${msg ? " " + msg : ""}). Give it Repository access → Boards and Issues: Read and write.`
         : `GitHub said ${r.status} ${msg}`);
+      e.status = r.status;
+      throw e;
     }
     return r.status === 204 ? null : r.json();
   }
@@ -99,26 +102,30 @@
   const valueOf = id => { const s = root.querySelector(`#lb-${id}`); if (!s) return null;
     return s.value === "__other" ? root.querySelector(`#lb-${id}-other`).value.trim() : s.value; };
 
-  function connectView(then) {
+  function connectView(then, note) {
     shell("Connect the board to GitHub", `
+      ${note ? `<p class="lb-err">${esc(note)}</p>` : ""}
       <p>One time on this phone: the board saves your bets to your GitHub repo, so it needs a key that can only log bets there.</p>
       <ol class="lb-steps">
         <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a> (signed in).</li>
-        <li><b>Token name</b>: Boards bets. <b>Expiration</b>: the longest offered.</li>
+        <li><b>Token name</b>: Boards bets (any name not used before). <b>Expiration</b>: Custom, the latest date it allows (a year out). The 30-day default stops working next month.</li>
         <li><b>Repository access</b>: <i>Only select repositories</i> → <b>Boards</b>.</li>
         <li><b>Permissions</b> → Repository permissions → <b>Issues</b>: <i>Read and write</i>. Nothing else.</li>
-        <li><b>Generate token</b>, copy it, paste it below.</li>
+        <li><b>Generate token</b>, tap GitHub's copy button next to it (the key is long: copy all of it), paste it below.</li>
       </ol>
       <label class="lb-field"><span>Key</span><input id="lb-token" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"></label>
       <p class="lb-note">It stays in this browser on this phone; it is never put on the board or sent anywhere except GitHub.</p>
       <div class="lb-err" id="lb-err" hidden></div>
       <div class="lb-actions"><button class="lb-primary" id="lb-save-token" type="button">Connect</button></div>`);
     root.querySelector("#lb-save-token").onclick = async () => {
-      const t = root.querySelector("#lb-token").value.trim(), err = root.querySelector("#lb-err");
-      if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(t)) { err.hidden = false; err.textContent = "That doesn't look like a GitHub key (it starts with github_pat_)."; return; }
+      // phones can paste a key with spaces, line breaks or invisible characters in it: keep only what a key can contain
+      const t = root.querySelector("#lb-token").value.replace(/[\s\u00A0\u200B-\u200D\u2060\uFEFF]/g, ""), err = root.querySelector("#lb-err");
+      const size = t.startsWith("github_pat_") && t.length !== 93 ? ` Your key is ${t.length} characters; GitHub's fine-grained keys are 93, so part of it may be missing.` : "";
+      if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(t)) { err.hidden = false;
+        err.textContent = `That doesn't look like a GitHub key: it should start with github_pat_ and have only letters, numbers and _ (${t.length} characters pasted).`; return; }
       store.set(TOKEN_KEY, t);
       try { await gh("GET", "/issues?per_page=1"); }
-      catch (e) { store.set(TOKEN_KEY, ""); err.hidden = false; err.textContent = e.message; return; }
+      catch (e) { store.set(TOKEN_KEY, ""); err.hidden = false; err.textContent = e.message + size; return; }
       then();
     };
   }
@@ -187,7 +194,9 @@
           <div class="lb-actions"><button class="lb-primary" id="lb-done" type="button">Done</button></div>`;
         root.querySelector("#lb-done").onclick = () => { close(); onSaved && onSaved(); };
         root.querySelector("#lb-done").focus();
-      } catch (e) { btn.disabled = false; btn.textContent = existing ? "Save changes" : "Save bet"; err(e.message); }
+      } catch (e) {
+        if (e.status === 401) return connectView(() => betView(p, existing, onSaved), "Your saved GitHub key stopped working (GitHub keys expire). Make a new one below; then save the bet again.");
+        btn.disabled = false; btn.textContent = existing ? "Save changes" : "Save bet"; err(e.message); }
     };
     const rm = root.querySelector("#lb-remove");
     if (rm) rm.onclick = async () => {
@@ -198,7 +207,9 @@
         dropPending(existing.id);
         store.set("boards-removed-bets", store.get("boards-removed-bets", []).concat([existing.id]));
         close(); onSaved && onSaved();
-      } catch (e) { rm.disabled = false; rm.textContent = "Remove bet"; err(e.message); }
+      } catch (e) {
+        if (e.status === 401) return connectView(() => betView(p, existing, onSaved), "Your saved GitHub key stopped working (GitHub keys expire). Make a new one below; then remove the bet again.");
+        rm.disabled = false; rm.textContent = "Remove bet"; err(e.message); }
     };
   }
 
@@ -239,7 +250,9 @@
           <div class="lb-actions"><button class="lb-primary" id="lb-done" type="button">Done</button></div>`;
         root.querySelector("#lb-done").onclick = () => { close(); onSaved && onSaved(); };
         root.querySelector("#lb-done").focus();
-      } catch (e) { btn.disabled = false; btn.textContent = "Flag as not available"; err(e.message); }
+      } catch (e) {
+        if (e.status === 401) return connectView(() => flagView(p, onSaved), "Your saved GitHub key stopped working (GitHub keys expire). Make a new one below; then flag the play again.");
+        btn.disabled = false; btn.textContent = "Flag as not available"; err(e.message); }
     };
   }
   async function voidAnyway(id, board, play, onSaved) {
