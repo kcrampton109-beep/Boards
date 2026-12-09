@@ -55807,8 +55807,12 @@
   "opener": 146.5,
   "grp": "mid-major",
   "limit": 144.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": 145.0,
+  "clv": 0.5,
+  "units": 0.909,
+  "final": "Long Beach State 71 - San Jos\u00e9 State 80"
  },
  {
   "id": "401925924|spread|264",
@@ -55833,8 +55837,12 @@
   "opener": -19.5,
   "grp": "power 6",
   "limit": -18.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "W",
+  "gap_open": 2.2,
+  "close": -19.0,
+  "clv": 0.5,
+  "units": 0.877,
+  "final": "Southern Utah 63 - Washington 87"
  },
  {
   "id": "401919024|spread|2057",
@@ -56379,13 +56387,17 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 69,
   "money": 60,
   "bets": 3291,
   "moved": 1.0,
-  "mins": 168
+  "mins": 168,
+  "close": 8.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Long Beach State 71 - San Jos\u00e9 State 80"
  },
  {
   "id": "401921688|total|over",
