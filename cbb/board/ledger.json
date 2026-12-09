@@ -55943,13 +55943,17 @@
   "opener": 4.5,
   "grp": "low-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 69,
   "money": 83,
   "bets": 1322,
   "moved": 1.0,
-  "mins": 318
+  "mins": 318,
+  "close": 4.0,
+  "clv": 0.5,
+  "units": 0.847,
+  "final": "Bucknell 51 - UMBC 49"
  },
  {
   "id": "rlm|401920431|spread|2065",
