@@ -107,7 +107,8 @@
       ${note ? `<p class="lb-err">${esc(note)}</p>` : ""}
       <p>One time on this phone: the board saves your bets to your GitHub repo, so it needs a key that can only log bets there.</p>
       <ol class="lb-steps">
-        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a> (signed in).</li>
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a> (signed in).
+          The GitHub app can't make keys: if the link opens the app, type <b>github.com/settings/personal-access-tokens/new</b> into Safari or Chrome instead.</li>
         <li><b>Token name</b>: Boards bets (any name not used before). <b>Expiration</b>: Custom, the latest date it allows (a year out). The 30-day default stops working next month.</li>
         <li><b>Repository access</b>: <i>Only select repositories</i> → <b>Boards</b>.</li>
         <li><b>Permissions</b> → Repository permissions → <b>Issues</b>: <i>Read and write</i>. Nothing else.</li>
