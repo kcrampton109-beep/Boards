@@ -10552,8 +10552,117 @@
    "odds": {}
   },
   "291030": {
-   "ts": "2026-12-06T13:17:34.348193-05:00",
-   "odds": {}
+   "ts": "2026-12-09T15:47:41.409427-05:00",
+   "odds": {
+    "bijan robinson": {
+     "name": "Bijan Robinson",
+     "FD": -130
+    },
+    "harold fannin": {
+     "name": "Harold Fannin Jr.",
+     "FD": 260
+    },
+    "kc concepcion": {
+     "name": "KC Concepcion",
+     "FD": 280
+    },
+    "drake london": {
+     "name": "Drake London",
+     "FD": 290
+    },
+    "denzel boston": {
+     "name": "Denzel Boston",
+     "FD": 320
+    },
+    "shedeur sanders": {
+     "name": "Shedeur Sanders",
+     "FD": 390
+    },
+    "kyle pitts": {
+     "name": "Kyle Pitts",
+     "FD": 460
+    },
+    "atlanta defense": {
+     "name": "Atlanta Defense",
+     "FD": 550
+    },
+    "jerry jeudy": {
+     "name": "Jerry Jeudy",
+     "FD": 650
+    },
+    "blake whiteheart": {
+     "name": "Blake Whiteheart",
+     "FD": 650
+    },
+    "cleveland defense": {
+     "name": "Cleveland Defense",
+     "FD": 700
+    },
+    "jahan dotson": {
+     "name": "Jahan Dotson",
+     "FD": 700
+    },
+    "zachariah branch": {
+     "name": "Zachariah Branch",
+     "FD": 1100
+    },
+    "charlie woerner": {
+     "name": "Charlie Woerner",
+     "FD": 1200
+    },
+    "malachi corley": {
+     "name": "Malachi Corley",
+     "FD": 1200
+    },
+    "tylan wallace": {
+     "name": "Tylan Wallace",
+     "FD": 1200
+    },
+    "andy dalton": {
+     "name": "Andy Dalton",
+     "FD": 1400
+    },
+    "olamide zaccheaus": {
+     "name": "Olamide Zaccheaus",
+     "FD": 1600
+    },
+    "chris blair": {
+     "name": "Chris Blair",
+     "FD": 1600
+    },
+    "dillon bell": {
+     "name": "Dillon Bell",
+     "FD": 1700
+    },
+    "isaiah bond": {
+     "name": "Isaiah Bond",
+     "FD": 1700
+    },
+    "beaux collins": {
+     "name": "Beaux Collins",
+     "FD": 2200
+    },
+    "austin hooper": {
+     "name": "Austin Hooper",
+     "FD": 2200
+    },
+    "khalil herbert": {
+     "name": "Khalil Herbert",
+     "FD": 2200
+    },
+    "zaire mitchell-paden": {
+     "name": "Zaire Mitchell-Paden",
+     "FD": 2700
+    },
+    "carsen ryan": {
+     "name": "Carsen Ryan",
+     "FD": 2700
+    },
+    "nick muse": {
+     "name": "Nick Muse",
+     "FD": 4500
+    }
+   }
   },
   "291024": {
    "ts": "2026-12-06T13:17:34.348193-05:00",
