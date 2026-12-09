@@ -10109,8 +10109,129 @@
    "odds": {}
   },
   "291023": {
-   "ts": "2026-12-06T13:17:34.348193-05:00",
-   "odds": {}
+   "ts": "2026-12-09T01:47:41.497604-05:00",
+   "odds": {
+    "jonah coleman": {
+     "name": "Jonah Coleman",
+     "FD": -135
+    },
+    "breece hall": {
+     "name": "Breece Hall",
+     "FD": 125
+    },
+    "braelon allen": {
+     "name": "Braelon Allen",
+     "FD": 185
+    },
+    "garrett wilson": {
+     "name": "Garrett Wilson",
+     "FD": 200
+    },
+    "jaylen waddle": {
+     "name": "Jaylen Waddle",
+     "FD": 260
+    },
+    "rj harvey": {
+     "name": "RJ Harvey",
+     "FD": 310
+    },
+    "courtland sutton": {
+     "name": "Courtland Sutton",
+     "FD": 320
+    },
+    "omar cooper": {
+     "name": "Omar Cooper Jr.",
+     "FD": 330
+    },
+    "adonai mitchell": {
+     "name": "Adonai Mitchell",
+     "FD": 330
+    },
+    "mason taylor": {
+     "name": "Mason Taylor",
+     "FD": 440
+    },
+    "pat bryant": {
+     "name": "Pat Bryant",
+     "FD": 450
+    },
+    "evan engram": {
+     "name": "Evan Engram",
+     "FD": 480
+    },
+    "denver defense": {
+     "name": "Denver Defense",
+     "FD": 500
+    },
+    "kenyon sadiq": {
+     "name": "Kenyon Sadiq",
+     "FD": 500
+    },
+    "bo nix": {
+     "name": "Bo Nix",
+     "FD": 550
+    },
+    "new york jets defense": {
+     "name": "New York Jets Defense",
+     "FD": 700
+    },
+    "adam trautman": {
+     "name": "Adam Trautman",
+     "FD": 750
+    },
+    "nate adkins": {
+     "name": "Nate Adkins",
+     "FD": 800
+    },
+    "isaiah williams": {
+     "name": "Isaiah Williams",
+     "FD": 900
+    },
+    "geno smith": {
+     "name": "Geno Smith",
+     "FD": 950
+    },
+    "marvin mims": {
+     "name": "Marvin Mims Jr.",
+     "FD": 1000
+    },
+    "tyler badie": {
+     "name": "Tyler Badie",
+     "FD": 1300
+    },
+    "troy franklin": {
+     "name": "Troy Franklin",
+     "FD": 1300
+    },
+    "tim patrick": {
+     "name": "Tim Patrick",
+     "FD": 1900
+    },
+    "jeremy ruckert": {
+     "name": "Jeremy Ruckert",
+     "FD": 2000
+    },
+    "jelani woods": {
+     "name": "Jelani Woods",
+     "FD": 2000
+    },
+    "isaiah davis": {
+     "name": "Isaiah Davis",
+     "FD": 2200
+    },
+    "dallen bentley": {
+     "name": "Dallen Bentley",
+     "FD": 2500
+    },
+    "liljordan humphrey": {
+     "name": "Lil'Jordan Humphrey",
+     "FD": 2500
+    },
+    "malik mcclain": {
+     "name": "Malik McClain",
+     "FD": 2700
+    }
+   }
   },
   "291029": {
    "ts": "2026-12-06T13:17:34.348193-05:00",
