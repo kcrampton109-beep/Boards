@@ -55563,8 +55563,8 @@
   "limit": -18.5,
   "status": "W",
   "gap_open": 2.1,
-  "close": -34.0,
-  "clv": 15.5,
+  "close": -17.5,
+  "clv": -1.0,
   "units": 0.893,
   "final": "UTSA 46 - SMU 103"
  },
@@ -55693,8 +55693,8 @@
   "bets": 686,
   "moved": 1.0,
   "mins": 918,
-  "close": 26.5,
-  "clv": -18.0,
+  "close": 8.5,
+  "clv": 0.0,
   "units": -1.0,
   "final": "Nebraska 98 - Penn State 69"
  },
@@ -56410,5 +56410,31 @@
   "limit": 44.0,
   "status": "open",
   "gap_open": 3.6
+ },
+ {
+  "id": "401926120|total|over",
+  "base": "401926120|total|over",
+  "flagged": "2026-12-08T22:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401926120,
+  "matchup": "Prairie View A&M @ Pepperdine",
+  "kickoff": "2026-12-09T21:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 142.5",
+  "book": "DK",
+  "line": 142.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 5.1,
+  "model": 147.6,
+  "opener": 143.5,
+  "grp": "mid-major",
+  "limit": 142.5,
+  "status": "open",
+  "gap_open": 4.1
  }
 ]
