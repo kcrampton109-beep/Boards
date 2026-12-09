@@ -56694,5 +56694,31 @@
   "limit": 18.5,
   "status": "open",
   "gap_open": 2.2
+ },
+ {
+  "id": "401920745|spread|2166",
+  "base": "401920745|spread|2166",
+  "flagged": "2026-12-09T09:30-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401920745,
+  "matchup": "Campbell @ Davidson",
+  "kickoff": "2026-12-09T19:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2166,
+  "pick": "Davidson -10.5",
+  "book": "MGM",
+  "line": -10.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": 13.8,
+  "opener": -12.5,
+  "grp": "mid-major",
+  "limit": -10.5,
+  "status": "open",
+  "gap_open": 1.3
  }
 ]
