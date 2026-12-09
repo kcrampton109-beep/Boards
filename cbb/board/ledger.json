@@ -56668,5 +56668,31 @@
   "bets": 267,
   "moved": 1.0,
   "mins": 707
+ },
+ {
+  "id": "401926120|spread|2504",
+  "base": "401926120|spread|2504",
+  "flagged": "2026-12-09T09:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401926120,
+  "matchup": "Prairie View A&M @ Pepperdine",
+  "kickoff": "2026-12-09T21:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2504,
+  "pick": "Prairie View A&M +18.5",
+  "book": "MGM",
+  "line": 18.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": -15.3,
+  "opener": 17.5,
+  "grp": "mid-major",
+  "limit": 18.5,
+  "status": "open",
+  "gap_open": 2.2
  }
 ]
