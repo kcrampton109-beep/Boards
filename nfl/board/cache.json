@@ -10597,7 +10597,7 @@
    }
   },
   "291036": {
-   "ts": "2026-12-08T19:17:34.484960-05:00",
+   "ts": "2026-12-08T22:17:36.512066-05:00",
    "odds": {
     "jaylen warren": {
      "name": "Jaylen Warren",
@@ -10607,17 +10607,17 @@
      "name": "Jakobi Meyers",
      "FD": 160
     },
-    "brenton strange": {
-     "name": "Brenton Strange",
-     "FD": 290
-    },
     "josh cameron": {
      "name": "Josh Cameron",
      "FD": 290
     },
+    "brenton strange": {
+     "name": "Brenton Strange",
+     "FD": 300
+    },
     "dk metcalf": {
      "name": "DK Metcalf",
-     "FD": 330
+     "FD": 340
     },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
@@ -10625,7 +10625,7 @@
     },
     "nate boerkircher": {
      "name": "Nate Boerkircher",
-     "FD": 460
+     "FD": 470
     },
     "brian thomas": {
      "name": "Brian Thomas Jr.",
@@ -10633,14 +10633,14 @@
     },
     "travis hunter": {
      "name": "Travis Hunter",
-     "FD": 480
-    },
-    "pat freiermuth": {
-     "name": "Pat Freiermuth",
      "FD": 490
     },
     "germie bernard": {
      "name": "Germie Bernard",
+     "FD": 500
+    },
+    "pat freiermuth": {
+     "name": "Pat Freiermuth",
      "FD": 500
     },
     "darnell washington": {
@@ -10671,16 +10671,16 @@
      "name": "Max Hurleman",
      "FD": 950
     },
-    "roman wilson": {
-     "name": "Roman Wilson",
-     "FD": 1300
-    },
     "mason rudolph": {
      "name": "Mason Rudolph",
      "FD": 1400
     },
     "cj williams": {
      "name": "C.J. Williams",
+     "FD": 1400
+    },
+    "roman wilson": {
+     "name": "Roman Wilson",
      "FD": 1400
     },
     "robert tonyan": {
