@@ -784,20 +784,20 @@
    }
   },
   "2026_14_LA_SF": {
-   "ts": "2026-12-09T16:47:38.901049-05:00",
+   "ts": "2026-12-09T20:17:42.638284-05:00",
    "wx": {
-    "wind": 3.2,
-    "gust": 5.8,
+    "wind": 3.4,
+    "gust": 5.6,
     "temp": 57.0,
     "precip": 1
    }
   },
   "2026_14_NYG_SEA": {
-   "ts": "2026-12-09T16:47:38.901049-05:00",
+   "ts": "2026-12-09T20:17:42.638284-05:00",
    "wx": {
-    "wind": 7.5,
-    "gust": 19.7,
-    "temp": 44.0,
+    "wind": 9.6,
+    "gust": 25.5,
+    "temp": 43.0,
     "precip": 36
    }
   }
@@ -10409,7 +10409,7 @@
    }
   },
   "291025": {
-   "ts": "2026-12-09T17:17:41.150272-05:00",
+   "ts": "2026-12-09T20:17:42.638284-05:00",
    "odds": {
     "derrick henry": {
      "name": "Derrick Henry",
@@ -10437,7 +10437,7 @@
     },
     "mark andrews": {
      "name": "Mark Andrews",
-     "FD": 390
+     "FD": 410
     },
     "chris godwin": {
      "name": "Chris Godwin",
@@ -10463,6 +10463,10 @@
      "name": "Sean Tucker",
      "FD": 650
     },
+    "josh cuevas": {
+     "name": "Josh Cuevas",
+     "FD": 650
+    },
     "jacoby brissett": {
      "name": "Jacoby Brissett",
      "FD": 650
@@ -10483,21 +10487,17 @@
      "name": "Baltimore Defense",
      "FD": 800
     },
-    "josh cuevas": {
-     "name": "Josh Cuevas",
-     "FD": 1000
-    },
     "bauer sharp": {
      "name": "Bauer Sharp",
      "FD": 1200
     },
+    "devontez walker": {
+     "name": "Devontez Walker",
+     "FD": 1300
+    },
     "matthew hibner": {
      "name": "Matthew Hibner",
      "FD": 1300
-    },
-    "devontez walker": {
-     "name": "Devontez Walker",
-     "FD": 1400
     },
     "josh williams": {
      "name": "Josh Williams",
@@ -10519,10 +10519,6 @@
      "name": "Gage Larvadain",
      "FD": 3000
     },
-    "elijah sarratt": {
-     "name": "Elijah Sarratt",
-     "FD": 3000
-    },
     "ko kieft": {
      "name": "Ko Kieft",
      "FD": 3500
@@ -10534,6 +10530,10 @@
     "kameron johnson": {
      "name": "Kameron Johnson",
      "FD": 4000
+    },
+    "elijah sarratt": {
+     "name": "Elijah Sarratt",
+     "FD": 4500
     }
    }
   },
