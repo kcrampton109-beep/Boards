@@ -56482,8 +56482,12 @@
   "opener": 143.5,
   "grp": "mid-major",
   "limit": 142.5,
-  "status": "open",
-  "gap_open": 4.1
+  "status": "W",
+  "gap_open": 4.1,
+  "close": 144.0,
+  "clv": 1.5,
+  "units": 0.862,
+  "final": "Prairie View A&M 68 - Pepperdine 75"
  },
  {
   "id": "401917564|spread|2608",
@@ -56724,8 +56728,12 @@
   "opener": 17.5,
   "grp": "mid-major",
   "limit": 18.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "W",
+  "gap_open": 2.2,
+  "close": 20.5,
+  "clv": -2.0,
+  "units": 0.909,
+  "final": "Prairie View A&M 68 - Pepperdine 75"
  },
  {
   "id": "401920745|spread|2166",
@@ -57478,8 +57486,8 @@
   "bets": 2206,
   "moved": 1.0,
   "mins": 77,
-  "close": 15.5,
-  "clv": -1.0,
+  "close": 14.5,
+  "clv": 0.0,
   "units": -0.5,
   "final": "Northeastern 58 - Boston College 80"
  },
