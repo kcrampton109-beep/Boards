@@ -56448,8 +56448,12 @@
   "opener": 44.5,
   "grp": "mid-major",
   "limit": 44.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": 46.0,
+  "clv": -1.5,
+  "units": 0.909,
+  "final": "Arkansas-Pine Bluff 67 - Murray State 103"
  },
  {
   "id": "401926120|total|over",
@@ -56866,8 +56870,8 @@
   "limit": 150.0,
   "status": "L",
   "gap_open": 2.9,
-  "close": 161.5,
-  "clv": -11.0,
+  "close": 150.5,
+  "clv": 0.0,
   "units": -1.0,
   "final": "UT Arlington 79 - Stephen F. Austin 90"
  },
@@ -56894,8 +56898,12 @@
   "opener": 161.5,
   "grp": "mid-major",
   "limit": 163.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "L",
+  "gap_open": 3.0,
+  "close": 162.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "Arkansas-Pine Bluff 67 - Murray State 103"
  },
  {
   "id": "rlm|401909712|spread|277",
@@ -56956,14 +56964,18 @@
   "opener": 27.5,
   "grp": "power 6",
   "limit": 25.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 73,
   "money": 83,
   "bets": 762,
   "moved": 2.0,
-  "mins": 557
+  "mins": 557,
+  "close": 24.0,
+  "clv": 1.5,
+  "units": 0.463,
+  "final": "Queens University 60 - Baylor 85"
  },
  {
   "id": "rlm|401920346|spread|2856",
@@ -57314,14 +57326,18 @@
   "opener": 11.5,
   "grp": "mid-major",
   "limit": 10.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 77,
   "bets": 1514,
   "moved": 1.0,
-  "mins": 138
+  "mins": 138,
+  "close": 10.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Southeast Missouri State 55 - Southern Illinois 77"
  },
  {
   "id": "401920161|total|under",
@@ -57470,5 +57486,31 @@
   "bets": 2721,
   "moved": 2.0,
   "mins": 78
+ },
+ {
+  "id": "401917565|total|under",
+  "base": "401917565|total|under",
+  "flagged": "2026-12-09T22:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401917565,
+  "matchup": "Lamar @ Portland",
+  "kickoff": "2026-12-10T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 162.5",
+  "book": "FD",
+  "line": 162.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 6.0,
+  "model": 156.5,
+  "opener": 160.5,
+  "grp": "mid-major",
+  "limit": 162.0,
+  "status": "open",
+  "gap_open": 4.0
  }
 ]
