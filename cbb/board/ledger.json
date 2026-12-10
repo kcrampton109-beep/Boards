@@ -56422,8 +56422,12 @@
   "opener": 133.5,
   "grp": "mid-major",
   "limit": 132.5,
-  "status": "open",
-  "gap_open": 4.1
+  "status": "L",
+  "gap_open": 4.1,
+  "close": 132.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Robert Morris 43 - Duquesne 66"
  },
  {
   "id": "401927384|spread|2029",
@@ -57414,14 +57418,18 @@
   "opener": 10.5,
   "grp": "mid-major",
   "limit": 9.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 76,
   "bets": 2706,
   "moved": 1.0,
-  "mins": 47
+  "mins": 47,
+  "close": 9.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Robert Morris 43 - Duquesne 66"
  },
  {
   "id": "rlm|401909558|spread|111",
@@ -57512,5 +57520,31 @@
   "limit": 162.0,
   "status": "open",
   "gap_open": 4.0
+ },
+ {
+  "id": "401918459|spread|48",
+  "base": "401918459|spread|48",
+  "flagged": "2026-12-09T22:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401918459,
+  "matchup": "William & Mary @ Delaware",
+  "kickoff": "2026-12-10T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 48,
+  "pick": "Delaware +2.5",
+  "book": "MGM",
+  "line": 2.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 1.1,
+  "opener": -1.5,
+  "grp": "mid-major",
+  "limit": 2.0,
+  "status": "open",
+  "gap_open": -0.4
  }
 ]
