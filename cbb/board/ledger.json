@@ -57616,5 +57616,31 @@
   "limit": 1.0,
   "status": "open",
   "gap_open": 3.6
+ },
+ {
+  "id": "401917565|spread|2501",
+  "base": "401917565|spread|2501",
+  "flagged": "2026-12-10T15:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401917565,
+  "matchup": "Lamar @ Portland",
+  "kickoff": "2026-12-10T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2501,
+  "pick": "Portland +2.5",
+  "book": "DK",
+  "line": 2.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 1.1,
+  "opener": 1.5,
+  "grp": "mid-major",
+  "limit": 2.0,
+  "status": "open",
+  "gap_open": 2.6
  }
 ]
