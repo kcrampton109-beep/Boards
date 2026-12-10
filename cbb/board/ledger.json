@@ -57700,5 +57700,31 @@
   "bets": 5159,
   "moved": 3.0,
   "mins": 77
+ },
+ {
+  "id": "401924269|total|over",
+  "base": "401924269|total|over",
+  "flagged": "2026-12-10T18:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401924269,
+  "matchup": "Long Beach State @ Illinois State",
+  "kickoff": "2026-12-10T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 137.5",
+  "book": "DK",
+  "line": 137.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 6.0,
+  "model": 143.5,
+  "opener": 141.5,
+  "grp": "mid-major",
+  "limit": 138.0,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
