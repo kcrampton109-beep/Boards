@@ -56794,8 +56794,8 @@
   "limit": 4.5,
   "status": "W",
   "gap_open": 0.5,
-  "close": 4.5,
-  "clv": 0.0,
+  "close": null,
+  "clv": null,
   "units": 0.87,
   "final": "UMass Lowell 63 - Sacred Heart 62"
  },
