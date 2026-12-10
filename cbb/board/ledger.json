@@ -56556,8 +56556,12 @@
   "opener": 132.5,
   "grp": "power 6",
   "limit": 139.0,
-  "status": "open",
-  "gap_open": -0.3
+  "status": "L",
+  "gap_open": -0.3,
+  "close": 136.5,
+  "clv": 4.0,
+  "units": -1.0,
+  "final": "New Hampshire 45 - Marquette 96"
  },
  {
   "id": "401920872|total|under",
@@ -56638,13 +56642,17 @@
   "opener": 20.5,
   "grp": "mid-major",
   "limit": 18.5,
-  "status": "open",
+  "status": "W",
   "signal": "rlm",
   "tix": 98,
   "money": 97,
   "bets": 252,
   "moved": 2.0,
-  "mins": 857
+  "mins": 857,
+  "close": 17.5,
+  "clv": 1.0,
+  "units": 0.98,
+  "final": "Jacksonville 82 - South Florida 85"
  },
  {
   "id": "rlm|401911214|spread|44",
@@ -56730,8 +56738,12 @@
   "opener": -12.5,
   "grp": "mid-major",
   "limit": -10.5,
-  "status": "open",
-  "gap_open": 1.3
+  "status": "L",
+  "gap_open": 1.3,
+  "close": -12.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Campbell 70 - Davidson 80"
  },
  {
   "id": "401923326|spread|2529",
@@ -56816,14 +56828,18 @@
   "opener": 20.5,
   "grp": "mid-major",
   "limit": 18.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 97,
   "money": 96,
   "bets": 696,
   "moved": 2.0,
-  "mins": 540
+  "mins": 540,
+  "close": 17.5,
+  "clv": 1.0,
+  "units": 1.961,
+  "final": "Jacksonville 82 - South Florida 85"
  },
  {
   "id": "401925090|total|under",
@@ -56848,8 +56864,12 @@
   "opener": 147.5,
   "grp": "mid-major",
   "limit": 150.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "L",
+  "gap_open": 2.9,
+  "close": 161.5,
+  "clv": -11.0,
+  "units": -1.0,
+  "final": "UT Arlington 79 - Stephen F. Austin 90"
  },
  {
   "id": "401927384|total|under",
@@ -57118,14 +57138,18 @@
   "opener": 12.5,
   "grp": "mid-major",
   "limit": 10.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 34,
   "bets": 1252,
   "moved": 2.0,
-  "mins": 378
+  "mins": 378,
+  "close": 12.5,
+  "clv": -2.0,
+  "units": 0.463,
+  "final": "Campbell 70 - Davidson 80"
  },
  {
   "id": "401927394|spread|2350",
@@ -57234,8 +57258,12 @@
   "opener": -20.5,
   "grp": "mid-major",
   "limit": -17.5,
-  "status": "open",
-  "gap_open": 0.3
+  "status": "L",
+  "gap_open": 0.3,
+  "close": -17.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Jacksonville 82 - South Florida 85"
  },
  {
   "id": "401921886|total|over",
