@@ -22267,5 +22267,28 @@
   "grp": "FCS-FCS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401934112|total|over|m",
+  "base": "401934112|total|over|m",
+  "flagged": "2026-12-10T17:37-05:00",
+  "season": 2026,
+  "week": 15,
+  "game_id": 401934112,
+  "matchup": "Youngstown State @ South Dakota State",
+  "kickoff": "2026-12-12 12:00:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "over",
+  "pick": "Over 60.5",
+  "book": "MGM",
+  "line": 60.5,
+  "odds": -110.0,
+  "stake": 0.5,
+  "edge": 5.6,
+  "model": 66.1,
+  "grp": "FCS-FCS",
+  "limit": null,
+  "status": "open"
  }
 ]
