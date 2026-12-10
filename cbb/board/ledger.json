@@ -56884,14 +56884,18 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": -2.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 55,
   "bets": 6103,
   "moved": 1.0,
-  "mins": 437
+  "mins": 437,
+  "close": -3.0,
+  "clv": 0.5,
+  "units": 0.472,
+  "final": "West Virginia 93 - Pittsburgh 59"
  },
  {
   "id": "rlm|401909755|spread|2511",
