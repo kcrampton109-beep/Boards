@@ -57240,14 +57240,18 @@
   "opener": 13.5,
   "grp": "mid-major",
   "limit": 12.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 49,
   "bets": 1019,
   "moved": 1.0,
-  "mins": 378
+  "mins": 378,
+  "close": 13.5,
+  "clv": -1.0,
+  "units": 0.476,
+  "final": "Loyola Marymount 68 - Nevada 78"
  },
  {
   "id": "401911341|total|under",
@@ -57420,8 +57424,12 @@
   "opener": 145.5,
   "grp": "mid-major",
   "limit": 149.5,
-  "status": "open",
-  "gap_open": 1.4
+  "status": "W",
+  "gap_open": 1.4,
+  "close": 150.0,
+  "clv": -0.5,
+  "units": 0.901,
+  "final": "Loyola Marymount 68 - Nevada 78"
  },
  {
   "id": "rlm|401921688|spread|2523",
