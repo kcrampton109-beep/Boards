@@ -57590,5 +57590,31 @@
   "limit": 2.0,
   "status": "open",
   "gap_open": -0.4
+ },
+ {
+  "id": "401909792|spread|41",
+  "base": "401909792|spread|41",
+  "flagged": "2026-12-10T13:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401909792,
+  "matchup": "Kansas @ UConn",
+  "kickoff": "2026-12-12T20:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 41,
+  "pick": "UConn +1.5",
+  "book": "DK",
+  "line": 1.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 2.1,
+  "opener": 1.5,
+  "grp": "power 6",
+  "limit": 1.0,
+  "status": "open",
+  "gap_open": 3.6
  }
 ]
