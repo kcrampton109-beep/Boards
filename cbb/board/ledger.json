@@ -56512,8 +56512,12 @@
   "opener": -19.5,
   "grp": "mid-major",
   "limit": -16.5,
-  "status": "open",
-  "gap_open": 0.5
+  "status": "L",
+  "gap_open": 0.5,
+  "close": -17.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "New Mexico State 73 - Saint Mary's 77"
  },
  {
   "id": "401911214|spread|45",
@@ -57514,14 +57518,18 @@
   "opener": 19.5,
   "grp": "mid-major",
   "limit": 17.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 83,
   "bets": 2721,
   "moved": 2.0,
-  "mins": 78
+  "mins": 78,
+  "close": 17.5,
+  "clv": 0.0,
+  "units": 0.459,
+  "final": "New Mexico State 73 - Saint Mary's 77"
  },
  {
   "id": "401917565|total|under",
