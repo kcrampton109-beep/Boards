@@ -10680,7 +10680,7 @@
    }
   },
   "291029": {
-   "ts": "2026-12-09T18:47:36.480200-05:00",
+   "ts": "2026-12-09T21:47:42.777000-05:00",
    "odds": {
     "dandre swift": {
      "name": "D'Andre Swift",
@@ -10692,15 +10692,15 @@
     },
     "ollie gordon": {
      "name": "Ollie Gordon II",
-     "FD": 140
-    },
-    "jaylen wright": {
-     "name": "Jaylen Wright",
-     "FD": 140
+     "FD": 145
     },
     "rome odunze": {
      "name": "Rome Odunze",
-     "FD": 155
+     "FD": 145
+    },
+    "jaylen wright": {
+     "name": "Jaylen Wright",
+     "FD": 145
     },
     "luther burden": {
      "name": "Luther Burden III",
@@ -10712,23 +10712,23 @@
     },
     "caleb williams": {
      "name": "Caleb Williams",
-     "FD": 380
+     "FD": 400
     },
     "stephen carlson": {
      "name": "Stephen Carlson",
-     "FD": 420
+     "FD": 440
     },
     "caleb douglas": {
      "name": "Caleb Douglas",
      "FD": 460
     },
+    "sam roush": {
+     "name": "Sam Roush",
+     "FD": 480
+    },
     "zavion thomas": {
      "name": "Zavion Thomas",
-     "FD": 470
-    },
-    "cole kmet": {
-     "name": "Cole Kmet",
-     "FD": 470
+     "FD": 490
     },
     "kaytron allen": {
      "name": "Kaytron Allen",
@@ -10740,7 +10740,7 @@
     },
     "chris bell": {
      "name": "Chris Bell",
-     "FD": 750
+     "FD": 800
     },
     "chicago defense": {
      "name": "Chicago Defense",
@@ -10750,17 +10750,17 @@
      "name": "Miami Defense",
      "FD": 850
     },
-    "roschon johnson": {
-     "name": "Roschon Johnson",
-     "FD": 1000
-    },
     "kevin coleman": {
      "name": "Kevin Coleman Jr.",
      "FD": 1000
     },
+    "roschon johnson": {
+     "name": "Roschon Johnson",
+     "FD": 1100
+    },
     "salvon ahmed": {
      "name": "Salvon Ahmed",
-     "FD": 1000
+     "FD": 1100
     },
     "jalen reagor": {
      "name": "Jalen Reagor",
@@ -10774,17 +10774,17 @@
      "name": "Jahdae Walker",
      "FD": 2000
     },
-    "jalen tolbert": {
-     "name": "Jalen Tolbert",
-     "FD": 2200
-    },
     "will kacmarek": {
      "name": "Will Kacmarek",
      "FD": 2200
     },
+    "jalen tolbert": {
+     "name": "Jalen Tolbert",
+     "FD": 2500
+    },
     "justin joly": {
      "name": "Justin Joly",
-     "FD": 2700
+     "FD": 3000
     },
     "dj herman": {
      "name": "DJ Herman",
