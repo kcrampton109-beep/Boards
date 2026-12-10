@@ -22198,5 +22198,28 @@
   "grp": "FCS-FCS",
   "limit": -12.0,
   "status": "open"
+ },
+ {
+  "id": "401874431|total|over|m",
+  "base": "401874431|total|over|m",
+  "flagged": "2026-12-10T10:07-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874431,
+  "matchup": "Baylor vs Missouri",
+  "kickoff": "2026-12-31 19:30:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "over",
+  "pick": "Over 41.5",
+  "book": "MGM",
+  "line": 41.5,
+  "odds": -112.0,
+  "stake": 0.5,
+  "edge": 9.6,
+  "model": 51.1,
+  "grp": "FBS",
+  "limit": null,
+  "status": "open"
  }
 ]
