@@ -15806,5 +15806,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_LAC_LV:TEASER:teaser:away",
+  "tier": "TEASER",
+  "market": "teaser",
+  "side": "away",
+  "team": "LAC",
+  "pid": null,
+  "game_id": "2026_14_LAC_LV",
+  "week": 14,
+  "matchup": "LAC @ LV",
+  "kickoff": "Sun Dec 13, 4:05 PM ET",
+  "pick": "LAC +2.5 \u2192 +8.5",
+  "line": 2.5,
+  "odds": -120,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "total 43.5",
+  "limit": null,
+  "model_line": -1.5,
+  "flagged": "2026-12-10T04:17:35.864787-05:00",
+  "kickoff_iso": "2026-12-13T16:05:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
