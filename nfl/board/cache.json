@@ -703,34 +703,34 @@
    }
   },
   "2026_14_MIN_NE": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
-    "wind": 5.0,
-    "gust": 11.4,
-    "temp": 37.0,
+    "wind": 5.3,
+    "gust": 12.1,
+    "temp": 35.0,
     "precip": 1
    }
   },
   "2026_14_NO_CAR": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 5.4,
     "gust": 15.4,
     "temp": 56.0,
-    "precip": 45
+    "precip": 37
    }
   },
   "2026_14_KC_CIN": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 3.9,
     "gust": 22.6,
     "temp": 48.0,
-    "precip": 69
+    "precip": 78
    }
   },
   "2026_14_IND_PHI": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 9.0,
     "gust": 16.3,
@@ -739,7 +739,7 @@
    }
   },
   "2026_14_TB_BAL": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 9.3,
     "gust": 17.7,
@@ -748,7 +748,7 @@
    }
   },
   "2026_14_DEN_NYJ": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 7.7,
     "gust": 13.9,
@@ -757,25 +757,25 @@
    }
   },
   "2026_14_CHI_MIA": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 18.8,
     "gust": 23.9,
     "temp": 80.0,
-    "precip": 34
+    "precip": 42
    }
   },
   "2026_14_ATL_CLE": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 12.5,
     "gust": 31.3,
     "temp": 48.0,
-    "precip": 65
+    "precip": 66
    }
   },
   "2026_14_HOU_WAS": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 9.3,
     "gust": 19.7,
@@ -784,7 +784,7 @@
    }
   },
   "2026_14_LA_SF": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 3.3,
     "gust": 5.4,
@@ -793,12 +793,12 @@
    }
   },
   "2026_14_NYG_SEA": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "wx": {
     "wind": 9.0,
     "gust": 20.8,
     "temp": 44.0,
-    "precip": 64
+    "precip": 71
    }
   },
   "2026_14_BUF_GB": {
@@ -10305,11 +10305,11 @@
    }
   },
   "291028": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "odds": {
     "jonathan taylor": {
      "name": "Jonathan Taylor",
-     "FD": -150
+     "FD": -145
     },
     "saquon barkley": {
      "name": "Saquon Barkley",
@@ -10317,42 +10317,38 @@
     },
     "devonta smith": {
      "name": "DeVonta Smith",
-     "FD": 130
+     "FD": 125
     },
     "anthony richardson": {
      "name": "Anthony Richardson",
-     "FD": 230
-    },
-    "tyler warren": {
-     "name": "Tyler Warren",
-     "FD": 280
+     "FD": 240
     },
     "joe milton": {
      "name": "Joe Milton III",
-     "FD": 290
+     "FD": 280
     },
     "makai lemon": {
      "name": "Makai Lemon",
+     "FD": 280
+    },
+    "tyler warren": {
+     "name": "Tyler Warren",
      "FD": 290
     },
     "darius cooper": {
      "name": "Darius Cooper",
-     "FD": 340
+     "FD": 330
     },
     "laquon treadwell": {
      "name": "Laquon Treadwell",
-     "FD": 490
+     "FD": 500
     },
     "anthony gould": {
      "name": "Anthony Gould",
-     "FD": 600
+     "FD": 550
     },
     "will shipley": {
      "name": "Will Shipley",
-     "FD": 650
-    },
-    "ashton dulin": {
-     "name": "Ashton Dulin",
      "FD": 650
     },
     "philadelphia defense": {
@@ -10367,13 +10363,17 @@
      "name": "Deion Burks",
      "FD": 700
     },
+    "ashton dulin": {
+     "name": "Ashton Dulin",
+     "FD": 700
+    },
     "eli stowers": {
      "name": "Eli Stowers",
-     "FD": 750
+     "FD": 700
     },
     "indianapolis defense": {
      "name": "Indianapolis Defense",
-     "FD": 800
+     "FD": 850
     },
     "seth mcgowan": {
      "name": "Seth McGowan",
@@ -10383,46 +10383,46 @@
      "name": "DJ Giddens",
      "FD": 1000
     },
-    "quez watkins": {
-     "name": "Quez Watkins",
-     "FD": 1200
-    },
     "elijah moore": {
      "name": "Elijah Moore",
-     "FD": 1200
+     "FD": 1100
+    },
+    "quez watkins": {
+     "name": "Quez Watkins",
+     "FD": 1300
     },
     "drew ogletree": {
      "name": "Drew Ogletree",
-     "FD": 1300
+     "FD": 1400
     },
     "britain covey": {
      "name": "Britain Covey",
-     "FD": 1800
+     "FD": 1700
     },
     "grant calcaterra": {
      "name": "Grant Calcaterra",
      "FD": 2700
     },
-    "pharaoh brown": {
-     "name": "Pharaoh Brown",
-     "FD": 2700
-    },
     "johnny mundt": {
      "name": "Johnny Mundt",
      "FD": 2700
+    },
+    "pharaoh brown": {
+     "name": "Pharaoh Brown",
+     "FD": 3000
     }
    }
   },
   "291025": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "odds": {
+    "bucky irving": {
+     "name": "Bucky Irving",
+     "FD": -165
+    },
     "derrick henry": {
      "name": "Derrick Henry",
      "FD": -165
-    },
-    "bucky irving": {
-     "name": "Bucky Irving",
-     "FD": -160
     },
     "zay flowers": {
      "name": "Zay Flowers",
@@ -10454,7 +10454,7 @@
     },
     "ted hurst": {
      "name": "Ted Hurst III",
-     "FD": 470
+     "FD": 460
     },
     "rashod bateman": {
      "name": "Rashod Bateman",
@@ -10490,7 +10490,7 @@
     },
     "tez johnson": {
      "name": "Tez Johnson",
-     "FD": 850
+     "FD": 900
     },
     "bauer sharp": {
      "name": "Bauer Sharp",
@@ -10902,7 +10902,7 @@
    }
   },
   "291024": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -10930,7 +10930,7 @@
     },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
-     "FD": 280
+     "FD": 290
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
@@ -10952,12 +10952,12 @@
      "name": "Treylon Burks",
      "FD": 470
     },
-    "austin ekeler": {
-     "name": "Austin Ekeler",
-     "FD": 500
-    },
     "emari demercado": {
      "name": "Emari Demercado",
+     "FD": 550
+    },
+    "austin ekeler": {
+     "name": "Austin Ekeler",
      "FD": 550
     },
     "houston defense": {
@@ -10974,7 +10974,7 @@
     },
     "brandon aiyuk": {
      "name": "Brandon Aiyuk",
-     "FD": 600
+     "FD": 650
     },
     "dyami brown": {
      "name": "Dyami Brown",
@@ -11016,10 +11016,6 @@
      "name": "Cade Stover",
      "FD": 1800
     },
-    "colson yankoff": {
-     "name": "Colson Yankoff",
-     "FD": 2000
-    },
     "john bates": {
      "name": "John Bates",
      "FD": 2000
@@ -11027,6 +11023,10 @@
     "nikko remigio": {
      "name": "Nikko Remigio",
      "FD": 2200
+    },
+    "colson yankoff": {
+     "name": "Colson Yankoff",
+     "FD": 3500
     }
    }
   },
@@ -11132,7 +11132,7 @@
    }
   },
   "291031": {
-   "ts": "2026-12-10T09:17:41.726866-05:00",
+   "ts": "2026-12-10T12:17:44.943363-05:00",
    "odds": {
     "ashton jeanty": {
      "name": "Ashton Jeanty",
