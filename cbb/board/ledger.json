@@ -56526,8 +56526,12 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -13.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": -14.0,
+  "clv": 0.5,
+  "units": 0.833,
+  "final": "American University 67 - George Washington 88"
  },
  {
   "id": "401909530|total|under",
@@ -56578,8 +56582,12 @@
   "opener": 131.5,
   "grp": "low-major",
   "limit": 133.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": 133.0,
+  "clv": 0.5,
+  "units": 0.909,
+  "final": "NJIT 63 - New Haven 60"
  },
  {
   "id": "401920346|spread|254",
@@ -56661,13 +56669,17 @@
   "opener": 14.5,
   "grp": "mid-major",
   "limit": 13.5,
-  "status": "open",
+  "status": "L",
   "signal": "rlm",
   "tix": 98,
   "money": 98,
   "bets": 267,
   "moved": 1.0,
-  "mins": 707
+  "mins": 707,
+  "close": 14.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "American University 67 - George Washington 88"
  },
  {
   "id": "401926120|spread|2504",
@@ -56774,8 +56786,12 @@
   "opener": -3.5,
   "grp": "low-major",
   "limit": -2.0,
-  "status": "open",
-  "gap_open": 1.8
+  "status": "L",
+  "gap_open": 1.8,
+  "close": 0.0,
+  "clv": -1.5,
+  "units": -1.0,
+  "final": "NJIT 63 - New Haven 60"
  },
  {
   "id": "rlm|401918998|spread|294|RLM_90",
@@ -56984,8 +57000,12 @@
   "opener": 162.5,
   "grp": "mid-major",
   "limit": 164.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "L",
+  "gap_open": 3.5,
+  "close": 162.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "St. Bonaventure 90 - Siena 92"
  },
  {
   "id": "401929188|spread|2916",
