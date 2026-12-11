@@ -13981,11 +13981,11 @@
   "model_line": 2.7,
   "flagged": "2026-12-01T15:32:40.789958-05:00",
   "kickoff_iso": "2026-12-10T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.92,
+  "close": 5,
+  "clv": 1.5,
+  "final": "MIN 10 - NE 9"
  },
  {
   "id": "2026_14_LA_SF:STRONG:spread:away",
@@ -15185,11 +15185,11 @@
   "model_line": 2.6,
   "flagged": "2026-12-06T19:47:39.013830-05:00",
   "kickoff_iso": "2026-12-10T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.48,
+  "close": 5,
+  "clv": 0.5,
+  "final": "MIN 10 - NE 9"
  },
  {
   "id": "2026_14_IND_PHI:RLM:total:under",
@@ -15241,11 +15241,11 @@
   "model_line": 2.6,
   "flagged": "2026-12-07T00:47:39.113329-05:00",
   "kickoff_iso": "2026-12-10T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": 5,
+  "clv": 0.5,
+  "final": "MIN 10 - NE 9"
  },
  {
   "id": "2026_14_NO_CAR:RLM:spread:away",
