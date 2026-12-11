@@ -22313,5 +22313,28 @@
   "grp": "FCS-FCS",
   "limit": 17.5,
   "status": "open"
+ },
+ {
+  "id": "401934112|total|under|wx|WEATHER",
+  "base": "401934112|total|under|wx",
+  "flagged": "2026-12-11T12:07-05:00",
+  "season": 2026,
+  "week": 15,
+  "game_id": 401934112,
+  "matchup": "Youngstown State @ South Dakota State",
+  "kickoff": "2026-12-12 12:00:00-05:00",
+  "tier": "WEATHER",
+  "market": "total",
+  "side": "under",
+  "pick": "Under 63.5 (wind 19 mph)",
+  "book": "FD",
+  "line": 63.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 19.2,
+  "model": null,
+  "grp": "FCS-FCS",
+  "limit": null,
+  "status": "open"
  }
 ]
