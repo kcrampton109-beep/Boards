@@ -57592,8 +57592,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": 2.0,
-  "status": "open",
-  "gap_open": -0.4
+  "status": "W",
+  "gap_open": -0.4,
+  "close": 2.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "William & Mary 69 - Delaware 84"
  },
  {
   "id": "401909792|spread|41",
@@ -57700,14 +57704,18 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 81,
   "bets": 5159,
   "moved": 3.0,
-  "mins": 77
+  "mins": 77,
+  "close": -2.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "William & Mary 69 - Delaware 84"
  },
  {
   "id": "401924269|total|over",
@@ -57732,8 +57740,12 @@
   "opener": 141.5,
   "grp": "mid-major",
   "limit": 138.0,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "L",
+  "gap_open": 2.0,
+  "close": 136.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Long Beach State 54 - Illinois State 78"
  },
  {
   "id": "rlm|401911341|spread|2046",
