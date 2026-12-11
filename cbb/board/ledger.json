@@ -58156,5 +58156,31 @@
   "limit": 129.5,
   "status": "open",
   "gap_open": 7.5
+ },
+ {
+  "id": "401909520|spread|153",
+  "base": "401909520|spread|153",
+  "flagged": "2026-12-11T15:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401909520,
+  "matchup": "North Carolina @ Georgetown",
+  "kickoff": "2026-12-12T12:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 153,
+  "pick": "North Carolina +2.5",
+  "book": "DK",
+  "line": 2.5,
+  "odds": -107.0,
+  "stake": 1.0,
+  "edge": 4.0,
+  "model": 1.5,
+  "opener": 1.5,
+  "grp": "power 6",
+  "limit": 2.0,
+  "status": "open",
+  "gap_open": 3.0
  }
 ]
