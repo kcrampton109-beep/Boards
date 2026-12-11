@@ -57214,8 +57214,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "W",
+  "gap_open": 3.3,
+  "close": -2.0,
+  "clv": 0.5,
+  "units": 0.833,
+  "final": "Loyola Chicago 71 - Howard 61"
  },
  {
   "id": "rlm|401911461|spread|2351",
@@ -57276,8 +57280,12 @@
   "opener": 164.5,
   "grp": "mid-major",
   "limit": 166.0,
-  "status": "open",
-  "gap_open": 4.5
+  "status": "W",
+  "gap_open": 4.5,
+  "close": 168.5,
+  "clv": -2.0,
+  "units": 0.87,
+  "final": "Air Force 68 - Austin Peay 76"
  },
  {
   "id": "401918998|spread|58",
@@ -57678,8 +57686,12 @@
   "opener": 142.5,
   "grp": "mid-major",
   "limit": 146.0,
-  "status": "open",
-  "gap_open": 1.7
+  "status": "W",
+  "gap_open": 1.7,
+  "close": 146.0,
+  "clv": 0.5,
+  "units": 0.87,
+  "final": "Loyola Chicago 71 - Howard 61"
  },
  {
   "id": "rlm|401918459|spread|2729",
@@ -57770,14 +57782,18 @@
   "opener": -6.5,
   "grp": "mid-major",
   "limit": -7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 70,
   "bets": 5321,
   "moved": 1.0,
-  "mins": 17
+  "mins": 17,
+  "close": -7.5,
+  "clv": 0.0,
+  "units": 0.463,
+  "final": "Air Force 68 - Austin Peay 76"
  },
  {
   "id": "401925016|total|under",
