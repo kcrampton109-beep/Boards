@@ -57406,8 +57406,12 @@
   "opener": 164.5,
   "grp": "mid-major",
   "limit": 167.5,
-  "status": "open",
-  "gap_open": 2.4
+  "status": "W",
+  "gap_open": 2.4,
+  "close": 166.5,
+  "clv": 1.0,
+  "units": 0.935,
+  "final": "Cal State Fullerton 81 - Idaho State 51"
  },
  {
   "id": "401911461|total|under",
@@ -57820,5 +57824,31 @@
   "limit": 166.5,
   "status": "open",
   "gap_open": 8.1
+ },
+ {
+  "id": "401912236|spread|171",
+  "base": "401912236|spread|171",
+  "flagged": "2026-12-10T23:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401912236,
+  "matchup": "Army @ Columbia",
+  "kickoff": "2026-12-11T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 171,
+  "pick": "Columbia -9.5",
+  "book": "MGM",
+  "line": -9.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 4.5,
+  "model": 14.0,
+  "opener": -12.5,
+  "grp": "mid-major",
+  "limit": -10.0,
+  "status": "open",
+  "gap_open": 1.5
  }
 ]
