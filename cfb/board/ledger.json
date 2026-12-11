@@ -22290,5 +22290,28 @@
   "grp": "FCS-FCS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401934111|spread|away|m|FCS",
+  "base": "401934111|spread|away|m",
+  "flagged": "2026-12-11T10:37-05:00",
+  "season": 2026,
+  "week": 15,
+  "game_id": 401934111,
+  "matchup": "Mercer @ Montana State",
+  "kickoff": "2026-12-11 21:00:00-05:00",
+  "tier": "FCS",
+  "market": "spread",
+  "side": "away",
+  "pick": "Mercer +17.5",
+  "book": "MGM",
+  "line": 17.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 4.3,
+  "model": 13.2,
+  "grp": "FCS-FCS",
+  "limit": 17.5,
+  "status": "open"
  }
 ]
