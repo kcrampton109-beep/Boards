@@ -58040,5 +58040,31 @@
   "limit": -24.0,
   "status": "open",
   "gap_open": 2.8
+ },
+ {
+  "id": "401918963|total|over",
+  "base": "401918963|total|over",
+  "flagged": "2026-12-11T10:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401918963,
+  "matchup": "UNC Greensboro @ NC State",
+  "kickoff": "2026-12-11T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 148.5",
+  "book": "DK",
+  "line": 148.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 5.7,
+  "model": 154.2,
+  "opener": 151.5,
+  "grp": "power 6",
+  "limit": 149.0,
+  "status": "open",
+  "gap_open": 2.7
  }
 ]
