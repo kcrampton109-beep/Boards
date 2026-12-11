@@ -58182,5 +58182,31 @@
   "limit": 2.0,
   "status": "open",
   "gap_open": 3.0
+ },
+ {
+  "id": "401917566|total|over",
+  "base": "401917566|total|over",
+  "flagged": "2026-12-11T16:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401917566,
+  "matchup": "Prairie View A&M @ San Diego",
+  "kickoff": "2026-12-11T21:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 136.5",
+  "book": "DK",
+  "line": 136.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 5.1,
+  "model": 141.6,
+  "opener": 141.5,
+  "grp": "mid-major",
+  "limit": 136.5,
+  "status": "open",
+  "gap_open": 0.1
  }
 ]
