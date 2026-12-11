@@ -58130,5 +58130,31 @@
   "bets": 1479,
   "moved": 1.0,
   "mins": 468
+ },
+ {
+  "id": "401920778|total|over",
+  "base": "401920778|total|over",
+  "flagged": "2026-12-11T14:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401920778,
+  "matchup": "Colgate @ Iona",
+  "kickoff": "2026-12-12T19:00:00-05:00",
+  "tier": "TOTAL",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 128.5",
+  "book": "DK",
+  "line": 128.5,
+  "odds": -114.0,
+  "stake": 1.0,
+  "edge": 7.5,
+  "model": 136.0,
+  "opener": 128.5,
+  "grp": "low-major",
+  "limit": 129.5,
+  "status": "open",
+  "gap_open": 7.5
  }
 ]
