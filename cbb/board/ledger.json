@@ -57116,8 +57116,12 @@
   "opener": -18.5,
   "grp": "power 6",
   "limit": -19.0,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "L",
+  "gap_open": 3.8,
+  "close": -19.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "SE Louisiana 62 - California 77"
  },
  {
   "id": "rlm|401926230|spread|2172",
