@@ -58220,8 +58220,12 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": 2.0,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": 1.5,
+  "clv": 1.0,
+  "units": 0.935,
+  "final": "North Carolina 79 - Georgetown 71"
  },
  {
   "id": "401917566|total|over",
@@ -58436,8 +58440,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 3.0,
-  "status": "open",
-  "gap_open": -1.1
+  "status": "L",
+  "gap_open": -1.1,
+  "close": 3.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Wisconsin 52 - Villanova 60"
  },
  {
   "id": "401917570|spread|2541",
@@ -58722,14 +58730,18 @@
   "opener": 13.5,
   "grp": "power 6",
   "limit": 12.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 75,
   "money": 87,
   "bets": 403,
   "moved": 1.0,
-  "mins": 738
+  "mins": 738,
+  "close": 13.5,
+  "clv": -1.0,
+  "units": 0.476,
+  "final": "UCF 80 - Indiana 82"
  },
  {
   "id": "401925714|total|under",
@@ -59286,5 +59298,37 @@
   "bets": 1544,
   "moved": 1.0,
   "mins": 123
+ },
+ {
+  "id": "rlm|401909722|spread|2385",
+  "base": "rlm|401909722|spread|2385",
+  "flagged": "2026-12-12T14:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401909722,
+  "matchup": "Mercyhurst @ Syracuse",
+  "kickoff": "2026-12-12T17:00:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2385,
+  "pick": "Mercyhurst +23.5",
+  "book": "DK",
+  "line": 23.5,
+  "odds": -111.0,
+  "stake": 0.5,
+  "edge": 1.0,
+  "model": -26.0,
+  "opener": 24.5,
+  "grp": "power 6",
+  "limit": 23.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 78,
+  "money": 94,
+  "bets": 595,
+  "moved": 1.0,
+  "mins": 168
  }
 ]
