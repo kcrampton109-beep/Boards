@@ -58814,5 +58814,31 @@
   "limit": -3.5,
   "status": "open",
   "gap_open": 0.5
+ },
+ {
+  "id": "401920080|total|over",
+  "base": "401920080|total|over",
+  "flagged": "2026-12-12T08:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401920080,
+  "matchup": "Old Dominion @ George Mason",
+  "kickoff": "2026-12-12T12:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 125.5",
+  "book": "DK",
+  "line": 125.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 5.6,
+  "model": 131.1,
+  "opener": 129.5,
+  "grp": "mid-major",
+  "limit": 126.0,
+  "status": "open",
+  "gap_open": 1.6
  }
 ]
