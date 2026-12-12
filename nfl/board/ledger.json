@@ -15834,5 +15834,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_14_PIT_JAX:TD:td:00-0036158",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "JAX",
+  "pid": "00-0036158",
+  "game_id": "2026_14_PIT_JAX",
+  "week": 14,
+  "matchup": "PIT @ JAX",
+  "kickoff": "Mon Dec 14, 8:15 PM ET",
+  "pick": "J.K. Dobbins anytime TD",
+  "line": null,
+  "odds": 650,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.076,
+  "note": "model 21% vs FD 13%",
+  "limit": null,
+  "model_line": -7.7,
+  "flagged": "2026-12-12T12:47:44.038487-05:00",
+  "kickoff_iso": "2026-12-14T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
