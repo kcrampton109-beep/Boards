@@ -58332,8 +58332,12 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 8.0,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "W",
+  "gap_open": 3.8,
+  "close": 6.5,
+  "clv": 2.0,
+  "units": 0.87,
+  "final": "Missouri State 58 - Tarleton State 66"
  },
  {
   "id": "401911476|spread|253",
@@ -58600,8 +58604,12 @@
   "opener": 10.5,
   "grp": "low-major",
   "limit": 10.5,
-  "status": "open",
-  "gap_open": 4.3
+  "status": "L",
+  "gap_open": 4.3,
+  "close": 7.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Miami (OH) 69 - High Point 92"
  },
  {
   "id": "401921091|spread|2681",
@@ -58626,8 +58634,12 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": 1.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "W",
+  "gap_open": 3.7,
+  "close": -1.5,
+  "clv": 3.0,
+  "units": 0.833,
+  "final": "UMBC 51 - Wagner 62"
  },
  {
   "id": "401925091|spread|2617",
@@ -58850,8 +58862,12 @@
   "opener": 129.5,
   "grp": "mid-major",
   "limit": 126.0,
-  "status": "open",
-  "gap_open": 1.6
+  "status": "W",
+  "gap_open": 1.6,
+  "close": 128.5,
+  "clv": 3.0,
+  "units": 0.952,
+  "final": "Old Dominion 70 - George Mason 79"
  },
  {
   "id": "401909498|spread|2250",
@@ -59058,14 +59074,18 @@
   "opener": 6.5,
   "grp": "mid-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 74,
   "money": 83,
   "bets": 1514,
   "moved": 1.0,
-  "mins": 78
+  "mins": 78,
+  "close": 6.5,
+  "clv": -1.0,
+  "units": 0.476,
+  "final": "Princeton 83 - Long Island University 84"
  },
  {
   "id": "401909549|spread|2229",
