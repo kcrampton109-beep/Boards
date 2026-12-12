@@ -1,0 +1,32 @@
+{
+ "401909712": {
+  "away": "West Virginia",
+  "home": "Pittsburgh",
+  "away_pts": 93,
+  "home_pts": 59,
+  "away_eid": 277,
+  "home_eid": 221,
+  "close_spread": 3.0,
+  "close_total": 138.0
+ },
+ "401918998": {
+  "away": "Jacksonville",
+  "home": "South Florida",
+  "away_pts": 82,
+  "home_pts": 85,
+  "away_eid": 294,
+  "home_eid": 58,
+  "close_spread": -17.5,
+  "close_total": 154.5
+ },
+ "401909755": {
+  "away": "Queens University",
+  "home": "Baylor",
+  "away_pts": 60,
+  "home_pts": 85,
+  "away_eid": 2511,
+  "home_eid": 239,
+  "close_spread": -24.0,
+  "close_total": 166.0
+ }
+}
