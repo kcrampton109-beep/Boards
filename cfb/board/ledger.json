@@ -22344,5 +22344,28 @@
   "grp": "FCS-FCS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401934113|spread|home|m",
+  "base": "401934113|spread|home|m",
+  "flagged": "2026-12-12T12:37-05:00",
+  "season": 2026,
+  "week": 15,
+  "game_id": 401934113,
+  "matchup": "South Dakota @ Tarleton State",
+  "kickoff": "2026-12-12 19:45:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "pick": "Tarleton State -6",
+  "book": "MGM",
+  "line": -6.0,
+  "odds": -110.0,
+  "stake": 0.5,
+  "edge": 3.3,
+  "model": -9.3,
+  "grp": "FCS-FCS",
+  "limit": -6.0,
+  "status": "open"
  }
 ]
