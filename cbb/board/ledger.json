@@ -58530,8 +58530,12 @@
   "opener": 150.5,
   "grp": "power 6",
   "limit": 151.5,
-  "status": "open",
-  "gap_open": 4.0
+  "status": "L",
+  "gap_open": 4.0,
+  "close": 152.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "UC Riverside 72 - California 90"
  },
  {
   "id": "401925101|total|under",
@@ -58586,8 +58590,12 @@
   "opener": -11.5,
   "grp": "low-major",
   "limit": -12.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "W",
+  "gap_open": 3.7,
+  "close": -14.5,
+  "clv": 3.0,
+  "units": 0.917,
+  "final": "Arkansas-Pine Bluff 47 - Eastern Illinois 68"
  },
  {
   "id": "401911052|spread|193",
@@ -59080,8 +59088,12 @@
   "opener": 149.5,
   "grp": "power 6",
   "limit": 149.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "W",
+  "gap_open": 4.6,
+  "close": 148.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Oklahoma State 75 - Oklahoma 79"
  },
  {
   "id": "rlm|401919813|spread|112358",
@@ -59426,14 +59438,18 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": -2.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 72,
   "money": 74,
   "bets": 1756,
   "moved": 1.0,
-  "mins": 17
+  "mins": 17,
+  "close": -2.5,
+  "clv": 0.0,
+  "units": 0.476,
+  "final": "Arkansas State 84 - St. Thomas 96"
  },
  {
   "id": "401909792|spread|2305",
