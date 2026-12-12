@@ -22243,7 +22243,11 @@
   "model": 13.2,
   "grp": "FCS-FCS",
   "limit": 16.5,
-  "status": "open"
+  "status": "L",
+  "clv": -1.0,
+  "close": 17.5,
+  "units": -0.5,
+  "final": "Mercer 3 - Montana State 45"
  },
  {
   "id": "401934112|total|under|wx",
@@ -22312,7 +22316,11 @@
   "model": 13.2,
   "grp": "FCS-FCS",
   "limit": 17.5,
-  "status": "open"
+  "status": "L",
+  "clv": 0.0,
+  "close": 17.5,
+  "units": -1.0,
+  "final": "Mercer 3 - Montana State 45"
  },
  {
   "id": "401934112|total|under|wx|WEATHER",
