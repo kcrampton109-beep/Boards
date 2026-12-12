@@ -59022,8 +59022,12 @@
   "opener": 156.5,
   "grp": "power 6",
   "limit": 158.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "L",
+  "gap_open": 3.0,
+  "close": 159.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "West Georgia 59 - Vanderbilt 109"
  },
  {
   "id": "401906811|total|over",
@@ -59136,14 +59140,18 @@
   "opener": 2.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 71,
   "money": 86,
   "bets": 1868,
   "moved": 1.0,
-  "mins": 107
+  "mins": 107,
+  "close": 2.5,
+  "clv": -1.0,
+  "units": 0.495,
+  "final": "St. Bonaventure 68 - Temple 72"
  },
  {
   "id": "401925860|spread|179",
@@ -59168,8 +59176,12 @@
   "opener": -2.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "L",
+  "gap_open": 2.2,
+  "close": -2.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "St. Bonaventure 68 - Temple 72"
  },
  {
   "id": "401925860|total|over",
@@ -59194,8 +59206,12 @@
   "opener": 144.5,
   "grp": "mid-major",
   "limit": 141.5,
-  "status": "open",
-  "gap_open": 2.4
+  "status": "L",
+  "gap_open": 2.4,
+  "close": 141.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "St. Bonaventure 68 - Temple 72"
  },
  {
   "id": "rlm|401919011|spread|2655",
@@ -59440,5 +59456,31 @@
   "bets": 2125,
   "moved": 1.0,
   "mins": 167
+ },
+ {
+  "id": "401917568|spread|2608",
+  "base": "401917568|spread|2608",
+  "flagged": "2026-12-12T16:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401917568,
+  "matchup": "Saint Mary's @ New Mexico",
+  "kickoff": "2026-12-12T18:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2608,
+  "pick": "Saint Mary's +6.5",
+  "book": "DK",
+  "line": 6.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": -2.9,
+  "opener": 4.5,
+  "grp": "mid-major",
+  "limit": 6.0,
+  "status": "open",
+  "gap_open": 1.6
  }
 ]
