@@ -57826,8 +57826,12 @@
   "opener": 168.5,
   "grp": "mid-major",
   "limit": 166.5,
-  "status": "open",
-  "gap_open": 8.1
+  "status": "L",
+  "gap_open": 8.1,
+  "close": 169.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Lamar 90 - Oregon State 117"
  },
  {
   "id": "401912236|spread|171",
@@ -57882,14 +57886,18 @@
   "opener": 13.5,
   "grp": "mid-major",
   "limit": 12.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 73,
   "money": 83,
   "bets": 292,
   "moved": 1.0,
-  "mins": 1128
+  "mins": 1128,
+  "close": 15.5,
+  "clv": -3.0,
+  "units": -0.5,
+  "final": "Lamar 90 - Oregon State 117"
  },
  {
   "id": "rlm|401912236|spread|349",
@@ -58234,8 +58242,12 @@
   "opener": 141.5,
   "grp": "mid-major",
   "limit": 136.5,
-  "status": "open",
-  "gap_open": 0.1
+  "status": "W",
+  "gap_open": 0.1,
+  "close": 136.5,
+  "clv": 0.0,
+  "units": 0.901,
+  "final": "Prairie View A&M 66 - San Diego 87"
  },
  {
   "id": "401926109|spread|55",
@@ -58682,5 +58694,37 @@
   "limit": 174.0,
   "status": "open",
   "gap_open": 2.6
+ },
+ {
+  "id": "rlm|401916293|spread|2116",
+  "base": "rlm|401916293|spread|2116",
+  "flagged": "2026-12-11T23:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401916293,
+  "matchup": "UCF @ Indiana",
+  "kickoff": "2026-12-12T12:00:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2116,
+  "pick": "UCF +12.5",
+  "book": "DK",
+  "line": 12.5,
+  "odds": -105.0,
+  "stake": 0.5,
+  "edge": 1.0,
+  "model": -11.6,
+  "opener": 13.5,
+  "grp": "power 6",
+  "limit": 12.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 75,
+  "money": 87,
+  "bets": 403,
+  "moved": 1.0,
+  "mins": 738
  }
 ]
