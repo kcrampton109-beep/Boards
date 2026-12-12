@@ -22174,7 +22174,11 @@
   "model": 0.8,
   "grp": "FCS-FCS",
   "limit": 4.0,
-  "status": "open"
+  "status": "W",
+  "clv": 6.0,
+  "close": 6.5,
+  "units": 0.909,
+  "final": "Prairie View A&M 51 - South Carolina State 34"
  },
  {
   "id": "401934114|spread|home|m",
@@ -22270,7 +22274,11 @@
   "model": null,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": -1.0,
+  "close": 64.5,
+  "units": 0.463,
+  "final": "Youngstown State 23 - South Dakota State 33"
  },
  {
   "id": "401934112|total|over|m",
@@ -22293,7 +22301,11 @@
   "model": 66.1,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 4.0,
+  "close": 64.5,
+  "units": -0.5,
+  "final": "Youngstown State 23 - South Dakota State 33"
  },
  {
   "id": "401934111|spread|away|m|FCS",
@@ -22343,7 +22355,11 @@
   "model": null,
   "grp": "FCS-FCS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": -1.0,
+  "close": 64.5,
+  "units": 0.909,
+  "final": "Youngstown State 23 - South Dakota State 33"
  },
  {
   "id": "401934113|spread|home|m",
