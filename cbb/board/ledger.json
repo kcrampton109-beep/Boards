@@ -58656,5 +58656,31 @@
   "limit": 167.5,
   "status": "open",
   "gap_open": 10.3
+ },
+ {
+  "id": "401909746|total|under",
+  "base": "401909746|total|under",
+  "flagged": "2026-12-11T23:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401909746,
+  "matchup": "Tennessee Tech @ Arizona",
+  "kickoff": "2026-12-12T14:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 174.5",
+  "book": "DK",
+  "line": 174.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.6,
+  "model": 168.9,
+  "opener": 171.5,
+  "grp": "power 6",
+  "limit": 174.0,
+  "status": "open",
+  "gap_open": 2.6
  }
 ]
