@@ -57982,14 +57982,18 @@
   "opener": 18.5,
   "grp": "mid-major",
   "limit": 17.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 69,
   "bets": 257,
   "moved": 1.0,
-  "mins": 857
+  "mins": 857,
+  "close": 16.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "North Carolina Central 67 - Drake 85"
  },
  {
   "id": "rlm|401925928|spread|2569",
@@ -58014,14 +58018,18 @@
   "opener": 10.5,
   "grp": "low-major",
   "limit": 8.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 64,
   "bets": 358,
   "moved": 2.0,
-  "mins": 797
+  "mins": 797,
+  "close": 9.5,
+  "clv": -1.0,
+  "units": 0.476,
+  "final": "South Carolina State 76 - Northern Kentucky 82"
  },
  {
   "id": "401918963|spread|152",
@@ -58458,5 +58466,31 @@
   "limit": 30.5,
   "status": "open",
   "gap_open": 3.2
+ },
+ {
+  "id": "401918061|total|under",
+  "base": "401918061|total|under",
+  "flagged": "2026-12-11T21:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401918061,
+  "matchup": "UC Riverside @ California",
+  "kickoff": "2026-12-12T15:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 151.5",
+  "book": "DK",
+  "line": 151.5,
+  "odds": -112.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 146.5,
+  "opener": 150.5,
+  "grp": "power 6",
+  "limit": 151.5,
+  "status": "open",
+  "gap_open": 4.0
  }
 ]
