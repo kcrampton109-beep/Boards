@@ -58788,5 +58788,31 @@
   "bets": 403,
   "moved": 1.0,
   "mins": 798
+ },
+ {
+  "id": "401925901|spread|2261",
+  "base": "401925901|spread|2261",
+  "flagged": "2026-12-12T05:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401925901,
+  "matchup": "Norfolk State @ Hampton",
+  "kickoff": "2026-12-12T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2261,
+  "pick": "Hampton -3.5",
+  "book": "DK",
+  "line": -3.5,
+  "odds": -118.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": 7.0,
+  "opener": -6.5,
+  "grp": "low-major",
+  "limit": -3.5,
+  "status": "open",
+  "gap_open": 0.5
  }
 ]
