@@ -57852,8 +57852,12 @@
   "opener": -12.5,
   "grp": "mid-major",
   "limit": -10.0,
-  "status": "open",
-  "gap_open": 1.5
+  "status": "L",
+  "gap_open": 1.5,
+  "close": -10.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Army 82 - Columbia 88"
  },
  {
   "id": "rlm|401925016|spread|2320",
@@ -57910,14 +57914,18 @@
   "opener": 12.5,
   "grp": "mid-major",
   "limit": 9.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 64,
   "bets": 424,
   "moved": 3.0,
-  "mins": 917
+  "mins": 917,
+  "close": 10.5,
+  "clv": -1.0,
+  "units": 0.49,
+  "final": "Army 82 - Columbia 88"
  },
  {
   "id": "rlm|401909803|spread|2306",
@@ -58038,8 +58046,12 @@
   "opener": -24.5,
   "grp": "power 6",
   "limit": -24.0,
-  "status": "open",
-  "gap_open": 2.8
+  "status": "W",
+  "gap_open": 2.8,
+  "close": -23.5,
+  "clv": 0.0,
+  "units": 0.862,
+  "final": "UNC Greensboro 49 - NC State 80"
  },
  {
   "id": "401918963|total|over",
@@ -58064,8 +58076,12 @@
   "opener": 151.5,
   "grp": "power 6",
   "limit": 149.0,
-  "status": "open",
-  "gap_open": 2.7
+  "status": "L",
+  "gap_open": 2.7,
+  "close": 148.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "UNC Greensboro 49 - NC State 80"
  },
  {
   "id": "rlm|401909792|spread|41",
