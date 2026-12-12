@@ -58680,8 +58680,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "L",
+  "gap_open": 3.4,
+  "close": -1.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Stephen F. Austin 61 - Louisiana Tech 64"
  },
  {
   "id": "401923319|total|under",
@@ -59374,14 +59378,18 @@
   "opener": 6.5,
   "grp": "mid-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 74,
   "bets": 1544,
   "moved": 1.0,
-  "mins": 123
+  "mins": 123,
+  "close": 5.5,
+  "clv": 0.0,
+  "units": 0.435,
+  "final": "Washington State 72 - UNLV 66"
  },
  {
   "id": "rlm|401909722|spread|2385",
@@ -59618,5 +59626,37 @@
   "limit": -33.5,
   "status": "open",
   "gap_open": 3.4
+ },
+ {
+  "id": "rlm|401909498|spread|156",
+  "base": "rlm|401909498|spread|156",
+  "flagged": "2026-12-12T18:12-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401909498,
+  "matchup": "Gonzaga @ Creighton",
+  "kickoff": "2026-12-12T22:00:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 156,
+  "pick": "Creighton -1.5",
+  "book": "MGM",
+  "line": -1.5,
+  "odds": -105.0,
+  "stake": 0.5,
+  "edge": 3.0,
+  "model": -2.7,
+  "opener": 1.5,
+  "grp": "power 6",
+  "limit": -1.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 65,
+  "money": 59,
+  "bets": 6568,
+  "moved": 3.0,
+  "mins": 228
  }
 ]
