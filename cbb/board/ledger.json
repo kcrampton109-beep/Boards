@@ -58500,8 +58500,12 @@
   "opener": 30.5,
   "grp": "power 6",
   "limit": 30.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "L",
+  "gap_open": 3.2,
+  "close": 27.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Penn State 63 - Illinois 115"
  },
  {
   "id": "401918061|total|under",
@@ -58552,8 +58556,12 @@
   "opener": 156.5,
   "grp": "mid-major",
   "limit": 156.5,
-  "status": "open",
-  "gap_open": 5.2
+  "status": "W",
+  "gap_open": 5.2,
+  "close": 157.5,
+  "clv": -1.0,
+  "units": 0.952,
+  "final": "Texas A&M-Corpus Christi 62 - Boise State 94"
  },
  {
   "id": "401926071|spread|2197",
@@ -58716,8 +58724,12 @@
   "opener": 171.5,
   "grp": "power 6",
   "limit": 174.0,
-  "status": "open",
-  "gap_open": 2.6
+  "status": "L",
+  "gap_open": 2.6,
+  "close": 175.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Tennessee Tech 101 - Arizona 132"
  },
  {
   "id": "rlm|401916293|spread|2116",
@@ -58804,14 +58816,18 @@
   "opener": 25.5,
   "grp": "power 6",
   "limit": 24.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 69,
   "money": 72,
   "bets": 403,
   "moved": 1.0,
-  "mins": 798
+  "mins": 798,
+  "close": 22.5,
+  "clv": 2.0,
+  "units": -0.5,
+  "final": "Tennessee Tech 101 - Arizona 132"
  },
  {
   "id": "401925901|spread|2261",
@@ -58918,8 +58934,12 @@
   "opener": 172.5,
   "grp": "power 6",
   "limit": 177.0,
-  "status": "open",
-  "gap_open": 1.8
+  "status": "L",
+  "gap_open": 1.8,
+  "close": 176.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Penn State 63 - Illinois 115"
  },
  {
   "id": "401909746|spread|12",
@@ -58944,8 +58964,12 @@
   "opener": -25.5,
   "grp": "power 6",
   "limit": -23.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "W",
+  "gap_open": 1.2,
+  "close": -22.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "Tennessee Tech 101 - Arizona 132"
  },
  {
   "id": "401911462|spread|2534",
@@ -58996,8 +59020,12 @@
   "opener": 7.5,
   "grp": "power 6",
   "limit": 9.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "L",
+  "gap_open": 1.2,
+  "close": 9.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Butler 67 - Providence 97"
  },
  {
   "id": "401917908|total|under",
@@ -59236,14 +59264,18 @@
   "opener": 5.5,
   "grp": "mid-major",
   "limit": 3.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 65,
   "bets": 1787,
   "moved": 2.0,
-  "mins": 77
+  "mins": 77,
+  "close": 3.5,
+  "clv": 0.0,
+  "units": 0.455,
+  "final": "Rhode Island 65 - Tulane 79"
  },
  {
   "id": "401925101|spread|357",
@@ -59268,8 +59300,12 @@
   "opener": 16.5,
   "grp": "mid-major",
   "limit": 19.0,
-  "status": "open",
-  "gap_open": 0.8
+  "status": "L",
+  "gap_open": 0.8,
+  "close": 19.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Texas A&M-Corpus Christi 62 - Boise State 94"
  },
  {
   "id": "rlm|401917568|spread|167",
@@ -59482,5 +59518,37 @@
   "limit": 6.0,
   "status": "open",
   "gap_open": 1.6
+ },
+ {
+  "id": "rlm|401921035|spread|290",
+  "base": "rlm|401921035|spread|290",
+  "flagged": "2026-12-12T16:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401921035,
+  "matchup": "UNC Wilmington @ Georgia Southern",
+  "kickoff": "2026-12-12T17:00:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 290,
+  "pick": "Georgia Southern +6.5",
+  "book": "DK",
+  "line": 6.5,
+  "odds": -116.0,
+  "stake": 0.5,
+  "edge": 2.5,
+  "model": -6.6,
+  "opener": 8.5,
+  "grp": "mid-major",
+  "limit": 6.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 67,
+  "money": 67,
+  "bets": 1963,
+  "moved": 2.5,
+  "mins": 18
  }
 ]
