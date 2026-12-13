@@ -58960,8 +58960,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "L",
+  "gap_open": 1.2,
+  "close": 1.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Gonzaga 69 - Creighton 73"
  },
  {
   "id": "401921888|total|under",
@@ -59722,14 +59726,18 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 59,
   "bets": 6568,
   "moved": 3.0,
-  "mins": 228
+  "mins": 228,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 0.476,
+  "final": "Gonzaga 69 - Creighton 73"
  },
  {
   "id": "rlm|401909766|spread|2110",
