@@ -59366,14 +59366,18 @@
   "opener": -4.5,
   "grp": "mid-major",
   "limit": -5.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 80,
   "money": 90,
   "bets": 2600,
   "moved": 1.0,
-  "mins": 317
+  "mins": 317,
+  "close": -6.5,
+  "clv": 1.0,
+  "units": -2.0,
+  "final": "Saint Mary's 91 - New Mexico 92"
  },
  {
   "id": "rlm|401924915|spread|265",
@@ -59568,8 +59572,12 @@
   "opener": 4.5,
   "grp": "mid-major",
   "limit": 6.0,
-  "status": "open",
-  "gap_open": 1.6
+  "status": "W",
+  "gap_open": 1.6,
+  "close": 6.5,
+  "clv": 0.0,
+  "units": 0.901,
+  "final": "Saint Mary's 91 - New Mexico 92"
  },
  {
   "id": "rlm|401921035|spread|290",
