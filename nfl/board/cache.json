@@ -784,28 +784,28 @@
    }
   },
   "2026_14_LA_SF": {
-   "ts": "2026-12-13T09:47:36.728458-05:00",
+   "ts": "2026-12-13T13:17:35.220987-05:00",
    "wx": {
-    "wind": 8.1,
-    "gust": 12.8,
+    "wind": 8.4,
+    "gust": 13.9,
     "temp": 58.0,
     "precip": 0
    }
   },
   "2026_14_NYG_SEA": {
-   "ts": "2026-12-13T09:47:36.728458-05:00",
+   "ts": "2026-12-13T13:17:35.220987-05:00",
    "wx": {
-    "wind": 6.0,
-    "gust": 13.6,
-    "temp": 47.0,
-    "precip": 62
+    "wind": 5.8,
+    "gust": 15.0,
+    "temp": 46.0,
+    "precip": 45
    }
   },
   "2026_14_BUF_GB": {
-   "ts": "2026-12-13T09:47:36.728458-05:00",
+   "ts": "2026-12-13T13:17:35.220987-05:00",
    "wx": {
     "wind": 4.3,
-    "gust": 18.1,
+    "gust": 12.1,
     "temp": 25.0,
     "precip": 0
    }
@@ -11181,7 +11181,7 @@
    }
   },
   "291031": {
-   "ts": "2026-12-13T09:47:36.728458-05:00",
+   "ts": "2026-12-13T13:17:35.220987-05:00",
    "odds": {
     "ashton jeanty": {
      "name": "Ashton Jeanty",
@@ -11213,7 +11213,7 @@
     },
     "fernando mendoza": {
      "name": "Fernando Mendoza",
-     "FD": 340
+     "FD": 350
     },
     "tre harris": {
      "name": "Tre Harris",
@@ -11241,7 +11241,7 @@
     },
     "jalen nailor": {
      "name": "Jalen Nailor",
-     "FD": 650
+     "FD": 600
     },
     "la chargers defense": {
      "name": "LA Chargers Defense",
@@ -11253,19 +11253,23 @@
     },
     "charlie kolar": {
      "name": "Charlie Kolar",
-     "FD": 900
+     "FD": 1000
     },
     "connor heyward": {
      "name": "Connor Heyward",
+     "FD": 1300
+    },
+    "oronde gadsden": {
+     "name": "Oronde Gadsden",
      "FD": 1300
     },
     "keandre lambert-smith": {
      "name": "KeAndre Lambert-Smith",
      "FD": 1500
     },
-    "oronde gadsden": {
-     "name": "Oronde Gadsden",
-     "FD": 1600
+    "dylan laube": {
+     "name": "Dylan Laube",
+     "FD": 2000
     },
     "carter runyon": {
      "name": "Carter Runyon",
@@ -11275,33 +11279,29 @@
      "name": "Ian Thomas",
      "FD": 2200
     },
-    "dylan laube": {
-     "name": "Dylan Laube",
-     "FD": 2200
+    "jaleel mclaughlin": {
+     "name": "Jaleel McLaughlin",
+     "FD": 2500
+    },
+    "amar johnson": {
+     "name": "Amar Johnson",
+     "FD": 2500
     },
     "derius davis": {
      "name": "Derius Davis",
      "FD": 2700
     },
-    "jaleel mclaughlin": {
-     "name": "Jaleel McLaughlin",
+    "luke grimm": {
+     "name": "Luke Grimm",
      "FD": 2700
     },
     "dareke young": {
      "name": "Dareke Young",
-     "FD": 2700
+     "FD": 3000
     },
     "deven thompkins": {
      "name": "Deven Thompkins",
-     "FD": 2700
-    },
-    "amar johnson": {
-     "name": "Amar Johnson",
-     "FD": 2700
-    },
-    "luke grimm": {
-     "name": "Luke Grimm",
-     "FD": 2700
+     "FD": 3000
     },
     "donte thornton": {
      "name": "Dont'e Thornton Jr.",
@@ -11831,6 +11831,38 @@
   },
   "291039": {
    "ts": "2026-12-12T20:47:51.350158-05:00",
+   "odds": {}
+  },
+  "291044": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
+   "odds": {}
+  },
+  "291045": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
+   "odds": {}
+  },
+  "291046": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
+   "odds": {}
+  },
+  "291047": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
+   "odds": {}
+  },
+  "291040": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
+   "odds": {}
+  },
+  "291042": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
+   "odds": {}
+  },
+  "291043": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
+   "odds": {}
+  },
+  "291041": {
+   "ts": "2026-12-13T13:17:35.220987-05:00",
    "odds": {}
   }
  }
