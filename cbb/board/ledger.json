@@ -58194,8 +58194,12 @@
   "opener": 128.5,
   "grp": "low-major",
   "limit": 129.5,
-  "status": "open",
-  "gap_open": 7.5
+  "status": "L",
+  "gap_open": 7.5,
+  "close": 132.5,
+  "clv": 4.0,
+  "units": -1.0,
+  "final": "Colgate 48 - Iona 69"
  },
  {
   "id": "401909520|spread|153",
@@ -58714,8 +58718,12 @@
   "opener": 171.5,
   "grp": "low-major",
   "limit": 167.5,
-  "status": "open",
-  "gap_open": 10.3
+  "status": "L",
+  "gap_open": 10.3,
+  "close": 174.5,
+  "clv": -4.0,
+  "units": -1.0,
+  "final": "Siena 104 - UAlbany 72"
  },
  {
   "id": "401909746|total|under",
@@ -59524,14 +59532,18 @@
   "opener": -2.5,
   "grp": "power 6",
   "limit": -3.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 79,
   "bets": 2125,
   "moved": 1.0,
-  "mins": 167
+  "mins": 167,
+  "close": -2.5,
+  "clv": -1.0,
+  "units": -0.5,
+  "final": "DePaul 84 - Saint Louis 86"
  },
  {
   "id": "401917568|spread|2608",
