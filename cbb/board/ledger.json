@@ -58314,8 +58314,12 @@
   "opener": 133.5,
   "grp": "mid-major",
   "limit": 132.5,
-  "status": "open",
-  "gap_open": 4.2
+  "status": "L",
+  "gap_open": 4.2,
+  "close": 136.5,
+  "clv": 4.0,
+  "units": -1.0,
+  "final": "Yale 51 - UC Santa Barbara 60"
  },
  {
   "id": "401928627|spread|2623",
