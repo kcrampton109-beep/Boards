@@ -59842,8 +59842,12 @@
   "opener": -4.5,
   "grp": "low-major",
   "limit": -3.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "W",
+  "gap_open": 2.2,
+  "close": -3.5,
+  "clv": 0.0,
+  "units": 0.847,
+  "final": "Drexel 62 - NJIT 50"
  },
  {
   "id": "401921136|spread|30",
@@ -59994,14 +59998,18 @@
   "opener": -34.5,
   "grp": "power 6",
   "limit": -36.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 20,
   "bets": 585,
   "moved": 2.0,
-  "mins": 258
+  "mins": 258,
+  "close": -36.5,
+  "clv": 0.0,
+  "units": 0.463,
+  "final": "Alabama State 44 - Auburn 88"
  },
  {
   "id": "rlm|401920386|spread|2515",
