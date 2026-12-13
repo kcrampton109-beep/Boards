@@ -58382,8 +58382,12 @@
   "opener": 15.5,
   "grp": "mid-major",
   "limit": 15.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "W",
+  "gap_open": 3.3,
+  "close": 12.5,
+  "clv": 3.0,
+  "units": 0.909,
+  "final": "Southern Utah 71 - San Jos\u00e9 State 82"
  },
  {
   "id": "401909766|spread|38",
@@ -58408,8 +58412,12 @@
   "opener": -11.5,
   "grp": "power 6",
   "limit": -11.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "L",
+  "gap_open": 3.3,
+  "close": -12.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Central Arkansas 72 - Colorado 70"
  },
  {
   "id": "401906856|spread|2509",
@@ -59738,14 +59746,18 @@
   "opener": 11.5,
   "grp": "power 6",
   "limit": 10.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 80,
   "bets": 1241,
   "moved": 1.0,
-  "mins": 138
+  "mins": 138,
+  "close": 12.5,
+  "clv": -2.0,
+  "units": 0.472,
+  "final": "Central Arkansas 72 - Colorado 70"
  },
  {
   "id": "rlm|401920301|spread|2463",
