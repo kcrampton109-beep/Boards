@@ -57638,8 +57638,12 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": 1.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": -5.5,
+  "clv": 7.0,
+  "units": 0.833,
+  "final": "Kansas 77 - UConn 84"
  },
  {
   "id": "401917565|spread|2501",
@@ -58126,14 +58130,18 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 74,
   "money": 66,
   "bets": 1544,
   "moved": 3.0,
-  "mins": 1847
+  "mins": 1847,
+  "close": -5.5,
+  "clv": 4.0,
+  "units": 0.459,
+  "final": "Kansas 77 - UConn 84"
  },
  {
   "id": "rlm|401925883|spread|147",
@@ -59514,8 +59522,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 5.5,
-  "status": "open",
-  "gap_open": -3.6
+  "status": "L",
+  "gap_open": -3.6,
+  "close": 5.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Kansas 77 - UConn 84"
  },
  {
   "id": "rlm|401909510|spread|139",
@@ -59766,5 +59778,31 @@
   "bets": 1201,
   "moved": 1.0,
   "mins": 77
+ },
+ {
+  "id": "401920873|spread|2182",
+  "base": "401920873|spread|2182",
+  "flagged": "2026-12-12T22:42-05:00",
+  "season": 2026,
+  "week": 6,
+  "game_id": 401920873,
+  "matchup": "Drexel @ NJIT",
+  "kickoff": "2026-12-13T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2182,
+  "pick": "Drexel -3.5",
+  "book": "MGM",
+  "line": -3.5,
+  "odds": -118.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": 6.7,
+  "opener": -4.5,
+  "grp": "low-major",
+  "limit": -3.5,
+  "status": "open",
+  "gap_open": 2.2
  }
 ]
