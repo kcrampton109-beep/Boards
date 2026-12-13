@@ -58834,8 +58834,12 @@
   "opener": 171.5,
   "grp": "mid-major",
   "limit": 172.5,
-  "status": "open",
-  "gap_open": 4.0
+  "status": "L",
+  "gap_open": 4.0,
+  "close": 174.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Winthrop 72 - Utah State 127"
  },
  {
   "id": "rlm|401909746|spread|2635",
@@ -59042,8 +59046,12 @@
   "opener": 13.5,
   "grp": "mid-major",
   "limit": 14.0,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "L",
+  "gap_open": 2.5,
+  "close": 15.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Sam Houston 64 - Nevada 79"
  },
  {
   "id": "401920465|spread|2086",
@@ -59782,14 +59790,18 @@
   "opener": -9.5,
   "grp": "mid-major",
   "limit": -10.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 60,
   "bets": 1201,
   "moved": 1.0,
-  "mins": 77
+  "mins": 77,
+  "close": -11.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "North Dakota 72 - Cal State Northridge 82"
  },
  {
   "id": "401920873|spread|2182",
