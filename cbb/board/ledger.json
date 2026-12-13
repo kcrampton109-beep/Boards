@@ -58502,8 +58502,12 @@
   "opener": 3.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": 3.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Santa Clara 65 - Murray State 83"
  },
  {
   "id": "401921888|spread|213",
