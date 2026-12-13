@@ -22390,6 +22390,10 @@
   "model": -9.3,
   "grp": "FCS-FCS",
   "limit": -6.0,
-  "status": "open"
+  "status": "L",
+  "clv": 0.5,
+  "close": -6.5,
+  "units": -0.5,
+  "final": "South Dakota 38 - Tarleton State 31"
  }
 ]
