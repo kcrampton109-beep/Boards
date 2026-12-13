@@ -58280,8 +58280,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 4.3
+  "status": "W",
+  "gap_open": 4.3,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "East Tennessee State 72 - Jacksonville State 75"
  },
  {
   "id": "401924747|total|over",
@@ -59418,14 +59422,18 @@
   "opener": 24.5,
   "grp": "power 6",
   "limit": 23.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 78,
   "money": 94,
   "bets": 595,
   "moved": 1.0,
-  "mins": 168
+  "mins": 168,
+  "close": 23.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Mercyhurst 51 - Syracuse 91"
  },
  {
   "id": "rlm|401920853|spread|2900",
@@ -59570,14 +59578,18 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 6.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 67,
   "bets": 1963,
   "moved": 2.5,
-  "mins": 18
+  "mins": 18,
+  "close": 6.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "UNC Wilmington 78 - Georgia Southern 68"
  },
  {
   "id": "401917972|spread|254",
