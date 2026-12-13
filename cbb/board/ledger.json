@@ -59926,8 +59926,12 @@
   "opener": 145.5,
   "grp": "power 6",
   "limit": 144.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "L",
+  "gap_open": 3.7,
+  "close": 140.5,
+  "clv": -3.0,
+  "units": -1.0,
+  "final": "Radford 48 - Virginia Tech 86"
  },
  {
   "id": "401920432|spread|258",
@@ -60014,14 +60018,18 @@
   "opener": 20.5,
   "grp": "power 6",
   "limit": 19.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 58,
   "bets": 1090,
   "moved": 1.0,
-  "mins": 18
+  "mins": 18,
+  "close": 19.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Radford 48 - Virginia Tech 86"
  },
  {
   "id": "rlm|401925053|spread|2443",
