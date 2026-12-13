@@ -58504,8 +58504,8 @@
   "limit": 4.5,
   "status": "L",
   "gap_open": 2.1,
-  "close": 3.5,
-  "clv": 1.0,
+  "close": null,
+  "clv": null,
   "units": -1.0,
   "final": "Santa Clara 65 - Murray State 83"
  },
