@@ -21714,7 +21714,11 @@
   "model": 55.1,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 3.0,
+  "close": 40.5,
+  "units": 0.417,
+  "final": "Navy 24 - Army 27"
  },
  {
   "id": "401874395|spread|home|m",
@@ -22201,7 +22205,11 @@
   "model": -16.1,
   "grp": "FCS-FCS",
   "limit": -12.0,
-  "status": "open"
+  "status": "W",
+  "clv": 3.0,
+  "close": -12.5,
+  "units": 0.909,
+  "final": "Austin Peay 25 - Stephen F. Austin 49"
  },
  {
   "id": "401874431|total|over|m",
