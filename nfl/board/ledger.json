@@ -13813,11 +13813,11 @@
   "model_line": 4.6,
   "flagged": "2026-12-01T13:47:48.603514-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": -3,
+  "clv": 1.5,
+  "final": "HOU 19 - WAS 22"
  },
  {
   "id": "2026_14_IND_PHI:STRONG:spread:away",
@@ -13841,11 +13841,11 @@
   "model_line": -1.6,
   "flagged": "2026-12-01T13:47:48.603514-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": 2.5,
+  "clv": 3.0,
+  "final": "IND 27 - PHI 0"
  },
  {
   "id": "2026_13_CAR_MIN:LEAN:spread:away",
@@ -13925,11 +13925,11 @@
   "model_line": -5.9,
   "flagged": "2026-12-01T14:02:47.086164-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": -6,
+  "clv": 3.5,
+  "final": "NO 35 - CAR 52"
  },
  {
   "id": "2026_13_HOU_PIT:TEASER:teaser:home",
@@ -14373,11 +14373,11 @@
   "model_line": -1.5,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.46,
+  "close": 2.5,
+  "clv": 1.0,
+  "final": "IND 27 - PHI 0"
  },
  {
   "id": "2026_14_IND_PHI:TREND:spread:away",
@@ -14401,11 +14401,11 @@
   "model_line": -1.5,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.92,
+  "close": 2.5,
+  "clv": 1.0,
+  "final": "IND 27 - PHI 0"
  },
  {
   "id": "2026_14_TB_BAL:TEASER:teaser:away",
@@ -14485,11 +14485,11 @@
   "model_line": 13.7,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 39.5,
+  "clv": 5.0,
+  "final": "CHI 29 - MIA 23"
  },
  {
   "id": "2026_14_ATL_CLE:LEAN:spread:away",
@@ -14513,11 +14513,11 @@
   "model_line": 0.9,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -0.5,
+  "close": 3.5,
+  "clv": -2.0,
+  "final": "ATL 13 - CLE 27"
  },
  {
   "id": "2026_14_ATL_CLE:TEASER:teaser:away",
@@ -14541,11 +14541,11 @@
   "model_line": 0.9,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
+  "status": "L",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 3.5,
+  "clv": -2.0,
+  "final": "ATL 13 - CLE 27"
  },
  {
   "id": "2026_14_HOU_WAS:LEAN:spread:away",
@@ -14569,11 +14569,11 @@
   "model_line": 4.8,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -0.5,
+  "close": -3,
+  "clv": 0.5,
+  "final": "HOU 19 - WAS 22"
  },
  {
   "id": "2026_14_HOU_WAS:TEASER:teaser:home",
@@ -14597,11 +14597,11 @@
   "model_line": 4.8,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 3,
+  "clv": -0.5,
+  "final": "HOU 19 - WAS 22"
  },
  {
   "id": "2026_14_HOU_WAS:RLM:total:under",
@@ -14625,11 +14625,11 @@
   "model_line": 4.8,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": 44.5,
+  "clv": 2.0,
+  "final": "HOU 19 - WAS 22"
  },
  {
   "id": "2026_14_TEN_DET:RLM:spread:away",
@@ -14653,11 +14653,11 @@
   "model_line": -13.1,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": 9.5,
+  "clv": 3.0,
+  "final": "TEN 24 - DET 31"
  },
  {
   "id": "2026_14_LAC_LV:TREND:spread:home",
@@ -14905,11 +14905,11 @@
   "model_line": 13.7,
   "flagged": "2026-12-06T17:47:31.035864-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.46,
+  "close": 16.5,
+  "clv": 0.0,
+  "final": "CHI 29 - MIA 23"
  },
  {
   "id": "2026_14_ATL_CLE:RLM:total:under",
@@ -14933,11 +14933,11 @@
   "model_line": 0.9,
   "flagged": "2026-12-06T17:47:31.035864-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 36.5,
+  "clv": 1.0,
+  "final": "ATL 13 - CLE 27"
  },
  {
   "id": "2026_14_TEN_DET:STRONG:spread:home",
@@ -14961,11 +14961,11 @@
   "model_line": -13.1,
   "flagged": "2026-12-06T17:47:31.035864-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": -9.5,
+  "clv": 0.0,
+  "final": "TEN 24 - DET 31"
  },
  {
   "id": "2026_14_LAC_LV:RLM:total:under",
@@ -15017,11 +15017,11 @@
   "model_line": 0.5,
   "flagged": "2026-12-06T18:17:30.320023-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 2.5,
+  "clv": -1.0,
+  "final": "KC 20 - CIN 30"
  },
  {
   "id": "2026_14_KC_CIN:RLM:total:under",
@@ -15045,11 +15045,11 @@
   "model_line": 0.5,
   "flagged": "2026-12-06T18:17:30.320023-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 49.5,
+  "clv": -2.0,
+  "final": "KC 20 - CIN 30"
  },
  {
   "id": "2026_14_DEN_NYJ:LEAN:spread:away",
@@ -15213,11 +15213,11 @@
   "model_line": -1.5,
   "flagged": "2026-12-06T21:17:40.067031-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.87,
+  "close": 41.5,
+  "clv": 1.0,
+  "final": "IND 27 - PHI 0"
  },
  {
   "id": "2026_14_MIN_NE:RLM:spread:home",
@@ -15269,11 +15269,11 @@
   "model_line": -6.2,
   "flagged": "2026-12-07T03:47:29.878375-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 6,
+  "clv": -0.5,
+  "final": "NO 35 - CAR 52"
  },
  {
   "id": "2026_14_HOU_WAS:RLM:spread:away",
@@ -15297,11 +15297,11 @@
   "model_line": 4.8,
   "flagged": "2026-12-07T09:47:36.413427-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": -3,
+  "clv": -0.5,
+  "final": "HOU 19 - WAS 22"
  },
  {
   "id": "2026_14_DEN_NYJ:TREND:spread:away",
@@ -15353,11 +15353,11 @@
   "model_line": -0.2,
   "flagged": "2026-12-07T10:17:35.109202-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 3.5,
+  "clv": 0.5,
+  "final": "ATL 13 - CLE 27"
  },
  {
   "id": "2026_14_ATL_CLE:TREND:spread:home",
@@ -15381,11 +15381,11 @@
   "model_line": -0.2,
   "flagged": "2026-12-07T10:17:35.109202-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.87,
+  "close": -3.5,
+  "clv": 0.0,
+  "final": "ATL 13 - CLE 27"
  },
  {
   "id": "2026_14_LAC_LV:LEAN:spread:away",
@@ -15605,11 +15605,11 @@
   "model_line": -1.9,
   "flagged": "2026-12-08T18:18:03.522008-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.85,
+  "close": 2.5,
+  "clv": 0.5,
+  "final": "IND 27 - PHI 0"
  },
  {
   "id": "2026_14_NYG_SEA:TD:td:00-0035250",
@@ -15661,11 +15661,11 @@
   "model_line": -1.9,
   "flagged": "2026-12-08T20:17:39.988316-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 2.5,
+  "clv": 0.0,
+  "final": "IND 27 - PHI 0"
  },
  {
   "id": "2026_14_TB_BAL:RLM:spread:home",
@@ -15885,10 +15885,10 @@
   "model_line": -13.1,
   "flagged": "2026-12-13T00:47:44.728805-05:00",
   "kickoff_iso": "2026-12-13T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 53.5,
+  "clv": 1.0,
+  "final": "TEN 24 - DET 31"
  }
 ]
