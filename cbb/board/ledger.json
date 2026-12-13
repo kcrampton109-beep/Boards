@@ -58234,8 +58234,8 @@
   "limit": 2.0,
   "status": "W",
   "gap_open": 3.0,
-  "close": null,
-  "clv": null,
+  "close": 1.5,
+  "clv": 1.0,
   "units": 0.935,
   "final": "North Carolina 79 - Georgetown 71"
  },
@@ -58474,8 +58474,8 @@
   "limit": 3.0,
   "status": "L",
   "gap_open": -1.1,
-  "close": null,
-  "clv": null,
+  "close": 3.5,
+  "clv": 0.0,
   "units": -1.0,
   "final": "Wisconsin 52 - Villanova 60"
  },
@@ -58810,8 +58810,8 @@
   "bets": 403,
   "moved": 1.0,
   "mins": 738,
-  "close": null,
-  "clv": null,
+  "close": 13.5,
+  "clv": -1.0,
   "units": 0.476,
   "final": "UCF 80 - Indiana 82"
  },
