@@ -16422,5 +16422,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_NE_KC:LEAN:spread:away",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "away",
+  "team": "NE",
+  "pid": null,
+  "game_id": "2026_15_NE_KC",
+  "week": 15,
+  "matchup": "NE @ KC",
+  "kickoff": "Mon Dec 21, 8:15 PM ET",
+  "pick": "NE +10.5",
+  "line": 10.5,
+  "odds": -110,
+  "book": "DK",
+  "stake": 0.5,
+  "edge": 2.5,
+  "note": "KC QB Patrick Mahomes questionable; NE QB Tommy DeVito questionable",
+  "limit": 10.0,
+  "model_line": -8.0,
+  "flagged": "2026-12-13T18:17:36.112138-05:00",
+  "kickoff_iso": "2026-12-21T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]

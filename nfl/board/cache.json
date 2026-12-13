@@ -811,12 +811,12 @@
    }
   },
   "2026_14_PIT_JAX": {
-   "ts": "2026-12-13T14:47:34.825195-05:00",
+   "ts": "2026-12-13T18:17:36.112138-05:00",
    "wx": {
-    "wind": 1.0,
+    "wind": 3.3,
     "gust": 7.4,
-    "temp": 62.0,
-    "precip": 81
+    "temp": 65.0,
+    "precip": 85
    }
   }
  },
@@ -11564,11 +11564,11 @@
    }
   },
   "291035": {
-   "ts": "2026-12-13T14:47:34.825195-05:00",
+   "ts": "2026-12-13T18:17:36.112138-05:00",
    "odds": {
     "james cook": {
      "name": "James Cook",
-     "FD": -165
+     "FD": -170
     },
     "josh allen": {
      "name": "Josh Allen",
@@ -11604,7 +11604,7 @@
     },
     "savion williams": {
      "name": "Savion Williams",
-     "FD": 460
+     "FD": 450
     },
     "keon coleman": {
      "name": "Keon Coleman",
@@ -11618,13 +11618,13 @@
      "name": "Dawson Knox",
      "FD": 650
     },
-    "ty johnson": {
-     "name": "Ty Johnson",
-     "FD": 700
-    },
     "kaleb johnson": {
      "name": "Kaleb Johnson",
-     "FD": 700
+     "FD": 650
+    },
+    "ty johnson": {
+     "name": "Ty Johnson",
+     "FD": 750
     },
     "green bay defense": {
      "name": "Green Bay Defense",
@@ -11632,19 +11632,19 @@
     },
     "chris brooks": {
      "name": "Chris Brooks",
-     "FD": 850
+     "FD": 900
     },
     "marshawn lloyd": {
      "name": "MarShawn Lloyd",
-     "FD": 850
+     "FD": 900
+    },
+    "jordan love": {
+     "name": "Jordan Love",
+     "FD": 1000
     },
     "bo melton": {
      "name": "Bo Melton",
      "FD": 1000
-    },
-    "jordan love": {
-     "name": "Jordan Love",
-     "FD": 1100
     },
     "skyler bell": {
      "name": "Skyler Bell",
@@ -11672,7 +11672,7 @@
     },
     "ray davis": {
      "name": "Ray Davis",
-     "FD": 2200
+     "FD": 2000
     },
     "keleki latu": {
      "name": "Keleki Latu",
@@ -11689,7 +11689,7 @@
    }
   },
   "291036": {
-   "ts": "2026-12-13T14:47:34.825195-05:00",
+   "ts": "2026-12-13T18:17:36.112138-05:00",
    "odds": {
     "jakobi meyers": {
      "name": "Jakobi Meyers",
