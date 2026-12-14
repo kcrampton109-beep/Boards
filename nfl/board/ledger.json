@@ -14037,11 +14037,11 @@
   "model_line": 5.7,
   "flagged": "2026-12-01T16:02:33.791103-05:00",
   "kickoff_iso": "2026-12-13T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.87,
+  "close": -2.5,
+  "clv": 0.0,
+  "final": "BUF 40 - GB 37"
  },
  {
   "id": "2026_13_GB_NO:TD:td:00-0033906",
@@ -14737,11 +14737,11 @@
   "model_line": 5.5,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "P",
+  "units": 0.0,
+  "close": -2.5,
+  "clv": -0.5,
+  "final": "BUF 40 - GB 37"
  },
  {
   "id": "2026_14_BUF_GB:RLM:total:under",
@@ -14765,11 +14765,11 @@
   "model_line": 5.5,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 51.5,
+  "clv": -5.0,
+  "final": "BUF 40 - GB 37"
  },
  {
   "id": "2026_14_BUF_GB:TREND:spread:away",
@@ -14793,11 +14793,11 @@
   "model_line": 5.5,
   "flagged": "2026-12-06T16:47:41.864123-05:00",
   "kickoff_iso": "2026-12-13T20:20:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "P",
+  "units": 0.0,
+  "close": -2.5,
+  "clv": -0.5,
+  "final": "BUF 40 - GB 37"
  },
  {
   "id": "2026_14_PIT_JAX:LEAN:spread:home",
@@ -15157,11 +15157,11 @@
   "model_line": 5.5,
   "flagged": "2026-12-06T18:17:30.320023-05:00",
   "kickoff_iso": "2026-12-13T20:20:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 2.5,
+  "clv": 0.0,
+  "final": "BUF 40 - GB 37"
  },
  {
   "id": "2026_14_MIN_NE:LEAN:spread:home",
