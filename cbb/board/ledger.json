@@ -60258,5 +60258,31 @@
   "bets": 1040,
   "moved": 3.0,
   "mins": 707
+ },
+ {
+  "id": "401921750|spread|2132",
+  "base": "401921750|spread|2132",
+  "flagged": "2026-12-14T10:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401921750,
+  "matchup": "Stetson @ Cincinnati",
+  "kickoff": "2026-12-14T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2132,
+  "pick": "Cincinnati -29.5",
+  "book": "DK",
+  "line": -29.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.0,
+  "model": 32.5,
+  "opener": -30.5,
+  "grp": "power 6",
+  "limit": -29.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
