@@ -11826,83 +11826,87 @@
    }
   },
   "291037": {
-   "ts": "2026-12-13T22:17:37.428426-05:00",
+   "ts": "2026-12-14T01:47:42.390688-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
-     "FD": -290
-    },
-    "omarion hampton": {
-     "name": "Omarion Hampton",
-     "FD": 115
+     "FD": -250
     },
     "george kittle": {
      "name": "George Kittle",
+     "FD": 125
+    },
+    "omarion hampton": {
+     "name": "Omarion Hampton",
      "FD": 135
     },
     "mike evans": {
      "name": "Mike Evans",
-     "FD": 155
+     "FD": 140
     },
     "ladd mcconkey": {
      "name": "Ladd McConkey",
-     "FD": 220
+     "FD": 200
     },
     "deebo samuel": {
      "name": "Deebo Samuel",
-     "FD": 240
-    },
-    "kaelon black": {
-     "name": "Kaelon Black",
-     "FD": 260
+     "FD": 230
     },
     "keenan allen": {
      "name": "Keenan Allen",
-     "FD": 310
+     "FD": 280
     },
-    "brock purdy": {
-     "name": "Brock Purdy",
-     "FD": 370
+    "kaelon black": {
+     "name": "Kaelon Black",
+     "FD": 310
     },
     "quentin johnston": {
      "name": "Quentin Johnston",
-     "FD": 410
+     "FD": 350
     },
     "tre harris": {
      "name": "Tre Harris",
-     "FD": 410
+     "FD": 350
     },
     "david njoku": {
      "name": "David Njoku",
-     "FD": 410
+     "FD": 360
     },
-    "justin herbert": {
-     "name": "Justin Herbert",
-     "FD": 550
+    "brock purdy": {
+     "name": "Brock Purdy",
+     "FD": 440
+    },
+    "san francisco defense": {
+     "name": "San Francisco Defense",
+     "FD": 440
     },
     "jake tonges": {
      "name": "Jake Tonges",
      "FD": 550
     },
+    "justin herbert": {
+     "name": "Justin Herbert",
+     "FD": 600
+    },
+    "derius davis": {
+     "name": "Derius Davis",
+     "FD": 750
+    },
     "keaton mitchell": {
      "name": "Keaton Mitchell",
-     "FD": 700
-    },
-    "san francisco defense": {
-     "name": "San Francisco Defense",
      "FD": 750
     },
     "la chargers defense": {
      "name": "LA Chargers Defense",
-     "FD": 850
-    },
-    "derius davis": {
-     "name": "Derius Davis",
-     "FD": 850
+     "FD": 900
     },
     "demarcus robinson": {
      "name": "DeMarcus Robinson",
-     "FD": 1100
+     "FD": 1000
+    },
+    "charlie kolar": {
+     "name": "Charlie Kolar",
+     "FD": 1000
     },
     "jacob cowing": {
      "name": "Jacob Cowing",
@@ -11910,7 +11914,7 @@
     },
     "brandin cooks": {
      "name": "Brandin Cooks",
-     "FD": 1100
+     "FD": 1000
     },
     "kyle juszczyk": {
      "name": "Kyle Juszczyk",
@@ -11920,37 +11924,33 @@
      "name": "Jordan Watkins",
      "FD": 1000
     },
-    "charlie kolar": {
-     "name": "Charlie Kolar",
-     "FD": 1200
-    },
     "oronde gadsden": {
      "name": "Oronde Gadsden",
-     "FD": 1300
+     "FD": 1200
     },
     "brayden willis": {
      "name": "Brayden Willis",
-     "FD": 1500
+     "FD": 1400
     },
     "brenen thompson": {
      "name": "Brenen Thompson",
-     "FD": 1600
+     "FD": 1500
     },
     "keandre lambert-smith": {
      "name": "KeAndre Lambert-Smith",
-     "FD": 1600
+     "FD": 1500
     },
     "alec ingold": {
      "name": "Alec Ingold",
-     "FD": 2500
+     "FD": 2200
     },
     "theo wease": {
      "name": "Theo Wease Jr.",
-     "FD": 2500
+     "FD": 2200
     },
     "jaleel mclaughlin": {
      "name": "Jaleel McLaughlin",
-     "FD": 2700
+     "FD": 3000
     },
     "jordan james": {
      "name": "Jordan James",
