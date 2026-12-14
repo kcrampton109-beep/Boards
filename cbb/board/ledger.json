@@ -59914,8 +59914,8 @@
   "bets": 292,
   "moved": 1.0,
   "mins": 497,
-  "close": 25.5,
-  "clv": 2.0,
+  "close": null,
+  "clv": null,
   "units": -0.5,
   "final": "Western Carolina 54 - Virginia 92"
  },
@@ -59974,8 +59974,8 @@
   "limit": -26.5,
   "status": "W",
   "gap_open": 1.2,
-  "close": -25.5,
-  "clv": -1.0,
+  "close": null,
+  "clv": null,
   "units": 0.917,
   "final": "Western Carolina 54 - Virginia 92"
  },
@@ -60200,5 +60200,31 @@
   "limit": 0.0,
   "status": "open",
   "gap_open": 2.9
+ },
+ {
+  "id": "401920764|spread|2057|SPREAD_LEAN",
+  "base": "401920764|spread|2057",
+  "flagged": "2026-12-14T02:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401920764,
+  "matchup": "Charleston @ Belmont",
+  "kickoff": "2026-12-14T19:30:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2057,
+  "pick": "Belmont +1.5",
+  "book": "MGM",
+  "line": 1.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 6.0,
+  "model": 4.5,
+  "opener": -1.5,
+  "grp": "mid-major",
+  "limit": -1.5,
+  "status": "open",
+  "gap_open": 3.0
  }
 ]
