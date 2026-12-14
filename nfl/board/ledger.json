@@ -16870,5 +16870,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_DEN_LV:LEAN:spread:away",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "away",
+  "team": "DEN",
+  "pid": null,
+  "game_id": "2026_15_DEN_LV",
+  "week": 15,
+  "matchup": "DEN @ LV",
+  "kickoff": "Sun Dec 20, 4:25 PM ET",
+  "pick": "DEN -6.5",
+  "line": -6.5,
+  "odds": -105,
+  "book": "FD",
+  "stake": 0.5,
+  "edge": 2.6,
+  "note": null,
+  "limit": -7.0,
+  "model_line": 9.1,
+  "flagged": "2026-12-14T18:47:35.314899-05:00",
+  "kickoff_iso": "2026-12-20T16:25:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
