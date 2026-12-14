@@ -60440,5 +60440,31 @@
   "limit": -31.0,
   "status": "open",
   "gap_open": 2.7
+ },
+ {
+  "id": "401911258|spread|50",
+  "base": "401911258|spread|50",
+  "flagged": "2026-12-14T18:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401911258,
+  "matchup": "Florida A&M @ Saint Louis",
+  "kickoff": "2026-12-15T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 50,
+  "pick": "Florida A&M +40.5",
+  "book": "MGM",
+  "line": 40.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 3.0,
+  "model": -37.5,
+  "opener": 39.5,
+  "grp": "mid-major",
+  "limit": 40.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
