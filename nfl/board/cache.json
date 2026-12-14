@@ -11826,8 +11826,137 @@
    }
   },
   "291037": {
-   "ts": "2026-12-10T20:17:45.945156-05:00",
-   "odds": {}
+   "ts": "2026-12-13T22:17:37.428426-05:00",
+   "odds": {
+    "christian mccaffrey": {
+     "name": "Christian McCaffrey",
+     "FD": -290
+    },
+    "omarion hampton": {
+     "name": "Omarion Hampton",
+     "FD": 115
+    },
+    "george kittle": {
+     "name": "George Kittle",
+     "FD": 135
+    },
+    "mike evans": {
+     "name": "Mike Evans",
+     "FD": 155
+    },
+    "ladd mcconkey": {
+     "name": "Ladd McConkey",
+     "FD": 220
+    },
+    "deebo samuel": {
+     "name": "Deebo Samuel",
+     "FD": 240
+    },
+    "kaelon black": {
+     "name": "Kaelon Black",
+     "FD": 260
+    },
+    "keenan allen": {
+     "name": "Keenan Allen",
+     "FD": 310
+    },
+    "brock purdy": {
+     "name": "Brock Purdy",
+     "FD": 370
+    },
+    "quentin johnston": {
+     "name": "Quentin Johnston",
+     "FD": 410
+    },
+    "tre harris": {
+     "name": "Tre Harris",
+     "FD": 410
+    },
+    "david njoku": {
+     "name": "David Njoku",
+     "FD": 410
+    },
+    "justin herbert": {
+     "name": "Justin Herbert",
+     "FD": 550
+    },
+    "jake tonges": {
+     "name": "Jake Tonges",
+     "FD": 550
+    },
+    "keaton mitchell": {
+     "name": "Keaton Mitchell",
+     "FD": 700
+    },
+    "san francisco defense": {
+     "name": "San Francisco Defense",
+     "FD": 750
+    },
+    "la chargers defense": {
+     "name": "LA Chargers Defense",
+     "FD": 850
+    },
+    "derius davis": {
+     "name": "Derius Davis",
+     "FD": 850
+    },
+    "demarcus robinson": {
+     "name": "DeMarcus Robinson",
+     "FD": 1100
+    },
+    "jacob cowing": {
+     "name": "Jacob Cowing",
+     "FD": 1000
+    },
+    "brandin cooks": {
+     "name": "Brandin Cooks",
+     "FD": 1100
+    },
+    "kyle juszczyk": {
+     "name": "Kyle Juszczyk",
+     "FD": 1000
+    },
+    "jordan watkins": {
+     "name": "Jordan Watkins",
+     "FD": 1000
+    },
+    "charlie kolar": {
+     "name": "Charlie Kolar",
+     "FD": 1200
+    },
+    "oronde gadsden": {
+     "name": "Oronde Gadsden",
+     "FD": 1300
+    },
+    "brayden willis": {
+     "name": "Brayden Willis",
+     "FD": 1500
+    },
+    "brenen thompson": {
+     "name": "Brenen Thompson",
+     "FD": 1600
+    },
+    "keandre lambert-smith": {
+     "name": "KeAndre Lambert-Smith",
+     "FD": 1600
+    },
+    "alec ingold": {
+     "name": "Alec Ingold",
+     "FD": 2500
+    },
+    "theo wease": {
+     "name": "Theo Wease Jr.",
+     "FD": 2500
+    },
+    "jaleel mclaughlin": {
+     "name": "Jaleel McLaughlin",
+     "FD": 2700
+    },
+    "jordan james": {
+     "name": "Jordan James",
+     "FD": 3500
+    }
+   }
   },
   "291038": {
    "ts": "2026-12-12T17:17:35.327086-05:00",
