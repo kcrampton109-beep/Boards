@@ -59914,8 +59914,8 @@
   "bets": 292,
   "moved": 1.0,
   "mins": 497,
-  "close": null,
-  "clv": null,
+  "close": 25.5,
+  "clv": 2.0,
   "units": -0.5,
   "final": "Western Carolina 54 - Virginia 92"
  },
@@ -59974,8 +59974,8 @@
   "limit": -26.5,
   "status": "W",
   "gap_open": 1.2,
-  "close": null,
-  "clv": null,
+  "close": -25.5,
+  "clv": -1.0,
   "units": 0.917,
   "final": "Western Carolina 54 - Virginia 92"
  },
