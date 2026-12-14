@@ -59708,8 +59708,12 @@
   "opener": -33.5,
   "grp": "power 6",
   "limit": -33.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "L",
+  "gap_open": 3.4,
+  "close": -31.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Western Illinois 49 - Iowa 76"
  },
  {
   "id": "rlm|401909498|spread|156",
