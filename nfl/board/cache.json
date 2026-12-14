@@ -811,11 +811,11 @@
    }
   },
   "2026_14_PIT_JAX": {
-   "ts": "2026-12-13T18:17:36.112138-05:00",
+   "ts": "2026-12-13T21:47:34.140042-05:00",
    "wx": {
-    "wind": 3.3,
-    "gust": 7.4,
-    "temp": 65.0,
+    "wind": 5.9,
+    "gust": 11.4,
+    "temp": 66.0,
     "precip": 85
    }
   }
@@ -11689,8 +11689,12 @@
    }
   },
   "291036": {
-   "ts": "2026-12-13T18:17:36.112138-05:00",
+   "ts": "2026-12-13T21:47:34.140042-05:00",
    "odds": {
+    "bhayshul tuten": {
+     "name": "Bhayshul Tuten",
+     "FD": 140
+    },
     "jakobi meyers": {
      "name": "Jakobi Meyers",
      "FD": 175
@@ -11699,64 +11703,60 @@
      "name": "Jaylen Warren",
      "FD": 200
     },
-    "ameer abdullah": {
-     "name": "Ameer Abdullah",
-     "FD": 220
+    "brenton strange": {
+     "name": "Brenton Strange",
+     "FD": 330
     },
     "josh cameron": {
      "name": "Josh Cameron",
-     "FD": 320
-    },
-    "brenton strange": {
-     "name": "Brenton Strange",
      "FD": 330
     },
     "dk metcalf": {
      "name": "DK Metcalf",
      "FD": 350
     },
-    "chris rodriguez": {
-     "name": "Chris Rodriguez Jr.",
-     "FD": 380
-    },
     "rico dowdle": {
      "name": "Rico Dowdle",
      "FD": 480
-    },
-    "trevor lawrence": {
-     "name": "Trevor Lawrence",
-     "FD": 500
-    },
-    "brian thomas": {
-     "name": "Brian Thomas Jr.",
-     "FD": 500
-    },
-    "travis hunter": {
-     "name": "Travis Hunter",
-     "FD": 500
     },
     "pat freiermuth": {
      "name": "Pat Freiermuth",
      "FD": 500
     },
-    "germie bernard": {
-     "name": "Germie Bernard",
+    "ameer abdullah": {
+     "name": "Ameer Abdullah",
+     "FD": 500
+    },
+    "chris rodriguez": {
+     "name": "Chris Rodriguez Jr.",
+     "FD": 500
+    },
+    "trevor lawrence": {
+     "name": "Trevor Lawrence",
      "FD": 550
     },
-    "jk dobbins": {
-     "name": "J.K. Dobbins",
-     "FD": 650
+    "brian thomas": {
+     "name": "Brian Thomas Jr.",
+     "FD": 550
     },
-    "nate boerkircher": {
-     "name": "Nate Boerkircher",
-     "FD": 700
+    "travis hunter": {
+     "name": "Travis Hunter",
+     "FD": 550
+    },
+    "germie bernard": {
+     "name": "Germie Bernard",
+     "FD": 600
     },
     "darnell washington": {
      "name": "Darnell Washington",
-     "FD": 700
+     "FD": 650
     },
     "jacksonville defense": {
      "name": "Jacksonville Defense",
+     "FD": 750
+    },
+    "nate boerkircher": {
+     "name": "Nate Boerkircher",
      "FD": 750
     },
     "pittsburgh defense": {
@@ -11765,7 +11765,11 @@
     },
     "michael pittman": {
      "name": "Michael Pittman Jr.",
-     "FD": 900
+     "FD": 850
+    },
+    "jk dobbins": {
+     "name": "J.K. Dobbins",
+     "FD": 1000
     },
     "max hurleman": {
      "name": "Max Hurleman",
@@ -11779,10 +11783,6 @@
      "name": "Tanner Koziol",
      "FD": 1500
     },
-    "lequint allen": {
-     "name": "LeQuint Allen Jr.",
-     "FD": 1500
-    },
     "roman wilson": {
      "name": "Roman Wilson",
      "FD": 1600
@@ -11793,11 +11793,15 @@
     },
     "cj williams": {
      "name": "C.J. Williams",
-     "FD": 1800
+     "FD": 1700
+    },
+    "lequint allen": {
+     "name": "LeQuint Allen Jr.",
+     "FD": 1700
     },
     "robert tonyan": {
      "name": "Robert Tonyan",
-     "FD": 3300
+     "FD": 3500
     },
     "eli heidenreich": {
      "name": "Eli Heidenreich",

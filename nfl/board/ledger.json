@@ -16618,5 +16618,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_JAX_HOU:LEAN:spread:home",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "team": "HOU",
+  "pid": null,
+  "game_id": "2026_15_JAX_HOU",
+  "week": 15,
+  "matchup": "JAX @ HOU",
+  "kickoff": "Sun Dec 20, 1:00 PM ET",
+  "pick": "HOU +2.5",
+  "line": 2.5,
+  "odds": -114,
+  "book": "DK",
+  "stake": 0.5,
+  "edge": 2.3,
+  "note": null,
+  "limit": 2.0,
+  "model_line": 0.2,
+  "flagged": "2026-12-13T21:47:34.140042-05:00",
+  "kickoff_iso": "2026-12-20T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
