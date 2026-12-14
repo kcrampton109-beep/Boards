@@ -22395,5 +22395,28 @@
   "close": -6.5,
   "units": -0.5,
   "final": "South Dakota 38 - Tarleton State 31"
+ },
+ {
+  "id": "401874420|spread|home|m",
+  "base": "401874420|spread|home|m",
+  "flagged": "2026-12-14T06:07-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874420,
+  "matchup": "Marshall vs Central Michigan",
+  "kickoff": "2026-12-26 17:30:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "pick": "Central Michigan +3.5",
+  "book": "FD",
+  "line": 3.5,
+  "odds": -120.0,
+  "stake": 0.5,
+  "edge": 5.1,
+  "model": -1.6,
+  "grp": "FBS",
+  "limit": 3.5,
+  "status": "open"
  }
 ]
