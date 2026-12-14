@@ -811,12 +811,12 @@
    }
   },
   "2026_14_PIT_JAX": {
-   "ts": "2026-12-14T00:47:39.043377-05:00",
+   "ts": "2026-12-14T04:17:36.607481-05:00",
    "wx": {
-    "wind": 5.9,
-    "gust": 11.4,
+    "wind": 3.8,
+    "gust": 15.0,
     "temp": 66.0,
-    "precip": 85
+    "precip": 73
    }
   }
  },
@@ -11689,7 +11689,7 @@
    }
   },
   "291036": {
-   "ts": "2026-12-14T00:47:39.043377-05:00",
+   "ts": "2026-12-14T04:17:36.607481-05:00",
    "odds": {
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
@@ -11705,7 +11705,7 @@
     },
     "josh cameron": {
      "name": "Josh Cameron",
-     "FD": 340
+     "FD": 330
     },
     "dk metcalf": {
      "name": "DK Metcalf",
@@ -11717,7 +11717,7 @@
     },
     "rico dowdle": {
      "name": "Rico Dowdle",
-     "FD": 480
+     "FD": 490
     },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
@@ -11769,7 +11769,7 @@
     },
     "jk dobbins": {
      "name": "J.K. Dobbins",
-     "FD": 1000
+     "FD": 950
     },
     "max hurleman": {
      "name": "Max Hurleman",
@@ -11791,21 +11791,21 @@
      "name": "Tanner Koziol",
      "FD": 1600
     },
-    "lequint allen": {
-     "name": "LeQuint Allen Jr.",
-     "FD": 1600
-    },
     "cj williams": {
      "name": "C.J. Williams",
      "FD": 1800
     },
-    "robert tonyan": {
-     "name": "Robert Tonyan",
-     "FD": 3300
+    "lequint allen": {
+     "name": "LeQuint Allen Jr.",
+     "FD": 1800
     },
     "eli heidenreich": {
      "name": "Eli Heidenreich",
-     "FD": 4000
+     "FD": 3500
+    },
+    "robert tonyan": {
+     "name": "Robert Tonyan",
+     "FD": 3500
     },
     "kaden wetjen": {
      "name": "Kaden Wetjen",
