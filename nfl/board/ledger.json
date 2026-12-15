@@ -16898,5 +16898,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_NE_KC:TD:td:00-0041013",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "KC",
+  "pid": "00-0041013",
+  "game_id": "2026_15_NE_KC",
+  "week": 15,
+  "matchup": "NE @ KC",
+  "kickoff": "Mon Dec 21, 8:15 PM ET",
+  "pick": "Emmett Johnson anytime TD",
+  "line": null,
+  "odds": 460,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.099,
+  "note": "model 28% vs FD 18%",
+  "limit": null,
+  "model_line": -7.4,
+  "flagged": "2026-12-14T20:17:35.233537-05:00",
+  "kickoff_iso": "2026-12-21T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
