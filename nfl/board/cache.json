@@ -12241,11 +12241,11 @@
    "odds": {}
   },
   "291051": {
-   "ts": "2026-12-14T23:47:40.915583-05:00",
+   "ts": "2026-12-15T02:47:42.173245-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -170
+     "FD": -175
     },
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -12257,7 +12257,7 @@
     },
     "aaron jones": {
      "name": "Aaron Jones",
-     "FD": 155
+     "FD": 160
     },
     "tj hockenson": {
      "name": "T.J. Hockenson",
@@ -12309,7 +12309,7 @@
     },
     "jared goff": {
      "name": "Jared Goff",
-     "FD": 1400
+     "FD": 1300
     },
     "kirk cousins": {
      "name": "Kirk Cousins",
@@ -12321,27 +12321,27 @@
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 1900
+     "FD": 1800
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
-     "FD": 2200
-    },
-    "deandre carter": {
-     "name": "DeAndre Carter",
-     "FD": 3300
+     "FD": 2500
     },
     "jeshaun jones": {
      "name": "Jeshaun Jones",
      "FD": 3500
     },
+    "deandre carter": {
+     "name": "DeAndre Carter",
+     "FD": 3500
+    },
     "max bredeson": {
      "name": "Max Bredeson",
-     "FD": 4000
+     "FD": 3500
     },
     "tay martin": {
      "name": "Tay Martin",
-     "FD": 6000
+     "FD": 5500
     }
    }
   },
