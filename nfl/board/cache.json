@@ -12237,11 +12237,124 @@
    "odds": {}
   },
   "291049": {
-   "ts": "2026-12-13T16:47:33.103288-05:00",
-   "odds": {}
+   "ts": "2026-12-15T09:47:32.950481-05:00",
+   "odds": {
+    "blake corum": {
+     "name": "Blake Corum",
+     "FD": -280
+    },
+    "javonte williams": {
+     "name": "Javonte Williams",
+     "FD": -175
+    },
+    "ceedee lamb": {
+     "name": "CeeDee Lamb",
+     "FD": -120
+    },
+    "kyren williams": {
+     "name": "Kyren Williams",
+     "FD": 100
+    },
+    "george pickens": {
+     "name": "George Pickens",
+     "FD": 125
+    },
+    "konata mumpfield": {
+     "name": "Konata Mumpfield",
+     "FD": 195
+    },
+    "tyler higbee": {
+     "name": "Tyler Higbee",
+     "FD": 230
+    },
+    "colby parkinson": {
+     "name": "Colby Parkinson",
+     "FD": 270
+    },
+    "ryan flournoy": {
+     "name": "Ryan Flournoy",
+     "FD": 350
+    },
+    "max klare": {
+     "name": "Max Klare",
+     "FD": 500
+    },
+    "jake ferguson": {
+     "name": "Jake Ferguson",
+     "FD": 500
+    },
+    "brevyn spann-ford": {
+     "name": "Brevyn Spann-Ford",
+     "FD": 500
+    },
+    "tutu atwell": {
+     "name": "Tutu Atwell",
+     "FD": 550
+    },
+    "cj daniels": {
+     "name": "CJ Daniels",
+     "FD": 550
+    },
+    "dak prescott": {
+     "name": "Dak Prescott",
+     "FD": 700
+    },
+    "los angeles rams defense": {
+     "name": "Los Angeles Rams Defense",
+     "FD": 800
+    },
+    "dallas defense": {
+     "name": "Dallas Defense",
+     "FD": 800
+    },
+    "xavier smith": {
+     "name": "Xavier Smith",
+     "FD": 950
+    },
+    "camden brown": {
+     "name": "Camden Brown",
+     "FD": 1000
+    },
+    "kavontae turpin": {
+     "name": "KaVontae Turpin",
+     "FD": 1000
+    },
+    "matthew stafford": {
+     "name": "Matthew Stafford",
+     "FD": 1200
+    },
+    "luke schoonmaker": {
+     "name": "Luke Schoonmaker",
+     "FD": 1400
+    },
+    "hunter luepke": {
+     "name": "Hunter Luepke",
+     "FD": 1800
+    },
+    "jonathan mingo": {
+     "name": "Jonathan Mingo",
+     "FD": 1800
+    },
+    "ronnie rivers": {
+     "name": "Ronnie Rivers",
+     "FD": 2200
+    },
+    "brennan presley": {
+     "name": "Brennan Presley",
+     "FD": 2200
+    },
+    "jack stoll": {
+     "name": "Jack Stoll",
+     "FD": 2500
+    },
+    "james mitchell": {
+     "name": "James Mitchell",
+     "FD": 3000
+    }
+   }
   },
   "291051": {
-   "ts": "2026-12-15T06:17:48.637193-05:00",
+   "ts": "2026-12-15T09:47:32.950481-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
