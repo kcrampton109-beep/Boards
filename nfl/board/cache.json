@@ -11830,11 +11830,11 @@
    }
   },
   "291037": {
-   "ts": "2026-12-15T07:47:42.004239-05:00",
+   "ts": "2026-12-15T11:17:49.740010-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
-     "FD": -280
+     "FD": -270
     },
     "omarion hampton": {
      "name": "Omarion Hampton",
@@ -11876,12 +11876,12 @@
      "name": "David Njoku",
      "FD": 320
     },
-    "brock purdy": {
-     "name": "Brock Purdy",
-     "FD": 410
-    },
     "san francisco defense": {
      "name": "San Francisco Defense",
+     "FD": 410
+    },
+    "brock purdy": {
+     "name": "Brock Purdy",
      "FD": 420
     },
     "jake tonges": {
@@ -11904,33 +11904,33 @@
      "name": "LA Chargers Defense",
      "FD": 850
     },
+    "demarcus robinson": {
+     "name": "DeMarcus Robinson",
+     "FD": 950
+    },
+    "charlie kolar": {
+     "name": "Charlie Kolar",
+     "FD": 950
+    },
+    "jacob cowing": {
+     "name": "Jacob Cowing",
+     "FD": 950
+    },
+    "brandin cooks": {
+     "name": "Brandin Cooks",
+     "FD": 950
+    },
     "kyle juszczyk": {
      "name": "Kyle Juszczyk",
      "FD": 950
     },
-    "demarcus robinson": {
-     "name": "DeMarcus Robinson",
-     "FD": 1000
-    },
-    "charlie kolar": {
-     "name": "Charlie Kolar",
-     "FD": 1000
-    },
-    "jacob cowing": {
-     "name": "Jacob Cowing",
-     "FD": 1000
-    },
-    "brandin cooks": {
-     "name": "Brandin Cooks",
-     "FD": 1000
+    "jordan watkins": {
+     "name": "Jordan Watkins",
+     "FD": 950
     },
     "oronde gadsden": {
      "name": "Oronde Gadsden",
-     "FD": 1000
-    },
-    "jordan watkins": {
-     "name": "Jordan Watkins",
-     "FD": 1000
+     "FD": 1100
     },
     "brayden willis": {
      "name": "Brayden Willis",
@@ -11958,7 +11958,7 @@
     },
     "jordan james": {
      "name": "Jordan James",
-     "FD": 3500
+     "FD": 4000
     }
    }
   },
@@ -12080,7 +12080,7 @@
    }
   },
   "291039": {
-   "ts": "2026-12-15T07:47:42.004239-05:00",
+   "ts": "2026-12-15T11:17:49.740010-05:00",
    "odds": {
     "james cook": {
      "name": "James Cook",
