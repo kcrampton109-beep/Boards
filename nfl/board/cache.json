@@ -12371,23 +12371,115 @@
    "odds": {}
   },
   "291050": {
-   "ts": "2026-12-15T13:32:32.052375-05:00",
+   "ts": "2026-12-15T16:32:37.026186-05:00",
    "odds": {
+    "jonah coleman": {
+     "name": "Jonah Coleman",
+     "FD": -145
+    },
+    "ashton jeanty": {
+     "name": "Ashton Jeanty",
+     "FD": 135
+    },
+    "brock bowers": {
+     "name": "Brock Bowers",
+     "FD": 140
+    },
+    "rj harvey": {
+     "name": "RJ Harvey",
+     "FD": 220
+    },
+    "jaylen waddle": {
+     "name": "Jaylen Waddle",
+     "FD": 220
+    },
+    "pat bryant": {
+     "name": "Pat Bryant",
+     "FD": 230
+    },
+    "courtland sutton": {
+     "name": "Courtland Sutton",
+     "FD": 290
+    },
+    "tre tucker": {
+     "name": "Tre Tucker",
+     "FD": 300
+    },
+    "evan engram": {
+     "name": "Evan Engram",
+     "FD": 340
+    },
+    "michael mayer": {
+     "name": "Michael Mayer",
+     "FD": 370
+    },
     "bo nix": {
      "name": "Bo Nix",
-     "FD": 400
+     "FD": 420
     },
     "fernando mendoza": {
      "name": "Fernando Mendoza",
      "FD": 500
     },
-    "denver defense": {
-     "name": "Denver Defense",
-     "FD": 650
+    "mike washington": {
+     "name": "Mike Washington Jr.",
+     "FD": 500
+    },
+    "jalen nailor": {
+     "name": "Jalen Nailor",
+     "FD": 600
     },
     "las vegas defense": {
      "name": "Las Vegas Defense",
      "FD": 700
+    },
+    "denver defense": {
+     "name": "Denver Defense",
+     "FD": 700
+    },
+    "nate adkins": {
+     "name": "Nate Adkins",
+     "FD": 700
+    },
+    "adam trautman": {
+     "name": "Adam Trautman",
+     "FD": 800
+    },
+    "dareke young": {
+     "name": "Dareke Young",
+     "FD": 900
+    },
+    "marvin mims": {
+     "name": "Marvin Mims Jr.",
+     "FD": 1000
+    },
+    "troy franklin": {
+     "name": "Troy Franklin",
+     "FD": 1000
+    },
+    "tyler badie": {
+     "name": "Tyler Badie",
+     "FD": 1300
+    },
+    "adam prentice": {
+     "name": "Adam Prentice",
+     "FD": 2000
+    },
+    "carter runyon": {
+     "name": "Carter Runyon",
+     "FD": 2000
+    },
+    "ian thomas": {
+     "name": "Ian Thomas",
+     "FD": 2000
+    },
+    "dylan laube": {
+     "name": "Dylan Laube",
+     "FD": 2200
+    },
+    "malik benson": {
+     "name": "Malik Benson",
+     "FD": 2500
     }
    }
   },
