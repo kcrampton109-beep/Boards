@@ -12237,15 +12237,15 @@
    "odds": {}
   },
   "291049": {
-   "ts": "2026-12-15T09:47:32.950481-05:00",
+   "ts": "2026-12-15T12:47:57.182897-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
-     "FD": -280
+     "FD": -270
     },
     "javonte williams": {
      "name": "Javonte Williams",
-     "FD": -175
+     "FD": -180
     },
     "ceedee lamb": {
      "name": "CeeDee Lamb",
@@ -12261,23 +12261,19 @@
     },
     "konata mumpfield": {
      "name": "Konata Mumpfield",
-     "FD": 195
+     "FD": 200
     },
     "tyler higbee": {
      "name": "Tyler Higbee",
-     "FD": 230
+     "FD": 210
     },
     "colby parkinson": {
      "name": "Colby Parkinson",
-     "FD": 270
+     "FD": 260
     },
     "ryan flournoy": {
      "name": "Ryan Flournoy",
      "FD": 350
-    },
-    "max klare": {
-     "name": "Max Klare",
-     "FD": 500
     },
     "jake ferguson": {
      "name": "Jake Ferguson",
@@ -12294,6 +12290,10 @@
     "cj daniels": {
      "name": "CJ Daniels",
      "FD": 550
+    },
+    "max klare": {
+     "name": "Max Klare",
+     "FD": 600
     },
     "dak prescott": {
      "name": "Dak Prescott",
@@ -12329,11 +12329,11 @@
     },
     "hunter luepke": {
      "name": "Hunter Luepke",
-     "FD": 1800
+     "FD": 1700
     },
     "jonathan mingo": {
      "name": "Jonathan Mingo",
-     "FD": 1800
+     "FD": 1700
     },
     "ronnie rivers": {
      "name": "Ronnie Rivers",
@@ -12354,7 +12354,7 @@
    }
   },
   "291051": {
-   "ts": "2026-12-15T09:47:32.950481-05:00",
+   "ts": "2026-12-15T12:47:57.182897-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -12374,7 +12374,7 @@
     },
     "tj hockenson": {
      "name": "T.J. Hockenson",
-     "FD": 180
+     "FD": 170
     },
     "jordan mason": {
      "name": "Jordan Mason",
@@ -12422,11 +12422,11 @@
     },
     "jared goff": {
      "name": "Jared Goff",
-     "FD": 1300
+     "FD": 1500
     },
     "kirk cousins": {
      "name": "Kirk Cousins",
-     "FD": 1400
+     "FD": 1500
     },
     "brock wright": {
      "name": "Brock Wright",
@@ -12434,27 +12434,27 @@
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 1800
+     "FD": 1900
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
-     "FD": 2500
+     "FD": 2200
+    },
+    "deandre carter": {
+     "name": "DeAndre Carter",
+     "FD": 3000
     },
     "jeshaun jones": {
      "name": "Jeshaun Jones",
      "FD": 3500
     },
-    "deandre carter": {
-     "name": "DeAndre Carter",
-     "FD": 3500
-    },
     "max bredeson": {
      "name": "Max Bredeson",
-     "FD": 3500
+     "FD": 4000
     },
     "tay martin": {
      "name": "Tay Martin",
-     "FD": 5500
+     "FD": 6000
     }
    }
   },
