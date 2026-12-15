@@ -60282,8 +60282,12 @@
   "opener": -30.5,
   "grp": "power 6",
   "limit": -29.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "L",
+  "gap_open": 2.0,
+  "close": -30.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Stetson 64 - Cincinnati 89"
  },
  {
   "id": "401924885|spread|2405",
