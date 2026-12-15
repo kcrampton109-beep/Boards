@@ -12241,7 +12241,7 @@
    "odds": {}
   },
   "291051": {
-   "ts": "2026-12-14T17:17:46.006242-05:00",
+   "ts": "2026-12-14T20:47:29.693605-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -12249,7 +12249,7 @@
     },
     "justin jefferson": {
      "name": "Justin Jefferson",
-     "FD": -140
+     "FD": -135
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
@@ -12257,7 +12257,7 @@
     },
     "aaron jones": {
      "name": "Aaron Jones",
-     "FD": 155
+     "FD": 160
     },
     "tj hockenson": {
      "name": "T.J. Hockenson",
@@ -12267,17 +12267,17 @@
      "name": "Jordan Mason",
      "FD": 190
     },
-    "jameson williams": {
-     "name": "Jameson Williams",
-     "FD": 240
-    },
     "jordan addison": {
      "name": "Jordan Addison",
      "FD": 230
     },
+    "jameson williams": {
+     "name": "Jameson Williams",
+     "FD": 250
+    },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 300
+     "FD": 310
     },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
@@ -12295,17 +12295,17 @@
      "name": "Detroit Defense",
      "FD": 750
     },
-    "ben yurosek": {
-     "name": "Ben Yurosek",
-     "FD": 1000
-    },
     "tai felton": {
      "name": "Tai Felton",
-     "FD": 1100
+     "FD": 1000
     },
     "myles price": {
      "name": "Myles Price",
-     "FD": 1100
+     "FD": 1000
+    },
+    "ben yurosek": {
+     "name": "Ben Yurosek",
+     "FD": 1000
     },
     "jared goff": {
      "name": "Jared Goff",
@@ -12321,18 +12321,18 @@
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 1700
+     "FD": 1800
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
      "FD": 2500
     },
-    "jeshaun jones": {
-     "name": "Jeshaun Jones",
-     "FD": 3500
-    },
     "deandre carter": {
      "name": "DeAndre Carter",
+     "FD": 3300
+    },
+    "jeshaun jones": {
+     "name": "Jeshaun Jones",
      "FD": 3500
     },
     "max bredeson": {
@@ -12341,7 +12341,7 @@
     },
     "tay martin": {
      "name": "Tay Martin",
-     "FD": 7000
+     "FD": 5000
     }
    }
   },
