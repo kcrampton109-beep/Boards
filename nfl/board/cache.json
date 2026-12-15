@@ -11830,19 +11830,19 @@
    }
   },
   "291037": {
-   "ts": "2026-12-15T01:17:34.207471-05:00",
+   "ts": "2026-12-15T04:47:34.759874-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
      "FD": -270
     },
-    "george kittle": {
-     "name": "George Kittle",
-     "FD": 115
-    },
     "omarion hampton": {
      "name": "Omarion Hampton",
      "FD": 125
+    },
+    "george kittle": {
+     "name": "George Kittle",
+     "FD": 120
     },
     "mike evans": {
      "name": "Mike Evans",
@@ -11866,11 +11866,11 @@
     },
     "quentin johnston": {
      "name": "Quentin Johnston",
-     "FD": 310
+     "FD": 320
     },
     "tre harris": {
      "name": "Tre Harris",
-     "FD": 310
+     "FD": 320
     },
     "david njoku": {
      "name": "David Njoku",
@@ -12080,7 +12080,7 @@
    }
   },
   "291039": {
-   "ts": "2026-12-15T01:17:34.207471-05:00",
+   "ts": "2026-12-15T04:47:34.759874-05:00",
    "odds": {
     "james cook": {
      "name": "James Cook",
