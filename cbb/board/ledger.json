@@ -61508,5 +61508,31 @@
   "limit": 155.5,
   "status": "open",
   "gap_open": 2.3
+ },
+ {
+  "id": "401920892|total|over",
+  "base": "401920892|total|over",
+  "flagged": "2026-12-15T18:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401920892,
+  "matchup": "UNC Greensboro @ Seton Hall",
+  "kickoff": "2026-12-15T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 130.5",
+  "book": "DK",
+  "line": 130.5,
+  "odds": -114.0,
+  "stake": 1.0,
+  "edge": 5.9,
+  "model": 136.4,
+  "opener": 134.5,
+  "grp": "power 6",
+  "limit": 131.0,
+  "status": "open",
+  "gap_open": 1.9
  }
 ]
