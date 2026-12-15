@@ -12233,8 +12233,25 @@
    "odds": {}
   },
   "291050": {
-   "ts": "2026-12-13T16:47:33.103288-05:00",
-   "odds": {}
+   "ts": "2026-12-15T13:32:32.052375-05:00",
+   "odds": {
+    "bo nix": {
+     "name": "Bo Nix",
+     "FD": 400
+    },
+    "fernando mendoza": {
+     "name": "Fernando Mendoza",
+     "FD": 500
+    },
+    "denver defense": {
+     "name": "Denver Defense",
+     "FD": 650
+    },
+    "las vegas defense": {
+     "name": "Las Vegas Defense",
+     "FD": 700
+    }
+   }
   },
   "291049": {
    "ts": "2026-12-15T12:47:57.182897-05:00",
