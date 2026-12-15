@@ -15857,8 +15857,8 @@
   "model_line": -7.7,
   "flagged": "2026-12-12T12:47:44.038487-05:00",
   "kickoff_iso": "2026-12-14T20:15:00-05:00",
-  "status": "open",
-  "units": null,
+  "status": "W",
+  "units": 6.5,
   "close": null,
   "clv": null,
   "final": null
@@ -16809,8 +16809,8 @@
   "model_line": -7.7,
   "flagged": "2026-12-14T10:17:45.633051-05:00",
   "kickoff_iso": "2026-12-14T20:15:00-05:00",
-  "status": "open",
-  "units": null,
+  "status": "L",
+  "units": -1.0,
   "close": null,
   "clv": null,
   "final": null
