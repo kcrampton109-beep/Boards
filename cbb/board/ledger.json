@@ -60176,8 +60176,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": -2.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": -2.5,
+  "clv": 1.0,
+  "units": 0.909,
+  "final": "California Baptist 53 - UC Davis 71"
  },
  {
   "id": "401920764|spread|2057",
