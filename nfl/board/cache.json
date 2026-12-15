@@ -11963,7 +11963,7 @@
    }
   },
   "291038": {
-   "ts": "2026-12-15T05:47:38.019700-05:00",
+   "ts": "2026-12-15T08:47:44.163641-05:00",
    "odds": {
     "zach charbonnet": {
      "name": "Zach Charbonnet",
@@ -11979,7 +11979,7 @@
     },
     "aj barner": {
      "name": "AJ Barner",
-     "FD": 220
+     "FD": 210
     },
     "devonta smith": {
      "name": "DeVonta Smith",
@@ -11987,7 +11987,7 @@
     },
     "cooper kupp": {
      "name": "Cooper Kupp",
-     "FD": 420
+     "FD": 410
     },
     "rashid shaheed": {
      "name": "Rashid Shaheed",
@@ -12019,7 +12019,7 @@
     },
     "eli stowers": {
      "name": "Eli Stowers",
-     "FD": 1000
+     "FD": 1100
     },
     "tank bigsby": {
      "name": "Tank Bigsby",
@@ -12043,11 +12043,11 @@
     },
     "velus jones": {
      "name": "Velus Jones Jr.",
-     "FD": 1300
+     "FD": 1400
     },
     "will shipley": {
      "name": "Will Shipley",
-     "FD": 2000
+     "FD": 1900
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
@@ -12071,11 +12071,11 @@
     },
     "brady russell": {
      "name": "Brady Russell",
-     "FD": 4500
+     "FD": 5000
     },
     "irv charles": {
      "name": "Irv Charles",
-     "FD": 5500
+     "FD": 6000
     }
    }
   },
@@ -12346,7 +12346,7 @@
    }
   },
   "291052": {
-   "ts": "2026-12-15T05:47:38.019700-05:00",
+   "ts": "2026-12-15T08:47:44.163641-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -12370,7 +12370,7 @@
     },
     "emmett johnson": {
      "name": "Emmett Johnson",
-     "FD": 460
+     "FD": 470
     },
     "cyrus allen": {
      "name": "Cyrus Allen",
@@ -12378,6 +12378,10 @@
     },
     "xavier worthy": {
      "name": "Xavier Worthy",
+     "FD": 600
+    },
+    "noah gray": {
+     "name": "Noah Gray",
      "FD": 600
     },
     "romeo doubs": {
@@ -12390,10 +12394,6 @@
     },
     "patrick mahomes": {
      "name": "Patrick Mahomes",
-     "FD": 650
-    },
-    "noah gray": {
-     "name": "Noah Gray",
      "FD": 650
     },
     "mack hollins": {
@@ -12422,11 +12422,11 @@
     },
     "john fitzpatrick": {
      "name": "John FitzPatrick",
-     "FD": 1500
+     "FD": 1600
     },
     "jake briningstool": {
      "name": "Jake Briningstool",
-     "FD": 1500
+     "FD": 1600
     },
     "andrew armstrong": {
      "name": "Andrew Armstrong",
@@ -12446,11 +12446,7 @@
     },
     "reggie gilliam": {
      "name": "Reggie Gilliam",
-     "FD": 6500
-    },
-    "cameron latu": {
-     "name": "Cameron Latu",
-     "FD": 7500
+     "FD": 7000
     }
    }
   }
