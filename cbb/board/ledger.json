@@ -60146,8 +60146,12 @@
   "opener": 128.5,
   "grp": "low-major",
   "limit": 129.0,
-  "status": "open",
-  "gap_open": 6.5
+  "status": "W",
+  "gap_open": 6.5,
+  "close": 131.5,
+  "clv": 3.0,
+  "units": 0.87,
+  "final": "Northwestern State 72 - UT Martin 65"
  },
  {
   "id": "401911527|spread|302",
@@ -60198,8 +60202,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": 0.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "W",
+  "gap_open": 2.9,
+  "close": 0.0,
+  "clv": 1.5,
+  "units": 0.833,
+  "final": "Charleston 74 - Belmont 81"
  },
  {
   "id": "401920764|spread|2057|SPREAD_LEAN",
@@ -60224,8 +60232,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": 0.0,
+  "clv": 1.5,
+  "units": 0.952,
+  "final": "Charleston 74 - Belmont 81"
  },
  {
   "id": "rlm|401920764|spread|232",
@@ -60250,14 +60262,18 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 72,
   "money": 89,
   "bets": 1040,
   "moved": 3.0,
-  "mins": 707
+  "mins": 707,
+  "close": -0.0,
+  "clv": -1.5,
+  "units": -0.5,
+  "final": "Charleston 74 - Belmont 81"
  },
  {
   "id": "401921750|spread|2132",
