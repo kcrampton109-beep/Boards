@@ -62366,5 +62366,31 @@
   "bets": 1130,
   "moved": 1.0,
   "mins": 197
+ },
+ {
+  "id": "401921163|total|under",
+  "base": "401921163|total|under",
+  "flagged": "2026-12-16T16:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401921163,
+  "matchup": "North Carolina A&T @ Howard",
+  "kickoff": "2026-12-17T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 147.5",
+  "book": "DK",
+  "line": 147.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.3,
+  "model": 142.2,
+  "opener": 146.5,
+  "grp": "low-major",
+  "limit": 147.5,
+  "status": "open",
+  "gap_open": 4.3
  }
 ]
