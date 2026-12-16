@@ -12469,8 +12469,125 @@
    "odds": {}
   },
   "291040": {
-   "ts": "2026-12-13T13:17:35.220987-05:00",
-   "odds": {}
+   "ts": "2026-12-15T22:47:50.003876-05:00",
+   "odds": {
+    "derrick henry": {
+     "name": "Derrick Henry",
+     "FD": -140
+    },
+    "jaylen warren": {
+     "name": "Jaylen Warren",
+     "FD": 110
+    },
+    "zay flowers": {
+     "name": "Zay Flowers",
+     "FD": 200
+    },
+    "dk metcalf": {
+     "name": "DK Metcalf",
+     "FD": 270
+    },
+    "pat freiermuth": {
+     "name": "Pat Freiermuth",
+     "FD": 330
+    },
+    "rico dowdle": {
+     "name": "Rico Dowdle",
+     "FD": 380
+    },
+    "justice hill": {
+     "name": "Justice Hill",
+     "FD": 390
+    },
+    "rashod bateman": {
+     "name": "Rashod Bateman",
+     "FD": 460
+    },
+    "jakobi lane": {
+     "name": "Ja'Kobi Lane",
+     "FD": 460
+    },
+    "mark andrews": {
+     "name": "Mark Andrews",
+     "FD": 500
+    },
+    "germie bernard": {
+     "name": "Germie Bernard",
+     "FD": 500
+    },
+    "darnell washington": {
+     "name": "Darnell Washington",
+     "FD": 500
+    },
+    "pittsburgh defense": {
+     "name": "Pittsburgh Defense",
+     "FD": 600
+    },
+    "michael pittman": {
+     "name": "Michael Pittman Jr.",
+     "FD": 700
+    },
+    "jacoby brissett": {
+     "name": "Jacoby Brissett",
+     "FD": 750
+    },
+    "matthew hibner": {
+     "name": "Matthew Hibner",
+     "FD": 950
+    },
+    "max hurleman": {
+     "name": "Max Hurleman",
+     "FD": 1000
+    },
+    "baltimore defense": {
+     "name": "Baltimore Defense",
+     "FD": 1000
+    },
+    "roman wilson": {
+     "name": "Roman Wilson",
+     "FD": 1100
+    },
+    "josh cuevas": {
+     "name": "Josh Cuevas",
+     "FD": 1100
+    },
+    "devontez walker": {
+     "name": "Devontez Walker",
+     "FD": 1100
+    },
+    "mason rudolph": {
+     "name": "Mason Rudolph",
+     "FD": 1200
+    },
+    "elijah sarratt": {
+     "name": "Elijah Sarratt",
+     "FD": 1500
+    },
+    "rasheen ali": {
+     "name": "Rasheen Ali",
+     "FD": 3300
+    },
+    "adam randall": {
+     "name": "Adam Randall",
+     "FD": 3300
+    },
+    "travis homer": {
+     "name": "Travis Homer",
+     "FD": 3500
+    },
+    "lew nichols": {
+     "name": "Lew Nichols III",
+     "FD": 3500
+    },
+    "robert tonyan": {
+     "name": "Robert Tonyan",
+     "FD": 3500
+    },
+    "riley nowakowski": {
+     "name": "Riley Nowakowski",
+     "FD": 7000
+    }
+   }
   },
   "291042": {
    "ts": "2026-12-15T22:17:52.675676-05:00",
@@ -12731,7 +12848,7 @@
    "odds": {}
   },
   "291050": {
-   "ts": "2026-12-15T19:47:31.437253-05:00",
+   "ts": "2026-12-15T22:47:50.003876-05:00",
    "odds": {
     "jonah coleman": {
      "name": "Jonah Coleman",
