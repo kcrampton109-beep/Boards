@@ -60958,8 +60958,12 @@
   "opener": -20.5,
   "grp": "power 6",
   "limit": -19.0,
-  "status": "open",
-  "gap_open": 1.6
+  "status": "W",
+  "gap_open": 1.6,
+  "close": -19.5,
+  "clv": 1.0,
+  "units": 0.87,
+  "final": "Stony Brook 76 - Ohio State 99"
  },
  {
   "id": "rlm|401920892|spread|2430",
