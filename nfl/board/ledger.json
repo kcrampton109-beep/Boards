@@ -17178,5 +17178,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_IND_TEN:TEASER:teaser:home",
+  "tier": "TEASER",
+  "market": "teaser",
+  "side": "home",
+  "team": "TEN",
+  "pid": null,
+  "game_id": "2026_15_IND_TEN",
+  "week": 15,
+  "matchup": "IND @ TEN",
+  "kickoff": "Sun Dec 20, 1:00 PM ET",
+  "pick": "TEN +1.5 \u2192 +7.5",
+  "line": 1.5,
+  "odds": -120,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "total 47.5",
+  "limit": null,
+  "model_line": 1.1,
+  "flagged": "2026-12-16T13:47:45.614694-05:00",
+  "kickoff_iso": "2026-12-20T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
