@@ -62224,5 +62224,31 @@
   "bets": 1898,
   "moved": 1.0,
   "mins": 348
+ },
+ {
+  "id": "401909702|spread|52",
+  "base": "401909702|spread|52",
+  "flagged": "2026-12-16T15:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401909702,
+  "matchup": "Jacksonville @ Florida State",
+  "kickoff": "2026-12-16T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 52,
+  "pick": "Florida State -22.5",
+  "book": "FD",
+  "line": -22.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": 26.0,
+  "opener": -23.5,
+  "grp": "power 6",
+  "limit": -22.5,
+  "status": "open",
+  "gap_open": 2.5
  }
 ]
