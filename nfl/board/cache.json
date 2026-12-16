@@ -12589,7 +12589,7 @@
    "odds": {}
   },
   "291050": {
-   "ts": "2026-12-15T16:32:37.026186-05:00",
+   "ts": "2026-12-15T19:47:31.437253-05:00",
    "odds": {
     "jonah coleman": {
      "name": "Jonah Coleman",
@@ -12617,7 +12617,7 @@
     },
     "courtland sutton": {
      "name": "Courtland Sutton",
-     "FD": 290
+     "FD": 300
     },
     "tre tucker": {
      "name": "Tre Tucker",
@@ -12625,7 +12625,7 @@
     },
     "evan engram": {
      "name": "Evan Engram",
-     "FD": 340
+     "FD": 350
     },
     "michael mayer": {
      "name": "Michael Mayer",
@@ -12677,18 +12677,18 @@
     },
     "tyler badie": {
      "name": "Tyler Badie",
-     "FD": 1300
-    },
-    "adam prentice": {
-     "name": "Adam Prentice",
-     "FD": 2000
+     "FD": 1200
     },
     "carter runyon": {
      "name": "Carter Runyon",
-     "FD": 2000
+     "FD": 1900
     },
     "ian thomas": {
      "name": "Ian Thomas",
+     "FD": 1900
+    },
+    "adam prentice": {
+     "name": "Adam Prentice",
      "FD": 2000
     },
     "dylan laube": {
@@ -12697,7 +12697,7 @@
     },
     "malik benson": {
      "name": "Malik Benson",
-     "FD": 2500
+     "FD": 2700
     }
    }
   },
