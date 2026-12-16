@@ -60584,14 +60584,18 @@
   "opener": 1.5,
   "grp": "power 6",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 70,
   "bets": 1610,
   "moved": 3.0,
-  "mins": 678
+  "mins": 678,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "North Carolina 86 - NC State 84"
  },
  {
   "id": "rlm|401922512|spread|282",
@@ -61148,14 +61152,18 @@
   "opener": 32.5,
   "grp": "power 6",
   "limit": 32.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 40,
   "bets": 898,
   "moved": 1.0,
-  "mins": 317
+  "mins": 317,
+  "close": 30.5,
+  "clv": 2.0,
+  "units": -0.5,
+  "final": "Mississippi Valley State 47 - Mississippi State 85"
  },
  {
   "id": "401917575|total|under",
@@ -61524,8 +61532,12 @@
   "opener": -32.5,
   "grp": "power 6",
   "limit": -30.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "W",
+  "gap_open": 1.2,
+  "close": -30.5,
+  "clv": 0.0,
+  "units": 0.926,
+  "final": "Mississippi Valley State 47 - Mississippi State 85"
  },
  {
   "id": "401902285|total|under",
@@ -61578,8 +61590,8 @@
   "limit": 131.0,
   "status": "W",
   "gap_open": 1.9,
-  "close": 133.0,
-  "clv": 2.5,
+  "close": 130.0,
+  "clv": -0.5,
   "units": 0.877,
   "final": "UNC Greensboro 61 - Seton Hall 76"
  },
