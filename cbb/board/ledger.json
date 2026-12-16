@@ -61940,5 +61940,31 @@
   "bets": 711,
   "moved": 2.0,
   "mins": 497
+ },
+ {
+  "id": "401911950|total|over",
+  "base": "401911950|total|over",
+  "flagged": "2026-12-16T12:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401911950,
+  "matchup": "Louisiana Tech @ Troy",
+  "kickoff": "2026-12-16T20:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 130.5",
+  "book": "FD",
+  "line": 130.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.1,
+  "model": 135.6,
+  "opener": 134.5,
+  "grp": "mid-major",
+  "limit": 130.5,
+  "status": "open",
+  "gap_open": 1.1
  }
 ]
