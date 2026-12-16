@@ -60332,8 +60332,12 @@
   "opener": 6.5,
   "grp": "low-major",
   "limit": 6.0,
-  "status": "open",
-  "gap_open": 5.0
+  "status": "W",
+  "gap_open": 5.0,
+  "close": 7.0,
+  "clv": -0.5,
+  "units": 0.909,
+  "final": "Siena 78 - Monmouth 77"
  },
  {
   "id": "401924885|total|under",
@@ -60358,8 +60362,12 @@
   "opener": 166.5,
   "grp": "low-major",
   "limit": 165.5,
-  "status": "open",
-  "gap_open": 7.3
+  "status": "W",
+  "gap_open": 7.3,
+  "close": 170.5,
+  "clv": -4.0,
+  "units": 0.909,
+  "final": "Siena 78 - Monmouth 77"
  },
  {
   "id": "401917575|spread|279",
