@@ -61238,14 +61238,18 @@
   "opener": 23.5,
   "grp": "mid-major",
   "limit": 22.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 24,
   "bets": 777,
   "moved": 1.0,
-  "mins": 317
+  "mins": 317,
+  "close": 22.5,
+  "clv": 0.0,
+  "units": 0.49,
+  "final": "Jackson State 66 - Tulsa 86"
  },
  {
   "id": "401917180|spread|213",
