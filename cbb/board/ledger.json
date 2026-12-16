@@ -60548,14 +60548,18 @@
   "opener": -30.5,
   "grp": "low-major",
   "limit": -30.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 76,
   "money": 61,
   "bets": 277,
   "moved": 1.0,
-  "mins": 917
+  "mins": 917,
+  "close": -30.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "North Carolina Central 58 - High Point 86"
  },
  {
   "id": "rlm|401912713|spread|152",
@@ -60612,14 +60616,18 @@
   "opener": 12.5,
   "grp": "mid-major",
   "limit": 11.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 80,
   "bets": 373,
   "moved": 1.0,
-  "mins": 678
+  "mins": 678,
+  "close": 11.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Indiana State 64 - UIC 79"
  },
  {
   "id": "rlm|401909570|spread|2097",
@@ -60644,14 +60652,18 @@
   "opener": 36.5,
   "grp": "power 6",
   "limit": 32.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 71,
   "bets": 449,
   "moved": 4.0,
-  "mins": 678
+  "mins": 678,
+  "close": 30.5,
+  "clv": 2.0,
+  "units": 0.463,
+  "final": "Campbell 69 - Duke 80"
  },
  {
   "id": "rlm|401917943|spread|2837",
@@ -60772,8 +60784,12 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -21.5,
-  "status": "open",
-  "gap_open": 2.3
+  "status": "L",
+  "gap_open": 2.3,
+  "close": -20.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "UNC Greensboro 61 - Seton Hall 76"
  },
  {
   "id": "rlm|401920754|spread|2754",
@@ -60798,14 +60814,18 @@
   "opener": 28.5,
   "grp": "power 6",
   "limit": 27.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 80,
   "bets": 398,
   "moved": 1.0,
-  "mins": 617
+  "mins": 617,
+  "close": 27.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Youngstown State 64 - Ole Miss 94"
  },
  {
   "id": "rlm|401917943|spread|2837|RLM_90",
@@ -60988,14 +61008,18 @@
   "opener": 22.5,
   "grp": "power 6",
   "limit": 20.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 78,
   "money": 66,
   "bets": 499,
   "moved": 2.0,
-  "mins": 558
+  "mins": 558,
+  "close": 20.5,
+  "clv": 0.0,
+  "units": 0.463,
+  "final": "UNC Greensboro 61 - Seton Hall 76"
  },
  {
   "id": "rlm|401920909|spread|48",
@@ -61020,14 +61044,18 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 71,
   "money": 26,
   "bets": 1105,
   "moved": 1.0,
-  "mins": 558
+  "mins": 558,
+  "close": 8.5,
+  "clv": -1.0,
+  "units": 0.49,
+  "final": "Delaware 71 - Duquesne 68"
  },
  {
   "id": "rlm|401924900|spread|2382|RLM_80",
@@ -61084,14 +61112,18 @@
   "opener": 22.5,
   "grp": "power 6",
   "limit": 20.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 80,
   "money": 70,
   "bets": 868,
   "moved": 2.0,
-  "mins": 438
+  "mins": 438,
+  "close": 20.5,
+  "clv": 0.0,
+  "units": 1.389,
+  "final": "UNC Greensboro 61 - Seton Hall 76"
  },
  {
   "id": "rlm|401906798|spread|2400",
@@ -61544,8 +61576,12 @@
   "opener": 134.5,
   "grp": "power 6",
   "limit": 131.0,
-  "status": "open",
-  "gap_open": 1.9
+  "status": "W",
+  "gap_open": 1.9,
+  "close": 133.0,
+  "clv": 2.5,
+  "units": 0.877,
+  "final": "UNC Greensboro 61 - Seton Hall 76"
  },
  {
   "id": "401924900|total|under",
