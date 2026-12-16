@@ -60470,8 +60470,12 @@
   "opener": -31.5,
   "grp": "power 6",
   "limit": -31.0,
-  "status": "open",
-  "gap_open": 2.7
+  "status": "W",
+  "gap_open": 2.7,
+  "close": -31.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "Morgan State 51 - Maryland 95"
  },
  {
   "id": "401911258|spread|50",
@@ -60496,8 +60500,12 @@
   "opener": 39.5,
   "grp": "mid-major",
   "limit": 40.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "L",
+  "gap_open": 2.0,
+  "close": 38.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Florida A&M 51 - Saint Louis 93"
  },
  {
   "id": "401926872|spread|270",
@@ -60522,8 +60530,12 @@
   "opener": 4.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "L",
+  "gap_open": 3.1,
+  "close": 4.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Milwaukee 69 - Little Rock 84"
  },
  {
   "id": "rlm|401920418|spread|2272",
@@ -60692,14 +60704,18 @@
   "opener": 14.5,
   "grp": "mid-major",
   "limit": 12.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 84,
   "money": 82,
   "bets": 333,
   "moved": 2.0,
-  "mins": 708
+  "mins": 708,
+  "close": 12.5,
+  "clv": 0.0,
+  "units": 1.818,
+  "final": "East Texas A&M 87 - Central Arkansas 93"
  },
  {
   "id": "rlm|401918080|spread|228",
@@ -60854,14 +60870,18 @@
   "opener": 14.5,
   "grp": "mid-major",
   "limit": 12.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 90,
   "money": 93,
   "bets": 393,
   "moved": 2.0,
-  "mins": 647
+  "mins": 647,
+  "close": 12.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "East Texas A&M 87 - Central Arkansas 93"
  },
  {
   "id": "rlm|401909499|spread|116",
@@ -60886,14 +60906,18 @@
   "opener": 34.5,
   "grp": "power 6",
   "limit": 31.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 21,
   "bets": 353,
   "moved": 3.0,
-  "mins": 677
+  "mins": 677,
+  "close": 31.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Mount St. Mary's 53 - Creighton 85"
  },
  {
   "id": "rlm|401928798|spread|2534",
@@ -61646,5 +61670,31 @@
   "limit": 134.5,
   "status": "open",
   "gap_open": 4.1
+ },
+ {
+  "id": "401920437|spread|3084",
+  "base": "401920437|spread|3084",
+  "flagged": "2026-12-15T22:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401920437,
+  "matchup": "Utah Valley @ Boise State",
+  "kickoff": "2026-12-16T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 3084,
+  "pick": "Utah Valley +16.5",
+  "book": "FD",
+  "line": 16.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.9,
+  "model": -12.6,
+  "opener": 14.5,
+  "grp": "mid-major",
+  "limit": 16.0,
+  "status": "open",
+  "gap_open": 1.9
  }
 ]
