@@ -61792,5 +61792,31 @@
   "limit": -4.5,
   "status": "open",
   "gap_open": 2.1
+ },
+ {
+  "id": "401921145|spread|2210",
+  "base": "401921145|spread|2210",
+  "flagged": "2026-12-16T03:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401921145,
+  "matchup": "Longwood @ Elon",
+  "kickoff": "2026-12-16T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2210,
+  "pick": "Elon -1.5",
+  "book": "MGM",
+  "line": -1.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 5.1,
+  "model": 6.6,
+  "opener": -5.5,
+  "grp": "low-major",
+  "limit": -2.5,
+  "status": "open",
+  "gap_open": 1.1
  }
 ]
