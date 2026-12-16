@@ -11848,7 +11848,7 @@
    }
   },
   "291037": {
-   "ts": "2026-12-16T00:17:47.570481-05:00",
+   "ts": "2026-12-16T03:47:38.072677-05:00",
    "odds": {
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
@@ -12098,7 +12098,7 @@
    }
   },
   "291039": {
-   "ts": "2026-12-16T00:17:47.570481-05:00",
+   "ts": "2026-12-16T03:47:38.072677-05:00",
    "odds": {
     "james cook": {
      "name": "James Cook",
@@ -12461,7 +12461,7 @@
    }
   },
   "291047": {
-   "ts": "2026-12-16T00:47:38.053844-05:00",
+   "ts": "2026-12-16T03:47:38.072677-05:00",
    "odds": {
     "jonathan taylor": {
      "name": "Jonathan Taylor",
@@ -12473,7 +12473,7 @@
     },
     "carnell tate": {
      "name": "Carnell Tate",
-     "FD": 130
+     "FD": 135
     },
     "anthony richardson": {
      "name": "Anthony Richardson",
@@ -12485,7 +12485,7 @@
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
-     "FD": 240
+     "FD": 250
     },
     "cam ward": {
      "name": "Cam Ward",
@@ -12493,11 +12493,15 @@
     },
     "elic ayomanor": {
      "name": "Elic Ayomanor",
-     "FD": 340
+     "FD": 350
     },
     "laquon treadwell": {
      "name": "Laquon Treadwell",
      "FD": 380
+    },
+    "xavier restrepo": {
+     "name": "Xavier Restrepo",
+     "FD": 470
     },
     "dj giddens": {
      "name": "DJ Giddens",
@@ -12507,25 +12511,21 @@
      "name": "Seth McGowan",
      "FD": 480
     },
-    "xavier restrepo": {
-     "name": "Xavier Restrepo",
-     "FD": 490
-    },
     "anthony gould": {
      "name": "Anthony Gould",
-     "FD": 490
+     "FD": 500
     },
     "indianapolis defense": {
      "name": "Indianapolis Defense",
      "FD": 650
     },
+    "ashton dulin": {
+     "name": "Ashton Dulin",
+     "FD": 650
+    },
     "tennessee defense": {
      "name": "Tennessee Defense",
      "FD": 650
-    },
-    "ashton dulin": {
-     "name": "Ashton Dulin",
-     "FD": 700
     },
     "daniel bellinger": {
      "name": "Daniel Bellinger",
@@ -12541,19 +12541,19 @@
     },
     "quez watkins": {
      "name": "Quez Watkins",
-     "FD": 1000
-    },
-    "drew ogletree": {
-     "name": "Drew Ogletree",
-     "FD": 1200
+     "FD": 950
     },
     "nicholas singleton": {
      "name": "Nicholas Singleton",
      "FD": 1200
     },
+    "drew ogletree": {
+     "name": "Drew Ogletree",
+     "FD": 1300
+    },
     "will mallory": {
      "name": "Will Mallory",
-     "FD": 1200
+     "FD": 1300
     },
     "julius chestnut": {
      "name": "Julius Chestnut",
@@ -12561,7 +12561,7 @@
     },
     "pharaoh brown": {
      "name": "Pharaoh Brown",
-     "FD": 2500
+     "FD": 2200
     },
     "david martin-robinson": {
      "name": "David Martin-Robinson",
