@@ -62418,5 +62418,31 @@
   "limit": -27.5,
   "status": "open",
   "gap_open": 2.0
+ },
+ {
+  "id": "401921770|total|over",
+  "base": "401921770|total|over",
+  "flagged": "2026-12-16T18:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401921770,
+  "matchup": "Northern Arizona @ West Virginia",
+  "kickoff": "2026-12-16T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 132.5",
+  "book": "FD",
+  "line": 132.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.7,
+  "model": 138.2,
+  "opener": 136.5,
+  "grp": "power 6",
+  "limit": 133.0,
+  "status": "open",
+  "gap_open": 1.7
  }
 ]
