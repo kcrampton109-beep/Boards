@@ -12883,7 +12883,7 @@
    }
   },
   "291043": {
-   "ts": "2026-12-16T12:17:42.976366-05:00",
+   "ts": "2026-12-16T15:17:44.933160-05:00",
    "odds": {
     "bijan robinson": {
      "name": "Bijan Robinson",
@@ -12905,17 +12905,29 @@
      "name": "Chigoziem Okonkwo",
      "FD": 270
     },
+    "antonio williams": {
+     "name": "Antonio Williams",
+     "FD": 270
+    },
     "jayden daniels": {
      "name": "Jayden Daniels",
-     "FD": 290
+     "FD": 300
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
      "FD": 380
     },
+    "van jefferson": {
+     "name": "Van Jefferson",
+     "FD": 410
+    },
+    "treylon burks": {
+     "name": "Treylon Burks",
+     "FD": 410
+    },
     "austin ekeler": {
      "name": "Austin Ekeler",
-     "FD": 500
+     "FD": 490
     },
     "atlanta defense": {
      "name": "Atlanta Defense",
@@ -12967,15 +12979,11 @@
     },
     "colson yankoff": {
      "name": "Colson Yankoff",
-     "FD": 2000
+     "FD": 2200
     },
     "john bates": {
      "name": "John Bates",
-     "FD": 2000
-    },
-    "robert henry": {
-     "name": "Robert Henry",
-     "FD": 2700
+     "FD": 2200
     },
     "chris blair": {
      "name": "Chris Blair",
@@ -12984,6 +12992,10 @@
     "beaux collins": {
      "name": "Beaux Collins",
      "FD": 2700
+    },
+    "robert henry": {
+     "name": "Robert Henry",
+     "FD": 3000
     }
    }
   },
