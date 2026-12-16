@@ -60392,8 +60392,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "L",
+  "gap_open": 3.1,
+  "close": 3.0,
+  "clv": -1.5,
+  "units": -1.0,
+  "final": "Pacific 52 - New Mexico State 55"
  },
  {
   "id": "401921744|total|under",
@@ -60418,8 +60422,12 @@
   "opener": 171.5,
   "grp": "power 6",
   "limit": 171.0,
-  "status": "open",
-  "gap_open": 5.8
+  "status": "W",
+  "gap_open": 5.8,
+  "close": 172.0,
+  "clv": -0.5,
+  "units": 0.909,
+  "final": "Weber State 57 - BYU 106"
  },
  {
   "id": "401924900|spread|2382",
@@ -60444,8 +60452,12 @@
   "opener": 23.5,
   "grp": "mid-major",
   "limit": 23.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "W",
+  "gap_open": 3.5,
+  "close": 21.5,
+  "clv": 2.0,
+  "units": 0.909,
+  "final": "Mercer 77 - New Mexico 92"
  },
  {
   "id": "401916300|spread|120",
@@ -60740,14 +60752,18 @@
   "opener": 6.0,
   "grp": "power 6",
   "limit": 3.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 67,
   "bets": 1307,
   "moved": 2.5,
-  "mins": 798
+  "mins": 798,
+  "close": 4.0,
+  "clv": -0.5,
+  "units": 0.455,
+  "final": "Clemson 66 - South Carolina 57"
  },
  {
   "id": "rlm|401924900|spread|2382",
@@ -60772,14 +60788,18 @@
   "opener": 23.5,
   "grp": "mid-major",
   "limit": 21.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 74,
   "money": 80,
   "bets": 323,
   "moved": 2.0,
-  "mins": 798
+  "mins": 798,
+  "close": 21.5,
+  "clv": 0.0,
+  "units": 0.49,
+  "final": "Mercer 77 - New Mexico 92"
  },
  {
   "id": "401920892|spread|2550",
@@ -60942,14 +60962,18 @@
   "opener": -3.5,
   "grp": "mid-major",
   "limit": -5.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 92,
   "money": 88,
   "bets": 585,
   "moved": 2.0,
-  "mins": 722
+  "mins": 722,
+  "close": -7.5,
+  "clv": 2.0,
+  "units": -3.0,
+  "final": "Sam Houston 71 - Omaha 67"
  },
  {
   "id": "rlm|401918080|spread|228|RLM_80",
@@ -60974,14 +60998,18 @@
   "opener": 6.0,
   "grp": "power 6",
   "limit": 3.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 84,
   "money": 78,
   "bets": 1555,
   "moved": 2.5,
-  "mins": 737
+  "mins": 737,
+  "close": 4.0,
+  "clv": -0.5,
+  "units": 1.364,
+  "final": "Clemson 66 - South Carolina 57"
  },
  {
   "id": "401916322|spread|194",
@@ -61108,14 +61136,18 @@
   "opener": 23.5,
   "grp": "mid-major",
   "limit": 21.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 84,
   "money": 88,
   "bets": 393,
   "moved": 2.0,
-  "mins": 678
+  "mins": 678,
+  "close": 21.5,
+  "clv": 0.0,
+  "units": 1.389,
+  "final": "Mercer 77 - New Mexico 92"
  },
  {
   "id": "rlm|401920892|spread|2430|RLM_80",
@@ -61212,8 +61244,12 @@
   "opener": 133.5,
   "grp": "mid-major",
   "limit": 139.0,
-  "status": "open",
-  "gap_open": -0.5
+  "status": "W",
+  "gap_open": -0.5,
+  "close": 142.5,
+  "clv": -3.0,
+  "units": 0.87,
+  "final": "Pacific 52 - New Mexico State 55"
  },
  {
   "id": "rlm|401921039|spread|2296",
@@ -61646,8 +61682,12 @@
   "opener": 162.5,
   "grp": "mid-major",
   "limit": 165.5,
-  "status": "open",
-  "gap_open": 2.3
+  "status": "L",
+  "gap_open": 2.3,
+  "close": 165.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Mercer 77 - New Mexico 92"
  },
  {
   "id": "401911949|total|over",
