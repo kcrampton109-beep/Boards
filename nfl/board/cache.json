@@ -12702,7 +12702,7 @@
    }
   },
   "291049": {
-   "ts": "2026-12-15T16:02:35.458323-05:00",
+   "ts": "2026-12-15T19:17:41.850409-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -12819,35 +12819,35 @@
    }
   },
   "291051": {
-   "ts": "2026-12-15T16:02:35.458323-05:00",
+   "ts": "2026-12-15T19:17:41.850409-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -175
+     "FD": -165
     },
     "justin jefferson": {
      "name": "Justin Jefferson",
-     "FD": -140
+     "FD": -145
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
-     "FD": 135
+     "FD": 140
     },
     "aaron jones": {
      "name": "Aaron Jones",
-     "FD": 160
+     "FD": 150
     },
     "tj hockenson": {
      "name": "T.J. Hockenson",
-     "FD": 170
+     "FD": 165
     },
     "jordan mason": {
      "name": "Jordan Mason",
-     "FD": 190
+     "FD": 180
     },
     "jordan addison": {
      "name": "Jordan Addison",
-     "FD": 230
+     "FD": 220
     },
     "jameson williams": {
      "name": "Jameson Williams",
@@ -12855,14 +12855,14 @@
     },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 310
-    },
-    "isaac teslaa": {
-     "name": "Isaac TeSlaa",
-     "FD": 600
+     "FD": 320
     },
     "cody white": {
      "name": "Cody White",
+     "FD": 650
+    },
+    "isaac teslaa": {
+     "name": "Isaac TeSlaa",
      "FD": 650
     },
     "minnesota defense": {
@@ -12871,7 +12871,7 @@
     },
     "detroit defense": {
      "name": "Detroit Defense",
-     "FD": 750
+     "FD": 800
     },
     "tai felton": {
      "name": "Tai Felton",
@@ -12885,12 +12885,12 @@
      "name": "Ben Yurosek",
      "FD": 1000
     },
-    "jared goff": {
-     "name": "Jared Goff",
-     "FD": 1500
-    },
     "kirk cousins": {
      "name": "Kirk Cousins",
+     "FD": 1400
+    },
+    "jared goff": {
+     "name": "Jared Goff",
      "FD": 1500
     },
     "brock wright": {
@@ -12905,12 +12905,12 @@
      "name": "DeeJay Dallas",
      "FD": 2200
     },
-    "deandre carter": {
-     "name": "DeAndre Carter",
-     "FD": 3000
-    },
     "jeshaun jones": {
      "name": "Jeshaun Jones",
+     "FD": 3500
+    },
+    "deandre carter": {
+     "name": "DeAndre Carter",
      "FD": 3500
     },
     "max bredeson": {
