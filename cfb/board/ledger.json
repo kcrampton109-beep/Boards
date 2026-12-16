@@ -22132,7 +22132,11 @@
   "model": -11.3,
   "grp": "FBS",
   "limit": -6.0,
-  "status": "open"
+  "status": "W",
+  "clv": -2.0,
+  "close": -3.5,
+  "units": 0.439,
+  "final": "Kennesaw State 23 - Tulsa 29"
  },
  {
   "id": "401874409|spread|home|m",
