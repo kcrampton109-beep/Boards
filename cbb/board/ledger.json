@@ -62392,5 +62392,31 @@
   "limit": 147.5,
   "status": "open",
   "gap_open": 4.3
+ },
+ {
+  "id": "401906812|spread|201",
+  "base": "401906812|spread|201",
+  "flagged": "2026-12-16T17:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401906812,
+  "matchup": "Jackson State @ Oklahoma",
+  "kickoff": "2026-12-17T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 201,
+  "pick": "Oklahoma -27.5",
+  "book": "DK",
+  "line": -27.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 3.0,
+  "model": 30.5,
+  "opener": -28.5,
+  "grp": "power 6",
+  "limit": -27.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
