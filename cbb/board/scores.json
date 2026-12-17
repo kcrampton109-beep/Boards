@@ -28,5 +28,55 @@
   "home_eid": 239,
   "close_spread": -24.0,
   "close_total": 166.0
+ },
+ "401920892": {
+  "away": "UNC Greensboro",
+  "home": "Seton Hall",
+  "away_pts": 61,
+  "home_pts": 76,
+  "away_eid": 2430,
+  "home_eid": 2550,
+  "close_spread": -20.5,
+  "close_total": 130.0
+ },
+ "401917943": {
+  "away": "East Texas A&M",
+  "home": "Central Arkansas",
+  "away_pts": 87,
+  "home_pts": 93,
+  "away_eid": 2837,
+  "home_eid": 2110,
+  "close_spread": -12.5,
+  "close_total": 143.5
+ },
+ "401928798": {
+  "away": "Sam Houston",
+  "home": "Omaha",
+  "away_pts": 71,
+  "home_pts": 67,
+  "away_eid": 2534,
+  "home_eid": 2437,
+  "close_spread": 7.5,
+  "close_total": 151.5
+ },
+ "401924900": {
+  "away": "Mercer",
+  "home": "New Mexico",
+  "away_pts": 77,
+  "home_pts": 92,
+  "away_eid": 2382,
+  "home_eid": 167,
+  "close_spread": -21.5,
+  "close_total": 165.5
+ },
+ "401918080": {
+  "away": "Clemson",
+  "home": "South Carolina",
+  "away_pts": 66,
+  "home_pts": 57,
+  "away_eid": 228,
+  "home_eid": 2579,
+  "close_spread": -4.0,
+  "close_total": 134.5
  }
 }
