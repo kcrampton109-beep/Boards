@@ -17234,5 +17234,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_IND_TEN:TD:td:00-0041125",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "IND",
+  "pid": "00-0041125",
+  "game_id": "2026_15_IND_TEN",
+  "week": 15,
+  "matchup": "IND @ TEN",
+  "kickoff": "Sun Dec 20, 1:00 PM ET",
+  "pick": "Seth McGowan anytime TD",
+  "line": null,
+  "odds": 550,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.062,
+  "note": "model 22% vs FD 15%",
+  "limit": null,
+  "model_line": 1.1,
+  "flagged": "2026-12-17T15:47:40.903686-05:00",
+  "kickoff_iso": "2026-12-20T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
