@@ -83,7 +83,6 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: bash ../tools/publish_site.sh nfl ../_site_nfl
       - name: Send weekly recap
-        run: |
-          bash "$GITHUB_WORKSPACE/tools/ntfy.sh" -H "Title: NFL weekly recap" -H "Tags: football" -H "Click: $BOARD_URL" \
-            -H "Actions: view, Workbook, ${BOARD_URL}NFL_weekly.xlsx" \
-            --data-binary @../report.txt
+        run: |   # if it fails, it goes out with the board's next alert (tools/alert.py)
+          python ../tools/alert.py --board "NFL board" --title "NFL weekly recap" --tags football \
+            --actions "view, Workbook, ${BOARD_URL}NFL_weekly.xlsx" ../report.txt

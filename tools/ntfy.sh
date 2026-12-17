@@ -7,8 +7,8 @@
 # 1:12 PM CBB alerts were lost this way, while the 10:01 and 10:42 ones arrived.
 # With the NTFY_TOKEN secret set (the owner's free ntfy.sh account), the alert counts against that account only.
 # A refused token falls back to an anonymous send, so a bad or expired token never loses an alert outright.
-# Every send is retried for about 2 minutes: plays are marked as announced before the send, so a failed one is never sent again
-# (Dec 13 2026, 2:42 PM: a CBB alert was lost to one HTTP error, with no account token set).
+# Every send is retried for about 2 minutes (Dec 13 2026, 2:42 PM: a CBB alert was lost to one HTTP error). Board alerts go
+# through tools/alert.py, which keeps one that still fails and sends it with the board's next notification.
 set -uo pipefail
 url="https://ntfy.sh/${NTFY_TOPIC:?NTFY_TOPIC is not set}"
 send() {   # send <tries> <curl args>: wait 10, 20, 30, 40 s between tries

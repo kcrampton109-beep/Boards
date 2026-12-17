@@ -89,7 +89,6 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: bash ../tools/publish_site.sh cfb ../_site_cfb
       - name: Send weekly report
-        run: |
-          bash "$GITHUB_WORKSPACE/tools/ntfy.sh" -H "Title: CFB weekly report" -H "Tags: football" -H "Click: $BOARD_URL" \
-            -H "Actions: view, Workbook, ${BOARD_URL}CFB_Model_2026.xlsx" \
-            --data-binary @../report.txt
+        run: |   # if it fails, it goes out with the board's next alert (tools/alert.py)
+          python ../tools/alert.py --board "CFB board" --title "CFB weekly report" --tags football \
+            --actions "view, Workbook, ${BOARD_URL}CFB_Model_2026.xlsx" ../report.txt

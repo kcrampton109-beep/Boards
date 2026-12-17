@@ -13,7 +13,9 @@ matter more than win-loss; judge changes by CLV first. Ask the owner before chan
 - Alerts: ntfy topic `boards-pk9lpcuxti4v` (owner's phone), sent by `tools/ntfy.sh` from every workflow. With the
   `NTFY_TOKEN` secret (owner's free ntfy.sh account) set, alerts count against that account. Without it they come from GitHub's
   shared runner IPs, where ntfy.sh sometimes stops phone pushes for 10 minutes: the alert is stored but never pushed
-  (Dec 9: 2 of 4 CBB alerts lost). A refused token falls back to an anonymous send. Strategy doc (Claude Docs):
+  (Dec 9: 2 of 4 CBB alerts lost). A refused token falls back to an anonymous send. Board alerts go through `tools/alert.py` (Dec 17,
+  owner's request): a send that still fails after retries is committed to `<board>/board/unsent.json` and goes out with that board's
+  next run as "MISSED EARLIER", with any new plays. Strategy doc (Claude Docs):
   "College Football and NFL Models: What We Tested and What Works" https://claude.ai/code/artifact/e92915ad-1ea5-45e1-9337-adadb2a3c904
 
 | Workflow | When (cron is UTC) | What |

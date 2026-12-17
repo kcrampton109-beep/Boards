@@ -143,7 +143,8 @@ jobs:
           cat ../sync.json
           python -c "import json;print(json.load(open('../sync.json'))['notify_text'])" > ../notify.txt
           python -c "import json;print(json.load(open('../sync.json'))['notify_title'])" > ../notify_title.txt
-      - name: Save ledger and first-seen lines
+      - id: commit
+        name: Save ledger and first-seen lines
         if: steps.plan.outputs.engine == 'true'
         run: |
           git config user.name "github-actions[bot]"
@@ -173,13 +174,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: bash ../tools/publish_site.sh cbb ../_site_cbb
-      - name: Phone alert (new RLM plays)
-        if: steps.plan.outputs.engine == 'true'
-        run: |
-          if [ -s ../notify.txt ] && [ -n "$(tr -d '[:space:]' < ../notify.txt)" ]; then
-            title=$(cat ../notify_title.txt)
-            bash "$GITHUB_WORKSPACE/tools/ntfy.sh" -H "Title: $title" -H "Tags: basketball" -H "Priority: high" -H "Click: $BOARD_URL" --data-binary @../notify.txt
-            echo "sent: $(cat ../notify.txt)"
-          else
-            echo "nothing new"
-          fi
+      - name: Phone alert (new RLM plays)   # a failed alert is kept and goes out with the next one (tools/alert.py)
+        if: ${{ !cancelled() && steps.commit.outcome == 'success' && steps.plan.outputs.engine == 'true' }}
+        run: python ../tools/alert.py --board "CBB board" --title "$(cat ../notify_title.txt)" --tags basketball --priority high ../notify.txt
