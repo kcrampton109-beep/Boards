@@ -12984,14 +12984,14 @@
    }
   },
   "291043": {
-   "ts": "2026-12-17T07:17:44.068872-05:00",
+   "ts": "2026-12-17T10:47:42.516225-05:00",
    "odds": {
-    "bijan robinson": {
-     "name": "Bijan Robinson",
-     "FD": -155
-    },
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
+     "FD": -150
+    },
+    "bijan robinson": {
+     "name": "Bijan Robinson",
      "FD": -150
     },
     "stefon diggs": {
@@ -13012,7 +13012,7 @@
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
-     "FD": 300
+     "FD": 290
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
@@ -13028,7 +13028,7 @@
     },
     "austin ekeler": {
      "name": "Austin Ekeler",
-     "FD": 490
+     "FD": 500
     },
     "atlanta defense": {
      "name": "Atlanta Defense",
@@ -13070,13 +13070,13 @@
      "name": "Nick Muse",
      "FD": 1800
     },
+    "khalil herbert": {
+     "name": "Khalil Herbert",
+     "FD": 1800
+    },
     "austin hooper": {
      "name": "Austin Hooper",
      "FD": 1800
-    },
-    "khalil herbert": {
-     "name": "Khalil Herbert",
-     "FD": 1900
     },
     "colson yankoff": {
      "name": "Colson Yankoff",
