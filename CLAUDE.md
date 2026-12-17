@@ -205,6 +205,8 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
    `::error` annotations).
 4. Each board has its own concurrency group (`cfb`, `nfl`, `workbooks`). Never share one group across boards:
    GitHub cancels a pending run when another queues in the same group.
+   Board and weekly runs check out `ref: main` (Dec 17), so a run that waited in its group starts from the newest saved copy
+   (before, it started from the commit it was queued on and its ledger save was refused).
 5. `tools/publish_site.sh` must keep other boards' folders (it archives the whole `site` tree and pushes with a lease).
 
 ## Weekly check-in

@@ -55,6 +55,8 @@ jobs:
         working-directory: cbb
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # newest copy, not the one from when the run was queued: it may have waited behind another run's save
       - id: plan
         name: Plan this run (Eastern time rules)
         run: |

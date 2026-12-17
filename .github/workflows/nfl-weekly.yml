@@ -43,6 +43,8 @@ jobs:
         working-directory: nfl
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # newest copy, not the one from when the run was queued: it may have waited behind another run's save
       - uses: ./.github/actions/nfl-setup
       - name: Weekly refresh, recap and workbook
         run: |
