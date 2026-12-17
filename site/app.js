@@ -1,6 +1,6 @@
 /* The site: opening page, then one app for all three boards. site/boards/<board>.js turns each board's published data into
    bets / rows / research pages; this file only draws them. Address: #<all|nfl|cfb|cbb>/<picks|record|mine|lab>[/<page>[/<type>]]
-   (pages: Research's, and mine/past = log a past bet).
+   (pages: Research's, mine/past = log a past bet, record/mine = Record with the owner's own bets).
    Alerts and old links (/cfb/, /nfl/, /cbb/#rlm) land on that sport's picks and skip the opening page. */
 (function () {
   const KEYS = ["nfl", "cfb", "cbb"], B = window.BOARDS, UNIT = 10;
@@ -210,6 +210,7 @@
   // ---------------------------------------------------------------- settled plays, periods, calendar, weeks (Record and Research)
   const label = r => minus(String(r.label || "").replace(" (tracked)", ""));
   function resultRow(r, sp, dated) {
+    if (r.bet) return mineRow(r.bet, sp);
     const m = r.units == null ? null : r.units * UNIT, done = GRADED.has(r.status);
     return fold("r:" + r.board + r.id + r.tier, "row", `<span class="t">${esc(minus(r.pick))}</span><span class="v ${done ? cls(m) : "muted"}">${done ? word[r.status] + (r.status === "P" ? "" : " " + usd(m)) : "Open"}</span>
         <small>${sport(sp, r.board)}${esc(r.matchup)}</small><small>${dated ? md(r.date) : esc(label(r))}</small>`,
@@ -225,10 +226,10 @@
 
   const tue = d => { const t = new Date(d + "T12:00:00Z"); return shift(d, -((t.getUTCDay() + 5) % 7)); };   // on All, weeks start Tuesday like the NFL's
   const weekOf = sp => sp === "all" ? r => tue(r.date) : r => r.week;
-  function periods(rows, sp) {
+  function periods(rows, sp, d = 0) {
     const t = today(), f = weekOf(sp), wk = sp === "all" ? tue(t) : (data[sp].S.week || 1), prev = sp === "all" ? shift(wk, -7) : wk - 1, of = g => stats(rows.filter(g));
-    return `<div class="tbl4">${line4("Today", of(r => r.date === t))}${line4("This week", of(r => f(r) === wk), sp === "all" ? `since ${md(wk)}` : `week ${wk}`)}${line4("Last week", of(r => f(r) === prev))}${
-      line4(dayName(t, { month: "long" }), of(r => r.date.slice(0, 7) === t.slice(0, 7)))}${line4("Season", stats(rows))}</div>`;
+    return `<div class="tbl4">${line4("Today", of(r => r.date === t), "", "", d)}${line4("This week", of(r => f(r) === wk), sp === "all" ? `since ${md(wk)}` : `week ${wk}`, "", d)}${line4("Last week", of(r => f(r) === prev), "", "", d)}${
+      line4(dayName(t, { month: "long" }), of(r => r.date.slice(0, 7) === t.slice(0, 7)), "", "", d)}${line4("Season", stats(rows), "", "", d)}</div>`;
   }
   function calendar(rows, sp) {
     const month = ui.month || today().slice(0, 7), first = month + "-01", lead = new Date(first + "T12:00:00Z").getUTCDay(), days = [], by = {};
@@ -248,25 +249,44 @@
     const key = ui.pick.slice(1), f = weekOf(sp), rs = rows.filter(r => kind === "d" ? r.date === key : String(f(r)) === key).sort(newest), s = stats(rs);
     return `<div class="picked" id="picked"><h3>${kind === "d" ? dayName(key, { weekday: "long", month: "short", day: "numeric" }) : sp === "all" ? `Week of ${md(key)}` : `Week ${key}`}: ${rec(s)}, ${usd(s.usd)}</h3>${rs.map(r => resultRow(r, sp)).join("")}<button class="link" type="button" data-pick="${ui.pick}">Close</button></div>`;
   }
-  function weeks(rows, sp) {
+  function weeks(rows, sp, d = 0) {
     const f = weekOf(sp), ks = [...new Set(rows.map(f))].filter(x => x != null && x !== "").sort((a, b) => sp === "all" ? b.localeCompare(a) : b - a);
     return `<div class="tbl4">${ks.map(k => { const rs = rows.filter(r => f(r) === k), ds = rs.map(r => r.date).sort();
-      return line4(sp === "all" ? `${md(k)} to ${md(shift(k, 6))}` : `Week ${k}`, stats(rs), sp === "all" ? "" : `${md(ds[0])} to ${md(ds[ds.length - 1])}`, `data-pick="w${k}" aria-pressed="${ui.pick === "w" + k}"`)
+      return line4(sp === "all" ? `${md(k)} to ${md(shift(k, 6))}` : `Week ${k}`, stats(rs), sp === "all" ? "" : `${md(ds[0])} to ${md(ds[ds.length - 1])}`, `data-pick="w${k}" aria-pressed="${ui.pick === "w" + k}"`, d)
         + (ui.pick === "w" + k ? picked("w", rows, sp) : ""); }).join("")}</div>`;
   }
   const clvLine = s => s.n ? `<p class="foot top">Return ${sgn(100 * s.roi)}%.${s.clv == null ? "" : ` Beat the closing line ${pct(s.beat)} of the time, average ${sgn(s.clv)} pts.`}</p>` : "";
 
-  // ---------------------------------------------------------------- Record (money plays only)
-  function recordView(sp) {
-    const rows = graded(money(sp)), types = {}; rows.forEach(r => (types[r.board + "|" + r.label] = types[r.board + "|" + r.label] || []).push(r));
+  // ---------------------------------------------------------------- Record (money plays only; #<sport>/record/mine: the owner's own bets, same page)
+  // each own bet as a row, with the play type and week of the pick it was logged on
+  function ownRows(sp) {
+    return on(sp).flatMap(k => {
+      const by = {}, bets = {}, weekOn = {};   // weekOn: for a bet that isn't on a board pick, the week of that day's picks
+      data[k].results.rows.forEach(r => { by[r.id] = r; if (r.week != null) weekOn[r.date] = r.week; });
+      data[k].myBets.forEach(b => { bets["mine-" + b.id] = b; });
+      return data[k].mine.map(r => {
+        const b = bets[r.id], p = by[b.play] || by[String(b.play).replace(/^look:/, "")];
+        return { ...r, week: r.week ?? (p ? p.week : weekOn[r.date] ?? null), bet: { ...b, k, g: MyBets.grade(b, data[k].S.scores || {}) },
+                 label: b.market === "teaser" ? "2-team teaser" : p ? p.label : b.tier === "LOOKAHEAD" ? "Look-ahead" : "Other bet" };
+      });
+    });
+  }
+  function recordView(sp, own) {
+    return `<div class="chips who" role="group" aria-label="Whose record">${[["", "All picks"], ["/mine", "My bets"]].map(([p, l]) =>
+      `<button type="button" data-go="${sp}/record${p}" aria-pressed="${own === !!p}">${l}</button>`).join("")}</div>${recordBody(sp, own)}`;
+  }
+  function recordBody(sp, own) {
+    const cents = own ? 2 : 0, rows = graded(own ? ownRows(sp) : money(sp)), types = {}; rows.forEach(r => (types[r.board + "|" + r.label] = types[r.board + "|" + r.label] || []).push(r));
     if (ui.tier && !types[ui.tier]) ui.tier = null;
-    if (!rows.length) return head("$0", "Nothing settled yet", []);
+    if (!rows.length) return head("$0", own ? `No settled ${sp === "all" ? "" : B[sp].short + " "}bets yet` : "Nothing settled yet", [])
+      + (own ? `<div class="acts late"><button class="btn soft" type="button" data-go="${sp}/mine/past">Log a past bet</button></div>` : "");
     const use = ui.tier ? types[ui.tier] : rows, s = stats(use), name = k => { const [b, l] = k.split("|"); return esc((sp === "all" && !l.startsWith(B[b].short) && !(b === "cfb" && l.startsWith("FCS")) ? B[b].short + " " : "") + minus(l)); };
-    return cols(head(usd(s.usd, 0), ui.tier ? `${rec(s)} on ${name(ui.tier)} plays. <button class="link" type="button" data-tier="">Show all</button>` : `${rec(s)} this season at $${UNIT} a unit`, series(use))
+    return cols(head(usd(s.usd, cents), ui.tier ? `${rec(s)} on ${own ? "your " : ""}${name(ui.tier)} ${own ? "bets" : "plays"}. <button class="link" type="button" data-tier="">Show all</button>`
+        : own ? `${rec(s)} on your own ${sp === "all" ? "" : B[sp].short + " "}bets` : `${rec(s)} this season at $${UNIT} a unit`, series(use))
       + clvLine(s) + `<h2>Latest results</h2>${list("rec", use.slice().sort(newest), sp)}`,
-      calendar(use, sp) + `<h2>So far</h2>${periods(use, sp)}`
-      + `<h2>By play type</h2><div class="tbl4">${Object.entries(types).sort((a, b) => b[1].length - a[1].length).map(([k, rs]) => line4(name(k), stats(rs), "", `data-tier="${esc(k)}" aria-pressed="${ui.tier === k}"`)).join("")}</div>`
-      + `<div class="folds">${fold(sp + ":weeks", "fold", "Week by week", weeks(use, sp))}</div>`);
+      calendar(use, sp) + `<h2>So far</h2>${periods(use, sp, cents)}`
+      + `<h2>By play type</h2><div class="tbl4">${Object.entries(types).sort((a, b) => b[1].length - a[1].length).map(([k, rs]) => line4(name(k), stats(rs), "", `data-tier="${esc(k)}" aria-pressed="${ui.tier === k}"`, cents)).join("")}</div>`
+      + `<div class="folds">${fold(sp + ":weeks", "fold", "Week by week", weeks(use, sp, cents))}</div>`);
   }
 
   // ---------------------------------------------------------------- My bets (the owner's own bets, graded at their line and odds)
@@ -391,7 +411,7 @@
     let h = location.hash.slice(1).split("/");
     if (KEYS.includes(h[0]) && h[1] && old(h[0])[h[1]]) h = [h[0], ...old(h[0])[h[1]].split("/")];
     const sp = KEYS.includes(h[0]) ? h[0] : "all", tab = TABS.some(t => t[0] === h[1]) ? h[1] : "picks";
-    return { sp, tab, page: tab === "mine" && h[2] === "past" ? "past" : sp !== "all" && tab === "lab" && ORDER[sp].includes(h[2]) ? h[2] : null, arg: h[3] || null };
+    return { sp, tab, page: tab === "mine" && h[2] === "past" ? "past" : tab === "record" && h[2] === "mine" ? "mine" : sp !== "all" && tab === "lab" && ORDER[sp].includes(h[2]) ? h[2] : null, arg: h[3] || null };
   }
   const hash = a => `#${a.sp}/${a.tab}${a.page ? "/" + a.page : ""}${a.arg ? "/" + a.arg : ""}`;
   function draw(keep) {
@@ -401,7 +421,7 @@
     if (was && document.querySelector(was)) document.querySelector(was).focus({ preventScroll: true });
     if (!ready(sp)) { v.innerHTML = '<div class="head"><p class="num muted">$…</p><p>Loading this season</p></div>'; return; }
     chartPts = [];
-    v.innerHTML = notices(sp) + (page === "past" ? pastView(sp) : page ? pageView(sp, page, arg) : tab === "picks" ? picksView(sp) : tab === "record" ? recordView(sp) : tab === "mine" ? mineView(sp) : labView(sp));
+    v.innerHTML = notices(sp) + (page === "past" ? pastView(sp) : tab === "record" ? recordView(sp, page === "mine") : page ? pageView(sp, page, arg) : tab === "picks" ? picksView(sp) : tab === "mine" ? mineView(sp) : labView(sp));
     if (page && tab === "lab") compact(v);
     chart(chartPts);
     if (keep) scrollTo({ top: y, behavior: "instant" });
@@ -425,7 +445,7 @@
     const go = e.target.closest(".cover-go"); if (go) { e.preventDefault(); toApp("smooth"); return; }
     const b = e.target.closest("[data-sp],[data-tab],[data-more],[data-pick],[data-month],[data-tier],[data-day],[data-scope],[data-past],[data-type],[data-log],[data-go]"); if (!b) return;
     const d = b.dataset;
-    if (d.sp || d.tab) { const h = hash({ sp: d.sp || at.sp, tab: d.tab || at.tab, page: d.sp && at.page === "past" ? "past" : null }); if (location.hash === h) toApp("smooth"); else location.hash = h; return; }
+    if (d.sp || d.tab) { const h = hash({ sp: d.sp || at.sp, tab: d.tab || at.tab, page: d.sp && at.tab !== "lab" ? at.page : null }); if (location.hash === h) toApp("smooth"); else location.hash = h; return; }
     if (d.go) { location.hash = "#" + d.go; return; }
     if (d.type) { history.replaceState(null, "", hash({ ...at, arg: d.type })); at = read(); Object.assign(ui, { n: {}, pick: null }); draw(true); return; }
     if (d.more) ui.n[d.more] = +d.to;

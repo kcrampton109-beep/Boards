@@ -45,7 +45,7 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   (draws everything, all three sports) and `site/app.css` (one look, light + dark). `site/boards/<nfl|cfb|cbb>.js` turn a board's published JSON into
   open picks, result rows, the owner's bets and research pages (`build(S, reg)`); tier lists and notes, `BET`, `UNIT = 10` ($ per unit), "playable to",
   teaser pairing and RLM units live there. Tabs: Picks (open money plays; ones that stopped qualifying, look-ahead lines and flagged plays folded),
-  Record (money plays only: results, calendar, periods, play types, weeks), My bets, Research (paper records, every log, all games, ratings, TD sheet,
+  Record (money plays only: results, calendar, periods, play types, weeks; its My bets switch, `#<sport>/record/mine`, is the same page from the owner's logged bets), My bets, Research (paper records, every log, all games, ratings, TD sheet,
   injuries, how it works, workbooks). Paper and research plays belong in Research only (owner: keep them, but out of the way).
   Addresses: `#<all|nfl|cfb|cbb>/<picks|record|mine|lab>[/<page>[/<type>]]`. `cfb/board/index.html`, `nfl/page/index.html` and `cbb/board/index.html` only
   forward `/cfb/`, `/nfl/`, `/cbb/#rlm` and the old tab names there, because phone alerts link to them: keep them. `publish_site.sh` sends
