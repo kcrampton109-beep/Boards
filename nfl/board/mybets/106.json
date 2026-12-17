@@ -1,0 +1,23 @@
+{
+ "id": 106,
+ "issue": "https://github.com/kcrampton109-beep/Boards/issues/106",
+ "board": "NFL",
+ "pick": "DET +4.5",
+ "odds": -116,
+ "book": "FanDuel",
+ "amount": 10.0,
+ "notes": "",
+ "matchup": "DET @ MIN",
+ "kickoff": "2026-12-20T20:20:00-05:00",
+ "play": "2026_15_DET_MIN:STRONG:spread:away",
+ "logged": "2026-12-17T17:31:02Z",
+ "updated": "2026-12-17T17:31:13+00:00",
+ "tier": "STRONG",
+ "game_id": "2026_15_DET_MIN",
+ "board_line": 4.5,
+ "board_odds": -116,
+ "board_book": "DK",
+ "market": "spread",
+ "side": "away",
+ "line": 4.5
+}
