@@ -61396,8 +61396,12 @@
   "opener": -31.5,
   "grp": "power 6",
   "limit": -31.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "W",
+  "gap_open": 2.9,
+  "close": -31.5,
+  "clv": 1.0,
+  "units": 0.901,
+  "final": "Morehead State 41 - Tennessee 82"
  },
  {
   "id": "401924708|spread|171",
@@ -61572,8 +61576,12 @@
   "opener": -14.5,
   "grp": "power 6",
   "limit": -16.5,
-  "status": "open",
-  "gap_open": 6.1
+  "status": "L",
+  "gap_open": 6.1,
+  "close": -14.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Mercyhurst 67 - Northwestern 75"
  },
  {
   "id": "401916310|spread|135",
