@@ -41,21 +41,24 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
 5 AM Sunday; the engine also fetches next week once no games are left to play (Saturday night).
 
 ## Board rules worth knowing
-- **Bets tab** (both pages) is drawn by the shared `site/bets.js` + `site/bets.css` (published at the site root, loaded as
-  `../bets.js`) so both boards look identical; each page only normalises its data and calls `Bets.render`. Money tiers:
-  CFB FCS, FCS_UNDER, FCS_ML, WEATHER; NFL STRONG, WEATHER + 2-team teasers (legs paired in logging order, different games).
-  CFB STRONG plays logged before `STRONG_PAPER_FROM` (page script; same cutoff in the check-in's week_rows.py) stay money plays
-  in Bets/Results (they were alerted and bet); later ones are paper. An FCS_ML card's playable-to is the shortest price (never
+- **The site is one page** (redesign Dec 17 2026, owner picked the "Profit line" design): `site/index.html` (opening page + app), `site/app.js`
+  (draws everything, all three sports) and `site/app.css` (one look, light + dark). `site/boards/<nfl|cfb|cbb>.js` turn a board's published JSON into
+  open picks, result rows, the owner's bets and research pages (`build(S, reg)`); tier lists and notes, `BET`, `UNIT = 10` ($ per unit), "playable to",
+  teaser pairing and RLM units live there. Tabs: Picks (open money plays; ones that stopped qualifying, look-ahead lines and flagged plays folded),
+  Record (money plays only: results, calendar, periods, play types, weeks), My bets, Research (paper records, every log, all games, ratings, TD sheet,
+  injuries, how it works, workbooks). Paper and research plays belong in Research only (owner: keep them, but out of the way).
+  Addresses: `#<all|nfl|cfb|cbb>/<picks|record|mine|lab>[/<page>[/<type>]]`. `cfb/board/index.html`, `nfl/page/index.html` and `cbb/board/index.html` only
+  forward `/cfb/`, `/nfl/`, `/cbb/#rlm` and the old tab names there, because phone alerts link to them: keep them. `publish_site.sh` sends
+  all three with every publish and stamps `?v=__V__`.
+- **Money tiers**: CFB FCS, FCS_UNDER, FCS_ML, WEATHER; NFL STRONG, WEATHER + 2-team teasers (legs paired in logging order, different games); CBB RLM spreads.
+  CFB STRONG plays logged before `STRONG_PAPER_FROM` (`site/boards/cfb.js`; same cutoff in the check-in's week_rows.py) stay money plays
+  in the record (they were alerted and bet); later ones are paper. An FCS_ML card's playable-to is the shortest price (never
   below +100) that still has 6%+ expected value (ledger `limit`, American odds); moneylines have no CLV and can't be flagged.
-  Change the `BET` list at the top of each page's script if the owner changes what they bet; `UNIT = 10` is $ per unit.
+  Change the `BET` list at the top of `site/boards/<board>.js` if the owner changes what they bet.
   Every bet shows a playable-to number (ledger `limit`, stored since Oct 13; older entries rebuild it from the logged model).
-- **Today + Results tabs** (both pages): shared `site/track.js` + `site/track.css`. Each page builds `trackRows` from the
-  full ledger (`ledger.json`, published next to `state.json` by `sync_prep.py` / `weekly.py`; state.json only carries recent
-  entries) placed on the game's Eastern date (CFB `kickoff`, NFL `kickoff_iso`; NFL teaser legs are paired into 2-team
-  teaser rows exactly like the engine's record). Results = tier chips, period tiles, month calendar (green/red by units,
-  signed value always printed), by-week table; tap a day/week for its plays. Prefix shared class names (`b-`, `t-`,
-  `trk-`): the pages' own `.rec`, `.empty`, `.tag` rules leak into generic names.
-- **My Bets** (owner's real bets): "Log bet" on Bets/Today cards opens an in-board panel (`site/logbet.js` + `logbet.css`):
+- **Record data**: `ledger.json` (full history, published next to `state.json` by `sync_prep.py` / `weekly.py`; state.json only carries recent entries), each play
+  on its game's Eastern date (CFB `kickoff`, NFL `kickoff_iso`; NFL teaser legs are paired into 2-team teaser rows exactly like the engine's record).
+- **My Bets** (owner's real bets): "Log bet" on a pick or result opens an in-board panel (`site/logbet.js` + `logbet.css`):
   dropdowns for bet side, line, odds, book, amount (each with "Other…"), saved by creating a GitHub issue through the API
   with the owner's fine-grained token (this repo, Issues read/write) kept in the phone's localStorage (never in the repo).
   The issue body uses the issue-form layout (`.github/ISSUE_TEMPLATE/bet.yml`, still usable by hand). `.github/workflows/mybets.yml`
@@ -63,15 +66,14 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   linked to the ledger entry by `play` id, `game:<id>` when the side differs from the board play), replies, closes the issue and
   republishes `mybets.json`. Edit = PATCH the issue, Remove = a `remove` comment. Saved bets show at once as "pending"
   (localStorage) until `mybets.json` has them. Engines write `board/scores.json` (finals + closing lines); `site/mybets.js`
-  grades at the owner's line/odds. Results has a "My bets" chip. Never prefill the GitHub form through the URL: it turns "+" into a space.
+  grades at the owner's line/odds. Never prefill the GitHub form through the URL: it turns "+" into a space.
 - **Wind unders** (both boards): forecast 18+ mph within 24 h of kickoff (owner's call, Oct 19; was 15+ mph up to 2-4 days
   out). CFB logs 15+ mph or 24-48 h as near-miss RESEARCH. CFB rain unders (Dec 1): forecast rain 6+ mm (~0.25 in) from kickoff
   to +3 h (`rain_under_mm`, within 48 h) logs a RESEARCH under at 0.5u, play id suffix `rain` (observed rain went 61% vs close).
-- Pages hide inactive tab panels with `hidden`; keep the `[hidden] { display: none !important }` rule (panel CSS beats it).
 - **NFL look-ahead**: books post the following week's lines ~10 days early (DK right after Monday night, FD Tuesday
   afternoon); they move a lot and often aren't on the owner's apps. A next-week game counts only once 3/4 of this week's
   games have started (Sunday evening) AND 2+ of DK/FD/MGM agree within 1.5 pts. Before that its plays show labelled
-  "Look-ahead" but are never logged, alerted or put on the Bets tab (open entries on such games are voided).
+  "Look-ahead" but are never logged, alerted or put with the open picks (open entries on such games are voided).
 - **NFL strong spreads: early prices only** (owner's call, Nov 4; the owner bets only Strong): a next-week strong play logs
   and alerts as soon as 2+ of DK/FD/MGM agree within 1.5 pts (no wait for Sunday evening; open strong entries are
   never voided by the look-ahead rule), and a gap counts as strong only at an early-week price (`is_early`: Mon/Tue ET
@@ -85,10 +87,10 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   automated requests with Access Denied (bot protection): don't try to get around it. A TD value play also needs the
   model's chance <= 1.75x the book's (`td_max_ratio`): bigger gaps were role changes the usage shares missed.
 - **Logging bets on look-ahead plays** (Oct 28, owner's request): look-ahead cards stay display-only (never logged or
-  alerted), but each spread/total look-ahead card on the NFL Plays tab has a "Log bet" button. The bet is saved with
+  alerted), but each spread/total look-ahead card (Research > Open model plays, and Picks for money tiers) has a "Log bet" button. The bet is saved with
   play `look:<play id>` (`tools/log_bet.py` → tier LOOKAHEAD, "Look-ahead" on My Bets), tied to the game and graded
   from scores.json; `mineOf` also matches `look:<id>`, so the later regular play shows "You bet".
-- **Not available flag** (owner's request, Nov 17): open Bets cards on both boards have a "Not available" button for a logged
+- **Not available flag** (owner's request, Nov 17): open picks (CFB, NFL) have a "Not available" button for a logged
   play that none of the owner's books offers (`site/logbet.js` panel, same phone token as Log bet; not on "No longer plays" cards:
   a line that moved after logging was available, just missed). It opens a "Flag" issue; `.github/workflows/flags.yml` runs
   `tools/flag_play.py`, which checks FanDuel's own site (public JSON, `customPageId` nfl / ncaaf) and the board's feed (published
@@ -123,7 +125,7 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   CLV +1.83, beat close 71%); unit stays $10, sizes unchanged (1u, 1.5u at 4+, 2u at 6+). `tools/checkin.py` scorecards track
   NFL Strong and CFB FCS unders; raise graduation as the owner's decision, never change stakes.
 - **CBB board** (built Oct 28 2026, `/cbb/`): model plays paper, flat 1u, no alerts; RLM spreads alerted with units since Dec 9
-  (below), with Log bet + a My bets tab (no Bets tab). Model = blend of
+  (below), with Log bet + My bets. Model = blend of
   a results ridge and a market-ratings ridge (fit to earlier games' closing lines), `cbb/research/REPORT.md`. Tiers
   (`RULES`): spreads 3-4 / 4+, totals 5-6 / 6+, November games in their own tier; spread gaps 12+ not logged. ESPN
   supplies the game list, neutral flag and conferences (Action's conference labels are current, not historical).
@@ -132,7 +134,7 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   Season rollover (July): the hist cache key is per season, so the first run re-runs `cbb/bootstrap.py` (adds last season).
   ESPN can swap home/away after a game is listed (neutral sites): spreads are graded by the backed team (`team_eid`, inferred
   from the pick for entries before Nov 4) and every settled play is re-graded each run; first-seen spreads are reoriented.
-  Past days are re-fetched until `day_final` (`data/season/final_days.json`). `track.js` takes optional `scope` / `tier`.
+  Past days are re-fetched until `day_final` (`data/season/final_days.json`).
 - **CBB rules since Nov 4 2026** (owner's call, `cbb/research/EDGE.md`): blend margins x `margin_scale` (1.063, ridge
   shrinkage; `bootstrap.py` refits it into hist.json) and totals minus the model's average gap to opening totals over 7 days
   (`total_level`). November main tiers: NOV_FAV (favourite, spread gap 4+) and NOV_OVER (over, total gap 5+); everything
@@ -154,7 +156,7 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   because it holds Action's shares): Action's line history (`web/v2/markets/event/<id>/history`) lasts only ~3 days after a game,
   so past seasons give open / close / share at tip. Only heavy public (80-85%+, 1+ pt) spreads held up.
   Dec 9 (owner's call; owner judges RLM on the record at the price when it fired, not CLV):
-  - **RLM tab and alerts.** The RLM tab is the page's default and `#rlm` opens it. The workflow runs every 30 min all day.
+  - **RLM tab and alerts.** Open RLM plays are CBB's picks and `/cbb/#rlm` opens them (the ladder, backtest and recorder are under Research). The workflow runs every 30 min all day.
     `sync_prep.py` sends an ntfy alert for each new open RLM entry from `rlm_alert_from` (`board/notified.json`).
   - **Units by the ticket share when the signal fires** (`rlm_units`, from `rlm_ladder_from` Dec 9 10 AM ET): RLM 65-79% 0.5u
     (1u until Dec 9 PM: halved on the owner's "do what is recommended", as its backtest is break-even), RLM_80 80-89% 2u,
@@ -170,7 +172,7 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
     "CBB"; `tools/log_bet.py` knows `cbb` and stores the entry's `team_eid`.
   - **My bets tab.** The engine's `write_scores` writes `board/scores.json` for games with a logged bet only, with
     `home_eid` / `away_eid`. `site/mybets.js` grades a bet by its `team_eid` when the scores carry team ids, because ESPN
-    can swap home/away. `sync_prep.py` publishes `mybets.json`, and the RLM Results calendar has a "My bets" chip.
+    can swap home/away. `sync_prep.py` publishes `mybets.json`.
 
 ## Social post (faceless picks account, started Nov 4 2026)
 - Owner is building an audience for a possible paid early-alert tier next season: free game-day posts now, no selling yet.

@@ -21,10 +21,12 @@ for attempt in 1 2 3 4 5; do
   fi
   mkdir -p "$work/$board"
   cp -r "$src"/. "$work/$board/"
-  cp -r "$here/../site/." "$work/"   # landing page + shared files (bets.js, bets.css)
-  # pages load the shared files as ../x.js?v=__V__: stamp this publish so phones never mix a new page with old scripts
+  cp -r "$here/../site/." "$work/"   # the site itself: index.html, app.js, boards/*.js and the other shared files
+  # every board's address page goes out with every publish, so the shared files and the pages never disagree
+  for p in cfb/board nfl/page cbb/board; do mkdir -p "$work/${p%%/*}"; cp "$here/../$p/index.html" "$work/${p%%/*}/"; done
+  # pages load their files as x.js?v=__V__: stamp this publish so phones never mix a new page with old scripts
   stamp="$(date -u +%Y%m%d%H%M%S)"
-  for f in "$work"/*/index.html; do [ -f "$f" ] && sed -i "s/?v=__V__/?v=$stamp/g" "$f"; done
+  for f in "$work"/index.html "$work"/*/index.html; do [ -f "$f" ] && sed -i "s/?v=__V__/?v=$stamp/g" "$f"; done
   touch "$work/.nojekyll"
   if (
     cd "$work"
