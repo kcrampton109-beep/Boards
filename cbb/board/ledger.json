@@ -62654,5 +62654,31 @@
   "limit": 164.5,
   "status": "open",
   "gap_open": 2.1
+ },
+ {
+  "id": "401916294|spread|142",
+  "base": "401916294|spread|142",
+  "flagged": "2026-12-17T13:17-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401916294,
+  "matchup": "Missouri @ Indiana",
+  "kickoff": "2026-12-18T17:30:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 142,
+  "pick": "Missouri +10.5",
+  "book": "FD",
+  "line": 10.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.7,
+  "model": -6.8,
+  "opener": 10.5,
+  "grp": "power 6",
+  "limit": 10.0,
+  "status": "open",
+  "gap_open": 3.7
  }
 ]
