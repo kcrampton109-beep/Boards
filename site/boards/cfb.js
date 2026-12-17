@@ -159,7 +159,9 @@ function build(S, reg) {
     unit: UNIT,
     open: openBets,
     flagged: flaggedList,
-    emptyOpen: "No open bets. Openers for next week post late Saturday night to early Sunday morning; a phone alert goes out within about 30 minutes of a play appearing.",
+    emptyOpen: S.week < 5 && [11, 0].includes(new Date().getMonth())   // bowls and playoffs: the week count starts over
+      ? "CFB money picks are regular season only, except wind unders. One shows up if the forecast is 18+ mph within a day of kickoff. Other bowl plays are tracked on paper, under Research."
+      : "No open bets. Openers for next week post late Saturday night to early Sunday morning; a phone alert goes out within about 30 minutes of a play appearing.",
   };
 
   // result rows: every logged play on its game's Eastern date

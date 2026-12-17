@@ -260,7 +260,8 @@ def parse_live(games, ml, tmap):
             out.append(row)
     df = pd.DataFrame(out)
     # FBS-vs-FCS games appear in both division feeds
-    return df.drop_duplicates(["game_id", "book"]) if len(df) else df
+    # no games in the feed (Dec 6 2026, between championship weekend and the bowls): keep the columns the engine reads
+    return df.drop_duplicates(["game_id", "book"]) if len(df) else pd.DataFrame(columns=["game_id", "book", "status"])
 
 
 def forecast_weather(games):
