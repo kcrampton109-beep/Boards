@@ -61310,8 +61310,12 @@
   "opener": -6.5,
   "grp": "power 6",
   "limit": -8.0,
-  "status": "open",
-  "gap_open": 4.8
+  "status": "W",
+  "gap_open": 4.8,
+  "close": -9.5,
+  "clv": 2.0,
+  "units": 0.909,
+  "final": "UT Martin 67 - Penn State 85"
  },
  {
   "id": "401911950|spread|2653",
@@ -61362,8 +61366,12 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -21.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": -21.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Sacred Heart 79 - Georgetown 97"
  },
  {
   "id": "401906857|spread|2633",
@@ -61846,8 +61854,12 @@
   "opener": -23.5,
   "grp": "power 6",
   "limit": -22.0,
-  "status": "open",
-  "gap_open": 1.8
+  "status": "L",
+  "gap_open": 1.8,
+  "close": -21.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Saint Peter's 67 - Rutgers 85"
  },
  {
   "id": "rlm|401909723|spread|183",
@@ -62028,14 +62040,18 @@
   "opener": -9.5,
   "grp": "mid-major",
   "limit": -10.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 72,
   "bets": 1019,
   "moved": 1.0,
-  "mins": 287
+  "mins": 287,
+  "close": -10.0,
+  "clv": -0.5,
+  "units": 0.476,
+  "final": "Dartmouth 66 - Temple 81"
  },
  {
   "id": "rlm|401911055|spread|189",
