@@ -61414,8 +61414,12 @@
   "opener": -12.5,
   "grp": "mid-major",
   "limit": -12.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "L",
+  "gap_open": 3.4,
+  "close": -11.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Norfolk State 77 - Columbia 89"
  },
  {
   "id": "401911385|spread|2127",
@@ -61900,14 +61904,18 @@
   "opener": 12.5,
   "grp": "mid-major",
   "limit": 10.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 68,
   "bets": 742,
   "moved": 2.0,
-  "mins": 437
+  "mins": 437,
+  "close": 11.5,
+  "clv": -1.0,
+  "units": -0.5,
+  "final": "Norfolk State 77 - Columbia 89"
  },
  {
   "id": "rlm|401921145|spread|2344",
@@ -61990,8 +61998,12 @@
   "opener": -31.5,
   "grp": "power 6",
   "limit": -28.5,
-  "status": "open",
-  "gap_open": 0.4
+  "status": "L",
+  "gap_open": 0.4,
+  "close": -28.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "West Georgia 71 - Georgia 90"
  },
  {
   "id": "rlm|401920242|spread|218",
