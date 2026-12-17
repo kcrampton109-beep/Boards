@@ -61608,8 +61608,8 @@
   "limit": -30.0,
   "status": "L",
   "gap_open": 3.8,
-  "close": -11.5,
-  "clv": -18.0,
+  "close": -28.5,
+  "clv": -1.0,
   "units": -1.0,
   "final": "Texas Southern 55 - Minnesota 72"
  },
@@ -61786,8 +61786,12 @@
   "opener": 14.5,
   "grp": "mid-major",
   "limit": 16.0,
-  "status": "open",
-  "gap_open": 1.9
+  "status": "L",
+  "gap_open": 1.9,
+  "close": 16.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Utah Valley 53 - Boise State 87"
  },
  {
   "id": "401911385|total|under",
