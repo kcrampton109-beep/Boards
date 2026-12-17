@@ -17206,5 +17206,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_NYJ_ARI:STRONG:spread:home",
+  "tier": "STRONG",
+  "market": "spread",
+  "side": "home",
+  "team": "ARI",
+  "pid": null,
+  "game_id": "2026_15_NYJ_ARI",
+  "week": 15,
+  "matchup": "NYJ @ ARI",
+  "kickoff": "Sun Dec 20, 4:05 PM ET",
+  "pick": "ARI +5",
+  "line": 5,
+  "odds": -108,
+  "book": "MGM",
+  "stake": 1.0,
+  "edge": 3.3,
+  "note": null,
+  "limit": 4.5,
+  "model_line": 1.7,
+  "flagged": "2026-12-17T00:47:42.977375-05:00",
+  "kickoff_iso": "2026-12-20T16:05:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]

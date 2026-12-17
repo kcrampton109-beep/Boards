@@ -12992,11 +12992,11 @@
    }
   },
   "291043": {
-   "ts": "2026-12-16T21:47:40.425839-05:00",
+   "ts": "2026-12-17T00:47:42.977375-05:00",
    "odds": {
     "bijan robinson": {
      "name": "Bijan Robinson",
-     "FD": -160
+     "FD": -155
     },
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -13004,7 +13004,7 @@
     },
     "stefon diggs": {
      "name": "Stefon Diggs",
-     "FD": 175
+     "FD": 170
     },
     "drake london": {
      "name": "Drake London",
@@ -13024,15 +13024,15 @@
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
-     "FD": 380
+     "FD": 340
     },
     "van jefferson": {
      "name": "Van Jefferson",
-     "FD": 410
+     "FD": 390
     },
     "treylon burks": {
      "name": "Treylon Burks",
-     "FD": 410
+     "FD": 390
     },
     "austin ekeler": {
      "name": "Austin Ekeler",
@@ -13042,10 +13042,6 @@
      "name": "Atlanta Defense",
      "FD": 650
     },
-    "jahan dotson": {
-     "name": "Jahan Dotson",
-     "FD": 700
-    },
     "zachariah branch": {
      "name": "Zachariah Branch",
      "FD": 700
@@ -13054,13 +13050,17 @@
      "name": "Rachaad White",
      "FD": 700
     },
+    "jahan dotson": {
+     "name": "Jahan Dotson",
+     "FD": 750
+    },
     "washington defense": {
      "name": "Washington Defense",
      "FD": 850
     },
     "charlie woerner": {
      "name": "Charlie Woerner",
-     "FD": 1000
+     "FD": 1100
     },
     "ben sinnott": {
      "name": "Ben Sinnott",
@@ -13068,19 +13068,19 @@
     },
     "olamide zaccheaus": {
      "name": "Olamide Zaccheaus",
-     "FD": 1400
-    },
-    "nick muse": {
-     "name": "Nick Muse",
-     "FD": 1500
-    },
-    "austin hooper": {
-     "name": "Austin Hooper",
-     "FD": 1500
+     "FD": 1600
     },
     "andy dalton": {
      "name": "Andy Dalton",
-     "FD": 1700
+     "FD": 1600
+    },
+    "nick muse": {
+     "name": "Nick Muse",
+     "FD": 1800
+    },
+    "austin hooper": {
+     "name": "Austin Hooper",
+     "FD": 1800
     },
     "khalil herbert": {
      "name": "Khalil Herbert",
@@ -13096,15 +13096,15 @@
     },
     "chris blair": {
      "name": "Chris Blair",
-     "FD": 2700
+     "FD": 2500
     },
     "beaux collins": {
      "name": "Beaux Collins",
-     "FD": 2700
+     "FD": 2500
     },
     "robert henry": {
      "name": "Robert Henry",
-     "FD": 3000
+     "FD": 2700
     }
    }
   },
