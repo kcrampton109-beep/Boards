@@ -62810,5 +62810,31 @@
   "limit": -14.0,
   "status": "open",
   "gap_open": 3.7
+ },
+ {
+  "id": "401916294|total|over",
+  "base": "401916294|total|over",
+  "flagged": "2026-12-17T16:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401916294,
+  "matchup": "Missouri @ Indiana",
+  "kickoff": "2026-12-18T17:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 147.5",
+  "book": "DK",
+  "line": 147.5,
+  "odds": -114.0,
+  "stake": 1.0,
+  "edge": 5.3,
+  "model": 152.8,
+  "opener": 150.5,
+  "grp": "power 6",
+  "limit": 147.5,
+  "status": "open",
+  "gap_open": 2.3
  }
 ]
