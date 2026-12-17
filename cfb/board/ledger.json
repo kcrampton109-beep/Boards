@@ -22468,5 +22468,28 @@
   "grp": "FBS",
   "limit": 7.0,
   "status": "open"
+ },
+ {
+  "id": "401874410|spread|away|m",
+  "base": "401874410|spread|away|m",
+  "flagged": "2026-12-17T14:37-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874410,
+  "matchup": "Toledo vs Georgia Southern",
+  "kickoff": "2026-12-22 17:00:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "away",
+  "pick": "Toledo +11.5",
+  "book": "DK",
+  "line": 11.5,
+  "odds": -115.0,
+  "stake": 0.5,
+  "edge": 5.2,
+  "model": 6.3,
+  "grp": "FBS",
+  "limit": 11.5,
+  "status": "open"
  }
 ]
