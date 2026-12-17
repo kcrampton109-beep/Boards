@@ -2604,3 +2604,4 @@
 2026-12-17T06:17:34.302565-05:00 plays=45 new=0 games=32 live_ok=True 
 2026-12-17T06:47:48.343184-05:00 plays=45 new=0 games=32 live_ok=True 
 2026-12-17T07:17:44.068872-05:00 plays=45 new=0 games=32 live_ok=True 
+2026-12-17T07:48:51.039389-05:00 plays=44 new=0 games=32 live_ok=True CBS week 16 failed: HTTPError('406 Client Error: Not Acceptable for url: https://www.cbssports.com/nfl/odds/2026/regular/week-16/')
