@@ -39,13 +39,23 @@
       let msg = ""; try { msg = (await r.json()).message || ""; } catch (e) {}
       if (r.status === 401) store.set(TOKEN_KEY, "");   // a dead key (expired, deleted, cut short): forget it so the board asks for a new one
       const e = new Error(r.status === 401 ? `GitHub didn't accept the key (GitHub says: ${msg || "401"}). It has expired, was deleted, or part of it is missing.`
-        : r.status === 403 || r.status === 404 ? `The key can't create issues on Boards (GitHub says: ${r.status}${msg ? " " + msg : ""}). Give it Repository access → Boards and Issues: Read and write.`
+        : /rate limit/i.test(msg) ? "GitHub is limiting requests right now. Wait a minute and try again."
+        : r.status === 403 || r.status === 404 ? `GitHub knows this key but won't let it save to Boards (GitHub says: ${r.status}${msg ? " " + msg : ""}). It needs step 3 (Boards selected) and step 4 (Issues: Read and write).`
         : `GitHub said ${r.status} ${msg}`);
       e.status = r.status;
+      e.badKey = r.status === 401 || ((r.status === 403 || r.status === 404) && !/rate limit/i.test(msg));   // only another key (or fixed permissions) helps
       throw e;
     }
     return r.status === 204 ? null : r.json();
   }
+  // any key can read a public repo, so reading proves nothing: an issue without a title is never created, but a key that
+  // can't write is refused (403 / 404) before GitHub looks at the title
+  async function checkKey() {
+    await gh("GET", "/issues?per_page=1");
+    try { await gh("POST", "/issues", {}); } catch (e) { if (e.badKey) throw e; }
+  }
+  // what the connect screen says when a save, edit, remove or flag is turned down because of the key
+  const keyNote = (e, next) => e.status === 401 ? `Your saved GitHub key stopped working (GitHub keys expire). Make a new one below; then ${next}.` : `${e.message} Make a new one below; then ${next}.`;
   // same layout as the "Log a bet" issue form, so tools/log_bet.py reads it unchanged
   function body(f) {
     const rows = [["Board", f.board], ["Bet", f.pick], ["Line you got", f.line == null ? "" : String(f.line)], ["Odds you got", String(f.odds)],
@@ -110,7 +120,7 @@
         <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a> (signed in).
           The GitHub app can't make keys: if the link opens the app, type <b>github.com/settings/personal-access-tokens/new</b> into Safari or Chrome instead.</li>
         <li><b>Token name</b>: Boards bets (any name not used before). <b>Expiration</b>: Custom, the latest date it allows (a year out). The 30-day default stops working next month.</li>
-        <li><b>Repository access</b>: <i>Only select repositories</i> → <b>Boards</b>.</li>
+        <li><b>Repository access</b>: <i>Only select repositories</i> → <b>Boards</b>. Left on <i>Public repositories</i>, the key can only read and nothing saves.</li>
         <li><b>Permissions</b> → Repository permissions → <b>Issues</b>: <i>Read and write</i>. Nothing else.</li>
         <li><b>Generate token</b>, tap GitHub's copy button next to it (the key is long: copy all of it), paste it below.</li>
       </ol>
@@ -125,7 +135,7 @@
       if (!/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(t)) { err.hidden = false;
         err.textContent = `That doesn't look like a GitHub key: it should start with github_pat_ and have only letters, numbers and _ (${t.length} characters pasted).`; return; }
       store.set(TOKEN_KEY, t);
-      try { await gh("GET", "/issues?per_page=1"); }
+      try { await checkKey(); }
       catch (e) { store.set(TOKEN_KEY, ""); err.hidden = false; err.textContent = e.message + size; return; }
       then();
     };
@@ -196,7 +206,7 @@
         root.querySelector("#lb-done").onclick = () => { close(); onSaved && onSaved(); };
         root.querySelector("#lb-done").focus();
       } catch (e) {
-        if (e.status === 401) return connectView(() => betView(p, existing, onSaved), "Your saved GitHub key stopped working (GitHub keys expire). Make a new one below; then save the bet again.");
+        if (e.badKey) return connectView(() => betView(p, existing, onSaved), keyNote(e, "save the bet again"));
         btn.disabled = false; btn.textContent = existing ? "Save changes" : "Save bet"; err(e.message); }
     };
     const rm = root.querySelector("#lb-remove");
@@ -209,7 +219,7 @@
         store.set("boards-removed-bets", store.get("boards-removed-bets", []).concat([existing.id]));
         close(); onSaved && onSaved();
       } catch (e) {
-        if (e.status === 401) return connectView(() => betView(p, existing, onSaved), "Your saved GitHub key stopped working (GitHub keys expire). Make a new one below; then remove the bet again.");
+        if (e.badKey) return connectView(() => betView(p, existing, onSaved), keyNote(e, "remove the bet again"));
         rm.disabled = false; rm.textContent = "Remove bet"; err(e.message); }
     };
   }
@@ -252,7 +262,7 @@
         root.querySelector("#lb-done").onclick = () => { close(); onSaved && onSaved(); };
         root.querySelector("#lb-done").focus();
       } catch (e) {
-        if (e.status === 401) return connectView(() => flagView(p, onSaved), "Your saved GitHub key stopped working (GitHub keys expire). Make a new one below; then flag the play again.");
+        if (e.badKey) return connectView(() => flagView(p, onSaved), keyNote(e, "flag the play again"));
         btn.disabled = false; btn.textContent = "Flag as not available"; err(e.message); }
     };
   }
@@ -263,7 +273,9 @@
       await gh("POST", `/issues/${id}/comments`, { body: "void anyway" });
       addFlag({ id: +id, board, play, force: true });
       onSaved && onSaved();
-    } catch (e) { alert(e.message); }
+    } catch (e) {
+      if (e.badKey) return connectView(() => voidAnyway(id, board, play, onSaved), keyNote(e, "void the play again"));
+      alert(e.message); }
   }
 
   function edit(b, onSaved) {

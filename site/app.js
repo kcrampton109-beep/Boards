@@ -1,5 +1,6 @@
 /* The site: opening page, then one app for all three boards. site/boards/<board>.js turns each board's published data into
-   bets / rows / research pages; this file only draws them. Address: #<all|nfl|cfb|cbb>/<picks|record|mine|lab>[/<page>[/<type>]].
+   bets / rows / research pages; this file only draws them. Address: #<all|nfl|cfb|cbb>/<picks|record|mine|lab>[/<page>[/<type>]]
+   (pages: Research's, and mine/past = log a past bet).
    Alerts and old links (/cfb/, /nfl/, /cbb/#rlm) land on that sport's picks and skip the opening page. */
 (function () {
   const KEYS = ["nfl", "cfb", "cbb"], B = window.BOARDS, UNIT = 10;
@@ -217,7 +218,7 @@
       + (r.take ? `<div class="acts"><button class="btn soft" type="button" data-take="${esc(r.take)}">${r.mine && r.mine.length ? "Log another bet" : "Log bet"}</button></div>` : ""));
   }
   const newest = (a, b) => String(b.date).localeCompare(a.date) || String(b.sortKey || "").localeCompare(String(a.sortKey || ""));
-  const ui = { n: {}, month: null, pick: null, tier: null, day: null, scope: "all", log: null };   // list lengths, calendar month, opened day / week, filters
+  const ui = { n: {}, month: null, pick: null, tier: null, day: null, scope: "all", log: null, past: "todo" };   // list lengths, calendar month, opened day / week, filters
   const more = (id, n, total, step) => total > n ? `<button class="link" type="button" data-more="${esc(id)}" data-to="${n + step}">Show ${Math.min(step, total - n)} more of ${total - n}</button>` : "";
   const list = (id, rows, sp) => { const n = ui.n[id] || 5; return rows.slice(0, n).map(r => resultRow(r, sp, true)).join("") + more(id, n, rows.length, 25); };
   const line4 = (name, s, sub, attr, d = 0) => { const t = attr ? "button" : "div"; return `<${t}${attr ? ` type="button" ${attr}` : ""} class="tr"><span>${name}${sub ? `<small>${sub}</small>` : ""}</span><span>${s.n ? rec(s) : "–"}</span><span>${pct(s.win)}</span><b class="${cls(s.usd)}">${s.n ? usd(s.usd, d) : "–"}</b></${t}>`; };
@@ -283,6 +284,23 @@
         b.g.clv != null ? ["Beat the close by", `${sgn(b.g.clv)} pts`, cls(b.g.clv)] : null, ["Notes", b.notes], ["Logged", MyBets.etTxt(b.logged)]])}
        <div class="acts"><button class="btn soft" type="button" data-edit="${esc(data[b.k].editKey(b))}">Edit or remove</button></div>`);
   }
+  // picks whose game has started, newest first: log the ones bet but never logged (page #<sport>/mine/past). Only money plays;
+  // a CBB play with top-ups is one pick (its button carries the total stake)
+  function pastPicks(sp) {
+    return money(sp).filter(r => r.take && !r.topup && (GRADED.has(r.status) || when(r.sortKey, r.kickoff).sort < Date.now())).sort(newest);
+  }
+  function pastRow(r, sp) {
+    const has = r.mine && r.mine.length, name = esc(minus(String(r.pick).split(" + ").map(p => teased({ pick: p })).join(" & "))), c = r.status === "W" ? "pos" : r.status === "L" ? "neg" : "";
+    return `<div class="row past"><span class="t">${name}</span>${has ? '<span class="v pos">Logged</span>' : `<button class="btn" type="button" data-take="${esc(r.take)}" aria-label="Log bet: ${name}">Log bet</button>`}
+        <small>${sport(sp, r.board)}${esc(r.matchup)}</small><small>${esc(minus(`${r.odds} at ${r.app}`))}, <span class="${c}">${word[r.status] || "not final yet"}</span></small>${has ? `<small class="took">You bet ${r.mine.map(esc).join("; ")}</small>` : ""}</div>`;
+  }
+  function pastView(sp) {
+    const all = pastPicks(sp), rows = ui.past === "all" ? all : all.filter(r => !(r.mine && r.mine.length)), n = ui.n.past || 15, show = rows.slice(0, n);
+    return `<div class="narrow"><a class="back" href="#${sp}/mine">‹ My bets</a><h2 class="big">Log a past bet</h2>
+      <p class="note">Picks whose game has started, newest first. Tap Log bet on any you placed, then set the line, odds and amount you really got. It starts with the board's.</p>
+      ${chips([["todo", "Not logged"], ["all", "All past picks"]], ui.past, "past")}
+      ${[...new Set(show.map(r => r.date))].map(d => `<h3>${esc(dayTitle(d))}</h3>${show.filter(r => r.date === d).map(r => pastRow(r, sp)).join("")}`).join("") || `<p class="quiet">${all.length ? "Every past pick is logged." : "No past picks yet."}</p>`}${more("past", n, rows.length, 25)}</div>`;
+  }
   function mineView(sp) {
     const bets = on(sp).flatMap(k => data[k].myBets.map(b => ({ ...b, k, g: MyBets.grade(b, data[k].S.scores || {}) }))), rows = on(sp).flatMap(k => data[k].mine), s = stats(rows), n = ui.n.mine || 10;
     const open = bets.filter(b => b.g.status === "open").sort((a, b) => String(a.kickoff).localeCompare(b.kickoff)), done = bets.filter(b => b.g.status !== "open");
@@ -290,7 +308,8 @@
     const past = done.sort((a, b) => MyBets.day(b).localeCompare(MyBets.day(a)) || String(b.logged).localeCompare(String(a.logged)));
     return cols(head(done.length ? usd(s.usd) : "$0", done.length ? `${rec(s)} on your own ${sp === "all" ? "" : B[sp].short + " "}bets` : "No settled bets yet", series(rows))
       + (done.length ? `<p class="foot top">Return ${risk ? sgn(100 * s.usd / risk) + "%" : "–"} on ${cash(risk)} bet.${better == null ? "" : Math.abs(better) < .05 ? " Your lines matched the board's on average." : ` Your lines were ${Math.abs(better).toFixed(1)} pts ${better > 0 ? "better" : "worse"} than the board's on average.`}${s.clv == null ? "" : ` Against the closing line: ${sgn(s.clv)} pts.`}</p>` : "")
-      + `<h2>Open bets</h2>${open.length ? open.map(b => mineRow(b, sp)).join("") + `<p class="foot">${cash(sum(open, b => b.amount))} at risk to win ${cash(sum(open, b => b.amount * payout(b.odds)))}.</p>` : '<p class="quiet">No open bets logged. Open a pick and tap Log bet to add one.</p>'}`
+      + `<h2>Open bets</h2>${open.length ? open.map(b => mineRow(b, sp)).join("") + `<p class="foot">${cash(sum(open, b => b.amount))} at risk to win ${cash(sum(open, b => b.amount * payout(b.odds)))}.</p>` : '<p class="quiet">No open bets logged. Open a pick and tap Log bet to add one.</p>'}
+        <div class="acts late"><button class="btn soft" type="button" data-go="${sp}/mine/past">Log a past bet</button></div>`
       + (sp === "all" && done.length ? `<h2>By sport</h2><div class="tbl4">${KEYS.filter(k => data[k].mine.length).map(k => line4(B[k].name, stats(data[k].mine), "", "", 2)).join("")}</div>` : ""),
       (past.length ? `<h2>Settled</h2>${past.slice(0, n).map(b => mineRow(b, sp)).join("")}${more("mine", n, past.length, 25)}` : "")
       + `<p class="foot">${LogBet.connected() ? 'This phone is connected to GitHub for saving bets. <button class="link" type="button" data-disconnect="1">Disconnect</button>' : "The first time you log a bet, the site walks you through connecting this phone to GitHub."}</p>`);
@@ -372,7 +391,7 @@
     let h = location.hash.slice(1).split("/");
     if (KEYS.includes(h[0]) && h[1] && old(h[0])[h[1]]) h = [h[0], ...old(h[0])[h[1]].split("/")];
     const sp = KEYS.includes(h[0]) ? h[0] : "all", tab = TABS.some(t => t[0] === h[1]) ? h[1] : "picks";
-    return { sp, tab, page: sp !== "all" && tab === "lab" && ORDER[sp].includes(h[2]) ? h[2] : null, arg: h[3] || null };
+    return { sp, tab, page: tab === "mine" && h[2] === "past" ? "past" : sp !== "all" && tab === "lab" && ORDER[sp].includes(h[2]) ? h[2] : null, arg: h[3] || null };
   }
   const hash = a => `#${a.sp}/${a.tab}${a.page ? "/" + a.page : ""}${a.arg ? "/" + a.arg : ""}`;
   function draw(keep) {
@@ -382,8 +401,8 @@
     if (was && document.querySelector(was)) document.querySelector(was).focus({ preventScroll: true });
     if (!ready(sp)) { v.innerHTML = '<div class="head"><p class="num muted">$…</p><p>Loading this season</p></div>'; return; }
     chartPts = [];
-    v.innerHTML = notices(sp) + (page ? pageView(sp, page, arg) : tab === "picks" ? picksView(sp) : tab === "record" ? recordView(sp) : tab === "mine" ? mineView(sp) : labView(sp));
-    if (page) compact(v);
+    v.innerHTML = notices(sp) + (page === "past" ? pastView(sp) : page ? pageView(sp, page, arg) : tab === "picks" ? picksView(sp) : tab === "record" ? recordView(sp) : tab === "mine" ? mineView(sp) : labView(sp));
+    if (page && tab === "lab") compact(v);
     chart(chartPts);
     if (keep) scrollTo({ top: y, behavior: "instant" });
   }
@@ -398,15 +417,15 @@
   addEventListener("hashchange", () => {
     const was = at; at = read();
     const moved = was.sp !== at.sp || was.tab !== at.tab || was.page !== at.page || was.arg !== at.arg;
-    if (moved) Object.assign(ui, { n: {}, pick: null, month: null, day: null, scope: "all", log: null, tier: null });
+    if (moved) Object.assign(ui, { n: {}, pick: null, month: null, day: null, scope: "all", log: null, tier: null, past: "todo" });
     draw(); if (moved || scrollY < $("app").offsetTop) toApp();
   });
 
   document.addEventListener("click", e => {
     const go = e.target.closest(".cover-go"); if (go) { e.preventDefault(); toApp("smooth"); return; }
-    const b = e.target.closest("[data-sp],[data-tab],[data-more],[data-pick],[data-month],[data-tier],[data-day],[data-scope],[data-type],[data-log],[data-go]"); if (!b) return;
+    const b = e.target.closest("[data-sp],[data-tab],[data-more],[data-pick],[data-month],[data-tier],[data-day],[data-scope],[data-past],[data-type],[data-log],[data-go]"); if (!b) return;
     const d = b.dataset;
-    if (d.sp || d.tab) { const h = hash({ sp: d.sp || at.sp, tab: d.tab || at.tab }); if (location.hash === h) toApp("smooth"); else location.hash = h; return; }
+    if (d.sp || d.tab) { const h = hash({ sp: d.sp || at.sp, tab: d.tab || at.tab, page: d.sp && at.page === "past" ? "past" : null }); if (location.hash === h) toApp("smooth"); else location.hash = h; return; }
     if (d.go) { location.hash = "#" + d.go; return; }
     if (d.type) { history.replaceState(null, "", hash({ ...at, arg: d.type })); at = read(); Object.assign(ui, { n: {}, pick: null }); draw(true); return; }
     if (d.more) ui.n[d.more] = +d.to;
@@ -415,6 +434,7 @@
     if (d.tier != null) Object.assign(ui, { tier: ui.tier === d.tier ? null : d.tier || null, pick: null, n: {} });
     if (d.day) ui.day = +d.day ? shift(ui.day || today(), +d.day) : null;
     if (d.scope) ui.scope = d.scope;
+    if (d.past) { ui.past = d.past; ui.n.past = 0; }
     if (d.log) { ui.log = d.log; ui.n.log = 0; }
     draw(true);
     if (d.tier != null) toApp("smooth");

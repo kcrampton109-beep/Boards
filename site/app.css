@@ -64,6 +64,9 @@ h3 { font-size: 17px; font-weight: 600; margin: 22px 0 4px }
 .acts { display: flex; flex-wrap: wrap; gap: 10px }
 .btn { flex: 1 1 140px; max-width: 340px; min-height: 50px; padding: 0 18px; background: var(--btn); color: var(--on-btn); font-weight: 600; border-radius: 14px } .btn.soft { background: var(--soft); color: var(--ink); font-weight: 500 }
 .btn:active { opacity: .75 }
+.acts.late { margin-top: 14px }
+.past { grid-template-columns: 1fr auto } .past > * { grid-column: 1 } .past > .btn, .past > .v { grid-column: 2; grid-row: 1 / span 2; align-self: center; min-width: 92px } .past > .v { min-width: 0 }
+.past > .btn { flex: none; min-height: 46px; padding: 0 16px; font-size: 16px } .row.past small:nth-of-type(2) { text-align: left } .past small.took { color: var(--win); font-weight: 500 }
 .took { font-weight: 600; color: var(--win) }
 .note, .quiet { color: var(--muted); font-size: 15px; max-width: 68ch } .quiet { padding: 6px 0 }
 .foot { color: var(--muted); font-size: 14px; margin-top: 22px; max-width: 68ch } .foot.top { margin-top: 12px }

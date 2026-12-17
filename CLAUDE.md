@@ -66,7 +66,9 @@ FanDuel Tue ~2:40 PM ET, BetMGM appears in the feed late in the week. CFB: Actio
   linked to the ledger entry by `play` id, `game:<id>` when the side differs from the board play), replies, closes the issue and
   republishes `mybets.json`. Edit = PATCH the issue, Remove = a `remove` comment. Saved bets show at once as "pending"
   (localStorage) until `mybets.json` has them. Engines write `board/scores.json` (finals + closing lines); `site/mybets.js`
-  grades at the owner's line/odds. Never prefill the GitHub form through the URL: it turns "+" into a space.
+  grades at the owner's line/odds. Late bets (owner's request, Dec 17): My bets → "Log a past bet"
+  (`#<sport>/mine/past`, `pastPicks` in app.js) lists money picks whose game has started and that have no logged bet, newest first; every settled play
+  has its score there, so a late bet is graded at once (CBB scores of games without a bet are read from the ledger's `final` in boards/cbb.js). Never prefill the GitHub form through the URL: it turns "+" into a space.
 - **Wind unders** (both boards): forecast 18+ mph within 24 h of kickoff (owner's call, Oct 19; was 15+ mph up to 2-4 days
   out). CFB logs 15+ mph or 24-48 h as near-miss RESEARCH. CFB rain unders (Dec 1): forecast rain 6+ mm (~0.25 in) from kickoff
   to +3 h (`rain_under_mm`, within 48 h) logs a RESEARCH under at 0.5u, play id suffix `rain` (observed rain went 61% vs close).

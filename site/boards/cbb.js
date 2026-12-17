@@ -131,13 +131,18 @@ function renderRLM(S, games, plays, full, H) {
     const fu = sum(f, r => r.u), cu = sum(c, r => r.u), f1 = sum(f, r => r.u1);
     return `<tr><td>${lab}</td><td class="r">${sum(f, r => r.w + r.l + r.p).toLocaleString()}</td>${uCell(fu)}${uCell(cu)}<td class="r ${cls(f1)}">${sgn(f1, 1)}u</td></tr>`; }).join("");
 
+  // a play and its top-ups are one bet: they share the owner's bets and one Log bet button for the total stake
+  const bet = {};
+  sp.concat(tot).filter(e => e.status !== "void").sort((a, b) => String(a.flagged).localeCompare(b.flagged)).forEach(e => { const k = e.base || e.id; (bet[k] = bet[k] || { es: [] }).es.push(e); });
+  Object.entries(bet).forEach(([k, b]) => { const e = b.es[0]; b.take = H.takeFor(e, e.status === "open" ? firing[k] : null, b.es.reduce((a, x) => a + (x.stake || 0), 0)); b.mine = b.es.flatMap(x => H.mineOf(x.id)); });
+
   // result rows: RLM only, bands by the ticket share when the play fired
   const rows = sp.concat(tot).filter(e => e.status !== "void").map(e => ({ id: e.id, date: etDate(e.kickoff), kickoff: etTxt(e.kickoff), sortKey: String(e.kickoff),
     week: e.week, tier: e.market === "total" ? "RLM_T" : band(e.tix), label: e.market === "total" ? "RLM totals" : `RLM ${BANDN[band(e.tix)]}`,
     money: e.market === "spread", inAll: true, status: e.status, units: e.units, stake: e.stake, clv: e.clv, pick: e.pick, matchup: e.matchup,
     odds: odds(e.odds), app: BOOKN[e.book] || e.book, final: e.final, logged: etTxt(e.flagged), playTo: `${e.pick}`,
     now: e.status === "open" ? (firing[e.base || e.id] ? { kind: "ok", text: "Still firing" } : { kind: "gone", text: "Not firing now; the logged bet stands" }) : null,
-    mine: H.mineOf(e.id) }));
+    take: bet[e.base || e.id].take, topup: bet[e.base || e.id].es[0] !== e, mine: bet[e.base || e.id].mine }));
   rows.push(...MyBets.rows(H.myBets, S.scores || {}, UNIT, null));
 
   // recent plays
@@ -193,13 +198,25 @@ function build(S, reg) {
   const myBets = (S.myBets || []).filter(b => !goneIds.has(b.id)).concat(LogBet.pending("CBB", S.myBets || []));
   const mineBy = {};
   myBets.forEach(b => (mineBy[b.play] = mineBy[b.play] || []).push(`$${b.amount} at ${b.line != null ? line(b.line) + " " : ""}${odds(b.odds)} ${b.book}${b.syncing ? " (saving)" : ""}`));
+  // scores.json only has games with a logged bet. For the other settled RLM plays the score comes from the play itself, so a bet
+  // logged after the game is graded at once. Home / away follow the final (ESPN can swap them), matched by the backed team's name
+  const past = {};
+  full.filter(e => isRlm(e.tier) && ["W", "L", "P"].includes(e.status)).forEach(e => {
+    const m = /^(.*) (\d+) - (.*) (\d+)$/.exec(e.final || ""); if (!m) return;
+    const s = past[e.game_id] = past[e.game_id] || { away: m[1], home: m[3], away_pts: +m[2], home_pts: +m[4], away_eid: 0, home_eid: 0, close_spread: null, close_total: null };
+    if (e.market === "total") { s.close_total = e.close ?? s.close_total; return; }
+    const home = String(e.pick).replace(/\s(PK|[-+][\d.]+)$/, "") === s.home;
+    if (e.team_eid != null) s[home ? "home_eid" : "away_eid"] = e.team_eid;
+    if (e.close != null) s.close_spread = home ? e.close : -e.close;
+  });
+  S.scores = Object.assign(past, S.scores);
   const { takes, edits, flagplays } = reg;   // Log bet / Edit / Not available buttons, shared by all boards
   let nKey = 0;
   const H = {
     myBets, mineOf: id => mineBy[id] || [],
     editKey: b => { const k = "cbb-e" + (++nKey); edits[k] = b; return k; },
     takeFor: (e, p, units) => {   // p: the play firing now (its price), else the logged one
-      const g = games[e.game_id], k = "cbb-t" + (++nKey);
+      const g = games[e.game_id] || S.scores[e.game_id], k = "cbb-t" + (++nKey);
       const [away, home] = g ? [g.away, g.home] : String(e.matchup || "").split(/ @ | vs /);
       const side = g && e.team_eid != null ? (+e.team_eid === +g.home_eid ? "home" : "away") : e.side;
       const x = p || e;
