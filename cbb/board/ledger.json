@@ -61606,8 +61606,12 @@
   "opener": -29.5,
   "grp": "power 6",
   "limit": -30.0,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "L",
+  "gap_open": 3.8,
+  "close": -11.5,
+  "clv": -18.0,
+  "units": -1.0,
+  "final": "Texas Southern 55 - Minnesota 72"
  },
  {
   "id": "401906798|spread|344",
@@ -61752,8 +61756,12 @@
   "opener": 135.5,
   "grp": "mid-major",
   "limit": 134.5,
-  "status": "open",
-  "gap_open": 4.1
+  "status": "L",
+  "gap_open": 4.1,
+  "close": 130.0,
+  "clv": -4.5,
+  "units": -1.0,
+  "final": "UL Monroe 58 - Louisiana 56"
  },
  {
   "id": "401920437|spread|3084",
@@ -62300,14 +62308,18 @@
   "opener": 9.5,
   "grp": "mid-major",
   "limit": 8.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 92,
   "bets": 1898,
   "moved": 1.0,
-  "mins": 348
+  "mins": 348,
+  "close": 8.5,
+  "clv": 0.0,
+  "units": 0.476,
+  "final": "San Francisco 64 - Texas State 52"
  },
  {
   "id": "401909702|spread|52",
