@@ -61340,8 +61340,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "L",
+  "gap_open": 3.4,
+  "close": 3.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Louisiana Tech 73 - Troy 70"
  },
  {
   "id": "401909521|spread|46",
@@ -62044,8 +62048,12 @@
   "opener": 134.5,
   "grp": "mid-major",
   "limit": 130.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "W",
+  "gap_open": 1.1,
+  "close": 134.5,
+  "clv": 4.0,
+  "units": 0.87,
+  "final": "Louisiana Tech 73 - Troy 70"
  },
  {
   "id": "401906788|spread|61",
