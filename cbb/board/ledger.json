@@ -62216,8 +62216,12 @@
   "opener": -34.5,
   "grp": "power 6",
   "limit": -34.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": -34.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Mount St. Mary's 47 - Nebraska 105"
  },
  {
   "id": "401928809|spread|2739",
@@ -62600,8 +62604,12 @@
   "opener": 41.5,
   "grp": "power 6",
   "limit": 44.5,
-  "status": "open",
-  "gap_open": 0.3
+  "status": "W",
+  "gap_open": 0.3,
+  "close": 44.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Holy Cross 70 - Texas A&M 86"
  },
  {
   "id": "401921163|spread|2448",
@@ -62652,8 +62660,12 @@
   "opener": 161.5,
   "grp": "power 6",
   "limit": 164.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": 165.0,
+  "clv": -0.5,
+  "units": 0.87,
+  "final": "Holy Cross 70 - Texas A&M 86"
  },
  {
   "id": "401916294|spread|142",
