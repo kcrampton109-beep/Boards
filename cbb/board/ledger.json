@@ -62564,8 +62564,12 @@
   "opener": -28.5,
   "grp": "power 6",
   "limit": -27.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "W",
+  "gap_open": 2.0,
+  "close": -25.0,
+  "clv": -2.5,
+  "units": 0.87,
+  "final": "Jackson State 58 - Oklahoma 100"
  },
  {
   "id": "401921770|total|over",
@@ -62892,14 +62896,18 @@
   "opener": 25.5,
   "grp": "power 6",
   "limit": 24.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 73,
   "bets": 2504,
   "moved": 1.0,
-  "mins": 137
+  "mins": 137,
+  "close": 24.5,
+  "clv": 0.0,
+  "units": 0.459,
+  "final": "Bethune-Cookman 58 - Iowa 66"
  },
  {
   "id": "rlm|401906812|spread|2296",
@@ -62924,14 +62932,18 @@
   "opener": 28.5,
   "grp": "power 6",
   "limit": 25.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 69,
   "bets": 2287,
   "moved": 4.0,
-  "mins": 137
+  "mins": 137,
+  "close": 25.0,
+  "clv": 0.5,
+  "units": -0.5,
+  "final": "Jackson State 58 - Oklahoma 100"
  },
  {
   "id": "401911353|total|over",
