@@ -63080,5 +63080,31 @@
   "limit": -13.5,
   "status": "open",
   "gap_open": 2.4
+ },
+ {
+  "id": "401920419|spread|99|SPREAD_LEAN",
+  "base": "401920419|spread|99",
+  "flagged": "2026-12-18T00:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401920419,
+  "matchup": "High Point @ LSU",
+  "kickoff": "2026-12-18T20:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 99,
+  "pick": "LSU -8.5",
+  "book": "DK",
+  "line": -8.5,
+  "odds": -104.0,
+  "stake": 1.0,
+  "edge": 4.0,
+  "model": 12.5,
+  "opener": -9.5,
+  "grp": "power 6",
+  "limit": -9.5,
+  "status": "open",
+  "gap_open": 3.0
  }
 ]
