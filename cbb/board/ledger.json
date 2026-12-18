@@ -63138,5 +63138,31 @@
   "bets": 752,
   "moved": 1.0,
   "mins": 1157
+ },
+ {
+  "id": "401919012|spread|2655",
+  "base": "401919012|spread|2655",
+  "flagged": "2026-12-18T06:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401919012,
+  "matchup": "Mississippi Valley State @ Tulane",
+  "kickoff": "2026-12-18T19:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2655,
+  "pick": "Tulane -13.5",
+  "book": "FD",
+  "line": -13.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.7,
+  "model": 17.2,
+  "opener": -14.5,
+  "grp": "mid-major",
+  "limit": -14.0,
+  "status": "open",
+  "gap_open": 2.7
  }
 ]
