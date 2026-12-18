@@ -21879,7 +21879,11 @@
   "model": -4.5,
   "grp": "FBS",
   "limit": 1.0,
-  "status": "open"
+  "status": "L",
+  "clv": 5.0,
+  "close": 1.5,
+  "units": -0.5,
+  "final": "UConn 42 - Florida Atlantic 17"
  },
  {
   "id": "401874411|spread|home|m",
@@ -22513,7 +22517,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 68.5,
+  "units": 0.455,
+  "final": "UConn 42 - Florida Atlantic 17"
  },
  {
   "id": "401874405|total|under|rain",
@@ -22536,6 +22544,10 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 1.0,
+  "close": 68.5,
+  "units": 0.455,
+  "final": "UConn 42 - Florida Atlantic 17"
  }
 ]
