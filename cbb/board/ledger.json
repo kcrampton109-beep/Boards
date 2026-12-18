@@ -62938,5 +62938,31 @@
   "limit": 149.0,
   "status": "open",
   "gap_open": 2.6
+ },
+ {
+  "id": "401919037|spread|2724",
+  "base": "401919037|spread|2724",
+  "flagged": "2026-12-17T21:43-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401919037,
+  "matchup": "South Carolina State @ Wichita State",
+  "kickoff": "2026-12-18T19:30:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2724,
+  "pick": "Wichita State -25.5",
+  "book": "DK",
+  "line": -25.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": 29.0,
+  "opener": -25.5,
+  "grp": "mid-major",
+  "limit": -26.0,
+  "status": "open",
+  "gap_open": 3.5
  }
 ]
