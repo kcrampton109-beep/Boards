@@ -62272,8 +62272,12 @@
   "opener": -34.5,
   "grp": "power 6",
   "limit": -35.5,
-  "status": "open",
-  "gap_open": 5.4
+  "status": "W",
+  "gap_open": 5.4,
+  "close": -35.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "Grambling 64 - Duke 99"
  },
  {
   "id": "401909691|total|under",
@@ -62298,8 +62302,12 @@
   "opener": 150.5,
   "grp": "power 6",
   "limit": 150.0,
-  "status": "open",
-  "gap_open": 5.6
+  "status": "L",
+  "gap_open": 5.6,
+  "close": 147.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "Grambling 64 - Duke 99"
  },
  {
   "id": "rlm|401921069|spread|2539",
@@ -62522,8 +62530,12 @@
   "opener": 146.5,
   "grp": "low-major",
   "limit": 147.5,
-  "status": "open",
-  "gap_open": 4.3
+  "status": "W",
+  "gap_open": 4.3,
+  "close": 143.5,
+  "clv": 4.0,
+  "units": 0.87,
+  "final": "North Carolina A&T 56 - Howard 82"
  },
  {
   "id": "401906812|spread|201",
@@ -62634,8 +62646,12 @@
   "opener": 5.5,
   "grp": "low-major",
   "limit": 7.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "L",
+  "gap_open": 1.1,
+  "close": 7.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "North Carolina A&T 56 - Howard 82"
  },
  {
   "id": "401920813|total|under",
