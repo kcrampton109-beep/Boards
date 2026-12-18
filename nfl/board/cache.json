@@ -901,11 +901,11 @@
    }
   },
   "2026_15_NE_KC": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "wx": {
-    "wind": 22.7,
-    "gust": 45.4,
-    "temp": 58.0,
+    "wind": 21.3,
+    "gust": 44.5,
+    "temp": 59.0,
     "precip": 0
    }
   }
@@ -12037,7 +12037,7 @@
    }
   },
   "291038": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "zach charbonnet": {
      "name": "Zach Charbonnet",
@@ -12091,12 +12091,12 @@
      "name": "Eli Stowers",
      "FD": 950
     },
-    "zach ertz": {
-     "name": "Zach Ertz",
-     "FD": 1200
-    },
     "tank bigsby": {
      "name": "Tank Bigsby",
+     "FD": 1100
+    },
+    "zach ertz": {
+     "name": "Zach Ertz",
      "FD": 1200
     },
     "sam darnold": {
@@ -12113,7 +12113,7 @@
     },
     "eric saubert": {
      "name": "Eric Saubert",
-     "FD": 1600
+     "FD": 1700
     },
     "velus jones": {
      "name": "Velus Jones Jr.",
@@ -12255,7 +12255,7 @@
    }
   },
   "291044": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "sean tucker": {
      "name": "Sean Tucker",
@@ -12735,7 +12735,7 @@
    }
   },
   "291040": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "derrick henry": {
      "name": "Derrick Henry",
@@ -12751,14 +12751,14 @@
     },
     "dk metcalf": {
      "name": "DK Metcalf",
-     "FD": 240
-    },
-    "pat freiermuth": {
-     "name": "Pat Freiermuth",
-     "FD": 300
+     "FD": 250
     },
     "rico dowdle": {
      "name": "Rico Dowdle",
+     "FD": 310
+    },
+    "pat freiermuth": {
+     "name": "Pat Freiermuth",
      "FD": 310
     },
     "justice hill": {
@@ -12848,7 +12848,7 @@
    }
   },
   "291042": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -12965,7 +12965,7 @@
    }
   },
   "291043": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -13328,7 +13328,7 @@
    }
   },
   "291050": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "jonah coleman": {
      "name": "Jonah Coleman",
@@ -13453,7 +13453,7 @@
    }
   },
   "291049": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -13570,7 +13570,7 @@
    }
   },
   "291051": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -13679,7 +13679,7 @@
    }
   },
   "291052": {
-   "ts": "2026-12-17T23:47:42.628956-05:00",
+   "ts": "2026-12-18T02:47:43.538993-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
