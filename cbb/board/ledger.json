@@ -62900,5 +62900,31 @@
   "bets": 2287,
   "moved": 4.0,
   "mins": 137
+ },
+ {
+  "id": "401911353|total|over",
+  "base": "401911353|total|over",
+  "flagged": "2026-12-17T20:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401911353,
+  "matchup": "Grand Canyon vs Florida",
+  "kickoff": "2026-12-18T18:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 148.5",
+  "book": "DK",
+  "line": 148.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 5.6,
+  "model": 154.1,
+  "opener": 151.5,
+  "grp": "power 6",
+  "limit": 149.0,
+  "status": "open",
+  "gap_open": 2.6
  }
 ]
