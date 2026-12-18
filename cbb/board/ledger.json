@@ -63164,5 +63164,31 @@
   "limit": -14.0,
   "status": "open",
   "gap_open": 2.7
+ },
+ {
+  "id": "401911342|total|under",
+  "base": "401911342|total|under",
+  "flagged": "2026-12-18T10:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401911342,
+  "matchup": "Alabama State @ Air Force",
+  "kickoff": "2026-12-18T20:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 158.5",
+  "book": "FD",
+  "line": 158.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 7.0,
+  "model": 151.5,
+  "opener": 153.5,
+  "grp": "mid-major",
+  "limit": 158.0,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
