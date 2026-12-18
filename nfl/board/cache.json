@@ -901,11 +901,11 @@
    }
   },
   "2026_15_NE_KC": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "wx": {
-    "wind": 21.3,
-    "gust": 44.5,
-    "temp": 59.0,
+    "wind": 21.1,
+    "gust": 46.5,
+    "temp": 56.0,
     "precip": 0
    }
   }
@@ -12037,7 +12037,7 @@
    }
   },
   "291038": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "zach charbonnet": {
      "name": "Zach Charbonnet",
@@ -12255,7 +12255,7 @@
    }
   },
   "291044": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "sean tucker": {
      "name": "Sean Tucker",
@@ -12275,7 +12275,7 @@
     },
     "josh williams": {
      "name": "Josh Williams",
-     "FD": 250
+     "FD": 240
     },
     "ted hurst": {
      "name": "Ted Hurst III",
@@ -12293,16 +12293,16 @@
      "name": "Audric Estime",
      "FD": 350
     },
-    "jalen mcmillan": {
-     "name": "Jalen McMillan",
-     "FD": 390
-    },
     "jordyn tyson": {
      "name": "Jordyn Tyson",
      "FD": 400
     },
     "devaughn vele": {
      "name": "Devaughn Vele",
+     "FD": 410
+    },
+    "jalen mcmillan": {
+     "name": "Jalen McMillan",
      "FD": 410
     },
     "baker mayfield": {
@@ -12735,7 +12735,7 @@
    }
   },
   "291040": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "derrick henry": {
      "name": "Derrick Henry",
@@ -12848,7 +12848,7 @@
    }
   },
   "291042": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -12894,13 +12894,13 @@
      "name": "Joe Burrow",
      "FD": 370
     },
+    "jack endries": {
+     "name": "Jack Endries",
+     "FD": 550
+    },
     "jonathon brooks": {
      "name": "Jonathon Brooks",
      "FD": 550
-    },
-    "jack endries": {
-     "name": "Jack Endries",
-     "FD": 600
     },
     "andrei iosivas": {
      "name": "Andrei Iosivas",
@@ -12928,7 +12928,7 @@
     },
     "colbie young": {
      "name": "Colbie Young",
-     "FD": 900
+     "FD": 950
     },
     "jatavion sanders": {
      "name": "Ja'Tavion Sanders",
@@ -12965,7 +12965,7 @@
    }
   },
   "291043": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
@@ -13328,7 +13328,7 @@
    }
   },
   "291050": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "jonah coleman": {
      "name": "Jonah Coleman",
@@ -13453,7 +13453,7 @@
    }
   },
   "291049": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -13570,7 +13570,7 @@
    }
   },
   "291051": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -13679,7 +13679,7 @@
    }
   },
   "291052": {
-   "ts": "2026-12-18T05:47:47.810486-05:00",
+   "ts": "2026-12-18T09:17:48.460185-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
