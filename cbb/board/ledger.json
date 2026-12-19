@@ -63018,8 +63018,12 @@
   "opener": -25.5,
   "grp": "mid-major",
   "limit": -26.0,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "W",
+  "gap_open": 3.5,
+  "close": -24.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "South Carolina State 65 - Wichita State 91"
  },
  {
   "id": "rlm|401911353|spread|2253",
@@ -63194,8 +63198,12 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -14.0,
-  "status": "open",
-  "gap_open": 2.7
+  "status": "L",
+  "gap_open": 2.7,
+  "close": -11.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Mississippi Valley State 60 - Tulane 69"
  },
  {
   "id": "401911342|total|under",
@@ -63246,14 +63254,18 @@
   "opener": 14.5,
   "grp": "mid-major",
   "limit": 13.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 77,
   "money": 49,
   "bets": 767,
   "moved": 1.0,
-  "mins": 347
+  "mins": 347,
+  "close": 11.5,
+  "clv": 2.0,
+  "units": 0.435,
+  "final": "Mississippi Valley State 60 - Tulane 69"
  },
  {
   "id": "rlm|401919037|spread|2569",
@@ -63278,14 +63290,18 @@
   "opener": 25.5,
   "grp": "mid-major",
   "limit": 25.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 69,
   "money": 77,
   "bets": 651,
   "moved": 1.0,
-  "mins": 287
+  "mins": 287,
+  "close": 24.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "South Carolina State 65 - Wichita State 91"
  },
  {
   "id": "rlm|401922514|spread|71",
@@ -63586,14 +63602,18 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 70,
   "bets": 1968,
   "moved": 3.0,
-  "mins": 17
+  "mins": 17,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 0.5,
+  "final": "Campbell 89 - East Carolina 80"
  },
  {
   "id": "401922058|total|over",
@@ -63750,5 +63770,31 @@
   "limit": 166.0,
   "status": "open",
   "gap_open": 6.5
+ },
+ {
+  "id": "401920353|spread|278",
+  "base": "401920353|spread|278",
+  "flagged": "2026-12-18T21:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401920353,
+  "matchup": "Sacramento State @ Fresno State",
+  "kickoff": "2026-12-19T16:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 278,
+  "pick": "Fresno State -5.5",
+  "book": "FD",
+  "line": -5.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.9,
+  "model": 9.4,
+  "opener": -7.5,
+  "grp": "mid-major",
+  "limit": -6.0,
+  "status": "open",
+  "gap_open": 1.9
  }
 ]
