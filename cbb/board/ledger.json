@@ -62744,8 +62744,12 @@
   "opener": -9.5,
   "grp": "power 6",
   "limit": -9.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "W",
+  "gap_open": 2.9,
+  "close": -8.5,
+  "clv": 0.0,
+  "units": 0.833,
+  "final": "High Point 74 - LSU 113"
  },
  {
   "id": "401921828|spread|238",
@@ -62860,8 +62864,12 @@
   "opener": -13.5,
   "grp": "power 6",
   "limit": -14.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "L",
+  "gap_open": 3.7,
+  "close": -13.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Little Rock 76 - Kansas State 88"
  },
  {
   "id": "401916294|total|over",
@@ -63140,8 +63148,12 @@
   "opener": -9.5,
   "grp": "power 6",
   "limit": -9.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": -8.5,
+  "clv": 0.0,
+  "units": 0.962,
+  "final": "High Point 74 - LSU 113"
  },
  {
   "id": "rlm|401920419|spread|2272",
@@ -63166,14 +63178,18 @@
   "opener": 9.5,
   "grp": "power 6",
   "limit": 8.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 83,
   "money": 56,
   "bets": 752,
   "moved": 1.0,
-  "mins": 1157
+  "mins": 1157,
+  "close": 8.5,
+  "clv": 0.0,
+  "units": -2.0,
+  "final": "High Point 74 - LSU 113"
  },
  {
   "id": "401919012|spread|2655",
@@ -63326,14 +63342,18 @@
   "opener": 3.5,
   "grp": "mid-major",
   "limit": 2.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 73,
   "money": 64,
   "bets": 1681,
   "moved": 1.0,
-  "mins": 317
+  "mins": 317,
+  "close": 1.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "Belmont 75 - Bradley 68"
  },
  {
   "id": "401911825|spread|2643",
