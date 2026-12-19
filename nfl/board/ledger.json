@@ -17290,5 +17290,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_15_SEA_PHI:TD:td:00-0038797",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "SEA",
+  "pid": "00-0038797",
+  "game_id": "2026_15_SEA_PHI",
+  "week": 15,
+  "matchup": "SEA @ PHI",
+  "kickoff": "Sat Dec 19, 5:00 PM ET",
+  "pick": "Emanuel Wilson anytime TD",
+  "line": null,
+  "odds": 380,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.138,
+  "note": "model 35% vs FD 21%",
+  "limit": null,
+  "model_line": 10.9,
+  "flagged": "2026-12-19T04:18:06.379141-05:00",
+  "kickoff_iso": "2026-12-19T17:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
