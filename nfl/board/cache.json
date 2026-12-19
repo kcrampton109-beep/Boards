@@ -12384,7 +12384,7 @@
    }
   },
   "291045": {
-   "ts": "2026-12-19T14:48:18.090122-05:00",
+   "ts": "2026-12-19T18:18:04.670226-05:00",
    "odds": {
     "josh jacobs": {
      "name": "Josh Jacobs",
@@ -12392,7 +12392,7 @@
     },
     "matthew golden": {
      "name": "Matthew Golden",
-     "FD": -135
+     "FD": -130
     },
     "christian watson": {
      "name": "Christian Watson",
@@ -12404,7 +12404,7 @@
     },
     "savion williams": {
      "name": "Savion Williams",
-     "FD": 290
+     "FD": 310
     },
     "jonnu smith": {
      "name": "Jonnu Smith",
@@ -12434,14 +12434,6 @@
      "name": "Miami Defense",
      "FD": 600
     },
-    "bo melton": {
-     "name": "Bo Melton",
-     "FD": 750
-    },
-    "skyy moore": {
-     "name": "Skyy Moore",
-     "FD": 750
-    },
     "green bay defense": {
      "name": "Green Bay Defense",
      "FD": 750
@@ -12460,6 +12452,14 @@
     },
     "mark redman": {
      "name": "Mark Redman",
+     "FD": 850
+    },
+    "bo melton": {
+     "name": "Bo Melton",
+     "FD": 900
+    },
+    "skyy moore": {
+     "name": "Skyy Moore",
      "FD": 900
     },
     "kevin coleman": {
@@ -12472,19 +12472,23 @@
     },
     "will kacmarek": {
      "name": "Will Kacmarek",
-     "FD": 1500
+     "FD": 1400
     },
     "jalen tolbert": {
      "name": "Jalen Tolbert",
-     "FD": 1700
+     "FD": 1600
     },
     "j michael sturdivant": {
      "name": "J. Michael Sturdivant",
      "FD": 1900
     },
+    "drake dabney": {
+     "name": "Drake Dabney",
+     "FD": 2200
+    },
     "carlos washington": {
      "name": "Carlos Washington Jr.",
-     "FD": 2200
+     "FD": 2500
     },
     "jalen reagor": {
      "name": "Jalen Reagor",
