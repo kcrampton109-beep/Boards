@@ -62766,8 +62766,12 @@
   "opener": -38.5,
   "grp": "power 6",
   "limit": -38.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "L",
+  "gap_open": 3.5,
+  "close": -38.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Southern Indiana 66 - Vanderbilt 93"
  },
  {
   "id": "401920562|spread|2458",
