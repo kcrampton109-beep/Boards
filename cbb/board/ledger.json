@@ -64112,5 +64112,31 @@
   "limit": -4.5,
   "status": "open",
   "gap_open": 0.2
+ },
+ {
+  "id": "401929203|spread|326",
+  "base": "401929203|spread|326",
+  "flagged": "2026-12-19T09:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401929203,
+  "matchup": "Texas Southern @ Texas State",
+  "kickoff": "2026-12-19T14:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 326,
+  "pick": "Texas State -19.5",
+  "book": "FD",
+  "line": -19.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 23.1,
+  "opener": -21.5,
+  "grp": "mid-major",
+  "limit": -20.0,
+  "status": "open",
+  "gap_open": 1.6
  }
 ]
