@@ -63122,8 +63122,12 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -13.5,
-  "status": "open",
-  "gap_open": 2.4
+  "status": "L",
+  "gap_open": 2.4,
+  "close": -13.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Southern 83 - Pacific 88"
  },
  {
   "id": "401920419|spread|99|SPREAD_LEAN",
@@ -63844,14 +63848,18 @@
   "opener": 14.5,
   "grp": "mid-major",
   "limit": 13.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 69,
   "bets": 1782,
   "moved": 1.0,
-  "mins": 17
+  "mins": 17,
+  "close": 13.5,
+  "clv": 0.0,
+  "units": 0.49,
+  "final": "Southern 83 - Pacific 88"
  },
  {
   "id": "401911953|total|under",
