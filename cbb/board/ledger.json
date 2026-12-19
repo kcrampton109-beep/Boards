@@ -62800,8 +62800,12 @@
   "opener": 12.5,
   "grp": "low-major",
   "limit": 12.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": 12.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "Northern Colorado 80 - Charleston 87"
  },
  {
   "id": "401920562|total|under",
@@ -62826,8 +62830,12 @@
   "opener": 159.5,
   "grp": "low-major",
   "limit": 163.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": 164.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Northern Colorado 80 - Charleston 87"
  },
  {
   "id": "401909804|spread|2306",
@@ -63072,8 +63080,12 @@
   "opener": 2.5,
   "grp": "low-major",
   "limit": 3.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "L",
+  "gap_open": 2.9,
+  "close": 1.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Fairleigh Dickinson 68 - Loyola Maryland 60"
  },
  {
   "id": "401917578|spread|279",
@@ -63486,14 +63498,18 @@
   "opener": 4.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 68,
   "bets": 3029,
   "moved": 1.0,
-  "mins": 77
+  "mins": 77,
+  "close": 3.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "Drake 45 - Davidson 56"
  },
  {
   "id": "401911952|spread|2653",
