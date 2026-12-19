@@ -63476,8 +63476,12 @@
   "opener": 3.5,
   "grp": "mid-major",
   "limit": 3.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": -1.5,
+  "clv": 5.0,
+  "units": 0.909,
+  "final": "App State 51 - Louisiana Tech 47"
  },
  {
   "id": "401911193|spread|2168",
@@ -64162,8 +64166,12 @@
   "opener": -7.5,
   "grp": "low-major",
   "limit": -4.5,
-  "status": "open",
-  "gap_open": 0.2
+  "status": "W",
+  "gap_open": 0.2,
+  "close": -4.5,
+  "clv": 0.0,
+  "units": 0.855,
+  "final": "Western Carolina 60 - Furman 78"
  },
  {
   "id": "401929203|spread|326",
