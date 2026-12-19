@@ -63446,8 +63446,12 @@
   "opener": 144.5,
   "grp": "mid-major",
   "limit": 144.0,
-  "status": "open",
-  "gap_open": 4.7
+  "status": "W",
+  "gap_open": 4.7,
+  "close": 149.5,
+  "clv": 6.0,
+  "units": 0.909,
+  "final": "Rice 81 - Denver 83"
  },
  {
   "id": "401911951|spread|2026",
@@ -63764,8 +63768,12 @@
   "opener": 162.5,
   "grp": "low-major",
   "limit": 161.5,
-  "status": "open",
-  "gap_open": 7.2
+  "status": "W",
+  "gap_open": 7.2,
+  "close": 164.5,
+  "clv": -2.0,
+  "units": 0.926,
+  "final": "Morgan State 68 - Longwood 90"
  },
  {
   "id": "401925017|total|under",
@@ -63904,8 +63912,12 @@
   "opener": 176.5,
   "grp": "mid-major",
   "limit": 177.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "W",
+  "gap_open": 4.6,
+  "close": 176.0,
+  "clv": 1.5,
+  "units": 0.952,
+  "final": "Georgia Southern 69 - Arkansas State 93"
  },
  {
   "id": "401911059|total|under",
@@ -64176,8 +64188,12 @@
   "opener": -21.5,
   "grp": "mid-major",
   "limit": -20.0,
-  "status": "open",
-  "gap_open": 1.6
+  "status": "W",
+  "gap_open": 1.6,
+  "close": -20.0,
+  "clv": 0.5,
+  "units": 0.909,
+  "final": "Texas Southern 55 - Texas State 102"
  },
  {
   "id": "401918964|total|over",
@@ -64390,14 +64406,18 @@
   "opener": 21.5,
   "grp": "mid-major",
   "limit": 19.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 74,
   "money": 68,
   "bets": 787,
   "moved": 2.0,
-  "mins": 107
+  "mins": 107,
+  "close": 20.0,
+  "clv": -0.5,
+  "units": -0.5,
+  "final": "Texas Southern 55 - Texas State 102"
  },
  {
   "id": "rlm|401917174|spread|322",
@@ -64554,5 +64574,37 @@
   "bets": 964,
   "moved": 1.0,
   "mins": 17
+ },
+ {
+  "id": "rlm|401917579|spread|265",
+  "base": "rlm|401917579|spread|265",
+  "flagged": "2026-12-19T17:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401917579,
+  "matchup": "Washington State vs Seattle U",
+  "kickoff": "2026-12-19T19:30:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 265,
+  "pick": "Washington State +4.5",
+  "book": "MGM",
+  "line": 4.5,
+  "odds": -110.0,
+  "stake": 0.5,
+  "edge": 1.0,
+  "model": -4.0,
+  "opener": 5.5,
+  "grp": "mid-major",
+  "limit": 4.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 79,
+  "money": 55,
+  "bets": 918,
+  "moved": 1.0,
+  "mins": 137
  }
 ]
