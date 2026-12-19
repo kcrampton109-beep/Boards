@@ -63596,5 +63596,31 @@
   "limit": 146.0,
   "status": "open",
   "gap_open": 7.6
+ },
+ {
+  "id": "401917174|spread|213",
+  "base": "401917174|spread|213",
+  "flagged": "2026-12-18T20:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401917174,
+  "matchup": "Lafayette @ Penn State",
+  "kickoff": "2026-12-19T14:30:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 213,
+  "pick": "Penn State -15.5",
+  "book": "MGM",
+  "line": -15.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": 18.7,
+  "opener": -15.5,
+  "grp": "power 6",
+  "limit": -15.5,
+  "status": "open",
+  "gap_open": 3.2
  }
 ]
