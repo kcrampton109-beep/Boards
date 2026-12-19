@@ -64138,5 +64138,31 @@
   "limit": -20.0,
   "status": "open",
   "gap_open": 1.6
+ },
+ {
+  "id": "401918964|total|over",
+  "base": "401918964|total|over",
+  "flagged": "2026-12-19T10:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401918964,
+  "matchup": "NC State vs Ole Miss",
+  "kickoff": "2026-12-19T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 144.5",
+  "book": "DK",
+  "line": 144.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 149.5,
+  "opener": 147.5,
+  "grp": "power 6",
+  "limit": 144.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
