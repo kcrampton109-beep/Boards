@@ -21764,7 +21764,11 @@
   "model": -22.2,
   "grp": "FBS",
   "limit": -17.0,
-  "status": "open"
+  "status": "L",
+  "clv": -1.5,
+  "close": -14.0,
+  "units": -0.5,
+  "final": "Cincinnati 27 - Alabama 37"
  },
  {
   "id": "401874413|spread|away|m",
