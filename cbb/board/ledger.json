@@ -63966,14 +63966,18 @@
   "opener": 7.5,
   "grp": "power 6",
   "limit": 6.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 64,
   "bets": 1034,
   "moved": 2.0,
-  "mins": 677
+  "mins": 677,
+  "close": 5.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "Kansas 90 - Ohio State 82"
  },
  {
   "id": "rlm|401921675|spread|2250",
@@ -64060,14 +64064,18 @@
   "opener": -3.5,
   "grp": "power 6",
   "limit": -4.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 74,
   "money": 70,
   "bets": 2448,
   "moved": 1.0,
-  "mins": 167
+  "mins": 167,
+  "close": -5.0,
+  "clv": 0.5,
+  "units": -0.5,
+  "final": "Providence 60 - Syracuse 80"
  },
  {
   "id": "401909540|spread|183",
@@ -64092,8 +64100,12 @@
   "opener": 3.5,
   "grp": "power 6",
   "limit": 4.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": 5.0,
+  "clv": -0.5,
+  "units": 0.917,
+  "final": "Providence 60 - Syracuse 80"
  },
  {
   "id": "401911827|spread|231",
