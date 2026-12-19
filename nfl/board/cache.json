@@ -12372,7 +12372,7 @@
    }
   },
   "291045": {
-   "ts": "2026-12-19T07:47:51.286465-05:00",
+   "ts": "2026-12-19T11:47:44.969395-05:00",
    "odds": {
     "josh jacobs": {
      "name": "Josh Jacobs",
@@ -12386,25 +12386,25 @@
      "name": "Christian Watson",
      "FD": -125
     },
-    "ollie gordon": {
-     "name": "Ollie Gordon II",
-     "FD": 195
-    },
     "savion williams": {
      "name": "Savion Williams",
      "FD": 300
     },
     "jonnu smith": {
      "name": "Jonnu Smith",
-     "FD": 340
+     "FD": 350
     },
     "caleb douglas": {
      "name": "Caleb Douglas",
-     "FD": 370
+     "FD": 360
+    },
+    "kaytron allen": {
+     "name": "Kaytron Allen",
+     "FD": 390
     },
     "malik willis": {
      "name": "Malik Willis",
-     "FD": 430
+     "FD": 480
     },
     "greg dulcich": {
      "name": "Greg Dulcich",
@@ -12414,17 +12414,21 @@
      "name": "Chris Bell",
      "FD": 550
     },
+    "jaylen wright": {
+     "name": "Jaylen Wright",
+     "FD": 550
+    },
     "miami defense": {
      "name": "Miami Defense",
      "FD": 650
     },
     "bo melton": {
      "name": "Bo Melton",
-     "FD": 800
+     "FD": 750
     },
     "skyy moore": {
      "name": "Skyy Moore",
-     "FD": 800
+     "FD": 750
     },
     "jordan love": {
      "name": "Jordan Love",
@@ -12448,19 +12452,11 @@
     },
     "kevin coleman": {
      "name": "Kevin Coleman Jr.",
-     "FD": 1000
+     "FD": 950
     },
     "kaleb johnson": {
      "name": "Kaleb Johnson",
      "FD": 1100
-    },
-    "jaylen wright": {
-     "name": "Jaylen Wright",
-     "FD": 1200
-    },
-    "kaytron allen": {
-     "name": "Kaytron Allen",
-     "FD": 1200
     },
     "will kacmarek": {
      "name": "Will Kacmarek",
@@ -12468,15 +12464,19 @@
     },
     "jalen tolbert": {
      "name": "Jalen Tolbert",
-     "FD": 1800
+     "FD": 1700
     },
     "j michael sturdivant": {
      "name": "J. Michael Sturdivant",
      "FD": 1900
     },
+    "carlos washington": {
+     "name": "Carlos Washington Jr.",
+     "FD": 2500
+    },
     "jalen reagor": {
      "name": "Jalen Reagor",
-     "FD": 2700
+     "FD": 3000
     },
     "dj herman": {
      "name": "DJ Herman",
