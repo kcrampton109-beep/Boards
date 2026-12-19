@@ -63386,8 +63386,12 @@
   "opener": 11.5,
   "grp": "low-major",
   "limit": 11.5,
-  "status": "open",
-  "gap_open": 4.2
+  "status": "L",
+  "gap_open": 4.2,
+  "close": 14.0,
+  "clv": -2.5,
+  "units": -1.0,
+  "final": "Tennessee Tech 109 - The Citadel 57"
  },
  {
   "id": "401918954|spread|97",
@@ -63914,8 +63918,12 @@
   "opener": 142.5,
   "grp": "low-major",
   "limit": 144.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "W",
+  "gap_open": 3.3,
+  "close": 142.5,
+  "clv": 2.0,
+  "units": 0.87,
+  "final": "Stonehill 57 - Massachusetts 69"
  },
  {
   "id": "401923320|spread|2182",
