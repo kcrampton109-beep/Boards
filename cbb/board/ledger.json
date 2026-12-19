@@ -62714,8 +62714,12 @@
   "opener": 10.5,
   "grp": "power 6",
   "limit": 10.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "L",
+  "gap_open": 3.7,
+  "close": 8.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Missouri 57 - Indiana 92"
  },
  {
   "id": "401920419|spread|99",
@@ -62874,8 +62878,12 @@
   "opener": 150.5,
   "grp": "power 6",
   "limit": 147.5,
-  "status": "open",
-  "gap_open": 2.3
+  "status": "W",
+  "gap_open": 2.3,
+  "close": 149.5,
+  "clv": 2.0,
+  "units": 0.877,
+  "final": "Missouri 57 - Indiana 92"
  },
  {
   "id": "rlm|401920730|spread|2065",
@@ -63562,5 +63570,31 @@
   "bets": 1968,
   "moved": 3.0,
   "mins": 17
+ },
+ {
+  "id": "401922058|total|over",
+  "base": "401922058|total|over",
+  "flagged": "2026-12-18T19:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401922058,
+  "matchup": "Radford @ UNC Wilmington",
+  "kickoff": "2026-12-19T14:00:00-05:00",
+  "tier": "TOTAL",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 144.5",
+  "book": "MGM",
+  "line": 144.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 7.6,
+  "model": 152.1,
+  "opener": 144.5,
+  "grp": "low-major",
+  "limit": 146.0,
+  "status": "open",
+  "gap_open": 7.6
  }
 ]
