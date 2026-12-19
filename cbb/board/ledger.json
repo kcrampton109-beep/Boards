@@ -63904,5 +63904,31 @@
   "limit": 144.5,
   "status": "open",
   "gap_open": 3.3
+ },
+ {
+  "id": "401923320|spread|2182",
+  "base": "401923320|spread|2182",
+  "flagged": "2026-12-18T23:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401923320,
+  "matchup": "UAlbany @ Drexel",
+  "kickoff": "2026-12-19T16:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2182,
+  "pick": "Drexel -8.5",
+  "book": "DK",
+  "line": -8.5,
+  "odds": -113.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 12.1,
+  "opener": -8.5,
+  "grp": "low-major",
+  "limit": -9.0,
+  "status": "open",
+  "gap_open": 3.6
  }
 ]
