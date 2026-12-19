@@ -2701,3 +2701,4 @@
 2026-12-19T04:18:06.379141-05:00 plays=48 new=1 games=32 live_ok=True 
 2026-12-19T04:47:47.263196-05:00 plays=48 new=0 games=32 live_ok=True 
 2026-12-19T05:17:44.541374-05:00 plays=48 new=0 games=32 live_ok=True 
+2026-12-19T05:48:41.257443-05:00 plays=33 new=0 games=32 live_ok=True CBS week 15 failed: HTTPError('406 Client Error: Not Acceptable for url: https://www.cbssports.com/nfl/odds/2026/regular/week-15/'); CBS week 16 failed: HTTPError('406 Client Error: Not Acceptable for url: https://www.cbssports.com/nfl/odds/2026/regular/week-16/')
