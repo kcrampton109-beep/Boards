@@ -63704,8 +63704,12 @@
   "opener": -15.5,
   "grp": "power 6",
   "limit": -15.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": -14.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "Lafayette 45 - Penn State 68"
  },
  {
   "id": "401919741|total|over",
@@ -64418,14 +64422,18 @@
   "opener": 15.5,
   "grp": "power 6",
   "limit": 14.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 90,
   "bets": 666,
   "moved": 1.0,
-  "mins": 107
+  "mins": 107,
+  "close": 14.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Lafayette 45 - Penn State 68"
  },
  {
   "id": "401918954|total|over",
