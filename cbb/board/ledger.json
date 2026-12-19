@@ -64606,5 +64606,31 @@
   "bets": 918,
   "moved": 1.0,
   "mins": 137
+ },
+ {
+  "id": "401925870|spread|328",
+  "base": "401925870|spread|328",
+  "flagged": "2026-12-19T17:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401925870,
+  "matchup": "Utah State vs Tulsa",
+  "kickoff": "2026-12-19T20:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 328,
+  "pick": "Utah State -11.5",
+  "book": "MGM",
+  "line": -11.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": 14.6,
+  "opener": -12.5,
+  "grp": "mid-major",
+  "limit": -11.5,
+  "status": "open",
+  "gap_open": 2.1
  }
 ]
