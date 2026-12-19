@@ -63416,8 +63416,12 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -23.0,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "L",
+  "gap_open": 3.8,
+  "close": -23.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Eastern Michigan 55 - Louisville 61"
  },
  {
   "id": "401921102|total|over",
@@ -63670,8 +63674,12 @@
   "opener": 144.5,
   "grp": "low-major",
   "limit": 146.0,
-  "status": "open",
-  "gap_open": 7.6
+  "status": "W",
+  "gap_open": 7.6,
+  "close": 144.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Radford 64 - UNC Wilmington 92"
  },
  {
   "id": "401917174|spread|213",
@@ -64348,8 +64356,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 6.5,
-  "status": "open",
-  "gap_open": -1.7
+  "status": "L",
+  "gap_open": -1.7,
+  "close": 5.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "West Florida 66 - West Georgia 74"
  },
  {
   "id": "rlm|401929203|spread|2640",
@@ -64438,8 +64450,12 @@
   "opener": 139.5,
   "grp": "power 6",
   "limit": 137.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "L",
+  "gap_open": 3.4,
+  "close": 138.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Eastern Michigan 55 - Louisville 61"
  },
  {
   "id": "rlm|401924958|spread|2443",
@@ -64498,5 +64514,37 @@
   "limit": 21.5,
   "status": "open",
   "gap_open": 4.3
+ },
+ {
+  "id": "rlm|401924862|spread|2514",
+  "base": "rlm|401924862|spread|2514",
+  "flagged": "2026-12-19T16:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401924862,
+  "matchup": "Quinnipiac @ UCLA",
+  "kickoff": "2026-12-19T16:30:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2514,
+  "pick": "Quinnipiac +33.5",
+  "book": "MGM",
+  "line": 33.5,
+  "odds": -115.0,
+  "stake": 0.5,
+  "edge": 1.0,
+  "model": -33.3,
+  "opener": 33.5,
+  "grp": "power 6",
+  "limit": 33.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 65,
+  "money": 70,
+  "bets": 964,
+  "moved": 1.0,
+  "mins": 17
  }
 ]
