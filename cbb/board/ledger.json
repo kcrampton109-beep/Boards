@@ -64002,5 +64002,31 @@
   "bets": 1161,
   "moved": 1.0,
   "mins": 977
+ },
+ {
+  "id": "401911268|spread|179",
+  "base": "401911268|spread|179",
+  "flagged": "2026-12-19T08:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401911268,
+  "matchup": "Mercyhurst @ St. Bonaventure",
+  "kickoff": "2026-12-19T12:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 179,
+  "pick": "St. Bonaventure -14.5",
+  "book": "MGM",
+  "line": -14.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 18.1,
+  "opener": -15.5,
+  "grp": "mid-major",
+  "limit": -15.0,
+  "status": "open",
+  "gap_open": 2.6
  }
 ]
