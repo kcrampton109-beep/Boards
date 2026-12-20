@@ -64258,8 +64258,12 @@
   "opener": 147.5,
   "grp": "power 6",
   "limit": 144.5,
-  "status": "open",
-  "gap_open": 2.0
+  "status": "W",
+  "gap_open": 2.0,
+  "close": 143.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "NC State 66 - Ole Miss 84"
  },
  {
   "id": "rlm|401911268|spread|2385",
@@ -64352,14 +64356,18 @@
   "opener": 6.5,
   "grp": "power 6",
   "limit": 6.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 68,
   "bets": 1625,
   "moved": 1.0,
-  "mins": 437
+  "mins": 437,
+  "close": 5.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "NC State 66 - Ole Miss 84"
  },
  {
   "id": "rlm|401920466|spread|305|RLM_80",
@@ -64646,14 +64654,18 @@
   "opener": 5.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 79,
   "money": 55,
   "bets": 918,
   "moved": 1.0,
-  "mins": 137
+  "mins": 137,
+  "close": 4.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Washington State 48 - Seattle U 78"
  },
  {
   "id": "401925870|spread|328",
@@ -64998,5 +65010,31 @@
   "limit": -36.5,
   "status": "open",
   "gap_open": 2.4
+ },
+ {
+  "id": "401919045|spread|77",
+  "base": "401919045|spread|77",
+  "flagged": "2026-12-19T21:42-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401919045,
+  "matchup": "Northwestern vs Oklahoma State",
+  "kickoff": "2026-12-20T13:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 77,
+  "pick": "Northwestern +15.5",
+  "book": "MGM",
+  "line": 15.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": -11.9,
+  "opener": 14.5,
+  "grp": "power 6",
+  "limit": 15.0,
+  "status": "open",
+  "gap_open": 2.6
  }
 ]
