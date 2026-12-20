@@ -15521,11 +15521,11 @@
   "model_line": -7.5,
   "flagged": "2026-12-08T13:47:40.121223-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.5,
+  "close": -6.5,
+  "clv": 3.0,
+  "final": "NO 32 - TB 20"
  },
  {
   "id": "2026_15_DEN_LV:STRONG:spread:away",
@@ -15969,11 +15969,11 @@
   "model_line": -7.5,
   "flagged": "2026-12-13T16:47:33.103288-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -0.5,
+  "close": -6.5,
+  "clv": 1.0,
+  "final": "NO 32 - TB 20"
  },
  {
   "id": "2026_15_JAX_HOU:TEASER:teaser:home",
@@ -16109,11 +16109,11 @@
   "model_line": -2.0,
   "flagged": "2026-12-13T16:47:33.103288-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 2.5,
+  "clv": 0.0,
+  "final": "BAL 13 - PIT 13"
  },
  {
   "id": "2026_15_BAL_PIT:TREND:spread:home",
@@ -16137,11 +16137,11 @@
   "model_line": -2.0,
   "flagged": "2026-12-13T16:47:33.103288-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": -2.5,
+  "clv": 0.0,
+  "final": "BAL 13 - PIT 13"
  },
  {
   "id": "2026_15_ATL_WAS:LEAN:spread:away",
@@ -16557,11 +16557,11 @@
   "model_line": -2.0,
   "flagged": "2026-12-13T19:17:35.415561-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": 39.5,
+  "clv": 1.0,
+  "final": "BAL 13 - PIT 13"
  },
  {
   "id": "2026_15_DET_MIN:LEAN:spread:away",

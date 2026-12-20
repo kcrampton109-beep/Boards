@@ -13646,7 +13646,7 @@
    }
   },
   "291051": {
-   "ts": "2026-12-20T13:18:09.479529-05:00",
+   "ts": "2026-12-20T16:47:42.954984-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -13682,7 +13682,7 @@
     },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 340
+     "FD": 330
     },
     "minnesota defense": {
      "name": "Minnesota Defense",
@@ -13708,6 +13708,10 @@
      "name": "Myles Price",
      "FD": 1200
     },
+    "kirk cousins": {
+     "name": "Kirk Cousins",
+     "FD": 1300
+    },
     "jacob saylors": {
      "name": "Jacob Saylors",
      "FD": 1400
@@ -13715,10 +13719,6 @@
     "jared goff": {
      "name": "Jared Goff",
      "FD": 1500
-    },
-    "kirk cousins": {
-     "name": "Kirk Cousins",
-     "FD": 1600
     },
     "brock wright": {
      "name": "Brock Wright",
@@ -13734,7 +13734,7 @@
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 2200
+     "FD": 2500
     },
     "devin culp": {
      "name": "Devin Culp",
@@ -13746,24 +13746,24 @@
     },
     "jabari small": {
      "name": "Jabari Small",
-     "FD": 3000
+     "FD": 3300
     },
     "max bredeson": {
      "name": "Max Bredeson",
      "FD": 3500
     },
-    "deejay dallas": {
-     "name": "DeeJay Dallas",
-     "FD": 3500
-    },
     "tay martin": {
      "name": "Tay Martin",
+     "FD": 4000
+    },
+    "deejay dallas": {
+     "name": "DeeJay Dallas",
      "FD": 4000
     }
    }
   },
   "291052": {
-   "ts": "2026-12-20T13:18:09.479529-05:00",
+   "ts": "2026-12-20T16:47:42.954984-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -13771,7 +13771,7 @@
     },
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
-     "FD": 195
+     "FD": 165
     },
     "travis kelce": {
      "name": "Travis Kelce",
@@ -13829,9 +13829,9 @@
      "name": "Demario Douglas",
      "FD": 900
     },
-    "treveyon henderson": {
-     "name": "TreVeyon Henderson",
-     "FD": 900
+    "corey kiner": {
+     "name": "Corey Kiner",
+     "FD": 950
     },
     "new england defense": {
      "name": "New England Defense",
@@ -13840,10 +13840,6 @@
     "tommy devito": {
      "name": "Tommy DeVito",
      "FD": 1100
-    },
-    "corey kiner": {
-     "name": "Corey Kiner",
-     "FD": 1400
     },
     "john fitzpatrick": {
      "name": "John FitzPatrick",
@@ -13869,13 +13865,13 @@
      "name": "Jaydn Ott",
      "FD": 4000
     },
+    "reggie gilliam": {
+     "name": "Reggie Gilliam",
+     "FD": 5000
+    },
     "cameron latu": {
      "name": "Cameron Latu",
      "FD": 5500
-    },
-    "reggie gilliam": {
-     "name": "Reggie Gilliam",
-     "FD": 6500
     }
    }
   },
@@ -13929,6 +13925,10 @@
   },
   "291065": {
    "ts": "2026-12-20T16:17:37.476101-05:00",
+   "odds": {}
+  },
+  "291066": {
+   "ts": "2026-12-20T16:47:42.954984-05:00",
    "odds": {}
   }
  }
