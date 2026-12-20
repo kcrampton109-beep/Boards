@@ -65242,14 +65242,18 @@
   "opener": 24.5,
   "grp": "power 6",
   "limit": 23.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 71,
   "money": 83,
   "bets": 297,
   "moved": 1.0,
-  "mins": 377
+  "mins": 377,
+  "close": 40.5,
+  "clv": -17.0,
+  "units": -0.5,
+  "final": "Southern 57 - California 101"
  },
  {
   "id": "rlm|401920433|spread|41",
@@ -65646,14 +65650,18 @@
   "opener": 30.5,
   "grp": "mid-major",
   "limit": 29.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 69,
   "bets": 853,
   "moved": 1.0,
-  "mins": 47
+  "mins": 47,
+  "close": 29.5,
+  "clv": 0.0,
+  "units": 0.459,
+  "final": "Jackson State 63 - Saint Louis 79"
  },
  {
   "id": "401909781|spread|66",
