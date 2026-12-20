@@ -63536,8 +63536,12 @@
   "opener": -4.5,
   "grp": "power 6",
   "limit": -5.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "L",
+  "gap_open": 3.7,
+  "close": -6.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "BYU 69 - San Diego State 70"
  },
  {
   "id": "rlm|401925777|spread|2181",
