@@ -12384,15 +12384,15 @@
    }
   },
   "291045": {
-   "ts": "2026-12-19T18:18:04.670226-05:00",
+   "ts": "2026-12-19T21:47:54.604469-05:00",
    "odds": {
     "josh jacobs": {
      "name": "Josh Jacobs",
-     "FD": -195
+     "FD": -190
     },
     "matthew golden": {
      "name": "Matthew Golden",
-     "FD": -130
+     "FD": -135
     },
     "christian watson": {
      "name": "Christian Watson",
@@ -12416,7 +12416,7 @@
     },
     "malik willis": {
      "name": "Malik Willis",
-     "FD": 390
+     "FD": 400
     },
     "jaylen wright": {
      "name": "Jaylen Wright",
@@ -12446,10 +12446,6 @@
      "name": "Jordan Love",
      "FD": 800
     },
-    "marshawn lloyd": {
-     "name": "MarShawn Lloyd",
-     "FD": 800
-    },
     "mark redman": {
      "name": "Mark Redman",
      "FD": 850
@@ -12470,17 +12466,21 @@
      "name": "Kaleb Johnson",
      "FD": 1100
     },
+    "marshawn lloyd": {
+     "name": "MarShawn Lloyd",
+     "FD": 1100
+    },
     "will kacmarek": {
      "name": "Will Kacmarek",
-     "FD": 1400
+     "FD": 1500
     },
     "jalen tolbert": {
      "name": "Jalen Tolbert",
-     "FD": 1600
+     "FD": 1700
     },
     "j michael sturdivant": {
      "name": "J. Michael Sturdivant",
-     "FD": 1900
+     "FD": 2000
     },
     "drake dabney": {
      "name": "Drake Dabney",
