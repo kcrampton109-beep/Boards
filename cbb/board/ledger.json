@@ -64918,8 +64918,12 @@
   "opener": -33.5,
   "grp": "power 6",
   "limit": -33.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": -33.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "Fairleigh Dickinson 57 - Nebraska 99"
  },
  {
   "id": "401919766|total|under",
@@ -64944,8 +64948,12 @@
   "opener": 150.5,
   "grp": "power 6",
   "limit": 150.5,
-  "status": "open",
-  "gap_open": 6.5
+  "status": "L",
+  "gap_open": 6.5,
+  "close": 148.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Fairleigh Dickinson 57 - Nebraska 99"
  },
  {
   "id": "401917945|total|under",
@@ -65350,14 +65358,18 @@
   "opener": 11.5,
   "grp": "mid-major",
   "limit": 10.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 46,
   "bets": 772,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": 9.5,
+  "clv": 1.0,
+  "units": 0.459,
+  "final": "Bethune-Cookman 66 - North Texas 62"
  },
  {
   "id": "rlm|401906858|spread|2368",
@@ -65382,14 +65394,18 @@
   "opener": 29.5,
   "grp": "power 6",
   "limit": 28.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 69,
   "bets": 782,
   "moved": 1.0,
-  "mins": 197
+  "mins": 197,
+  "close": 28.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Marist 33 - Tennessee 62"
  },
  {
   "id": "rlm|401926760|spread|2329",
@@ -65558,14 +65574,18 @@
   "opener": -5.5,
   "grp": "mid-major",
   "limit": -6.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 75,
   "bets": 767,
   "moved": 2.0,
-  "mins": 137
+  "mins": 137,
+  "close": -7.0,
+  "clv": 0.5,
+  "units": -0.5,
+  "final": "Northern Kentucky 66 - Harvard 58"
  },
  {
   "id": "rlm|401920163|spread|2239",
@@ -65854,5 +65874,31 @@
   "limit": -28.0,
   "status": "open",
   "gap_open": 2.8
+ },
+ {
+  "id": "401928392|spread|2026",
+  "base": "401928392|spread|2026",
+  "flagged": "2026-12-20T18:12-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401928392,
+  "matchup": "App State @ Grambling",
+  "kickoff": "2026-12-21T14:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2026,
+  "pick": "App State -3.5",
+  "book": "MGM",
+  "line": -3.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.4,
+  "model": 6.9,
+  "opener": -3.5,
+  "grp": "mid-major",
+  "limit": -3.5,
+  "status": "open",
+  "gap_open": 3.4
  }
 ]
