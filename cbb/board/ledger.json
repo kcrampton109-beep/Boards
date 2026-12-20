@@ -64828,8 +64828,12 @@
   "opener": 144.5,
   "grp": "low-major",
   "limit": 144.5,
-  "status": "open",
-  "gap_open": 5.3
+  "status": "W",
+  "gap_open": 5.3,
+  "close": 142.0,
+  "clv": 2.5,
+  "units": 0.943,
+  "final": "Manhattan 64 - New Hampshire 55"
  },
  {
   "id": "401916311|total|under",
@@ -65066,8 +65070,12 @@
   "opener": 14.5,
   "grp": "power 6",
   "limit": 15.0,
-  "status": "open",
-  "gap_open": 2.6
+  "status": "L",
+  "gap_open": 2.6,
+  "close": 16.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Northwestern 71 - Oklahoma State 96"
  },
  {
   "id": "401912237|spread|164",
@@ -65598,5 +65606,31 @@
   "bets": 853,
   "moved": 1.0,
   "mins": 47
+ },
+ {
+  "id": "401909781|spread|66",
+  "base": "401909781|spread|66",
+  "flagged": "2026-12-20T15:12-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401909781,
+  "matchup": "Northern Arizona @ Iowa State",
+  "kickoff": "2026-12-21T18:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 66,
+  "pick": "Iowa State -28.5",
+  "book": "DK",
+  "line": -28.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": 31.7,
+  "opener": -28.5,
+  "grp": "power 6",
+  "limit": -28.5,
+  "status": "open",
+  "gap_open": 3.2
  }
 ]
