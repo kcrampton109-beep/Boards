@@ -63506,8 +63506,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "L",
+  "gap_open": 3.4,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Dayton 81 - Liberty 85"
  },
  {
   "id": "401921677|spread|252",
@@ -63840,8 +63844,12 @@
   "opener": 166.5,
   "grp": "mid-major",
   "limit": 166.0,
-  "status": "open",
-  "gap_open": 6.5
+  "status": "L",
+  "gap_open": 6.5,
+  "close": 167.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "North Florida 100 - UT Arlington 79"
  },
  {
   "id": "401920353|spread|278",
