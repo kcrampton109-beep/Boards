@@ -65250,8 +65250,8 @@
   "bets": 297,
   "moved": 1.0,
   "mins": 377,
-  "close": 40.5,
-  "clv": -17.0,
+  "close": 23.5,
+  "clv": 0.0,
   "units": -0.5,
   "final": "Southern 57 - California 101"
  },
@@ -65278,14 +65278,18 @@
   "opener": -2.5,
   "grp": "power 6",
   "limit": -3.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 46,
   "bets": 1832,
   "moved": 1.0,
-  "mins": 317
+  "mins": 317,
+  "close": -3.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "UConn 59 - Virginia 70"
  },
  {
   "id": "rlm|401924848|spread|315",
