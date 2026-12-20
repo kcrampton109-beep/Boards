@@ -12384,11 +12384,11 @@
    }
   },
   "291045": {
-   "ts": "2026-12-19T21:47:54.604469-05:00",
+   "ts": "2026-12-20T00:47:58.406079-05:00",
    "odds": {
     "josh jacobs": {
      "name": "Josh Jacobs",
-     "FD": -190
+     "FD": -195
     },
     "matthew golden": {
      "name": "Matthew Golden",
@@ -12416,7 +12416,7 @@
     },
     "malik willis": {
      "name": "Malik Willis",
-     "FD": 400
+     "FD": 390
     },
     "jaylen wright": {
      "name": "Jaylen Wright",
@@ -12428,7 +12428,7 @@
     },
     "chris bell": {
      "name": "Chris Bell",
-     "FD": 550
+     "FD": 500
     },
     "miami defense": {
      "name": "Miami Defense",
@@ -12446,16 +12446,16 @@
      "name": "Jordan Love",
      "FD": 800
     },
-    "mark redman": {
-     "name": "Mark Redman",
-     "FD": 850
-    },
     "bo melton": {
      "name": "Bo Melton",
-     "FD": 900
+     "FD": 850
     },
     "skyy moore": {
      "name": "Skyy Moore",
+     "FD": 850
+    },
+    "mark redman": {
+     "name": "Mark Redman",
      "FD": 900
     },
     "kevin coleman": {
@@ -12480,19 +12480,19 @@
     },
     "j michael sturdivant": {
      "name": "J. Michael Sturdivant",
-     "FD": 2000
+     "FD": 1800
     },
     "drake dabney": {
      "name": "Drake Dabney",
      "FD": 2200
     },
+    "jalen reagor": {
+     "name": "Jalen Reagor",
+     "FD": 2500
+    },
     "carlos washington": {
      "name": "Carlos Washington Jr.",
      "FD": 2500
-    },
-    "jalen reagor": {
-     "name": "Jalen Reagor",
-     "FD": 2700
     },
     "dj herman": {
      "name": "DJ Herman",
@@ -12500,7 +12500,7 @@
     },
     "justin joly": {
      "name": "Justin Joly",
-     "FD": 5000
+     "FD": 4500
     }
    }
   },
