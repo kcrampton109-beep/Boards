@@ -64930,8 +64930,12 @@
   "opener": 147.5,
   "grp": "mid-major",
   "limit": 153.0,
-  "status": "open",
-  "gap_open": -0.3
+  "status": "L",
+  "gap_open": -0.3,
+  "close": 153.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Central Arkansas 96 - Oral Roberts 93"
  },
  {
   "id": "401911207|total|under",
