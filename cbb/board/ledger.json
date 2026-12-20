@@ -64768,8 +64768,12 @@
   "opener": 4.5,
   "grp": "low-major",
   "limit": 3.5,
-  "status": "open",
-  "gap_open": 5.1
+  "status": "W",
+  "gap_open": 5.1,
+  "close": 3.5,
+  "clv": 0.0,
+  "units": 0.962,
+  "final": "Siena 82 - Colgate 102"
  },
  {
   "id": "401920779|total|under",
@@ -64794,8 +64798,12 @@
   "opener": 165.5,
   "grp": "low-major",
   "limit": 164.0,
-  "status": "open",
-  "gap_open": 6.6
+  "status": "L",
+  "gap_open": 6.6,
+  "close": 163.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Siena 82 - Colgate 102"
  },
  {
   "id": "401923313|total|under",
@@ -65084,8 +65092,12 @@
   "opener": -25.5,
   "grp": "power 6",
   "limit": -23.0,
-  "status": "open",
-  "gap_open": 0.7
+  "status": "W",
+  "gap_open": 0.7,
+  "close": -21.0,
+  "clv": -1.5,
+  "units": 0.962,
+  "final": "Army 54 - Rutgers 85"
  },
  {
   "id": "401920910|spread|48",
@@ -65554,5 +65566,37 @@
   "bets": 898,
   "moved": 1.0,
   "mins": 257
+ },
+ {
+  "id": "rlm|401911259|spread|2296",
+  "base": "rlm|401911259|spread|2296",
+  "flagged": "2026-12-20T14:12-05:00",
+  "season": 2026,
+  "week": 7,
+  "game_id": 401911259,
+  "matchup": "Jackson State @ Saint Louis",
+  "kickoff": "2026-12-20T15:00:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2296,
+  "pick": "Jackson State +29.5",
+  "book": "DK",
+  "line": 29.5,
+  "odds": -109.0,
+  "stake": 0.5,
+  "edge": 1.0,
+  "model": -31.9,
+  "opener": 30.5,
+  "grp": "mid-major",
+  "limit": 29.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 65,
+  "money": 69,
+  "bets": 853,
+  "moved": 1.0,
+  "mins": 47
  }
 ]
