@@ -65752,14 +65752,18 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 6.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 73,
   "money": 74,
   "bets": 777,
   "moved": 1.0,
-  "mins": 317
+  "mins": 317,
+  "close": 6.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Howard 67 - UTEP 80"
  },
  {
   "id": "401928628|spread|2623",
