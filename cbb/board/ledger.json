@@ -64604,8 +64604,12 @@
   "opener": 21.5,
   "grp": "power 6",
   "limit": 21.5,
-  "status": "open",
-  "gap_open": 4.3
+  "status": "W",
+  "gap_open": 4.3,
+  "close": 19.5,
+  "clv": 2.0,
+  "units": 0.909,
+  "final": "Illinois 103 - Missouri 91"
  },
  {
   "id": "rlm|401924862|spread|2514",
@@ -65188,14 +65192,18 @@
   "opener": 21.5,
   "grp": "power 6",
   "limit": 20.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 69,
   "money": 88,
   "bets": 1014,
   "moved": 1.0,
-  "mins": 707
+  "mins": 707,
+  "close": 19.5,
+  "clv": 1.0,
+  "units": 0.455,
+  "final": "Illinois 103 - Missouri 91"
  },
  {
   "id": "401906789|spread|61",
