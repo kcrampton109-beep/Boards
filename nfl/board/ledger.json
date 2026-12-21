@@ -17145,8 +17145,8 @@
   "model_line": 3.1,
   "flagged": "2026-12-15T15:17:55.122841-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
+  "status": "L",
+  "units": -1.0,
   "close": null,
   "clv": null,
   "final": null
@@ -17257,8 +17257,8 @@
   "model_line": 1.1,
   "flagged": "2026-12-17T15:47:40.903686-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
+  "status": "W",
+  "units": 5.5,
   "close": null,
   "clv": null,
   "final": null
@@ -17285,8 +17285,8 @@
   "model_line": -4.1,
   "flagged": "2026-12-17T20:18:00.398229-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
+  "status": "L",
+  "units": -1.0,
   "close": null,
   "clv": null,
   "final": null
@@ -17341,8 +17341,8 @@
   "model_line": -4.1,
   "flagged": "2026-12-20T03:17:54.229381-05:00",
   "kickoff_iso": "2026-12-20T13:00:00-05:00",
-  "status": "open",
-  "units": null,
+  "status": "L",
+  "units": -1.0,
   "close": null,
   "clv": null,
   "final": null
