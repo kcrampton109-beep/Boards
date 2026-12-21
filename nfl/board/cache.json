@@ -14362,8 +14362,125 @@
    }
   },
   "291060": {
-   "ts": "2026-12-19T16:47:41.941555-05:00",
-   "odds": {}
+   "ts": "2026-12-21T15:17:43.857900-05:00",
+   "odds": {
+    "jamarr chase": {
+     "name": "Ja'Marr Chase",
+     "FD": -210
+    },
+    "chase brown": {
+     "name": "Chase Brown",
+     "FD": -175
+    },
+    "samaje perine": {
+     "name": "Samaje Perine",
+     "FD": -175
+    },
+    "jonathan taylor": {
+     "name": "Jonathan Taylor",
+     "FD": -170
+    },
+    "tee higgins": {
+     "name": "Tee Higgins",
+     "FD": -125
+    },
+    "anthony richardson": {
+     "name": "Anthony Richardson",
+     "FD": 180
+    },
+    "tyler warren": {
+     "name": "Tyler Warren",
+     "FD": 200
+    },
+    "mike gesicki": {
+     "name": "Mike Gesicki",
+     "FD": 270
+    },
+    "seth mcgowan": {
+     "name": "Seth McGowan",
+     "FD": 320
+    },
+    "laquon treadwell": {
+     "name": "Laquon Treadwell",
+     "FD": 330
+    },
+    "joe burrow": {
+     "name": "Joe Burrow",
+     "FD": 380
+    },
+    "anthony gould": {
+     "name": "Anthony Gould",
+     "FD": 410
+    },
+    "jack endries": {
+     "name": "Jack Endries",
+     "FD": 450
+    },
+    "andrei iosivas": {
+     "name": "Andrei Iosivas",
+     "FD": 550
+    },
+    "tahj brooks": {
+     "name": "Tahj Brooks",
+     "FD": 550
+    },
+    "ashton dulin": {
+     "name": "Ashton Dulin",
+     "FD": 650
+    },
+    "indianapolis defense": {
+     "name": "Indianapolis Defense",
+     "FD": 750
+    },
+    "dohnte meyers": {
+     "name": "Dohnte Meyers",
+     "FD": 800
+    },
+    "colbie young": {
+     "name": "Colbie Young",
+     "FD": 950
+    },
+    "mitchell tinsley": {
+     "name": "Mitchell Tinsley",
+     "FD": 1000
+    },
+    "cincinnati defense": {
+     "name": "Cincinnati Defense",
+     "FD": 1000
+    },
+    "drew sample": {
+     "name": "Drew Sample",
+     "FD": 1000
+    },
+    "deion burks": {
+     "name": "Deion Burks",
+     "FD": 1100
+    },
+    "drew ogletree": {
+     "name": "Drew Ogletree",
+     "FD": 1600
+    },
+    "pharaoh brown": {
+     "name": "Pharaoh Brown",
+     "FD": 1600
+    },
+    "dj giddens": {
+     "name": "DJ Giddens",
+     "FD": 2000
+    },
+    "harrison bryant": {
+     "name": "Harrison Bryant",
+     "FD": 2700
+    },
+    "quez watkins": {
+     "name": "Quez Watkins",
+     "FD": 2700
+    },
+    "cam grandy": {
+     "name": "Cam Grandy",
+     "FD": 3000
+    }
+   }
   },
   "291061": {
    "ts": "2026-12-21T14:48:01.596970-05:00",
