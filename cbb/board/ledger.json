@@ -66134,5 +66134,31 @@
   "bets": 752,
   "moved": 1.0,
   "mins": 587
+ },
+ {
+  "id": "401920347|spread|2509",
+  "base": "401920347|spread|2509",
+  "flagged": "2026-12-21T08:42-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401920347,
+  "matchup": "California Baptist @ Purdue",
+  "kickoff": "2026-12-21T18:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2509,
+  "pick": "Purdue -21.5",
+  "book": "FD",
+  "line": -21.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 4.7,
+  "model": 26.2,
+  "opener": -23.5,
+  "grp": "power 6",
+  "limit": -22.0,
+  "status": "open",
+  "gap_open": 2.7
  }
 ]
