@@ -66076,5 +66076,31 @@
   "limit": 162.5,
   "status": "open",
   "gap_open": 3.0
+ },
+ {
+  "id": "401921829|spread|238",
+  "base": "401921829|spread|238",
+  "flagged": "2026-12-21T04:42-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401921829,
+  "matchup": "Milwaukee @ Vanderbilt",
+  "kickoff": "2026-12-21T17:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 238,
+  "pick": "Vanderbilt -31.5",
+  "book": "DK",
+  "line": -31.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.7,
+  "model": 35.2,
+  "opener": -32.5,
+  "grp": "power 6",
+  "limit": -32.0,
+  "status": "open",
+  "gap_open": 2.7
  }
 ]
