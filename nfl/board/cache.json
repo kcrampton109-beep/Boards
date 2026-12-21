@@ -14249,7 +14249,7 @@
    }
   },
   "291056": {
-   "ts": "2026-12-21T11:17:40.770978-05:00",
+   "ts": "2026-12-21T14:17:48.493691-05:00",
    "odds": {
     "emanuel wilson": {
      "name": "Emanuel Wilson",
@@ -14261,23 +14261,27 @@
     },
     "blake corum": {
      "name": "Blake Corum",
-     "FD": 110
+     "FD": 105
     },
     "aj barner": {
      "name": "AJ Barner",
-     "FD": 185
+     "FD": 160
+    },
+    "davante adams": {
+     "name": "Davante Adams",
+     "FD": 200
     },
     "kyren williams": {
      "name": "Kyren Williams",
-     "FD": 240
+     "FD": 260
     },
     "konata mumpfield": {
      "name": "Konata Mumpfield",
-     "FD": 310
+     "FD": 300
     },
     "colby parkinson": {
      "name": "Colby Parkinson",
-     "FD": 310
+     "FD": 300
     },
     "cooper kupp": {
      "name": "Cooper Kupp",
@@ -14285,43 +14289,43 @@
     },
     "tyler higbee": {
      "name": "Tyler Higbee",
-     "FD": 390
+     "FD": 420
     },
     "rashid shaheed": {
      "name": "Rashid Shaheed",
-     "FD": 500
+     "FD": 490
     },
     "seattle defense": {
      "name": "Seattle Defense",
      "FD": 650
     },
-    "velus jones": {
-     "name": "Velus Jones Jr.",
-     "FD": 800
-    },
     "los angeles rams defense": {
      "name": "Los Angeles Rams Defense",
+     "FD": 900
+    },
+    "velus jones": {
+     "name": "Velus Jones Jr.",
      "FD": 950
     },
     "max klare": {
      "name": "Max Klare",
      "FD": 1000
     },
-    "cj daniels": {
-     "name": "CJ Daniels",
-     "FD": 1000
-    },
     "tory horton": {
      "name": "Tory Horton",
      "FD": 1200
     },
+    "cj daniels": {
+     "name": "CJ Daniels",
+     "FD": 1200
+    },
     "xavier smith": {
      "name": "Xavier Smith",
-     "FD": 1400
+     "FD": 1300
     },
     "tutu atwell": {
      "name": "Tutu Atwell",
-     "FD": 1400
+     "FD": 1300
     },
     "sam darnold": {
      "name": "Sam Darnold",
@@ -14331,29 +14335,29 @@
      "name": "Eric Saubert",
      "FD": 1700
     },
-    "brady russell": {
-     "name": "Brady Russell",
-     "FD": 1800
-    },
     "matthew stafford": {
      "name": "Matthew Stafford",
      "FD": 2200
     },
-    "jack stoll": {
-     "name": "Jack Stoll",
+    "brady russell": {
+     "name": "Brady Russell",
      "FD": 2200
-    },
-    "ronnie rivers": {
-     "name": "Ronnie Rivers",
-     "FD": 3500
     },
     "brennan presley": {
      "name": "Brennan Presley",
-     "FD": 3500
+     "FD": 3000
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
      "FD": 3500
+    },
+    "jack stoll": {
+     "name": "Jack Stoll",
+     "FD": 3500
+    },
+    "ronnie rivers": {
+     "name": "Ronnie Rivers",
+     "FD": 4000
     }
    }
   },

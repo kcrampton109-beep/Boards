@@ -18354,5 +18354,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_16_LA_SEA:TD:td:00-0037840",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "LA",
+  "pid": "00-0037840",
+  "game_id": "2026_16_LA_SEA",
+  "week": 16,
+  "matchup": "LA @ SEA",
+  "kickoff": "Fri Dec 25, 8:15 PM ET",
+  "pick": "Kyren Williams anytime TD",
+  "line": null,
+  "odds": 260,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.063,
+  "note": "model 34% vs FD 28%",
+  "limit": null,
+  "model_line": -5.3,
+  "flagged": "2026-12-21T14:17:48.493691-05:00",
+  "kickoff_iso": "2026-12-25T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
