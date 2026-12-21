@@ -66378,5 +66378,31 @@
   "bets": 686,
   "moved": 1.0,
   "mins": 497
+ },
+ {
+  "id": "401925759|spread|127",
+  "base": "401925759|spread|127",
+  "flagged": "2026-12-21T15:12-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401925759,
+  "matchup": "Oakland @ Michigan State",
+  "kickoff": "2026-12-22T18:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 127,
+  "pick": "Michigan State -26.5",
+  "book": "FD",
+  "line": -26.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": 29.8,
+  "opener": -27.5,
+  "grp": "power 6",
+  "limit": -26.5,
+  "status": "open",
+  "gap_open": 2.3
  }
 ]
