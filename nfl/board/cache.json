@@ -910,12 +910,12 @@
    }
   },
   "2026_16_HOU_PHI": {
-   "ts": "2026-12-20T20:17:43.611496-05:00",
+   "ts": "2026-12-20T23:17:53.779794-05:00",
    "wx": {
     "wind": 9.7,
     "gust": 25.5,
     "temp": 59.0,
-    "precip": 58
+    "precip": 68
    }
   }
  },
@@ -13768,15 +13768,15 @@
    }
   },
   "291052": {
-   "ts": "2026-12-20T19:47:53.477068-05:00",
+   "ts": "2026-12-20T23:17:53.779794-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
-     "FD": -165
+     "FD": -170
     },
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
-     "FD": 165
+     "FD": 160
     },
     "travis kelce": {
      "name": "Travis Kelce",
@@ -13784,7 +13784,7 @@
     },
     "josh downs": {
      "name": "Josh Downs",
-     "FD": 240
+     "FD": 230
     },
     "rashee rice": {
      "name": "Rashee Rice",
@@ -13798,29 +13798,29 @@
      "name": "Cyrus Allen",
      "FD": 550
     },
-    "xavier worthy": {
-     "name": "Xavier Worthy",
-     "FD": 600
-    },
     "noah gray": {
      "name": "Noah Gray",
      "FD": 600
+    },
+    "mack hollins": {
+     "name": "Mack Hollins",
+     "FD": 600
+    },
+    "patrick mahomes": {
+     "name": "Patrick Mahomes",
+     "FD": 650
+    },
+    "xavier worthy": {
+     "name": "Xavier Worthy",
+     "FD": 650
     },
     "romeo doubs": {
      "name": "Romeo Doubs",
      "FD": 650
     },
-    "mack hollins": {
-     "name": "Mack Hollins",
-     "FD": 650
-    },
     "hunter henry": {
      "name": "Hunter Henry",
      "FD": 650
-    },
-    "patrick mahomes": {
-     "name": "Patrick Mahomes",
-     "FD": 700
     },
     "eli raridon": {
      "name": "Eli Raridon",
@@ -13834,12 +13834,12 @@
      "name": "Demario Douglas",
      "FD": 900
     },
-    "corey kiner": {
-     "name": "Corey Kiner",
-     "FD": 950
-    },
     "new england defense": {
      "name": "New England Defense",
+     "FD": 950
+    },
+    "corey kiner": {
+     "name": "Corey Kiner",
      "FD": 1000
     },
     "tommy devito": {
@@ -13872,11 +13872,11 @@
     },
     "reggie gilliam": {
      "name": "Reggie Gilliam",
-     "FD": 5000
+     "FD": 5500
     },
     "cameron latu": {
      "name": "Cameron Latu",
-     "FD": 5500
+     "FD": 6000
     }
    }
   },
