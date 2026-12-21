@@ -18186,5 +18186,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_16_CLE_BAL:RLM:spread:home",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team": "BAL",
+  "pid": null,
+  "game_id": "2026_16_CLE_BAL",
+  "week": 16,
+  "matchup": "CLE @ BAL",
+  "kickoff": "Sun Dec 27, 1:00 PM ET",
+  "pick": "BAL -2.5",
+  "line": -2.5,
+  "odds": -108,
+  "book": "DK",
+  "stake": 1.0,
+  "edge": null,
+  "note": "85% of bets on CLE, line moved +1.5 \u2192 +2.5 for CLE",
+  "limit": null,
+  "model_line": -4.1,
+  "flagged": "2026-12-20T21:47:47.830513-05:00",
+  "kickoff_iso": "2026-12-27T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
