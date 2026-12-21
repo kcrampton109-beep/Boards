@@ -13646,7 +13646,7 @@
    }
   },
   "291051": {
-   "ts": "2026-12-20T16:47:42.954984-05:00",
+   "ts": "2026-12-20T19:47:53.477068-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -13654,7 +13654,7 @@
     },
     "justin jefferson": {
      "name": "Justin Jefferson",
-     "FD": -150
+     "FD": -155
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
@@ -13666,11 +13666,11 @@
     },
     "jordan mason": {
      "name": "Jordan Mason",
-     "FD": 175
+     "FD": 170
     },
     "tj hockenson": {
      "name": "T.J. Hockenson",
-     "FD": 180
+     "FD": 175
     },
     "jordan addison": {
      "name": "Jordan Addison",
@@ -13682,7 +13682,7 @@
     },
     "sam laporta": {
      "name": "Sam LaPorta",
-     "FD": 330
+     "FD": 320
     },
     "minnesota defense": {
      "name": "Minnesota Defense",
@@ -13692,17 +13692,17 @@
      "name": "Isaac TeSlaa",
      "FD": 750
     },
-    "ben yurosek": {
-     "name": "Ben Yurosek",
-     "FD": 750
-    },
     "detroit defense": {
      "name": "Detroit Defense",
-     "FD": 800
+     "FD": 750
+    },
+    "ben yurosek": {
+     "name": "Ben Yurosek",
+     "FD": 850
     },
     "cody white": {
      "name": "Cody White",
-     "FD": 1000
+     "FD": 1100
     },
     "myles price": {
      "name": "Myles Price",
@@ -13714,11 +13714,11 @@
     },
     "jacob saylors": {
      "name": "Jacob Saylors",
-     "FD": 1400
+     "FD": 1300
     },
     "jared goff": {
      "name": "Jared Goff",
-     "FD": 1500
+     "FD": 1400
     },
     "brock wright": {
      "name": "Brock Wright",
@@ -13726,19 +13726,15 @@
     },
     "tai felton": {
      "name": "Tai Felton",
-     "FD": 2000
+     "FD": 1800
     },
-    "jeshaun jones": {
-     "name": "Jeshaun Jones",
+    "devin culp": {
+     "name": "Devin Culp",
      "FD": 2000
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 2500
-    },
-    "devin culp": {
-     "name": "Devin Culp",
-     "FD": 2700
+     "FD": 2200
     },
     "cedrick wilson": {
      "name": "Cedrick Wilson Jr.",
@@ -13746,7 +13742,7 @@
     },
     "jabari small": {
      "name": "Jabari Small",
-     "FD": 3300
+     "FD": 3000
     },
     "max bredeson": {
      "name": "Max Bredeson",
@@ -13754,16 +13750,16 @@
     },
     "tay martin": {
      "name": "Tay Martin",
-     "FD": 4000
+     "FD": 3500
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
-     "FD": 4000
+     "FD": 3500
     }
    }
   },
   "291052": {
-   "ts": "2026-12-20T16:47:42.954984-05:00",
+   "ts": "2026-12-20T19:47:53.477068-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
