@@ -910,11 +910,11 @@
    }
   },
   "2026_16_HOU_PHI": {
-   "ts": "2026-12-21T05:47:52.428765-05:00",
+   "ts": "2026-12-21T08:48:21.307749-05:00",
    "wx": {
-    "wind": 10.1,
-    "gust": 38.3,
-    "temp": 57.0,
+    "wind": 10.6,
+    "gust": 30.2,
+    "temp": 58.0,
     "precip": 71
    }
   }
@@ -13768,15 +13768,15 @@
    }
   },
   "291052": {
-   "ts": "2026-12-21T05:47:52.428765-05:00",
+   "ts": "2026-12-21T08:48:21.307749-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
-     "FD": -170
+     "FD": -165
     },
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
-     "FD": 160
+     "FD": 165
     },
     "travis kelce": {
      "name": "Travis Kelce",
@@ -13798,13 +13798,13 @@
      "name": "Cyrus Allen",
      "FD": 550
     },
-    "xavier worthy": {
-     "name": "Xavier Worthy",
-     "FD": 600
-    },
     "noah gray": {
      "name": "Noah Gray",
      "FD": 600
+    },
+    "xavier worthy": {
+     "name": "Xavier Worthy",
+     "FD": 650
     },
     "romeo doubs": {
      "name": "Romeo Doubs",
@@ -13834,12 +13834,12 @@
      "name": "Demario Douglas",
      "FD": 900
     },
-    "corey kiner": {
-     "name": "Corey Kiner",
-     "FD": 950
-    },
     "new england defense": {
      "name": "New England Defense",
+     "FD": 1000
+    },
+    "corey kiner": {
+     "name": "Corey Kiner",
      "FD": 1000
     },
     "tommy devito": {
@@ -13872,7 +13872,7 @@
     },
     "reggie gilliam": {
      "name": "Reggie Gilliam",
-     "FD": 4500
+     "FD": 5000
     },
     "cameron latu": {
      "name": "Cameron Latu",
