@@ -14240,15 +14240,15 @@
    }
   },
   "291056": {
-   "ts": "2026-12-21T07:47:49.688975-05:00",
+   "ts": "2026-12-21T11:17:40.770978-05:00",
    "odds": {
     "emanuel wilson": {
      "name": "Emanuel Wilson",
-     "FD": -125
+     "FD": -120
     },
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
-     "FD": -120
+     "FD": -115
     },
     "blake corum": {
      "name": "Blake Corum",
@@ -14256,7 +14256,7 @@
     },
     "aj barner": {
      "name": "AJ Barner",
-     "FD": 175
+     "FD": 185
     },
     "kyren williams": {
      "name": "Kyren Williams",
@@ -14272,15 +14272,15 @@
     },
     "cooper kupp": {
      "name": "Cooper Kupp",
-     "FD": 360
+     "FD": 370
     },
     "tyler higbee": {
      "name": "Tyler Higbee",
-     "FD": 410
+     "FD": 390
     },
     "rashid shaheed": {
      "name": "Rashid Shaheed",
-     "FD": 480
+     "FD": 500
     },
     "seattle defense": {
      "name": "Seattle Defense",
@@ -14292,7 +14292,7 @@
     },
     "los angeles rams defense": {
      "name": "Los Angeles Rams Defense",
-     "FD": 900
+     "FD": 950
     },
     "max klare": {
      "name": "Max Klare",
@@ -14308,38 +14308,38 @@
     },
     "xavier smith": {
      "name": "Xavier Smith",
-     "FD": 1300
+     "FD": 1400
     },
     "tutu atwell": {
      "name": "Tutu Atwell",
-     "FD": 1300
-    },
-    "eric saubert": {
-     "name": "Eric Saubert",
-     "FD": 1600
+     "FD": 1400
     },
     "sam darnold": {
      "name": "Sam Darnold",
      "FD": 1600
     },
-    "brady russell": {
-     "name": "Brady Russell",
+    "eric saubert": {
+     "name": "Eric Saubert",
      "FD": 1700
     },
-    "jack stoll": {
-     "name": "Jack Stoll",
-     "FD": 2000
+    "brady russell": {
+     "name": "Brady Russell",
+     "FD": 1800
     },
     "matthew stafford": {
      "name": "Matthew Stafford",
-     "FD": 2500
+     "FD": 2200
     },
-    "brennan presley": {
-     "name": "Brennan Presley",
-     "FD": 3300
+    "jack stoll": {
+     "name": "Jack Stoll",
+     "FD": 2200
     },
     "ronnie rivers": {
      "name": "Ronnie Rivers",
+     "FD": 3500
+    },
+    "brennan presley": {
+     "name": "Brennan Presley",
      "FD": 3500
     },
     "nick kallerup": {
