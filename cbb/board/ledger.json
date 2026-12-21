@@ -65788,8 +65788,12 @@
   "opener": 9.5,
   "grp": "mid-major",
   "limit": 9.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "L",
+  "gap_open": 3.5,
+  "close": 9.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "UIC 71 - Missouri State 49"
  },
  {
   "id": "401919038|spread|2724",
@@ -65948,8 +65952,12 @@
   "opener": 167.5,
   "grp": "mid-major",
   "limit": 168.0,
-  "status": "open",
-  "gap_open": 4.5
+  "status": "L",
+  "gap_open": 4.5,
+  "close": 190.0,
+  "clv": -21.5,
+  "units": -1.0,
+  "final": "Eastern Kentucky 95 - Air Force 111"
  },
  {
   "id": "401920420|spread|2352",
@@ -66664,5 +66672,37 @@
   "limit": -7.0,
   "status": "open",
   "gap_open": 3.0
+ },
+ {
+  "id": "rlm|401922244|spread|56",
+  "base": "rlm|401922244|spread|56",
+  "flagged": "2026-12-21T17:12-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401922244,
+  "matchup": "Tarleton State @ Stetson",
+  "kickoff": "2026-12-21T19:00:00-05:00",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 56,
+  "pick": "Stetson -1.5",
+  "book": "DK",
+  "line": -1.5,
+  "odds": -102.0,
+  "stake": 0.5,
+  "edge": 3.0,
+  "model": -0.5,
+  "opener": 1.5,
+  "grp": "mid-major",
+  "limit": -1.5,
+  "status": "open",
+  "total_stake": 0.5,
+  "signal": "rlm",
+  "tix": 66,
+  "money": 35,
+  "bets": 1236,
+  "moved": 3.0,
+  "mins": 107
  }
 ]
