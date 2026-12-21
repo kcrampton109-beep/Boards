@@ -910,12 +910,12 @@
    }
   },
   "2026_16_HOU_PHI": {
-   "ts": "2026-12-21T08:48:21.307749-05:00",
+   "ts": "2026-12-21T12:17:49.058079-05:00",
    "wx": {
     "wind": 10.6,
     "gust": 30.2,
     "temp": 58.0,
-    "precip": 71
+    "precip": 86
    }
   }
  },
@@ -13768,7 +13768,7 @@
    }
   },
   "291052": {
-   "ts": "2026-12-21T08:48:21.307749-05:00",
+   "ts": "2026-12-21T12:17:49.058079-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -13780,7 +13780,7 @@
     },
     "travis kelce": {
      "name": "Travis Kelce",
-     "FD": 220
+     "FD": 210
     },
     "josh downs": {
      "name": "Josh Downs",
@@ -13824,7 +13824,7 @@
     },
     "eli raridon": {
      "name": "Eli Raridon",
-     "FD": 700
+     "FD": 750
     },
     "kansas city defense": {
      "name": "Kansas City Defense",
@@ -13844,7 +13844,7 @@
     },
     "tommy devito": {
      "name": "Tommy DeVito",
-     "FD": 1100
+     "FD": 1200
     },
     "john fitzpatrick": {
      "name": "John FitzPatrick",
@@ -13856,7 +13856,7 @@
     },
     "andrew armstrong": {
      "name": "Andrew Armstrong",
-     "FD": 2200
+     "FD": 2000
     },
     "efton chism": {
      "name": "Efton Chism III",
@@ -13872,11 +13872,11 @@
     },
     "reggie gilliam": {
      "name": "Reggie Gilliam",
-     "FD": 5000
+     "FD": 4500
     },
     "cameron latu": {
      "name": "Cameron Latu",
-     "FD": 5500
+     "FD": 5000
     }
    }
   },
