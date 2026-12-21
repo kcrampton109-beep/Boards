@@ -18214,5 +18214,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_16_CAR_PIT:LEAN:spread:home",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "team": "PIT",
+  "pid": null,
+  "game_id": "2026_16_CAR_PIT",
+  "week": 16,
+  "matchup": "CAR @ PIT",
+  "kickoff": "Sun Dec 27, 1:00 PM ET",
+  "pick": "PIT +2.5",
+  "line": 2.5,
+  "odds": -113,
+  "book": "DK",
+  "stake": 0.5,
+  "edge": 4.2,
+  "note": "PIT QB Mason Rudolph questionable; demoted: QB status uncertain",
+  "limit": 0.5,
+  "model_line": -1.7,
+  "flagged": "2026-12-20T22:17:42.989903-05:00",
+  "kickoff_iso": "2026-12-27T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
