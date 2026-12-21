@@ -64774,8 +64774,8 @@
   "limit": 3.5,
   "status": "W",
   "gap_open": 5.1,
-  "close": 3.5,
-  "clv": 0.0,
+  "close": null,
+  "clv": null,
   "units": 0.962,
   "final": "Siena 82 - Colgate 102"
  },
@@ -64804,8 +64804,8 @@
   "limit": 164.0,
   "status": "L",
   "gap_open": 6.6,
-  "close": 163.5,
-  "clv": 1.0,
+  "close": null,
+  "clv": null,
   "units": -1.0,
   "final": "Siena 82 - Colgate 102"
  },
@@ -65134,8 +65134,8 @@
   "limit": -23.0,
   "status": "W",
   "gap_open": 0.7,
-  "close": -21.0,
-  "clv": -1.5,
+  "close": null,
+  "clv": null,
   "units": 0.962,
   "final": "Army 54 - Rutgers 85"
  },
