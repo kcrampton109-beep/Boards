@@ -16361,11 +16361,11 @@
   "model_line": -8.0,
   "flagged": "2026-12-13T16:47:33.103288-05:00",
   "kickoff_iso": "2026-12-21T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 36.5,
+  "clv": 6.0,
+  "final": "NE 23 - KC 20"
  },
  {
   "id": "2026_15_SEA_PHI:RLM:total:under",
@@ -16445,11 +16445,11 @@
   "model_line": -8.0,
   "flagged": "2026-12-13T18:17:36.112138-05:00",
   "kickoff_iso": "2026-12-21T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.45,
+  "close": 10.5,
+  "clv": 0.0,
+  "final": "NE 23 - KC 20"
  },
  {
   "id": "2026_15_MIA_GB:RLM:spread:away",
@@ -18153,11 +18153,11 @@
   "model_line": -7.5,
   "flagged": "2026-12-20T20:17:43.611496-05:00",
   "kickoff_iso": "2026-12-21T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 36.5,
+  "clv": 1.0,
+  "final": "NE 23 - KC 20"
  },
  {
   "id": "2026_16_TB_ATL:TEASER:teaser:home",
@@ -18461,11 +18461,11 @@
   "model_line": -7.4,
   "flagged": "2026-12-21T19:17:46.993337-05:00",
   "kickoff_iso": "2026-12-21T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.93,
+  "close": 10.5,
+  "clv": 0.0,
+  "final": "NE 23 - KC 20"
  },
  {
   "id": "2026_16_JAX_DAL:TD:td:00-0038611",
