@@ -108,5 +108,15 @@
   "home_eid": 2541,
   "close_spread": 4.5,
   "close_total": 168.5
+ },
+ "401920408": {
+  "away": "VMI",
+  "home": "Virginia Tech",
+  "away_pts": 54,
+  "home_pts": 77,
+  "away_eid": 2678,
+  "home_eid": 259,
+  "close_spread": -26.5,
+  "close_total": 148.0
  }
 }
