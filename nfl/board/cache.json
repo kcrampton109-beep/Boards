@@ -14856,8 +14856,25 @@
    "odds": {}
   },
   "291057": {
-   "ts": "2026-12-20T13:18:09.479529-05:00",
-   "odds": {}
+   "ts": "2026-12-22T15:32:50.518086-05:00",
+   "odds": {
+    "new england defense": {
+     "name": "New England Defense",
+     "FD": 600
+    },
+    "tommy devito": {
+     "name": "Tommy DeVito",
+     "FD": 700
+    },
+    "new york jets defense": {
+     "name": "New York Jets Defense",
+     "FD": 750
+    },
+    "geno smith": {
+     "name": "Geno Smith",
+     "FD": 1100
+    }
+   }
   },
   "291063": {
    "ts": "2026-12-20T13:18:09.479529-05:00",
