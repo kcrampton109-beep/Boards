@@ -65912,8 +65912,12 @@
   "opener": -28.5,
   "grp": "power 6",
   "limit": -28.0,
-  "status": "open",
-  "gap_open": 2.8
+  "status": "W",
+  "gap_open": 2.8,
+  "close": -25.5,
+  "clv": -2.0,
+  "units": 0.833,
+  "final": "Northern Illinois 60 - Arizona 91"
  },
  {
   "id": "401928392|spread|2026",
@@ -66310,14 +66314,18 @@
   "opener": 28.5,
   "grp": "power 6",
   "limit": 25.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 63,
   "bets": 681,
   "moved": 3.0,
-  "mins": 557
+  "mins": 557,
+  "close": 25.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Northern Illinois 60 - Arizona 91"
  },
  {
   "id": "rlm|401920408|spread|259",
@@ -66450,14 +66458,18 @@
   "opener": -7.5,
   "grp": "mid-major",
   "limit": -7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 96,
   "bets": 686,
   "moved": 1.0,
-  "mins": 497
+  "mins": 497,
+  "close": -7.5,
+  "clv": 0.0,
+  "units": 0.435,
+  "final": "Belmont 67 - Illinois State 75"
  },
  {
   "id": "401925759|spread|127",
