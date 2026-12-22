@@ -910,12 +910,12 @@
    }
   },
   "2026_16_HOU_PHI": {
-   "ts": "2026-12-22T01:48:02.963454-05:00",
+   "ts": "2026-12-22T05:18:11.560052-05:00",
    "wx": {
     "wind": 11.0,
     "gust": 27.3,
     "temp": 49.0,
-    "precip": 93
+    "precip": 97
    }
   },
   "2026_16_GB_CHI": {
@@ -14634,7 +14634,7 @@
    "odds": {}
   },
   "291064": {
-   "ts": "2026-12-22T01:48:02.963454-05:00",
+   "ts": "2026-12-22T05:18:11.560052-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -14868,7 +14868,7 @@
    "odds": {}
   },
   "291067": {
-   "ts": "2026-12-22T01:48:02.963454-05:00",
+   "ts": "2026-12-22T05:18:11.560052-05:00",
    "odds": {
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
@@ -14972,11 +14972,11 @@
     },
     "camden brown": {
      "name": "Camden Brown",
-     "FD": 1400
+     "FD": 1500
     },
     "jonathan mingo": {
      "name": "Jonathan Mingo",
-     "FD": 1400
+     "FD": 1500
     },
     "hunter luepke": {
      "name": "Hunter Luepke",
