@@ -67304,8 +67304,12 @@
   "opener": -17.5,
   "grp": "power 6",
   "limit": -17.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": -17.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "Presbyterian 76 - Wake Forest 94"
  },
  {
   "id": "401916323|spread|194",
