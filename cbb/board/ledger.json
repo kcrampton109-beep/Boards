@@ -68140,14 +68140,18 @@
   "opener": 13.5,
   "grp": "mid-major",
   "limit": 12.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 78,
   "bets": 757,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": 12.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Jackson State 52 - Louisiana Tech 65"
  },
  {
   "id": "rlm|401919814|spread|112358",
