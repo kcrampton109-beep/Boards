@@ -66520,8 +66520,12 @@
   "opener": -9.5,
   "grp": "power 6",
   "limit": -9.5,
-  "status": "open",
-  "gap_open": 4.1
+  "status": "W",
+  "gap_open": 4.1,
+  "close": -9.5,
+  "clv": 0.0,
+  "units": 0.833,
+  "final": "Towson 48 - UCF 83"
  },
  {
   "id": "401918082|spread|228",
@@ -67254,8 +67258,12 @@
   "opener": 5.5,
   "grp": "low-major",
   "limit": 4.5,
-  "status": "open",
-  "gap_open": 4.2
+  "status": "W",
+  "gap_open": 4.2,
+  "close": 4.0,
+  "clv": 0.5,
+  "units": 0.909,
+  "final": "Fairfield 70 - New Hampshire 66"
  },
  {
   "id": "401909736|spread|154",
@@ -68180,8 +68188,12 @@
   "opener": 154.5,
   "grp": "power 6",
   "limit": 162.5,
-  "status": "open",
-  "gap_open": -2.9
+  "status": "W",
+  "gap_open": -2.9,
+  "close": 166.0,
+  "clv": -3.5,
+  "units": 0.87,
+  "final": "Sacred Heart 66 - Kentucky 91"
  },
  {
   "id": "rlm|401921103|spread|2640",
