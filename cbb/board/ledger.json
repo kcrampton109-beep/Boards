@@ -67696,5 +67696,31 @@
   "bets": 252,
   "moved": 1.0,
   "mins": 827
+ },
+ {
+  "id": "401911354|spread|2378",
+  "base": "401911354|spread|2378",
+  "flagged": "2026-12-22T05:12-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401911354,
+  "matchup": "UMBC @ Grand Canyon",
+  "kickoff": "2026-12-22T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2378,
+  "pick": "UMBC +30.5",
+  "book": "MGM",
+  "line": 30.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": -27.3,
+  "opener": 27.5,
+  "grp": "mid-major",
+  "limit": 30.5,
+  "status": "open",
+  "gap_open": 0.2
  }
 ]
