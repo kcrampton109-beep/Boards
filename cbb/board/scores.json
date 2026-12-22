@@ -99,15 +99,15 @@
   "close_spread": -25.0,
   "close_total": 141.5
  },
- "401906767": {
-  "away": "Alabama",
-  "home": "Iowa",
-  "away_pts": 69,
-  "home_pts": 76,
-  "away_eid": 333,
-  "home_eid": 2294,
-  "close_spread": 2.0,
-  "close_total": 154.5
+ "401921771": {
+  "away": "South Carolina State",
+  "home": "West Virginia",
+  "away_pts": 64,
+  "home_pts": 89,
+  "away_eid": 2569,
+  "home_eid": 277,
+  "close_spread": -34.5,
+  "close_total": 136.5
  },
  "401917583": {
   "away": "Boise State",
@@ -138,5 +138,15 @@
   "home_eid": 257,
   "close_spread": -13.5,
   "close_total": 146.5
+ },
+ "401906767": {
+  "away": "Alabama",
+  "home": "Iowa",
+  "away_pts": 69,
+  "home_pts": 76,
+  "away_eid": 333,
+  "home_eid": 2294,
+  "close_spread": 2.0,
+  "close_total": 154.5
  }
 }
