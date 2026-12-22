@@ -67940,5 +67940,31 @@
   "bets": 307,
   "moved": 2.0,
   "mins": 677
+ },
+ {
+  "id": "401917587|total|over",
+  "base": "401917587|total|over",
+  "flagged": "2026-12-22T09:12-05:00",
+  "season": 2026,
+  "week": 8,
+  "game_id": 401917587,
+  "matchup": "Portland @ Long Beach State",
+  "kickoff": "2026-12-22T17:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 143.5",
+  "book": "FD",
+  "line": 143.5,
+  "odds": -114.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 148.5,
+  "opener": 146.5,
+  "grp": "mid-major",
+  "limit": 143.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
