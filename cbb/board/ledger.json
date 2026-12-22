@@ -66550,8 +66550,12 @@
   "opener": -12.5,
   "grp": "power 6",
   "limit": -12.5,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "L",
+  "gap_open": 3.5,
+  "close": -14.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Colgate 61 - Clemson 72"
  },
  {
   "id": "401925778|spread|2166",
@@ -66576,8 +66580,12 @@
   "opener": -9.5,
   "grp": "mid-major",
   "limit": -8.5,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": -8.5,
+  "clv": 0.0,
+  "units": 0.833,
+  "final": "UT Martin 79 - Davidson 98"
  },
  {
   "id": "401926139|total|under",
@@ -67036,8 +67044,12 @@
   "opener": 138.5,
   "grp": "mid-major",
   "limit": 138.5,
-  "status": "open",
-  "gap_open": 5.0
+  "status": "L",
+  "gap_open": 5.0,
+  "close": 135.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "UT Martin 79 - Davidson 98"
  },
  {
   "id": "401918990|spread|235",
@@ -68250,14 +68262,18 @@
   "opener": 9.5,
   "grp": "mid-major",
   "limit": 8.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 71,
   "money": 49,
   "bets": 2130,
   "moved": 1.0,
-  "mins": 77
+  "mins": 77,
+  "close": 8.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "UT Martin 79 - Davidson 98"
  },
  {
   "id": "rlm|401909511|spread|305",
