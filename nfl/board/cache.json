@@ -14384,7 +14384,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-22T11:18:00.621655-05:00",
+   "ts": "2026-12-22T14:32:56.928212-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14416,7 +14416,7 @@
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
-     "FD": 270
+     "FD": 280
     },
     "seth mcgowan": {
      "name": "Seth McGowan",
@@ -14458,17 +14458,17 @@
      "name": "Colbie Young",
      "FD": 800
     },
+    "mitchell tinsley": {
+     "name": "Mitchell Tinsley",
+     "FD": 850
+    },
     "indianapolis defense": {
      "name": "Indianapolis Defense",
      "FD": 850
     },
-    "mitchell tinsley": {
-     "name": "Mitchell Tinsley",
-     "FD": 900
-    },
     "drew sample": {
      "name": "Drew Sample",
-     "FD": 900
+     "FD": 850
     },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
@@ -14505,7 +14505,7 @@
    }
   },
   "291061": {
-   "ts": "2026-12-22T11:18:00.621655-05:00",
+   "ts": "2026-12-22T14:32:56.928212-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -14521,11 +14521,11 @@
     },
     "jordan mason": {
      "name": "Jordan Mason",
-     "FD": 165
+     "FD": 160
     },
     "tj hockenson": {
      "name": "T.J. Hockenson",
-     "FD": 190
+     "FD": 195
     },
     "jordan addison": {
      "name": "Jordan Addison",
@@ -14537,7 +14537,7 @@
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
-     "FD": 390
+     "FD": 380
     },
     "antonio williams": {
      "name": "Antonio Williams",
@@ -14557,7 +14557,11 @@
     },
     "treylon burks": {
      "name": "Treylon Burks",
-     "FD": 650
+     "FD": 700
+    },
+    "van jefferson": {
+     "name": "Van Jefferson",
+     "FD": 700
     },
     "minnesota defense": {
      "name": "Minnesota Defense",
@@ -14565,11 +14569,15 @@
     },
     "ben yurosek": {
      "name": "Ben Yurosek",
-     "FD": 800
+     "FD": 850
+    },
+    "jaden bradley": {
+     "name": "Jaden Bradley",
+     "FD": 950
     },
     "rachaad white": {
      "name": "Rachaad White",
-     "FD": 950
+     "FD": 1000
     },
     "cody white": {
      "name": "Cody White",
@@ -14581,15 +14589,7 @@
     },
     "kirk cousins": {
      "name": "Kirk Cousins",
-     "FD": 1400
-    },
-    "van jefferson": {
-     "name": "Van Jefferson",
      "FD": 1500
-    },
-    "jaden bradley": {
-     "name": "Jaden Bradley",
-     "FD": 1600
     },
     "ben sinnott": {
      "name": "Ben Sinnott",
