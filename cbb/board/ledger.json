@@ -67592,14 +67592,18 @@
   "opener": 10.5,
   "grp": "mid-major",
   "limit": 9.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 71,
   "bets": 383,
   "moved": 1.0,
-  "mins": 617
+  "mins": 617,
+  "close": -1.5,
+  "clv": 11.0,
+  "units": 0.476,
+  "final": "Western Kentucky 93 - Tulane 88"
  },
  {
   "id": "rlm|401926139|spread|27",
