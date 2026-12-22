@@ -66058,8 +66058,12 @@
   "opener": 157.5,
   "grp": "low-major",
   "limit": 157.5,
-  "status": "open",
-  "gap_open": 5.4
+  "status": "W",
+  "gap_open": 5.4,
+  "close": 154.5,
+  "clv": 3.0,
+  "units": 0.893,
+  "final": "Lamar 72 - UT Rio Grande Valley 70"
  },
  {
   "id": "401920814|total|under",
@@ -67064,14 +67068,18 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 79,
   "money": 79,
   "bets": 6522,
   "moved": 1.0,
-  "mins": 47
+  "mins": 47,
+  "close": -2.5,
+  "clv": 1.0,
+  "units": 0.455,
+  "final": "New Mexico 83 - Oregon State 79"
  },
  {
   "id": "401913103|spread|153",
@@ -67096,8 +67104,12 @@
   "opener": -27.5,
   "grp": "power 6",
   "limit": -26.0,
-  "status": "open",
-  "gap_open": 1.9
+  "status": "W",
+  "gap_open": 1.9,
+  "close": -25.0,
+  "clv": -0.5,
+  "units": 0.847,
+  "final": "The Citadel 54 - North Carolina 85"
  },
  {
   "id": "401909511|total|under",
