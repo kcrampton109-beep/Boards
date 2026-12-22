@@ -14885,7 +14885,7 @@
    "odds": {}
   },
   "291066": {
-   "ts": "2026-12-22T13:17:48.643366-05:00",
+   "ts": "2026-12-22T16:33:12.034029-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -14893,7 +14893,7 @@
     },
     "christian mccaffrey": {
      "name": "Christian McCaffrey",
-     "FD": -175
+     "FD": -180
     },
     "george kittle": {
      "name": "George Kittle",
@@ -14905,15 +14905,15 @@
     },
     "travis kelce": {
      "name": "Travis Kelce",
-     "FD": 190
+     "FD": 195
     },
     "deebo samuel": {
      "name": "Deebo Samuel",
-     "FD": 210
+     "FD": 200
     },
     "keenan allen": {
      "name": "Keenan Allen",
-     "FD": 210
+     "FD": 200
     },
     "josh downs": {
      "name": "Josh Downs",
@@ -14939,10 +14939,6 @@
      "name": "Cyrus Allen",
      "FD": 600
     },
-    "xavier worthy": {
-     "name": "Xavier Worthy",
-     "FD": 700
-    },
     "emmett johnson": {
      "name": "Emmett Johnson",
      "FD": 700
@@ -14951,13 +14947,17 @@
      "name": "Jordan Watkins",
      "FD": 750
     },
-    "kansas city defense": {
-     "name": "Kansas City Defense",
-     "FD": 800
+    "xavier worthy": {
+     "name": "Xavier Worthy",
+     "FD": 750
     },
     "patrick mahomes": {
      "name": "Patrick Mahomes",
      "FD": 800
+    },
+    "kansas city defense": {
+     "name": "Kansas City Defense",
+     "FD": 850
     },
     "san francisco defense": {
      "name": "San Francisco Defense",
@@ -14977,7 +14977,7 @@
     },
     "luke farrell": {
      "name": "Luke Farrell",
-     "FD": 1500
+     "FD": 1400
     },
     "andrew armstrong": {
      "name": "Andrew Armstrong",
@@ -14985,15 +14985,11 @@
     },
     "jake briningstool": {
      "name": "Jake Briningstool",
-     "FD": 3300
+     "FD": 3000
     },
     "jordan james": {
      "name": "Jordan James",
      "FD": 3500
-    },
-    "jaydn ott": {
-     "name": "Jaydn Ott",
-     "FD": 4500
     },
     "brayden willis": {
      "name": "Brayden Willis",
@@ -15002,6 +14998,10 @@
     "jacob cowing": {
      "name": "Jacob Cowing",
      "FD": 5000
+    },
+    "jaydn ott": {
+     "name": "Jaydn Ott",
+     "FD": 5500
     }
    }
   },
