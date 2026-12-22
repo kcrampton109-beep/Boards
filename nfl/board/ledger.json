@@ -18522,5 +18522,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_16_NYG_DET:TD:td:00-0039384",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "NYG",
+  "pid": "00-0039384",
+  "game_id": "2026_16_NYG_DET",
+  "week": 16,
+  "matchup": "NYG @ DET",
+  "kickoff": "Mon Dec 28, 8:15 PM ET",
+  "pick": "Tyrone Tracy Jr. anytime TD",
+  "line": null,
+  "odds": 500,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.053,
+  "note": "model 22% vs FD 17%",
+  "limit": null,
+  "model_line": -7.3,
+  "flagged": "2026-12-22T06:47:46.750383-05:00",
+  "kickoff_iso": "2026-12-28T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
