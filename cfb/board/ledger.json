@@ -22452,7 +22452,11 @@
   "model": 7.6,
   "grp": "FBS",
   "limit": 13.0,
-  "status": "open"
+  "status": "L",
+  "clv": -2.5,
+  "close": 16.0,
+  "units": -0.5,
+  "final": "Western Michigan 17 - Texas State 65"
  },
  {
   "id": "401874433|spread|home|m",
