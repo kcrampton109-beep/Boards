@@ -14758,8 +14758,129 @@
    "odds": {}
   },
   "291067": {
-   "ts": "2026-12-20T20:47:42.645591-05:00",
-   "odds": {}
+   "ts": "2026-12-21T19:47:44.317447-05:00",
+   "odds": {
+    "bhayshul tuten": {
+     "name": "Bhayshul Tuten",
+     "FD": -195
+    },
+    "javonte williams": {
+     "name": "Javonte Williams",
+     "FD": -195
+    },
+    "ceedee lamb": {
+     "name": "CeeDee Lamb",
+     "FD": -115
+    },
+    "parker washington": {
+     "name": "Parker Washington",
+     "FD": 120
+    },
+    "george pickens": {
+     "name": "George Pickens",
+     "FD": 135
+    },
+    "jakobi meyers": {
+     "name": "Jakobi Meyers",
+     "FD": 175
+    },
+    "jk dobbins": {
+     "name": "J.K. Dobbins",
+     "FD": 270
+    },
+    "dak prescott": {
+     "name": "Dak Prescott",
+     "FD": 320
+    },
+    "ryan flournoy": {
+     "name": "Ryan Flournoy",
+     "FD": 330
+    },
+    "brenton strange": {
+     "name": "Brenton Strange",
+     "FD": 350
+    },
+    "josh cameron": {
+     "name": "Josh Cameron",
+     "FD": 410
+    },
+    "trevor lawrence": {
+     "name": "Trevor Lawrence",
+     "FD": 420
+    },
+    "brevyn spann-ford": {
+     "name": "Brevyn Spann-Ford",
+     "FD": 430
+    },
+    "jake ferguson": {
+     "name": "Jake Ferguson",
+     "FD": 430
+    },
+    "brian thomas": {
+     "name": "Brian Thomas Jr.",
+     "FD": 470
+    },
+    "chris rodriguez": {
+     "name": "Chris Rodriguez Jr.",
+     "FD": 500
+    },
+    "nate boerkircher": {
+     "name": "Nate Boerkircher",
+     "FD": 600
+    },
+    "jacksonville defense": {
+     "name": "Jacksonville Defense",
+     "FD": 650
+    },
+    "dallas defense": {
+     "name": "Dallas Defense",
+     "FD": 750
+    },
+    "travis hunter": {
+     "name": "Travis Hunter",
+     "FD": 900
+    },
+    "ameer abdullah": {
+     "name": "Ameer Abdullah",
+     "FD": 1000
+    },
+    "lequint allen": {
+     "name": "LeQuint Allen Jr.",
+     "FD": 1000
+    },
+    "kavontae turpin": {
+     "name": "KaVontae Turpin",
+     "FD": 1200
+    },
+    "luke schoonmaker": {
+     "name": "Luke Schoonmaker",
+     "FD": 1200
+    },
+    "james mitchell": {
+     "name": "James Mitchell",
+     "FD": 1200
+    },
+    "camden brown": {
+     "name": "Camden Brown",
+     "FD": 1500
+    },
+    "jonathan mingo": {
+     "name": "Jonathan Mingo",
+     "FD": 1500
+    },
+    "quintin morris": {
+     "name": "Quintin Morris",
+     "FD": 2000
+    },
+    "tanner koziol": {
+     "name": "Tanner Koziol",
+     "FD": 2000
+    },
+    "hunter luepke": {
+     "name": "Hunter Luepke",
+     "FD": 2000
+    }
+   }
   }
  }
 }
