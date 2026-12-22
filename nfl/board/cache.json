@@ -14852,11 +14852,63 @@
    "odds": {}
   },
   "291057": {
-   "ts": "2026-12-22T15:32:50.518086-05:00",
+   "ts": "2026-12-22T18:47:43.518232-05:00",
    "odds": {
+    "rhamondre stevenson": {
+     "name": "Rhamondre Stevenson",
+     "FD": -135
+    },
+    "braelon allen": {
+     "name": "Braelon Allen",
+     "FD": 155
+    },
+    "breece hall": {
+     "name": "Breece Hall",
+     "FD": 155
+    },
+    "garrett wilson": {
+     "name": "Garrett Wilson",
+     "FD": 185
+    },
+    "hunter henry": {
+     "name": "Hunter Henry",
+     "FD": 330
+    },
+    "mack hollins": {
+     "name": "Mack Hollins",
+     "FD": 340
+    },
+    "adonai mitchell": {
+     "name": "Adonai Mitchell",
+     "FD": 360
+    },
+    "eli raridon": {
+     "name": "Eli Raridon",
+     "FD": 390
+    },
+    "omar cooper": {
+     "name": "Omar Cooper Jr.",
+     "FD": 410
+    },
+    "romeo doubs": {
+     "name": "Romeo Doubs",
+     "FD": 490
+    },
+    "mason taylor": {
+     "name": "Mason Taylor",
+     "FD": 500
+    },
+    "kenyon sadiq": {
+     "name": "Kenyon Sadiq",
+     "FD": 550
+    },
+    "demario douglas": {
+     "name": "Demario Douglas",
+     "FD": 600
+    },
     "new england defense": {
      "name": "New England Defense",
-     "FD": 600
+     "FD": 650
     },
     "tommy devito": {
      "name": "Tommy DeVito",
@@ -14864,11 +14916,55 @@
     },
     "new york jets defense": {
      "name": "New York Jets Defense",
-     "FD": 750
+     "FD": 800
+    },
+    "andrew beck": {
+     "name": "Andrew Beck",
+     "FD": 1100
+    },
+    "kyle williams": {
+     "name": "Kyle Williams",
+     "FD": 1200
     },
     "geno smith": {
      "name": "Geno Smith",
-     "FD": 1100
+     "FD": 1300
+    },
+    "jeremy ruckert": {
+     "name": "Jeremy Ruckert",
+     "FD": 1700
+    },
+    "jelani woods": {
+     "name": "Jelani Woods",
+     "FD": 1700
+    },
+    "isaiah williams": {
+     "name": "Isaiah Williams",
+     "FD": 1900
+    },
+    "efton chism": {
+     "name": "Efton Chism III",
+     "FD": 2200
+    },
+    "reggie gilliam": {
+     "name": "Reggie Gilliam",
+     "FD": 3000
+    },
+    "kene nwangwu": {
+     "name": "Kene Nwangwu",
+     "FD": 3500
+    },
+    "cameron latu": {
+     "name": "Cameron Latu",
+     "FD": 3500
+    },
+    "isaiah davis": {
+     "name": "Isaiah Davis",
+     "FD": 4000
+    },
+    "malik mcclain": {
+     "name": "Malik McClain",
+     "FD": 4500
     }
    }
   },
