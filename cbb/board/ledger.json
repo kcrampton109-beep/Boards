@@ -66610,8 +66610,12 @@
   "opener": 155.5,
   "grp": "power 6",
   "limit": 155.0,
-  "status": "open",
-  "gap_open": 5.7
+  "status": "W",
+  "gap_open": 5.7,
+  "close": 151.5,
+  "clv": 4.0,
+  "units": 0.952,
+  "final": "UC Riverside 50 - UCLA 82"
  },
  {
   "id": "401906813|total|over",
@@ -67326,8 +67330,12 @@
   "opener": -33.5,
   "grp": "power 6",
   "limit": -34.0,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "L",
+  "gap_open": 3.8,
+  "close": -33.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Mississippi Valley State 55 - Ohio State 74"
  },
  {
   "id": "401921823|spread|2579",
@@ -67352,8 +67360,12 @@
   "opener": -25.5,
   "grp": "power 6",
   "limit": -25.5,
-  "status": "open",
-  "gap_open": 4.3
+  "status": "W",
+  "gap_open": 4.3,
+  "close": -27.5,
+  "clv": 2.0,
+  "units": 0.909,
+  "final": "North Carolina Central 62 - South Carolina 98"
  },
  {
   "id": "401925903|spread|2182",
@@ -67648,14 +67660,18 @@
   "opener": 30.5,
   "grp": "power 6",
   "limit": 29.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 75,
   "money": 83,
   "bets": 252,
   "moved": 1.0,
-  "mins": 857
+  "mins": 857,
+  "close": 28.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "UC Riverside 50 - UCLA 82"
  },
  {
   "id": "rlm|401925759|spread|2473",
@@ -67770,14 +67786,18 @@
   "opener": 29.5,
   "grp": "power 6",
   "limit": 27.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 79,
   "money": 79,
   "bets": 272,
   "moved": 2.0,
-  "mins": 617
+  "mins": 617,
+  "close": 28.5,
+  "clv": -1.0,
+  "units": -0.5,
+  "final": "Southern Miss 56 - Ole Miss 85"
  },
  {
   "id": "rlm|401925844|spread|2379",
@@ -67802,14 +67822,18 @@
   "opener": 27.5,
   "grp": "mid-major",
   "limit": 26.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 88,
   "money": 90,
   "bets": 323,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": 26.5,
+  "clv": 0.0,
+  "units": -2.0,
+  "final": "Maryland Eastern Shore 50 - Liberty 97"
  },
  {
   "id": "rlm|401929376|spread|2572|RLM_80",
@@ -67834,14 +67858,18 @@
   "opener": 29.5,
   "grp": "power 6",
   "limit": 27.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 82,
   "money": 82,
   "bets": 282,
   "moved": 2.0,
-  "mins": 557
+  "mins": 557,
+  "close": 28.5,
+  "clv": -1.0,
+  "units": -1.5,
+  "final": "Southern Miss 56 - Ole Miss 85"
  },
  {
   "id": "rlm|401926775|spread|2711",
@@ -68432,14 +68460,18 @@
   "opener": 33.5,
   "grp": "power 6",
   "limit": 32.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 72,
   "money": 77,
   "bets": 1100,
   "moved": 1.0,
-  "mins": 167
+  "mins": 167,
+  "close": 33.0,
+  "clv": -0.5,
+  "units": 0.481,
+  "final": "Mississippi Valley State 55 - Ohio State 74"
  },
  {
   "id": "rlm|401912219|spread|219",

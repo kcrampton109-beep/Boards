@@ -168,5 +168,25 @@
   "home_eid": 2287,
   "close_spread": -7.5,
   "close_total": 140.5
+ },
+ "401929376": {
+  "away": "Southern Miss",
+  "home": "Ole Miss",
+  "away_pts": 56,
+  "home_pts": 85,
+  "away_eid": 2572,
+  "home_eid": 145,
+  "close_spread": -28.5,
+  "close_total": 147.0
+ },
+ "401925844": {
+  "away": "Maryland Eastern Shore",
+  "home": "Liberty",
+  "away_pts": 50,
+  "home_pts": 97,
+  "away_eid": 2379,
+  "home_eid": 2335,
+  "close_spread": -26.5,
+  "close_total": 130.0
  }
 }
