@@ -65822,8 +65822,12 @@
   "opener": -15.5,
   "grp": "mid-major",
   "limit": -15.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "L",
+  "gap_open": 3.2,
+  "close": -15.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Jacksonville State 80 - Wichita State 79"
  },
  {
   "id": "401920408|spread|259",
@@ -65994,8 +65998,12 @@
   "opener": 31.5,
   "grp": "low-major",
   "limit": 31.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": 29.5,
+  "clv": 2.0,
+  "units": 0.952,
+  "final": "Loyola Maryland 66 - High Point 88"
  },
  {
   "id": "401924943|spread|2275",
@@ -66020,8 +66028,12 @@
   "opener": -7.5,
   "grp": "low-major",
   "limit": -7.5,
-  "status": "open",
-  "gap_open": 4.2
+  "status": "L",
+  "gap_open": 4.2,
+  "close": -6.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Bucknell 72 - Hofstra 68"
  },
  {
   "id": "401925018|total|under",
@@ -66224,14 +66236,18 @@
   "opener": 2.5,
   "grp": "power 6",
   "limit": 1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 80,
   "bets": 1555,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": 2.0,
+  "clv": -0.5,
+  "units": 0.49,
+  "final": "Alabama 69 - Iowa 76"
  },
  {
   "id": "401925735|total|under",
@@ -66354,14 +66370,18 @@
   "opener": -12.5,
   "grp": "mid-major",
   "limit": -13.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 97,
   "money": 92,
   "bets": 419,
   "moved": 1.0,
-  "mins": 377
+  "mins": 377,
+  "close": -13.5,
+  "clv": 0.0,
+  "units": 2.778,
+  "final": "Lafayette 76 - Richmond 100"
  },
  {
   "id": "rlm|401921771|spread|277",
@@ -66638,14 +66658,18 @@
   "opener": 5.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 60,
   "bets": 1489,
   "moved": 1.0,
-  "mins": 167
+  "mins": 167,
+  "close": 3.5,
+  "clv": 1.0,
+  "units": 0.455,
+  "final": "Bradley 66 - Northern Iowa 69"
  },
  {
   "id": "rlm|401924725|spread|2405",
@@ -66670,14 +66694,18 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 23,
   "bets": 2120,
   "moved": 3.0,
-  "mins": 167
+  "mins": 167,
+  "close": 0.0,
+  "clv": -1.5,
+  "units": 0.505,
+  "final": "Cornell 66 - Monmouth 70"
  },
  {
   "id": "401911062|spread|227",
@@ -66728,14 +66756,18 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 35,
   "bets": 1236,
   "moved": 3.0,
-  "mins": 107
+  "mins": 107,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Tarleton State 83 - Stetson 76"
  },
  {
   "id": "401911833|spread|2747",
@@ -66812,8 +66844,12 @@
   "opener": 154.5,
   "grp": "power 6",
   "limit": 154.0,
-  "status": "open",
-  "gap_open": 4.7
+  "status": "L",
+  "gap_open": 4.7,
+  "close": 154.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Alabama 69 - Iowa 76"
  },
  {
   "id": "401919000|total|under|TOTAL",

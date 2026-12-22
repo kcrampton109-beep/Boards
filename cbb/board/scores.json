@@ -99,6 +99,16 @@
   "close_spread": -25.0,
   "close_total": 141.5
  },
+ "401906767": {
+  "away": "Alabama",
+  "home": "Iowa",
+  "away_pts": 69,
+  "home_pts": 76,
+  "away_eid": 333,
+  "home_eid": 2294,
+  "close_spread": 2.0,
+  "close_total": 154.5
+ },
  "401917583": {
   "away": "Boise State",
   "home": "Santa Clara",
@@ -118,5 +128,15 @@
   "home_eid": 259,
   "close_spread": -26.5,
   "close_total": 148.0
+ },
+ "401911247": {
+  "away": "Lafayette",
+  "home": "Richmond",
+  "away_pts": 76,
+  "home_pts": 100,
+  "away_eid": 322,
+  "home_eid": 257,
+  "close_spread": -13.5,
+  "close_total": 146.5
  }
 }
