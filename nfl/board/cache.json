@@ -14384,7 +14384,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-22T14:32:56.928212-05:00",
+   "ts": "2026-12-22T17:47:52.118185-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14505,7 +14505,7 @@
    }
   },
   "291061": {
-   "ts": "2026-12-22T14:32:56.928212-05:00",
+   "ts": "2026-12-22T17:47:52.118185-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -14529,7 +14529,7 @@
     },
     "jordan addison": {
      "name": "Jordan Addison",
-     "FD": 200
+     "FD": 195
     },
     "stefon diggs": {
      "name": "Stefon Diggs",
@@ -14541,7 +14541,7 @@
     },
     "antonio williams": {
      "name": "Antonio Williams",
-     "FD": 410
+     "FD": 380
     },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
@@ -14554,10 +14554,6 @@
     "austin ekeler": {
      "name": "Austin Ekeler",
      "FD": 600
-    },
-    "treylon burks": {
-     "name": "Treylon Burks",
-     "FD": 700
     },
     "van jefferson": {
      "name": "Van Jefferson",
@@ -14573,7 +14569,7 @@
     },
     "jaden bradley": {
      "name": "Jaden Bradley",
-     "FD": 950
+     "FD": 900
     },
     "rachaad white": {
      "name": "Rachaad White",
@@ -14591,28 +14587,28 @@
      "name": "Kirk Cousins",
      "FD": 1500
     },
+    "colson yankoff": {
+     "name": "Colson Yankoff",
+     "FD": 2200
+    },
     "ben sinnott": {
      "name": "Ben Sinnott",
      "FD": 2200
     },
-    "colson yankoff": {
-     "name": "Colson Yankoff",
-     "FD": 2500
-    },
-    "jeshaun jones": {
-     "name": "Jeshaun Jones",
-     "FD": 2500
-    },
     "john bates": {
      "name": "John Bates",
-     "FD": 2500
-    },
-    "tai felton": {
-     "name": "Tai Felton",
-     "FD": 2500
+     "FD": 2200
     },
     "devin culp": {
      "name": "Devin Culp",
+     "FD": 2700
+    },
+    "jeshaun jones": {
+     "name": "Jeshaun Jones",
+     "FD": 2700
+    },
+    "tai felton": {
+     "name": "Tai Felton",
      "FD": 2700
     },
     "deejay dallas": {
