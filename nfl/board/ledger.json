@@ -18494,5 +18494,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_16_GB_CHI:RLM:spread:away",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team": "GB",
+  "pid": null,
+  "game_id": "2026_16_GB_CHI",
+  "week": 16,
+  "matchup": "GB @ CHI",
+  "kickoff": "Fri Dec 25, 1:00 PM ET",
+  "pick": "GB +3.5",
+  "line": 3.5,
+  "odds": -106,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": null,
+  "note": "57% of bets on CHI, line moved -4.5 \u2192 -3.5",
+  "limit": null,
+  "model_line": -4.5,
+  "flagged": "2026-12-22T01:48:02.963454-05:00",
+  "kickoff_iso": "2026-12-25T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
