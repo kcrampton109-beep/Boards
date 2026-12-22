@@ -98,5 +98,15 @@
   "home_eid": 201,
   "close_spread": -25.0,
   "close_total": 141.5
+ },
+ "401917583": {
+  "away": "Boise State",
+  "home": "Santa Clara",
+  "away_pts": 75,
+  "home_pts": 83,
+  "away_eid": 68,
+  "home_eid": 2541,
+  "close_spread": 4.5,
+  "close_total": 168.5
  }
 }
