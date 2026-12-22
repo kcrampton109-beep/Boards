@@ -910,12 +910,12 @@
    }
   },
   "2026_16_HOU_PHI": {
-   "ts": "2026-12-21T19:17:46.993337-05:00",
+   "ts": "2026-12-21T22:47:49.591997-05:00",
    "wx": {
     "wind": 10.3,
-    "gust": 28.9,
+    "gust": 20.6,
     "temp": 52.0,
-    "precip": 88
+    "precip": 93
    }
   },
   "2026_16_GB_CHI": {
@@ -14634,7 +14634,7 @@
    "odds": {}
   },
   "291064": {
-   "ts": "2026-12-21T19:17:46.993337-05:00",
+   "ts": "2026-12-21T22:47:49.591997-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -14771,15 +14771,15 @@
    "odds": {}
   },
   "291067": {
-   "ts": "2026-12-21T19:47:44.317447-05:00",
+   "ts": "2026-12-21T22:47:49.591997-05:00",
    "odds": {
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
-     "FD": -195
+     "FD": -190
     },
     "javonte williams": {
      "name": "Javonte Williams",
-     "FD": -195
+     "FD": -190
     },
     "ceedee lamb": {
      "name": "CeeDee Lamb",
@@ -14803,7 +14803,7 @@
     },
     "dak prescott": {
      "name": "Dak Prescott",
-     "FD": 320
+     "FD": 330
     },
     "ryan flournoy": {
      "name": "Ryan Flournoy",
@@ -14813,21 +14813,21 @@
      "name": "Brenton Strange",
      "FD": 350
     },
-    "josh cameron": {
-     "name": "Josh Cameron",
-     "FD": 410
-    },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
      "FD": 420
     },
+    "josh cameron": {
+     "name": "Josh Cameron",
+     "FD": 420
+    },
     "brevyn spann-ford": {
      "name": "Brevyn Spann-Ford",
-     "FD": 430
+     "FD": 440
     },
     "jake ferguson": {
      "name": "Jake Ferguson",
-     "FD": 430
+     "FD": 440
     },
     "brian thomas": {
      "name": "Brian Thomas Jr.",
@@ -14851,7 +14851,7 @@
     },
     "travis hunter": {
      "name": "Travis Hunter",
-     "FD": 900
+     "FD": 800
     },
     "ameer abdullah": {
      "name": "Ameer Abdullah",
@@ -14867,19 +14867,23 @@
     },
     "luke schoonmaker": {
      "name": "Luke Schoonmaker",
-     "FD": 1200
+     "FD": 1300
     },
     "james mitchell": {
      "name": "James Mitchell",
-     "FD": 1200
+     "FD": 1300
     },
     "camden brown": {
      "name": "Camden Brown",
-     "FD": 1500
+     "FD": 1400
     },
     "jonathan mingo": {
      "name": "Jonathan Mingo",
-     "FD": 1500
+     "FD": 1400
+    },
+    "hunter luepke": {
+     "name": "Hunter Luepke",
+     "FD": 1900
     },
     "quintin morris": {
      "name": "Quintin Morris",
@@ -14887,10 +14891,6 @@
     },
     "tanner koziol": {
      "name": "Tanner Koziol",
-     "FD": 2000
-    },
-    "hunter luepke": {
-     "name": "Hunter Luepke",
      "FD": 2000
     }
    }
