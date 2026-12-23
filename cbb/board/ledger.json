@@ -68594,8 +68594,12 @@
   "opener": -13.5,
   "grp": "power 6",
   "limit": -13.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "W",
+  "gap_open": 3.3,
+  "close": -13.0,
+  "clv": -0.5,
+  "units": 0.87,
+  "final": "Georgetown 63 - UConn 87"
  },
  {
   "id": "rlm|401916323|spread|2400",
