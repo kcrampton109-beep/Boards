@@ -66874,8 +66874,12 @@
   "opener": 173.5,
   "grp": "mid-major",
   "limit": 171.5,
-  "status": "open",
-  "gap_open": 7.2
+  "status": "W",
+  "gap_open": 7.2,
+  "close": 173.5,
+  "clv": -2.0,
+  "units": 0.952,
+  "final": "South Florida 86 - Charleston 81"
  },
  {
   "id": "401906767|total|over",
@@ -66930,8 +66934,12 @@
   "opener": 173.5,
   "grp": "mid-major",
   "limit": 172.5,
-  "status": "open",
-  "gap_open": 7.2
+  "status": "W",
+  "gap_open": 7.2,
+  "close": 173.5,
+  "clv": -1.0,
+  "units": 0.909,
+  "final": "South Florida 86 - Charleston 81"
  },
  {
   "id": "401911832|total|over",
@@ -66956,8 +66964,12 @@
   "opener": 148.5,
   "grp": "low-major",
   "limit": 148.5,
-  "status": "open",
-  "gap_open": 5.1
+  "status": "W",
+  "gap_open": 5.1,
+  "close": 147.5,
+  "clv": -1.0,
+  "units": 0.926,
+  "final": "Samford 78 - Chattanooga 74"
  },
  {
   "id": "401917179|spread|213",
@@ -67544,8 +67556,12 @@
   "opener": 153.5,
   "grp": "power 6",
   "limit": 152.5,
-  "status": "open",
-  "gap_open": 7.4
+  "status": "W",
+  "gap_open": 7.4,
+  "close": 149.0,
+  "clv": 5.5,
+  "units": 0.952,
+  "final": "Fairleigh Dickinson 61 - Indiana 92"
  },
  {
   "id": "401919742|spread|142",
@@ -68116,14 +68132,18 @@
   "opener": 4.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 82,
   "money": 82,
   "bets": 535,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": 4.5,
+  "clv": 0.0,
+  "units": -2.0,
+  "final": "Southern Illinois 70 - Drake 79"
  },
  {
   "id": "rlm|401916295|spread|84",
@@ -68148,14 +68168,18 @@
   "opener": -34.5,
   "grp": "power 6",
   "limit": -35.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 43,
   "bets": 262,
   "moved": 2.0,
-  "mins": 557
+  "mins": 557,
+  "close": -35.0,
+  "clv": -0.5,
+  "units": -0.5,
+  "final": "Fairleigh Dickinson 61 - Indiana 92"
  },
  {
   "id": "rlm|401911831|spread|2635",
@@ -68616,14 +68640,18 @@
   "opener": 4.5,
   "grp": "low-major",
   "limit": 3.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 78,
   "money": 35,
   "bets": 666,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": 3.5,
+  "clv": 0.0,
+  "units": 0.455,
+  "final": "Samford 78 - Chattanooga 74"
  },
  {
   "id": "rlm|401920314|spread|59",
