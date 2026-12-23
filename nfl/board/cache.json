@@ -944,6 +944,42 @@
     "temp": 43.0,
     "precip": 19
    }
+  },
+  "2026_16_CAR_PIT": {
+   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "wx": {
+    "wind": 8.6,
+    "gust": 18.3,
+    "temp": 43.0,
+    "precip": 15
+   }
+  },
+  "2026_16_CLE_BAL": {
+   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "wx": {
+    "wind": 6.8,
+    "gust": 13.9,
+    "temp": 46.0,
+    "precip": 12
+   }
+  },
+  "2026_16_LAC_MIA": {
+   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "wx": {
+    "wind": 6.6,
+    "gust": 12.1,
+    "temp": 81.0,
+    "precip": 56
+   }
+  },
+  "2026_16_NE_NYJ": {
+   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "wx": {
+    "wind": 4.9,
+    "gust": 5.6,
+    "temp": 46.0,
+    "precip": 7
+   }
   }
  },
  "props": {
@@ -14618,7 +14654,7 @@
    }
   },
   "291062": {
-   "ts": "2026-12-23T09:47:48.856417-05:00",
+   "ts": "2026-12-23T13:17:44.338796-05:00",
    "odds": {
     "travis etienne": {
      "name": "Travis Etienne",
@@ -14690,7 +14726,7 @@
     },
     "elijah higgins": {
      "name": "Elijah Higgins",
-     "FD": 900
+     "FD": 850
     },
     "carson beck": {
      "name": "Carson Beck",
@@ -14710,14 +14746,14 @@
     },
     "hunter long": {
      "name": "Hunter Long",
-     "FD": 2000
-    },
-    "keshawn williams": {
-     "name": "Ke'Shawn Williams",
-     "FD": 3000
+     "FD": 1900
     },
     "evan hull": {
      "name": "Evan Hull",
+     "FD": 3300
+    },
+    "keshawn williams": {
+     "name": "Ke'Shawn Williams",
      "FD": 3500
     }
    }
