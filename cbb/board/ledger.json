@@ -67694,8 +67694,12 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 23.0,
-  "status": "open",
-  "gap_open": -12.2
+  "status": "W",
+  "gap_open": -12.2,
+  "close": 22.5,
+  "clv": 1.0,
+  "units": 0.909,
+  "final": "Alabama State 67 - Hawai'i 79"
  },
  {
   "id": "rlm|401919013|spread|2655",
@@ -67728,8 +67732,8 @@
   "bets": 383,
   "moved": 1.0,
   "mins": 617,
-  "close": 9.5,
-  "clv": 0.0,
+  "close": null,
+  "clv": null,
   "units": 0.476,
   "final": "Western Kentucky 93 - Tulane 88"
  },
