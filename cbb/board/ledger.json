@@ -68800,8 +68800,12 @@
   "opener": -2.5,
   "grp": "low-major",
   "limit": -2.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "L",
+  "gap_open": 3.3,
+  "close": -5.0,
+  "clv": 2.5,
+  "units": -1.0,
+  "final": "NJIT 69 - Wagner 71"
  },
  {
   "id": "rlm|401921147|spread|2515",
