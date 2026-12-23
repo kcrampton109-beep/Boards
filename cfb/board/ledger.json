@@ -22167,7 +22167,11 @@
   "model": -4.8,
   "grp": "FBS",
   "limit": 0.5,
-  "status": "open"
+  "status": "W",
+  "clv": -0.5,
+  "close": 3.5,
+  "units": 0.435,
+  "final": "Delaware 9 - Miami (OH) 28"
  },
  {
   "id": "401874421|spread|away|m",
