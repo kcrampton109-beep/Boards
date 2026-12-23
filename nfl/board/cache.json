@@ -910,11 +910,11 @@
    }
   },
   "2026_16_HOU_PHI": {
-   "ts": "2026-12-22T18:17:44.243405-05:00",
+   "ts": "2026-12-22T21:47:55.972588-05:00",
    "wx": {
-    "wind": 14.4,
-    "gust": 32.2,
-    "temp": 49.0,
+    "wind": 13.1,
+    "gust": 30.2,
+    "temp": 51.0,
     "precip": 99
    }
   },
@@ -14719,7 +14719,7 @@
    }
   },
   "291064": {
-   "ts": "2026-12-22T18:17:44.243405-05:00",
+   "ts": "2026-12-22T21:47:55.972588-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -14945,7 +14945,7 @@
    "odds": {}
   },
   "291057": {
-   "ts": "2026-12-22T18:47:43.518232-05:00",
+   "ts": "2026-12-22T21:47:55.972588-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
@@ -15066,7 +15066,7 @@
    "odds": {}
   },
   "291065": {
-   "ts": "2026-12-22T18:17:44.243405-05:00",
+   "ts": "2026-12-22T21:47:55.972588-05:00",
    "odds": {
     "tony pollard": {
      "name": "Tony Pollard",
@@ -15078,27 +15078,23 @@
     },
     "brock bowers": {
      "name": "Brock Bowers",
-     "FD": -105
-    },
-    "xavier restrepo": {
-     "name": "Xavier Restrepo",
-     "FD": 185
-    },
-    "mike washington": {
-     "name": "Mike Washington Jr.",
-     "FD": 200
-    },
-    "elic ayomanor": {
-     "name": "Elic Ayomanor",
-     "FD": 200
+     "FD": 100
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
+     "FD": 175
+    },
+    "xavier restrepo": {
+     "name": "Xavier Restrepo",
+     "FD": 190
+    },
+    "mike washington": {
+     "name": "Mike Washington Jr.",
      "FD": 210
     },
-    "michael mayer": {
-     "name": "Michael Mayer",
-     "FD": 240
+    "elic ayomanor": {
+     "name": "Elic Ayomanor",
+     "FD": 210
     },
     "fernando mendoza": {
      "name": "Fernando Mendoza",
@@ -15108,21 +15104,25 @@
      "name": "Cam Ward",
      "FD": 250
     },
+    "michael mayer": {
+     "name": "Michael Mayer",
+     "FD": 250
+    },
     "tre tucker": {
      "name": "Tre Tucker",
-     "FD": 260
+     "FD": 270
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
-     "FD": 370
+     "FD": 430
     },
     "jalen nailor": {
      "name": "Jalen Nailor",
-     "FD": 500
+     "FD": 550
     },
-    "deven thompkins": {
-     "name": "Deven Thompkins",
-     "FD": 500
+    "jack bech": {
+     "name": "Jack Bech",
+     "FD": 550
     },
     "las vegas defense": {
      "name": "Las Vegas Defense",
@@ -15134,38 +15134,46 @@
     },
     "daniel bellinger": {
      "name": "Daniel Bellinger",
-     "FD": 550
+     "FD": 600
     },
     "dareke young": {
      "name": "Dareke Young",
+     "FD": 1100
+    },
+    "deven thompkins": {
+     "name": "Deven Thompkins",
      "FD": 1100
     },
     "ian thomas": {
      "name": "Ian Thomas",
      "FD": 1200
     },
-    "kj osborn": {
-     "name": "K.J. Osborn",
-     "FD": 1400
-    },
     "dylan laube": {
      "name": "Dylan Laube",
      "FD": 1500
     },
-    "nicholas singleton": {
-     "name": "Nicholas Singleton",
-     "FD": 1900
+    "kj osborn": {
+     "name": "K.J. Osborn",
+     "FD": 1700
     },
     "connor heyward": {
      "name": "Connor Heyward",
      "FD": 1800
     },
-    "malik benson": {
-     "name": "Malik Benson",
-     "FD": 2000
-    },
     "david martin-robinson": {
      "name": "David Martin-Robinson",
+     "FD": 1800
+    },
+    "kylen granson": {
+     "name": "Kylen Granson",
+     "FD": 1800
+    },
+    "nicholas singleton": {
+     "name": "Nicholas Singleton",
+     "FD": 1900
+    },
+    "malik benson": {
+     "name": "Malik Benson",
      "FD": 2200
     },
     "julius chestnut": {
@@ -15296,7 +15304,7 @@
    }
   },
   "291067": {
-   "ts": "2026-12-22T18:17:44.243405-05:00",
+   "ts": "2026-12-22T21:47:55.972588-05:00",
    "odds": {
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
