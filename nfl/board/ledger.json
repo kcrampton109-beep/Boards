@@ -18634,5 +18634,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_PHI_SF:STRONG:spread:away",
+  "tier": "STRONG",
+  "market": "spread",
+  "side": "away",
+  "team": "PHI",
+  "pid": null,
+  "game_id": "2026_17_PHI_SF",
+  "week": 17,
+  "matchup": "PHI @ SF",
+  "kickoff": "Sun Jan 3, 8:20 PM ET",
+  "pick": "PHI +17.5",
+  "line": 17.5,
+  "odds": -115,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 3.9,
+  "note": "PHI QB: Joe Milton III doubtful, model uses Tanner McKee",
+  "limit": 16.5,
+  "model_line": -13.6,
+  "flagged": "2026-12-23T16:17:44.452164-05:00",
+  "kickoff_iso": "2027-01-03T20:20:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]

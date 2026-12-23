@@ -946,39 +946,39 @@
    }
   },
   "2026_16_CAR_PIT": {
-   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "ts": "2026-12-23T16:17:44.452164-05:00",
    "wx": {
     "wind": 8.6,
-    "gust": 18.3,
+    "gust": 17.0,
     "temp": 43.0,
-    "precip": 15
+    "precip": 19
    }
   },
   "2026_16_CLE_BAL": {
-   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "ts": "2026-12-23T16:17:44.452164-05:00",
    "wx": {
     "wind": 6.8,
-    "gust": 13.9,
+    "gust": 19.9,
     "temp": 46.0,
-    "precip": 12
+    "precip": 15
    }
   },
   "2026_16_LAC_MIA": {
-   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "ts": "2026-12-23T16:17:44.452164-05:00",
    "wx": {
     "wind": 6.6,
-    "gust": 12.1,
+    "gust": 7.8,
     "temp": 81.0,
-    "precip": 56
+    "precip": 47
    }
   },
   "2026_16_NE_NYJ": {
-   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "ts": "2026-12-23T16:17:44.452164-05:00",
    "wx": {
     "wind": 4.9,
-    "gust": 5.6,
+    "gust": 11.0,
     "temp": 46.0,
-    "precip": 7
+    "precip": 5
    }
   }
  },
@@ -14654,7 +14654,7 @@
    }
   },
   "291062": {
-   "ts": "2026-12-23T13:17:44.338796-05:00",
+   "ts": "2026-12-23T16:17:44.452164-05:00",
    "odds": {
     "travis etienne": {
      "name": "Travis Etienne",
@@ -14670,7 +14670,11 @@
     },
     "tyler allgeier": {
      "name": "Tyler Allgeier",
-     "FD": 145
+     "FD": 160
+    },
+    "jeremiyah love": {
+     "name": "Jeremiyah Love",
+     "FD": 160
     },
     "audric estime": {
      "name": "Audric Estime",
@@ -14704,13 +14708,13 @@
      "name": "Reggie Virgil",
      "FD": 440
     },
-    "bam knight": {
-     "name": "Bam Knight",
-     "FD": 440
-    },
     "simi fehoko": {
      "name": "Simi Fehoko",
      "FD": 450
+    },
+    "bam knight": {
+     "name": "Bam Knight",
+     "FD": 550
     },
     "noah fant": {
      "name": "Noah Fant",
@@ -14730,7 +14734,7 @@
     },
     "carson beck": {
      "name": "Carson Beck",
-     "FD": 1100
+     "FD": 1000
     },
     "cedric tillman": {
      "name": "Cedric Tillman",
