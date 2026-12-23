@@ -910,12 +910,12 @@
    }
   },
   "2026_16_HOU_PHI": {
-   "ts": "2026-12-22T21:47:55.972588-05:00",
+   "ts": "2026-12-23T01:17:43.967739-05:00",
    "wx": {
-    "wind": 13.1,
-    "gust": 30.2,
-    "temp": 51.0,
-    "precip": 99
+    "wind": 11.8,
+    "gust": 27.1,
+    "temp": 50.0,
+    "precip": 100
    }
   },
   "2026_16_GB_CHI": {
@@ -14727,7 +14727,7 @@
    }
   },
   "291064": {
-   "ts": "2026-12-22T21:47:55.972588-05:00",
+   "ts": "2026-12-23T01:17:43.967739-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
@@ -14807,7 +14807,7 @@
     },
     "john metchie": {
      "name": "John Metchie III",
-     "FD": 1100
+     "FD": 1200
     },
     "jatavion sanders": {
      "name": "Ja'Tavion Sanders",
@@ -14819,7 +14819,7 @@
     },
     "brycen tremayne": {
      "name": "Brycen Tremayne",
-     "FD": 2000
+     "FD": 1800
     },
     "david moore": {
      "name": "David Moore",
@@ -15058,7 +15058,7 @@
    }
   },
   "291057": {
-   "ts": "2026-12-22T21:47:55.972588-05:00",
+   "ts": "2026-12-23T01:17:43.967739-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
@@ -15179,7 +15179,7 @@
    "odds": {}
   },
   "291065": {
-   "ts": "2026-12-22T21:47:55.972588-05:00",
+   "ts": "2026-12-23T01:17:43.967739-05:00",
    "odds": {
     "tony pollard": {
      "name": "Tony Pollard",
@@ -15195,7 +15195,7 @@
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
-     "FD": 175
+     "FD": 185
     },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
@@ -15203,11 +15203,15 @@
     },
     "mike washington": {
      "name": "Mike Washington Jr.",
-     "FD": 210
+     "FD": 200
     },
     "elic ayomanor": {
      "name": "Elic Ayomanor",
      "FD": 210
+    },
+    "michael mayer": {
+     "name": "Michael Mayer",
+     "FD": 240
     },
     "fernando mendoza": {
      "name": "Fernando Mendoza",
@@ -15217,24 +15221,24 @@
      "name": "Cam Ward",
      "FD": 250
     },
-    "michael mayer": {
-     "name": "Michael Mayer",
-     "FD": 250
-    },
     "tre tucker": {
      "name": "Tre Tucker",
-     "FD": 270
+     "FD": 260
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
-     "FD": 430
+     "FD": 440
     },
     "jalen nailor": {
      "name": "Jalen Nailor",
-     "FD": 550
+     "FD": 500
     },
     "jack bech": {
      "name": "Jack Bech",
+     "FD": 500
+    },
+    "daniel bellinger": {
+     "name": "Daniel Bellinger",
      "FD": 550
     },
     "las vegas defense": {
@@ -15245,40 +15249,36 @@
      "name": "Tennessee Defense",
      "FD": 600
     },
-    "daniel bellinger": {
-     "name": "Daniel Bellinger",
-     "FD": 600
-    },
     "dareke young": {
      "name": "Dareke Young",
-     "FD": 1100
-    },
-    "deven thompkins": {
-     "name": "Deven Thompkins",
-     "FD": 1100
+     "FD": 1200
     },
     "ian thomas": {
      "name": "Ian Thomas",
      "FD": 1200
     },
+    "deven thompkins": {
+     "name": "Deven Thompkins",
+     "FD": 1200
+    },
     "dylan laube": {
      "name": "Dylan Laube",
-     "FD": 1500
+     "FD": 1600
+    },
+    "david martin-robinson": {
+     "name": "David Martin-Robinson",
+     "FD": 1700
     },
     "kj osborn": {
      "name": "K.J. Osborn",
      "FD": 1700
     },
-    "connor heyward": {
-     "name": "Connor Heyward",
-     "FD": 1800
-    },
-    "david martin-robinson": {
-     "name": "David Martin-Robinson",
-     "FD": 1800
-    },
     "kylen granson": {
      "name": "Kylen Granson",
+     "FD": 1700
+    },
+    "connor heyward": {
+     "name": "Connor Heyward",
      "FD": 1800
     },
     "nicholas singleton": {
@@ -15287,11 +15287,11 @@
     },
     "malik benson": {
      "name": "Malik Benson",
-     "FD": 2200
+     "FD": 2000
     },
     "julius chestnut": {
      "name": "Julius Chestnut",
-     "FD": 3500
+     "FD": 3300
     }
    }
   },
@@ -15417,7 +15417,7 @@
    }
   },
   "291067": {
-   "ts": "2026-12-22T21:47:55.972588-05:00",
+   "ts": "2026-12-23T01:17:43.967739-05:00",
    "odds": {
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
