@@ -15224,7 +15224,7 @@
    }
   },
   "291063": {
-   "ts": "2026-12-23T15:18:03.135289-05:00",
+   "ts": "2026-12-23T18:47:59.328394-05:00",
    "odds": {
     "brian robinson": {
      "name": "Brian Robinson Jr.",
@@ -15236,7 +15236,7 @@
     },
     "sean tucker": {
      "name": "Sean Tucker",
-     "FD": -145
+     "FD": -140
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
@@ -15252,7 +15252,7 @@
     },
     "ted hurst": {
      "name": "Ted Hurst III",
-     "FD": 230
+     "FD": 240
     },
     "jalen mcmillan": {
      "name": "Jalen McMillan",
@@ -15264,15 +15264,11 @@
     },
     "zachariah branch": {
      "name": "Zachariah Branch",
-     "FD": 370
+     "FD": 360
     },
     "cade otton": {
      "name": "Cade Otton",
      "FD": 400
-    },
-    "josh williams": {
-     "name": "Josh Williams",
-     "FD": 500
     },
     "atlanta defense": {
      "name": "Atlanta Defense",
@@ -15280,6 +15276,10 @@
     },
     "baker mayfield": {
      "name": "Baker Mayfield",
+     "FD": 550
+    },
+    "josh williams": {
+     "name": "Josh Williams",
      "FD": 550
     },
     "jamarion miller": {
@@ -15292,15 +15292,15 @@
     },
     "chris godwin": {
      "name": "Chris Godwin",
-     "FD": 750
-    },
-    "tampa bay defense": {
-     "name": "Tampa Bay Defense",
      "FD": 800
     },
     "daniel jones": {
      "name": "Daniel Jones",
-     "FD": 900
+     "FD": 800
+    },
+    "tampa bay defense": {
+     "name": "Tampa Bay Defense",
+     "FD": 800
     },
     "chris blair": {
      "name": "Chris Blair",
@@ -15308,19 +15308,23 @@
     },
     "tez johnson": {
      "name": "Tez Johnson",
-     "FD": 1200
+     "FD": 1100
     },
     "charlie woerner": {
      "name": "Charlie Woerner",
      "FD": 1200
     },
+    "craig reynolds": {
+     "name": "Craig Reynolds",
+     "FD": 1500
+    },
     "olamide zaccheaus": {
      "name": "Olamide Zaccheaus",
-     "FD": 1600
+     "FD": 1700
     },
     "bauer sharp": {
      "name": "Bauer Sharp",
-     "FD": 1600
+     "FD": 1700
     },
     "austin hooper": {
      "name": "Austin Hooper",
@@ -15328,19 +15332,15 @@
     },
     "nick muse": {
      "name": "Nick Muse",
-     "FD": 3000
+     "FD": 2700
     },
     "payne durham": {
      "name": "Payne Durham",
-     "FD": 3300
-    },
-    "kameron johnson": {
-     "name": "Kameron Johnson",
-     "FD": 3500
+     "FD": 3000
     },
     "ko kieft": {
      "name": "Ko Kieft",
-     "FD": 4500
+     "FD": 5000
     }
    }
   },
