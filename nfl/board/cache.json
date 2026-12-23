@@ -14425,7 +14425,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-23T13:47:51.189072-05:00",
+   "ts": "2026-12-23T17:17:44.601591-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14445,7 +14445,7 @@
     },
     "tee higgins": {
      "name": "Tee Higgins",
-     "FD": -120
+     "FD": -125
     },
     "anthony richardson": {
      "name": "Anthony Richardson",
@@ -14495,16 +14495,16 @@
      "name": "Dohnte Meyers",
      "FD": 750
     },
-    "colbie young": {
-     "name": "Colbie Young",
-     "FD": 800
-    },
     "mitchell tinsley": {
      "name": "Mitchell Tinsley",
      "FD": 850
     },
     "indianapolis defense": {
      "name": "Indianapolis Defense",
+     "FD": 850
+    },
+    "colbie young": {
+     "name": "Colbie Young",
      "FD": 850
     },
     "drew sample": {
@@ -14531,10 +14531,6 @@
      "name": "DJ Giddens",
      "FD": 2000
     },
-    "quez watkins": {
-     "name": "Quez Watkins",
-     "FD": 2700
-    },
     "cam grandy": {
      "name": "Cam Grandy",
      "FD": 3000
@@ -14542,11 +14538,15 @@
     "harrison bryant": {
      "name": "Harrison Bryant",
      "FD": 3000
+    },
+    "quez watkins": {
+     "name": "Quez Watkins",
+     "FD": 3000
     }
    }
   },
   "291061": {
-   "ts": "2026-12-23T13:47:51.189072-05:00",
+   "ts": "2026-12-23T17:17:44.601591-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -14574,7 +14574,7 @@
     },
     "stefon diggs": {
      "name": "Stefon Diggs",
-     "FD": 330
+     "FD": 310
     },
     "jayden daniels": {
      "name": "Jayden Daniels",
@@ -14628,24 +14628,24 @@
      "name": "Kirk Cousins",
      "FD": 1500
     },
+    "colson yankoff": {
+     "name": "Colson Yankoff",
+     "FD": 2200
+    },
     "ben sinnott": {
      "name": "Ben Sinnott",
+     "FD": 2200
+    },
+    "john bates": {
+     "name": "John Bates",
      "FD": 2200
     },
     "devin culp": {
      "name": "Devin Culp",
      "FD": 2500
     },
-    "colson yankoff": {
-     "name": "Colson Yankoff",
-     "FD": 2500
-    },
     "jeshaun jones": {
      "name": "Jeshaun Jones",
-     "FD": 2500
-    },
-    "john bates": {
-     "name": "John Bates",
      "FD": 2500
     },
     "tai felton": {
