@@ -15082,7 +15082,7 @@
    }
   },
   "291066": {
-   "ts": "2026-12-22T16:33:12.034029-05:00",
+   "ts": "2026-12-22T19:47:43.535575-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -15098,7 +15098,7 @@
     },
     "mike evans": {
      "name": "Mike Evans",
-     "FD": 170
+     "FD": 165
     },
     "travis kelce": {
      "name": "Travis Kelce",
@@ -15148,13 +15148,13 @@
      "name": "Xavier Worthy",
      "FD": 750
     },
+    "kansas city defense": {
+     "name": "Kansas City Defense",
+     "FD": 800
+    },
     "patrick mahomes": {
      "name": "Patrick Mahomes",
      "FD": 800
-    },
-    "kansas city defense": {
-     "name": "Kansas City Defense",
-     "FD": 850
     },
     "san francisco defense": {
      "name": "San Francisco Defense",
@@ -15188,6 +15188,10 @@
      "name": "Jordan James",
      "FD": 3500
     },
+    "jaydn ott": {
+     "name": "Jaydn Ott",
+     "FD": 4500
+    },
     "brayden willis": {
      "name": "Brayden Willis",
      "FD": 5000
@@ -15195,10 +15199,6 @@
     "jacob cowing": {
      "name": "Jacob Cowing",
      "FD": 5000
-    },
-    "jaydn ott": {
-     "name": "Jaydn Ott",
-     "FD": 5500
     }
    }
   },
