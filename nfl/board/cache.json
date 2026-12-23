@@ -14622,7 +14622,7 @@
    }
   },
   "291062": {
-   "ts": "2026-12-23T06:47:41.060126-05:00",
+   "ts": "2026-12-23T09:47:48.856417-05:00",
    "odds": {
     "travis etienne": {
      "name": "Travis Etienne",
@@ -14630,7 +14630,7 @@
     },
     "chris olave": {
      "name": "Chris Olave",
-     "FD": 135
+     "FD": 130
     },
     "trey mcbride": {
      "name": "Trey McBride",
@@ -14678,15 +14678,15 @@
     },
     "simi fehoko": {
      "name": "Simi Fehoko",
-     "FD": 460
-    },
-    "alvin kamara": {
-     "name": "Alvin Kamara",
-     "FD": 700
+     "FD": 450
     },
     "noah fant": {
      "name": "Noah Fant",
-     "FD": 700
+     "FD": 650
+    },
+    "alvin kamara": {
+     "name": "Alvin Kamara",
+     "FD": 750
     },
     "arizona defense": {
      "name": "Arizona Defense",
@@ -14694,7 +14694,7 @@
     },
     "elijah higgins": {
      "name": "Elijah Higgins",
-     "FD": 850
+     "FD": 900
     },
     "carson beck": {
      "name": "Carson Beck",
@@ -14702,11 +14702,11 @@
     },
     "cedric tillman": {
      "name": "Cedric Tillman",
-     "FD": 1500
+     "FD": 1400
     },
     "bryce lance": {
      "name": "Bryce Lance",
-     "FD": 1500
+     "FD": 1400
     },
     "oscar delp": {
      "name": "Oscar Delp",
@@ -14716,13 +14716,13 @@
      "name": "Hunter Long",
      "FD": 2000
     },
-    "evan hull": {
-     "name": "Evan Hull",
-     "FD": 3300
-    },
     "keshawn williams": {
      "name": "Ke'Shawn Williams",
-     "FD": 3300
+     "FD": 3000
+    },
+    "evan hull": {
+     "name": "Evan Hull",
+     "FD": 3500
     }
    }
   },
