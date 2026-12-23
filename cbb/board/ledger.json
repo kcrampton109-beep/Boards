@@ -66644,8 +66644,12 @@
   "opener": 145.5,
   "grp": "power 6",
   "limit": 145.5,
-  "status": "open",
-  "gap_open": 5.5
+  "status": "L",
+  "gap_open": 5.5,
+  "close": 146.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Oklahoma 51 - SMU 73"
  },
  {
   "id": "rlm|401922257|spread|2697",

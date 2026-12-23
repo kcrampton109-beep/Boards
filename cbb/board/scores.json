@@ -169,16 +169,6 @@
   "close_spread": -7.5,
   "close_total": 140.5
  },
- "401919054": {
-  "away": "Houston Christian",
-  "home": "TCU",
-  "away_pts": 79,
-  "home_pts": 99,
-  "away_eid": 2277,
-  "home_eid": 2628,
-  "close_spread": -23.5,
-  "close_total": 146.0
- },
  "401921813": {
   "away": "Louisiana",
   "home": "LSU",
@@ -228,5 +218,15 @@
   "home_eid": 2181,
   "close_spread": -4.5,
   "close_total": 148.5
+ },
+ "401919054": {
+  "away": "Houston Christian",
+  "home": "TCU",
+  "away_pts": 79,
+  "home_pts": 99,
+  "away_eid": 2277,
+  "home_eid": 2628,
+  "close_spread": -23.5,
+  "close_total": 146.0
  }
 }
