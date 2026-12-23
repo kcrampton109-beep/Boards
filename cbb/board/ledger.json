@@ -68886,14 +68886,18 @@
   "opener": 16.5,
   "grp": "power 6",
   "limit": 15.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 87,
   "money": 85,
   "bets": 959,
   "moved": 1.5,
-  "mins": 257
+  "mins": 257,
+  "close": 15.5,
+  "clv": 0.0,
+  "units": 1.695,
+  "final": "Southern Utah 58 - Utah 68"
  },
  {
   "id": "rlm|401917585|spread|108",
@@ -68918,14 +68922,18 @@
   "opener": 19.5,
   "grp": "mid-major",
   "limit": 17.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 87,
   "money": 92,
   "bets": 903,
   "moved": 2.0,
-  "mins": 257
+  "mins": 257,
+  "close": 17.5,
+  "clv": 0.0,
+  "units": 1.961,
+  "final": "Harvard 72 - Saint Mary's 87"
  },
  {
   "id": "rlm|401926775|spread|2711|RLM_80",
