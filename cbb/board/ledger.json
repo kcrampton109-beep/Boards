@@ -66494,8 +66494,12 @@
   "opener": -27.5,
   "grp": "power 6",
   "limit": -26.5,
-  "status": "open",
-  "gap_open": 2.3
+  "status": "W",
+  "gap_open": 2.3,
+  "close": -28.5,
+  "clv": 2.0,
+  "units": 0.833,
+  "final": "Oakland 57 - Michigan State 100"
  },
  {
   "id": "401921759|spread|2116",
@@ -66836,8 +66840,12 @@
   "opener": -1.5,
   "grp": "low-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 1.3
+  "status": "L",
+  "gap_open": 1.3,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Western Carolina 84 - Wofford 72"
  },
  {
   "id": "401919000|total|under",
@@ -67222,8 +67230,12 @@
   "opener": -28.5,
   "grp": "power 6",
   "limit": -28.0,
-  "status": "open",
-  "gap_open": 2.7
+  "status": "L",
+  "gap_open": 2.7,
+  "close": -27.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Louisiana 66 - LSU 83"
  },
  {
   "id": "401926775|spread|30",
@@ -67700,14 +67712,18 @@
   "opener": 27.5,
   "grp": "power 6",
   "limit": 26.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 72,
   "money": 74,
   "bets": 318,
   "moved": 1.0,
-  "mins": 977
+  "mins": 977,
+  "close": 28.5,
+  "clv": -2.0,
+  "units": -0.5,
+  "final": "Oakland 57 - Michigan State 100"
  },
  {
   "id": "rlm|401921813|spread|309",
@@ -67732,14 +67748,18 @@
   "opener": 28.5,
   "grp": "power 6",
   "limit": 27.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 75,
   "money": 91,
   "bets": 252,
   "moved": 1.0,
-  "mins": 827
+  "mins": 827,
+  "close": 27.5,
+  "clv": 0.0,
+  "units": 0.49,
+  "final": "Louisiana 66 - LSU 83"
  },
  {
   "id": "401911354|spread|2378",
@@ -67930,8 +67950,12 @@
   "opener": 148.5,
   "grp": "power 6",
   "limit": 146.0,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": 145.5,
+  "clv": 0.0,
+  "units": 0.943,
+  "final": "Oakland 57 - Michigan State 100"
  },
  {
   "id": "rlm|401921813|spread|309|RLM_80",
@@ -67956,14 +67980,18 @@
   "opener": 28.5,
   "grp": "power 6",
   "limit": 27.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 82,
   "money": 94,
   "bets": 383,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": 27.5,
+  "clv": 0.0,
+  "units": 1.471,
+  "final": "Louisiana 66 - LSU 83"
  },
  {
   "id": "rlm|401919054|spread|2628",
@@ -68212,14 +68240,18 @@
   "opener": 28.5,
   "grp": "mid-major",
   "limit": 27.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 80,
   "money": 76,
   "bets": 302,
   "moved": 1.0,
-  "mins": 437
+  "mins": 437,
+  "close": 29.0,
+  "clv": -1.5,
+  "units": -2.0,
+  "final": "Long Island University 49 - San Diego State 86"
  },
  {
   "id": "401921807|total|under",
@@ -68504,14 +68536,18 @@
   "opener": -3.5,
   "grp": "mid-major",
   "limit": -4.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 69,
   "bets": 1348,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": -6.0,
+  "clv": 1.5,
+  "units": 0.435,
+  "final": "American University 57 - Pennsylvania 73"
  },
  {
   "id": "rlm|401912219|spread|219|RLM_80",
@@ -68536,14 +68572,18 @@
   "opener": -3.5,
   "grp": "mid-major",
   "limit": -4.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 81,
   "money": 82,
   "bets": 1479,
   "moved": 1.0,
-  "mins": 197
+  "mins": 197,
+  "close": -6.0,
+  "clv": 1.5,
+  "units": 1.304,
+  "final": "American University 57 - Pennsylvania 73"
  },
  {
   "id": "rlm|401911832|spread|2535",
