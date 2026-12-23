@@ -66778,8 +66778,12 @@
   "opener": -7.5,
   "grp": "mid-major",
   "limit": -7.0,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": -6.5,
+  "clv": 0.0,
+  "units": 0.833,
+  "final": "Buffalo 59 - Rhode Island 67"
  },
  {
   "id": "rlm|401922244|spread|56",
@@ -67406,8 +67410,12 @@
   "opener": -9.5,
   "grp": "low-major",
   "limit": -8.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "L",
+  "gap_open": 2.2,
+  "close": -6.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Norfolk State 73 - Drexel 77"
  },
  {
   "id": "401920082|spread|2244",
