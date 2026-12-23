@@ -66994,8 +66994,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 1.2
+  "status": "L",
+  "gap_open": 1.2,
+  "close": 1.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Saint Joseph's 66 - Penn State 55"
  },
  {
   "id": "401911831|total|under",
@@ -67046,8 +67050,12 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 8.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "L",
+  "gap_open": 3.3,
+  "close": 8.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "UC San Diego 67 - San Jos\u00e9 State 83"
  },
  {
   "id": "401925778|total|under",
@@ -67452,8 +67460,12 @@
   "opener": -18.5,
   "grp": "mid-major",
   "limit": -17.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "L",
+  "gap_open": 2.2,
+  "close": -18.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Bryant 63 - George Mason 77"
  },
  {
   "id": "401921147|total|over",
@@ -67478,8 +67490,12 @@
   "opener": 141.5,
   "grp": "low-major",
   "limit": 142.0,
-  "status": "open",
-  "gap_open": 5.7
+  "status": "W",
+  "gap_open": 5.7,
+  "close": 146.5,
+  "clv": 5.0,
+  "units": 0.87,
+  "final": "Elon 73 - Radford 77"
  },
  {
   "id": "401920314|spread|59",
@@ -67504,8 +67520,12 @@
   "opener": -7.5,
   "grp": "power 6",
   "limit": -9.0,
-  "status": "open",
-  "gap_open": 4.5
+  "status": "W",
+  "gap_open": 4.5,
+  "close": -10.0,
+  "clv": 1.5,
+  "units": 0.909,
+  "final": "Longwood 74 - Georgia Tech 84"
  },
  {
   "id": "401920314|total|under",
@@ -67530,8 +67550,12 @@
   "opener": 165.5,
   "grp": "power 6",
   "limit": 168.0,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": 161.5,
+  "clv": 7.0,
+  "units": 0.909,
+  "final": "Longwood 74 - Georgia Tech 84"
  },
  {
   "id": "401916295|total|under",
@@ -68676,14 +68700,18 @@
   "opener": -7.5,
   "grp": "power 6",
   "limit": -10.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 74,
   "money": 34,
   "bets": 858,
   "moved": 3.0,
-  "mins": 197
+  "mins": 197,
+  "close": -10.0,
+  "clv": -0.5,
+  "units": -0.5,
+  "final": "Longwood 74 - Georgia Tech 84"
  },
  {
   "id": "401920874|spread|2681",
@@ -68734,14 +68762,18 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 65,
   "bets": 853,
   "moved": 3.0,
-  "mins": 137
+  "mins": 137,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 0.495,
+  "final": "Elon 73 - Radford 77"
  },
  {
   "id": "rlm|401920854|spread|2900",
@@ -68894,8 +68926,12 @@
   "opener": 153.5,
   "grp": "mid-major",
   "limit": 156.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "L",
+  "gap_open": 2.9,
+  "close": 158.5,
+  "clv": -2.0,
+  "units": -1.0,
+  "final": "Morgan State 71 - VCU 100"
  },
  {
   "id": "rlm|401920854|spread|2900|RLM_80",
