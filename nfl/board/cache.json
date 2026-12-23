@@ -15175,8 +15175,125 @@
    }
   },
   "291063": {
-   "ts": "2026-12-20T13:18:09.479529-05:00",
-   "odds": {}
+   "ts": "2026-12-23T06:17:47.959320-05:00",
+   "odds": {
+    "brian robinson": {
+     "name": "Brian Robinson Jr.",
+     "FD": -155
+    },
+    "bijan robinson": {
+     "name": "Bijan Robinson",
+     "FD": -155
+    },
+    "sean tucker": {
+     "name": "Sean Tucker",
+     "FD": -150
+    },
+    "kyle pitts": {
+     "name": "Kyle Pitts",
+     "FD": 170
+    },
+    "drake london": {
+     "name": "Drake London",
+     "FD": 170
+    },
+    "emeka egbuka": {
+     "name": "Emeka Egbuka",
+     "FD": 220
+    },
+    "ted hurst": {
+     "name": "Ted Hurst III",
+     "FD": 230
+    },
+    "jalen mcmillan": {
+     "name": "Jalen McMillan",
+     "FD": 300
+    },
+    "jahan dotson": {
+     "name": "Jahan Dotson",
+     "FD": 360
+    },
+    "zachariah branch": {
+     "name": "Zachariah Branch",
+     "FD": 360
+    },
+    "cade otton": {
+     "name": "Cade Otton",
+     "FD": 390
+    },
+    "josh williams": {
+     "name": "Josh Williams",
+     "FD": 500
+    },
+    "atlanta defense": {
+     "name": "Atlanta Defense",
+     "FD": 550
+    },
+    "baker mayfield": {
+     "name": "Baker Mayfield",
+     "FD": 550
+    },
+    "jamarion miller": {
+     "name": "Jamarion Miller",
+     "FD": 700
+    },
+    "khalil herbert": {
+     "name": "Khalil Herbert",
+     "FD": 700
+    },
+    "chris godwin": {
+     "name": "Chris Godwin",
+     "FD": 800
+    },
+    "tampa bay defense": {
+     "name": "Tampa Bay Defense",
+     "FD": 800
+    },
+    "daniel jones": {
+     "name": "Daniel Jones",
+     "FD": 850
+    },
+    "chris blair": {
+     "name": "Chris Blair",
+     "FD": 900
+    },
+    "tez johnson": {
+     "name": "Tez Johnson",
+     "FD": 1100
+    },
+    "charlie woerner": {
+     "name": "Charlie Woerner",
+     "FD": 1100
+    },
+    "bauer sharp": {
+     "name": "Bauer Sharp",
+     "FD": 1600
+    },
+    "austin hooper": {
+     "name": "Austin Hooper",
+     "FD": 1600
+    },
+    "olamide zaccheaus": {
+     "name": "Olamide Zaccheaus",
+     "FD": 1700
+    },
+    "nick muse": {
+     "name": "Nick Muse",
+     "FD": 3000
+    },
+    "payne durham": {
+     "name": "Payne Durham",
+     "FD": 3000
+    },
+    "kameron johnson": {
+     "name": "Kameron Johnson",
+     "FD": 4000
+    },
+    "ko kieft": {
+     "name": "Ko Kieft",
+     "FD": 4500
+    }
+   }
   },
   "291065": {
    "ts": "2026-12-23T04:47:40.434663-05:00",
