@@ -22506,7 +22506,11 @@
   "model": 6.3,
   "grp": "FBS",
   "limit": 11.5,
-  "status": "open"
+  "status": "W",
+  "clv": -2.0,
+  "close": 13.5,
+  "units": 0.435,
+  "final": "Toledo 13 - Georgia Southern 21"
  },
  {
   "id": "401874405|total|under|wx",
