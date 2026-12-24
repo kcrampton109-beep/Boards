@@ -69146,14 +69146,18 @@
   "opener": -16.5,
   "grp": "mid-major",
   "limit": -16.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 76,
   "money": 40,
   "bets": 358,
   "moved": 1.0,
-  "mins": 797
+  "mins": 797,
+  "close": -16.5,
+  "clv": 0.0,
+  "units": 0.455,
+  "final": "SE Louisiana 54 - Dayton 71"
  },
  {
   "id": "rlm|401920576|spread|269",
@@ -69214,14 +69218,18 @@
   "opener": -16.5,
   "grp": "mid-major",
   "limit": -16.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 80,
   "money": 45,
   "bets": 494,
   "moved": 1.0,
-  "mins": 617
+  "mins": 617,
+  "close": -16.5,
+  "clv": 0.0,
+  "units": 1.364,
+  "final": "SE Louisiana 54 - Dayton 71"
  },
  {
   "id": "rlm|401920577|spread|2599",
