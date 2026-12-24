@@ -14429,7 +14429,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-23T17:17:44.601591-05:00",
+   "ts": "2026-12-23T20:47:47.704443-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14457,7 +14457,7 @@
     },
     "tyler warren": {
      "name": "Tyler Warren",
-     "FD": 190
+     "FD": 185
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
@@ -14465,7 +14465,7 @@
     },
     "seth mcgowan": {
      "name": "Seth McGowan",
-     "FD": 300
+     "FD": 310
     },
     "laquon treadwell": {
      "name": "Laquon Treadwell",
@@ -14485,18 +14485,18 @@
     },
     "tahj brooks": {
      "name": "Tahj Brooks",
-     "FD": 490
+     "FD": 500
     },
     "andrei iosivas": {
      "name": "Andrei Iosivas",
      "FD": 550
     },
-    "ashton dulin": {
-     "name": "Ashton Dulin",
-     "FD": 750
-    },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
+     "FD": 700
+    },
+    "ashton dulin": {
+     "name": "Ashton Dulin",
      "FD": 750
     },
     "mitchell tinsley": {
@@ -14533,7 +14533,11 @@
     },
     "dj giddens": {
      "name": "DJ Giddens",
-     "FD": 2000
+     "FD": 1900
+    },
+    "quez watkins": {
+     "name": "Quez Watkins",
+     "FD": 2700
     },
     "cam grandy": {
      "name": "Cam Grandy",
@@ -14542,23 +14546,19 @@
     "harrison bryant": {
      "name": "Harrison Bryant",
      "FD": 3000
-    },
-    "quez watkins": {
-     "name": "Quez Watkins",
-     "FD": 3000
     }
    }
   },
   "291061": {
-   "ts": "2026-12-23T17:17:44.601591-05:00",
+   "ts": "2026-12-23T20:47:47.704443-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
-     "FD": -130
+     "FD": -125
     },
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
-     "FD": 110
+     "FD": 105
     },
     "aaron jones": {
      "name": "Aaron Jones",
@@ -14598,7 +14598,7 @@
     },
     "austin ekeler": {
      "name": "Austin Ekeler",
-     "FD": 650
+     "FD": 600
     },
     "minnesota defense": {
      "name": "Minnesota Defense",
@@ -14632,29 +14632,29 @@
      "name": "Kirk Cousins",
      "FD": 1500
     },
-    "colson yankoff": {
-     "name": "Colson Yankoff",
-     "FD": 2200
-    },
     "ben sinnott": {
      "name": "Ben Sinnott",
      "FD": 2200
     },
-    "john bates": {
-     "name": "John Bates",
-     "FD": 2200
-    },
     "devin culp": {
      "name": "Devin Culp",
-     "FD": 2500
+     "FD": 2700
+    },
+    "colson yankoff": {
+     "name": "Colson Yankoff",
+     "FD": 2700
     },
     "jeshaun jones": {
      "name": "Jeshaun Jones",
-     "FD": 2500
+     "FD": 2700
+    },
+    "john bates": {
+     "name": "John Bates",
+     "FD": 2700
     },
     "tai felton": {
      "name": "Tai Felton",
-     "FD": 2500
+     "FD": 2700
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
