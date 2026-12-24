@@ -69254,13 +69254,17 @@
   "opener": -6.5,
   "grp": "power 6",
   "limit": -7.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 69,
   "bets": 5291,
   "moved": 1.0,
-  "mins": 437
+  "mins": 437,
+  "close": -8.0,
+  "clv": 0.5,
+  "units": -0.5,
+  "final": "St. John's 75 - Seton Hall 68"
  }
 ]
