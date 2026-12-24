@@ -946,46 +946,46 @@
    }
   },
   "2026_16_CAR_PIT": {
-   "ts": "2026-12-24T06:17:49.635612-05:00",
+   "ts": "2026-12-24T09:17:54.573893-05:00",
    "wx": {
-    "wind": 4.4,
-    "gust": 16.8,
-    "temp": 37.0,
+    "wind": 4.3,
+    "gust": 16.3,
+    "temp": 36.0,
     "precip": 32
    }
   },
   "2026_16_CLE_BAL": {
-   "ts": "2026-12-24T06:17:49.635612-05:00",
+   "ts": "2026-12-24T09:17:54.573893-05:00",
    "wx": {
-    "wind": 4.4,
-    "gust": 18.3,
-    "temp": 46.0,
+    "wind": 9.1,
+    "gust": 21.5,
+    "temp": 45.0,
     "precip": 10
    }
   },
   "2026_16_LAC_MIA": {
-   "ts": "2026-12-24T06:17:49.635612-05:00",
+   "ts": "2026-12-24T09:17:54.573893-05:00",
    "wx": {
-    "wind": 8.3,
-    "gust": 9.2,
+    "wind": 8.4,
+    "gust": 8.5,
     "temp": 79.0,
     "precip": 42
    }
   },
   "2026_16_NE_NYJ": {
-   "ts": "2026-12-24T06:17:49.635612-05:00",
+   "ts": "2026-12-24T09:17:54.573893-05:00",
    "wx": {
-    "wind": 7.0,
-    "gust": 14.5,
-    "temp": 47.0,
+    "wind": 4.4,
+    "gust": 14.8,
+    "temp": 43.0,
     "precip": 6
    }
   },
   "2026_16_SF_KC": {
-   "ts": "2026-12-24T06:17:49.635612-05:00",
+   "ts": "2026-12-24T09:17:54.573893-05:00",
    "wx": {
-    "wind": 11.0,
-    "gust": 26.4,
+    "wind": 9.9,
+    "gust": 23.9,
     "temp": 44.0,
     "precip": 0
    }
@@ -14667,7 +14667,7 @@
    }
   },
   "291062": {
-   "ts": "2026-12-24T06:17:49.635612-05:00",
+   "ts": "2026-12-24T09:17:54.573893-05:00",
    "odds": {
     "travis etienne": {
      "name": "Travis Etienne",
@@ -14679,7 +14679,7 @@
     },
     "trey mcbride": {
      "name": "Trey McBride",
-     "FD": 145
+     "FD": 150
     },
     "tyler allgeier": {
      "name": "Tyler Allgeier",
@@ -14703,7 +14703,7 @@
     },
     "spencer rattler": {
      "name": "Spencer Rattler",
-     "FD": 280
+     "FD": 290
     },
     "devaughn vele": {
      "name": "Devaughn Vele",
@@ -14711,7 +14711,7 @@
     },
     "harrison wallace": {
      "name": "Harrison Wallace III",
-     "FD": 310
+     "FD": 300
     },
     "new orleans defense": {
      "name": "New Orleans Defense",
@@ -14751,15 +14751,15 @@
     },
     "cedric tillman": {
      "name": "Cedric Tillman",
-     "FD": 1500
+     "FD": 1400
     },
     "bryce lance": {
      "name": "Bryce Lance",
-     "FD": 1500
+     "FD": 1400
     },
     "oscar delp": {
      "name": "Oscar Delp",
-     "FD": 1500
+     "FD": 1600
     },
     "hunter long": {
      "name": "Hunter Long",
@@ -14771,7 +14771,7 @@
     },
     "evan hull": {
      "name": "Evan Hull",
-     "FD": 3000
+     "FD": 3300
     },
     "keshawn williams": {
      "name": "Ke'Shawn Williams",
