@@ -21941,7 +21941,11 @@
   "model": 50.1,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 5.0,
+  "close": 45.5,
+  "units": 0.455,
+  "final": "Liberty 20 - New Mexico 34"
  },
  {
   "id": "401874433|spread|away|m",
@@ -22079,7 +22083,11 @@
   "model": -7.0,
   "grp": "FBS",
   "limit": -2.0,
-  "status": "open"
+  "status": "L",
+  "clv": 0.0,
+  "close": -1.5,
+  "units": -0.5,
+  "final": "Stanford 50 - Oregon State 35"
  },
  {
   "id": "401874424|spread|home|m",
