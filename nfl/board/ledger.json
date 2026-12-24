@@ -18746,5 +18746,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_16_HOU_PHI:LEAN:spread:away",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "away",
+  "team": "HOU",
+  "pid": null,
+  "game_id": "2026_16_HOU_PHI",
+  "week": 16,
+  "matchup": "HOU @ PHI",
+  "kickoff": "Thu Dec 24, 8:15 PM ET",
+  "pick": "HOU -6",
+  "line": -6,
+  "odds": -114,
+  "book": "DK",
+  "stake": 0.5,
+  "edge": 2.0,
+  "note": "PHI QB: Joe Milton III injured reserve, model uses Tanner McKee",
+  "limit": -6.0,
+  "model_line": 8.0,
+  "flagged": "2026-12-24T18:47:44.297798-05:00",
+  "kickoff_iso": "2026-12-24T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
