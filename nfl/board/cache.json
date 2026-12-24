@@ -14429,7 +14429,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-24T07:17:35.257636-05:00",
+   "ts": "2026-12-24T10:17:44.141187-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14457,7 +14457,7 @@
     },
     "tyler warren": {
      "name": "Tyler Warren",
-     "FD": 190
+     "FD": 195
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
@@ -14467,13 +14467,13 @@
      "name": "Seth McGowan",
      "FD": 310
     },
-    "laquon treadwell": {
-     "name": "Laquon Treadwell",
-     "FD": 370
-    },
     "joe burrow": {
      "name": "Joe Burrow",
      "FD": 370
+    },
+    "laquon treadwell": {
+     "name": "Laquon Treadwell",
+     "FD": 380
     },
     "anthony gould": {
      "name": "Anthony Gould",
@@ -14481,7 +14481,7 @@
     },
     "jack endries": {
      "name": "Jack Endries",
-     "FD": 470
+     "FD": 460
     },
     "tahj brooks": {
      "name": "Tahj Brooks",
@@ -14491,16 +14491,20 @@
      "name": "Andrei Iosivas",
      "FD": 550
     },
-    "dohnte meyers": {
-     "name": "Dohnte Meyers",
-     "FD": 700
-    },
     "ashton dulin": {
      "name": "Ashton Dulin",
      "FD": 750
     },
+    "dohnte meyers": {
+     "name": "Dohnte Meyers",
+     "FD": 750
+    },
     "mitchell tinsley": {
      "name": "Mitchell Tinsley",
+     "FD": 850
+    },
+    "indianapolis defense": {
+     "name": "Indianapolis Defense",
      "FD": 850
     },
     "colbie young": {
@@ -14511,29 +14515,29 @@
      "name": "Drew Sample",
      "FD": 850
     },
-    "indianapolis defense": {
-     "name": "Indianapolis Defense",
-     "FD": 900
-    },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
      "FD": 1000
     },
     "deion burks": {
      "name": "Deion Burks",
-     "FD": 1200
+     "FD": 1100
     },
     "drew ogletree": {
      "name": "Drew Ogletree",
-     "FD": 1700
+     "FD": 1600
     },
     "pharaoh brown": {
      "name": "Pharaoh Brown",
-     "FD": 1700
+     "FD": 1600
     },
     "dj giddens": {
      "name": "DJ Giddens",
      "FD": 1900
+    },
+    "quez watkins": {
+     "name": "Quez Watkins",
+     "FD": 2200
     },
     "cam grandy": {
      "name": "Cam Grandy",
@@ -14542,23 +14546,19 @@
     "harrison bryant": {
      "name": "Harrison Bryant",
      "FD": 3000
-    },
-    "quez watkins": {
-     "name": "Quez Watkins",
-     "FD": 3000
     }
    }
   },
   "291061": {
-   "ts": "2026-12-24T07:17:35.257636-05:00",
+   "ts": "2026-12-24T10:17:44.141187-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
-     "FD": -125
+     "FD": -130
     },
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
-     "FD": 110
+     "FD": 115
     },
     "aaron jones": {
      "name": "Aaron Jones",
@@ -14580,13 +14580,13 @@
      "name": "Stefon Diggs",
      "FD": 310
     },
-    "jayden daniels": {
-     "name": "Jayden Daniels",
-     "FD": 390
-    },
     "antonio williams": {
      "name": "Antonio Williams",
      "FD": 390
+    },
+    "jayden daniels": {
+     "name": "Jayden Daniels",
+     "FD": 400
     },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
@@ -14598,7 +14598,7 @@
     },
     "austin ekeler": {
      "name": "Austin Ekeler",
-     "FD": 600
+     "FD": 650
     },
     "minnesota defense": {
      "name": "Minnesota Defense",
@@ -14608,16 +14608,16 @@
      "name": "Van Jefferson",
      "FD": 750
     },
+    "jaden bradley": {
+     "name": "Jaden Bradley",
+     "FD": 850
+    },
     "ben yurosek": {
      "name": "Ben Yurosek",
      "FD": 850
     },
     "rachaad white": {
      "name": "Rachaad White",
-     "FD": 850
-    },
-    "jaden bradley": {
-     "name": "Jaden Bradley",
      "FD": 900
     },
     "cody white": {
@@ -14658,7 +14658,7 @@
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
-     "FD": 3300
+     "FD": 3000
     },
     "max bredeson": {
      "name": "Max Bredeson",
