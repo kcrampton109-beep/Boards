@@ -69178,14 +69178,18 @@
   "opener": -6.5,
   "grp": "power 6",
   "limit": -8.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 52,
   "bets": 959,
   "moved": 2.0,
-  "mins": 617
+  "mins": 617,
+  "close": -7.5,
+  "clv": -1.0,
+  "units": -0.5,
+  "final": "Marquette 80 - Butler 77"
  },
  {
   "id": "rlm|401911194|spread|2168|RLM_80",
