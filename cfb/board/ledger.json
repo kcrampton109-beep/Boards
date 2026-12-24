@@ -22664,6 +22664,10 @@
   "model": 0.4,
   "grp": "FBS",
   "limit": 5.5,
-  "status": "open"
+  "status": "L",
+  "clv": -1.0,
+  "close": 6.5,
+  "units": -0.5,
+  "final": "Louisiana 31 - Jacksonville State 25"
  }
 ]
