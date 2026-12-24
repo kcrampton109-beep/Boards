@@ -14429,7 +14429,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-24T00:18:11.973459-05:00",
+   "ts": "2026-12-24T03:48:19.487556-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14453,15 +14453,15 @@
     },
     "anthony richardson": {
      "name": "Anthony Richardson",
-     "FD": 145
+     "FD": 150
     },
     "tyler warren": {
      "name": "Tyler Warren",
-     "FD": 185
+     "FD": 190
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
-     "FD": 280
+     "FD": 270
     },
     "seth mcgowan": {
      "name": "Seth McGowan",
@@ -14477,7 +14477,7 @@
     },
     "anthony gould": {
      "name": "Anthony Gould",
-     "FD": 450
+     "FD": 460
     },
     "jack endries": {
      "name": "Jack Endries",
@@ -14503,10 +14503,6 @@
      "name": "Mitchell Tinsley",
      "FD": 850
     },
-    "indianapolis defense": {
-     "name": "Indianapolis Defense",
-     "FD": 850
-    },
     "colbie young": {
      "name": "Colbie Young",
      "FD": 850
@@ -14514,6 +14510,10 @@
     "drew sample": {
      "name": "Drew Sample",
      "FD": 850
+    },
+    "indianapolis defense": {
+     "name": "Indianapolis Defense",
+     "FD": 900
     },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
@@ -14535,10 +14535,6 @@
      "name": "DJ Giddens",
      "FD": 1900
     },
-    "quez watkins": {
-     "name": "Quez Watkins",
-     "FD": 2700
-    },
     "cam grandy": {
      "name": "Cam Grandy",
      "FD": 3000
@@ -14546,11 +14542,15 @@
     "harrison bryant": {
      "name": "Harrison Bryant",
      "FD": 3000
+    },
+    "quez watkins": {
+     "name": "Quez Watkins",
+     "FD": 3000
     }
    }
   },
   "291061": {
-   "ts": "2026-12-24T00:18:11.973459-05:00",
+   "ts": "2026-12-24T03:48:19.487556-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -14558,7 +14558,7 @@
     },
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
-     "FD": 105
+     "FD": 110
     },
     "aaron jones": {
      "name": "Aaron Jones",
@@ -14612,13 +14612,13 @@
      "name": "Ben Yurosek",
      "FD": 850
     },
+    "rachaad white": {
+     "name": "Rachaad White",
+     "FD": 850
+    },
     "jaden bradley": {
      "name": "Jaden Bradley",
      "FD": 900
-    },
-    "rachaad white": {
-     "name": "Rachaad White",
-     "FD": 1000
     },
     "cody white": {
      "name": "Cody White",
