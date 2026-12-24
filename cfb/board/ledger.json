@@ -21791,7 +21791,11 @@
   "model": -3.2,
   "grp": "FBS",
   "limit": 2.0,
-  "status": "open"
+  "status": "L",
+  "clv": -2.0,
+  "close": 9.5,
+  "units": -0.5,
+  "final": "UTSA 7 - Air Force 31"
  },
  {
   "id": "401874416|spread|away|m",
