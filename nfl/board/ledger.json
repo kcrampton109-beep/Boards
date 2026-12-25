@@ -17061,11 +17061,11 @@
   "model_line": -5.2,
   "flagged": "2026-12-15T03:47:36.847324-05:00",
   "kickoff_iso": "2026-12-25T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.95,
+  "close": -3.5,
+  "clv": 2.0,
+  "final": "GB 19 - CHI 21"
  },
  {
   "id": "2026_16_LA_SEA:STRONG:spread:home",
@@ -17901,11 +17901,11 @@
   "model_line": -5.0,
   "flagged": "2026-12-20T18:17:50.064720-05:00",
   "kickoff_iso": "2026-12-25T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.96,
+  "close": 47.5,
+  "clv": 2.0,
+  "final": "GB 19 - CHI 21"
  },
  {
   "id": "2026_16_BUF_DEN:LEAN:spread:home",
@@ -18517,11 +18517,11 @@
   "model_line": -4.5,
   "flagged": "2026-12-22T01:48:02.963454-05:00",
   "kickoff_iso": "2026-12-25T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.94,
+  "close": 3.5,
+  "clv": 0.0,
+  "final": "GB 19 - CHI 21"
  },
  {
   "id": "2026_16_NYG_DET:TD:td:00-0039384",
