@@ -946,43 +946,43 @@
    }
   },
   "2026_16_CAR_PIT": {
-   "ts": "2026-12-24T19:17:45.554863-05:00",
+   "ts": "2026-12-24T22:17:46.254543-05:00",
    "wx": {
     "wind": 3.4,
     "gust": 6.7,
     "temp": 39.0,
-    "precip": 29
+    "precip": 30
    }
   },
   "2026_16_CLE_BAL": {
-   "ts": "2026-12-24T19:17:45.554863-05:00",
+   "ts": "2026-12-24T22:17:46.254543-05:00",
    "wx": {
     "wind": 9.1,
     "gust": 29.1,
     "temp": 44.0,
-    "precip": 21
+    "precip": 43
    }
   },
   "2026_16_LAC_MIA": {
-   "ts": "2026-12-24T19:17:45.554863-05:00",
+   "ts": "2026-12-24T22:17:46.254543-05:00",
    "wx": {
     "wind": 7.1,
     "gust": 7.4,
     "temp": 79.0,
-    "precip": 20
+    "precip": 27
    }
   },
   "2026_16_NE_NYJ": {
-   "ts": "2026-12-24T19:17:45.554863-05:00",
+   "ts": "2026-12-24T22:17:46.254543-05:00",
    "wx": {
     "wind": 2.4,
     "gust": 7.8,
     "temp": 45.0,
-    "precip": 10
+    "precip": 14
    }
   },
   "2026_16_SF_KC": {
-   "ts": "2026-12-24T19:17:45.554863-05:00",
+   "ts": "2026-12-24T22:17:46.254543-05:00",
    "wx": {
     "wind": 5.3,
     "gust": 8.9,
@@ -14671,7 +14671,7 @@
    }
   },
   "291062": {
-   "ts": "2026-12-24T19:17:45.554863-05:00",
+   "ts": "2026-12-24T22:17:46.254543-05:00",
    "odds": {
     "travis etienne": {
      "name": "Travis Etienne",
@@ -14679,7 +14679,7 @@
     },
     "chris olave": {
      "name": "Chris Olave",
-     "FD": 130
+     "FD": 135
     },
     "trey mcbride": {
      "name": "Trey McBride",
@@ -14703,19 +14703,19 @@
     },
     "jordyn tyson": {
      "name": "Jordyn Tyson",
-     "FD": 270
+     "FD": 260
     },
     "spencer rattler": {
      "name": "Spencer Rattler",
-     "FD": 290
-    },
-    "devaughn vele": {
-     "name": "Devaughn Vele",
      "FD": 300
     },
     "harrison wallace": {
      "name": "Harrison Wallace III",
      "FD": 300
+    },
+    "devaughn vele": {
+     "name": "Devaughn Vele",
+     "FD": 310
     },
     "new orleans defense": {
      "name": "New Orleans Defense",
@@ -14735,7 +14735,7 @@
     },
     "alvin kamara": {
      "name": "Alvin Kamara",
-     "FD": 650
+     "FD": 600
     },
     "noah fant": {
      "name": "Noah Fant",
