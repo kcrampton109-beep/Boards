@@ -946,43 +946,43 @@
    }
   },
   "2026_16_CAR_PIT": {
-   "ts": "2026-12-25T08:17:56.104475-05:00",
+   "ts": "2026-12-25T11:47:52.149415-05:00",
    "wx": {
     "wind": 2.5,
     "gust": 5.1,
     "temp": 46.0,
-    "precip": 40
+    "precip": 11
    }
   },
   "2026_16_CLE_BAL": {
-   "ts": "2026-12-25T08:17:56.104475-05:00",
+   "ts": "2026-12-25T11:47:52.149415-05:00",
    "wx": {
     "wind": 6.1,
     "gust": 13.6,
     "temp": 43.0,
-    "precip": 58
+    "precip": 44
    }
   },
   "2026_16_LAC_MIA": {
-   "ts": "2026-12-25T08:17:56.104475-05:00",
+   "ts": "2026-12-25T11:47:52.149415-05:00",
    "wx": {
     "wind": 5.0,
     "gust": 4.9,
     "temp": 80.0,
-    "precip": 17
+    "precip": 23
    }
   },
   "2026_16_NE_NYJ": {
-   "ts": "2026-12-25T08:17:56.104475-05:00",
+   "ts": "2026-12-25T11:47:52.149415-05:00",
    "wx": {
     "wind": 5.8,
     "gust": 13.4,
     "temp": 46.0,
-    "precip": 16
+    "precip": 11
    }
   },
   "2026_16_SF_KC": {
-   "ts": "2026-12-25T08:17:56.104475-05:00",
+   "ts": "2026-12-25T11:47:52.149415-05:00",
    "wx": {
     "wind": 4.2,
     "gust": 6.3,
@@ -14671,7 +14671,7 @@
    }
   },
   "291062": {
-   "ts": "2026-12-25T08:17:56.104475-05:00",
+   "ts": "2026-12-25T11:47:52.149415-05:00",
    "odds": {
     "travis etienne": {
      "name": "Travis Etienne",
@@ -14693,13 +14693,13 @@
      "name": "Jeremiyah Love",
      "FD": 155
     },
+    "juwan johnson": {
+     "name": "Juwan Johnson",
+     "FD": 240
+    },
     "audric estime": {
      "name": "Audric Estime",
      "FD": 240
-    },
-    "juwan johnson": {
-     "name": "Juwan Johnson",
-     "FD": 250
     },
     "jordyn tyson": {
      "name": "Jordyn Tyson",
@@ -14719,19 +14719,19 @@
     },
     "new orleans defense": {
      "name": "New Orleans Defense",
-     "FD": 410
+     "FD": 400
     },
     "simi fehoko": {
      "name": "Simi Fehoko",
-     "FD": 430
+     "FD": 440
     },
     "reggie virgil": {
      "name": "Reggie Virgil",
-     "FD": 440
+     "FD": 450
     },
     "bam knight": {
      "name": "Bam Knight",
-     "FD": 500
+     "FD": 550
     },
     "alvin kamara": {
      "name": "Alvin Kamara",
@@ -14755,11 +14755,11 @@
     },
     "cedric tillman": {
      "name": "Cedric Tillman",
-     "FD": 1500
+     "FD": 1400
     },
     "bryce lance": {
      "name": "Bryce Lance",
-     "FD": 1500
+     "FD": 1400
     },
     "oscar delp": {
      "name": "Oscar Delp",
@@ -14773,12 +14773,12 @@
      "name": "Lake McRee",
      "FD": 1900
     },
-    "keshawn williams": {
-     "name": "Ke'Shawn Williams",
-     "FD": 3300
-    },
     "evan hull": {
      "name": "Evan Hull",
+     "FD": 3500
+    },
+    "keshawn williams": {
+     "name": "Ke'Shawn Williams",
      "FD": 3500
     }
    }
