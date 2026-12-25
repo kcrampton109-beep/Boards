@@ -21818,7 +21818,11 @@
   "model": -2.9,
   "grp": "FBS",
   "limit": 2.5,
-  "status": "open"
+  "status": "L",
+  "clv": -4.5,
+  "close": 7.0,
+  "units": -0.5,
+  "final": "San Diego State 25 - UNLV 47"
  },
  {
   "id": "401874417|spread|home|m",
