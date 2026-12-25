@@ -14429,7 +14429,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-24T19:47:51.402942-05:00",
+   "ts": "2026-12-24T23:17:44.307862-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14554,7 +14554,7 @@
    }
   },
   "291061": {
-   "ts": "2026-12-24T19:47:51.402942-05:00",
+   "ts": "2026-12-24T23:17:44.307862-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -14562,7 +14562,7 @@
     },
     "jacory croskey-merritt": {
      "name": "Jacory Croskey-Merritt",
-     "FD": 115
+     "FD": 110
     },
     "aaron jones": {
      "name": "Aaron Jones",
@@ -14582,19 +14582,19 @@
     },
     "stefon diggs": {
      "name": "Stefon Diggs",
-     "FD": 310
-    },
-    "jayden daniels": {
-     "name": "Jayden Daniels",
-     "FD": 390
+     "FD": 320
     },
     "antonio williams": {
      "name": "Antonio Williams",
      "FD": 390
     },
+    "jayden daniels": {
+     "name": "Jayden Daniels",
+     "FD": 400
+    },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
-     "FD": 440
+     "FD": 430
     },
     "myles price": {
      "name": "Myles Price",
@@ -14602,7 +14602,7 @@
     },
     "austin ekeler": {
      "name": "Austin Ekeler",
-     "FD": 650
+     "FD": 600
     },
     "minnesota defense": {
      "name": "Minnesota Defense",
@@ -14610,23 +14610,23 @@
     },
     "van jefferson": {
      "name": "Van Jefferson",
-     "FD": 750
-    },
-    "jaden bradley": {
-     "name": "Jaden Bradley",
-     "FD": 850
-    },
-    "ben yurosek": {
-     "name": "Ben Yurosek",
-     "FD": 850
+     "FD": 800
     },
     "rachaad white": {
      "name": "Rachaad White",
+     "FD": 850
+    },
+    "jaden bradley": {
+     "name": "Jaden Bradley",
+     "FD": 900
+    },
+    "ben yurosek": {
+     "name": "Ben Yurosek",
      "FD": 900
     },
     "cody white": {
      "name": "Cody White",
-     "FD": 1100
+     "FD": 1200
     },
     "washington defense": {
      "name": "Washington Defense",
@@ -14638,18 +14638,10 @@
     },
     "ben sinnott": {
      "name": "Ben Sinnott",
-     "FD": 2200
-    },
-    "colson yankoff": {
-     "name": "Colson Yankoff",
-     "FD": 2500
+     "FD": 2000
     },
     "jeshaun jones": {
      "name": "Jeshaun Jones",
-     "FD": 2500
-    },
-    "john bates": {
-     "name": "John Bates",
      "FD": 2500
     },
     "tai felton": {
@@ -14666,6 +14658,14 @@
     },
     "max bredeson": {
      "name": "Max Bredeson",
+     "FD": 3500
+    },
+    "colson yankoff": {
+     "name": "Colson Yankoff",
+     "FD": 3500
+    },
+    "john bates": {
+     "name": "John Bates",
      "FD": 3500
     }
    }
