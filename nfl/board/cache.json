@@ -14429,7 +14429,7 @@
    }
   },
   "291060": {
-   "ts": "2026-12-24T23:17:44.307862-05:00",
+   "ts": "2026-12-25T02:18:04.300263-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -14437,7 +14437,7 @@
     },
     "jonathan taylor": {
      "name": "Jonathan Taylor",
-     "FD": -165
+     "FD": -160
     },
     "chase brown": {
      "name": "Chase Brown",
@@ -14445,11 +14445,11 @@
     },
     "tee higgins": {
      "name": "Tee Higgins",
-     "FD": -115
+     "FD": -120
     },
     "anthony richardson": {
      "name": "Anthony Richardson",
-     "FD": 150
+     "FD": 140
     },
     "samaje perine": {
      "name": "Samaje Perine",
@@ -14465,7 +14465,7 @@
     },
     "seth mcgowan": {
      "name": "Seth McGowan",
-     "FD": 310
+     "FD": 320
     },
     "joe burrow": {
      "name": "Joe Burrow",
@@ -14493,7 +14493,7 @@
     },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
-     "FD": 750
+     "FD": 800
     },
     "indianapolis defense": {
      "name": "Indianapolis Defense",
@@ -14554,7 +14554,7 @@
    }
   },
   "291061": {
-   "ts": "2026-12-24T23:17:44.307862-05:00",
+   "ts": "2026-12-25T02:18:04.300263-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -14594,7 +14594,7 @@
     },
     "chigoziem okonkwo": {
      "name": "Chigoziem Okonkwo",
-     "FD": 430
+     "FD": 440
     },
     "myles price": {
      "name": "Myles Price",
@@ -14638,15 +14638,15 @@
     },
     "ben sinnott": {
      "name": "Ben Sinnott",
-     "FD": 2000
+     "FD": 1800
     },
     "jeshaun jones": {
      "name": "Jeshaun Jones",
-     "FD": 2500
+     "FD": 2200
     },
     "tai felton": {
      "name": "Tai Felton",
-     "FD": 2500
+     "FD": 2200
     },
     "deejay dallas": {
      "name": "DeeJay Dallas",
@@ -14656,16 +14656,16 @@
      "name": "Devin Culp",
      "FD": 2700
     },
-    "max bredeson": {
-     "name": "Max Bredeson",
-     "FD": 3500
-    },
     "colson yankoff": {
      "name": "Colson Yankoff",
-     "FD": 3500
+     "FD": 3000
     },
     "john bates": {
      "name": "John Bates",
+     "FD": 3000
+    },
+    "max bredeson": {
+     "name": "Max Bredeson",
      "FD": 3500
     }
    }
