@@ -17089,11 +17089,11 @@
   "model_line": -5.6,
   "flagged": "2026-12-15T03:47:36.847324-05:00",
   "kickoff_iso": "2026-12-25T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 1.5,
+  "close": -3.5,
+  "clv": 2.0,
+  "final": "LA 13 - SEA 20"
  },
  {
   "id": "2026_15_JAX_HOU:LEAN:spread:away",
@@ -17425,11 +17425,11 @@
   "model_line": -5.5,
   "flagged": "2026-12-20T16:17:37.476101-05:00",
   "kickoff_iso": "2026-12-25T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 3.5,
+  "clv": 2.0,
+  "final": "LA 13 - SEA 20"
  },
  {
   "id": "2026_16_ARI_NO:TREND:spread:away",
@@ -18741,11 +18741,11 @@
   "model_line": -5.3,
   "flagged": "2026-12-24T09:47:43.842672-05:00",
   "kickoff_iso": "2026-12-25T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.83,
+  "close": 38.5,
+  "clv": 2.0,
+  "final": "LA 13 - SEA 20"
  },
  {
   "id": "2026_16_HOU_PHI:LEAN:spread:away",
