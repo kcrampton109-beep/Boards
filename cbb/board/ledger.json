@@ -69318,5 +69318,31 @@
   "limit": -12.5,
   "status": "open",
   "gap_open": 3.1
+ },
+ {
+  "id": "401906814|spread|201",
+  "base": "401906814|spread|201",
+  "flagged": "2026-12-26T17:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401906814,
+  "matchup": "UL Monroe @ Oklahoma",
+  "kickoff": "2026-12-28T20:00:00-05:00",
+  "tier": "SPREAD",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 201,
+  "pick": "Oklahoma -24.5",
+  "book": "DK",
+  "line": -24.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 4.5,
+  "model": 29.0,
+  "opener": -24.5,
+  "grp": "power 6",
+  "limit": -24.5,
+  "status": "open",
+  "gap_open": 4.5
  }
 ]
