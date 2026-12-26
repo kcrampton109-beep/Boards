@@ -21845,7 +21845,11 @@
   "model": -5.7,
   "grp": "FBS",
   "limit": -0.5,
-  "status": "open"
+  "status": "W",
+  "clv": 0.5,
+  "close": 1.0,
+  "units": 0.435,
+  "final": "Virginia 14 - Northwestern 20"
  },
  {
   "id": "401874426|spread|home|m",
