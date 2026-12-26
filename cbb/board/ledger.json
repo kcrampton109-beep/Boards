@@ -69344,5 +69344,31 @@
   "limit": -24.5,
   "status": "open",
   "gap_open": 4.5
+ },
+ {
+  "id": "401918093|spread|52",
+  "base": "401918093|spread|52",
+  "flagged": "2026-12-26T18:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401918093,
+  "matchup": "Syracuse @ Florida State",
+  "kickoff": "2026-12-29T18:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 52,
+  "pick": "Florida State +1.5",
+  "book": "DK",
+  "line": 1.5,
+  "odds": -117.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": 1.8,
+  "opener": -1.5,
+  "grp": "power 6",
+  "limit": 1.5,
+  "status": "open",
+  "gap_open": 0.3
  }
 ]
