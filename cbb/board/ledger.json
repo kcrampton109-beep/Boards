@@ -69292,5 +69292,31 @@
   "limit": 160.0,
   "status": "open",
   "gap_open": 5.6
+ },
+ {
+  "id": "401924726|spread|264",
+  "base": "401924726|spread|264",
+  "flagged": "2026-12-26T17:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401924726,
+  "matchup": "Cornell @ Washington",
+  "kickoff": "2026-12-28T22:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 264,
+  "pick": "Washington -12.5",
+  "book": "DK",
+  "line": -12.5,
+  "odds": -111.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": 15.6,
+  "opener": -12.5,
+  "grp": "power 6",
+  "limit": -12.5,
+  "status": "open",
+  "gap_open": 3.1
  }
 ]
