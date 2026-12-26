@@ -69266,5 +69266,31 @@
   "clv": 0.5,
   "units": -0.5,
   "final": "St. John's 75 - Seton Hall 68"
+ },
+ {
+  "id": "401918093|total|under",
+  "base": "401918093|total|under",
+  "flagged": "2026-12-26T00:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401918093,
+  "matchup": "Syracuse @ Florida State",
+  "kickoff": "2026-12-29T18:00:00-05:00",
+  "tier": "TOTAL_LEAN",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 160.5",
+  "book": "DK",
+  "line": 160.5,
+  "odds": -109.0,
+  "stake": 1.0,
+  "edge": 5.6,
+  "model": 154.9,
+  "opener": 160.5,
+  "grp": "power 6",
+  "limit": 160.0,
+  "status": "open",
+  "gap_open": 5.6
  }
 ]
