@@ -15627,11 +15627,11 @@
    }
   },
   "291067": {
-   "ts": "2026-12-27T14:17:50.477651-05:00",
+   "ts": "2026-12-27T17:18:21.334654-05:00",
    "odds": {
     "javonte williams": {
      "name": "Javonte Williams",
-     "FD": -220
+     "FD": -210
     },
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
@@ -15643,7 +15643,7 @@
     },
     "parker washington": {
      "name": "Parker Washington",
-     "FD": 100
+     "FD": -105
     },
     "george pickens": {
      "name": "George Pickens",
@@ -15657,12 +15657,12 @@
      "name": "J.K. Dobbins",
      "FD": 280
     },
-    "ryan flournoy": {
-     "name": "Ryan Flournoy",
-     "FD": 310
-    },
     "brenton strange": {
      "name": "Brenton Strange",
+     "FD": 310
+    },
+    "ryan flournoy": {
+     "name": "Ryan Flournoy",
      "FD": 320
     },
     "dak prescott": {
@@ -15675,7 +15675,7 @@
     },
     "josh cameron": {
      "name": "Josh Cameron",
-     "FD": 400
+     "FD": 390
     },
     "brevyn spann-ford": {
      "name": "Brevyn Spann-Ford",
@@ -15683,7 +15683,7 @@
     },
     "brian thomas": {
      "name": "Brian Thomas Jr.",
-     "FD": 460
+     "FD": 490
     },
     "nate boerkircher": {
      "name": "Nate Boerkircher",
@@ -15691,7 +15691,7 @@
     },
     "chris rodriguez": {
      "name": "Chris Rodriguez Jr.",
-     "FD": 600
+     "FD": 650
     },
     "dallas defense": {
      "name": "Dallas Defense",
@@ -15711,15 +15711,15 @@
     },
     "tyler goodson": {
      "name": "Tyler Goodson",
-     "FD": 750
-    },
-    "ameer abdullah": {
-     "name": "Ameer Abdullah",
-     "FD": 1200
+     "FD": 800
     },
     "kavontae turpin": {
      "name": "KaVontae Turpin",
      "FD": 1200
+    },
+    "ameer abdullah": {
+     "name": "Ameer Abdullah",
+     "FD": 1300
     },
     "jonathan mingo": {
      "name": "Jonathan Mingo",
@@ -15737,18 +15737,18 @@
      "name": "Tanner Koziol",
      "FD": 1900
     },
-    "james mitchell": {
-     "name": "James Mitchell",
-     "FD": 2000
-    },
     "hunter luepke": {
      "name": "Hunter Luepke",
-     "FD": 2700
+     "FD": 1900
+    },
+    "james mitchell": {
+     "name": "James Mitchell",
+     "FD": 1900
     }
    }
   },
   "291068": {
-   "ts": "2026-12-27T14:17:50.477651-05:00",
+   "ts": "2026-12-27T17:18:21.334654-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
