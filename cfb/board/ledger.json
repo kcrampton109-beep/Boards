@@ -22045,7 +22045,11 @@
   "model": -1.0,
   "grp": "FBS",
   "limit": 4.0,
-  "status": "open"
+  "status": "W",
+  "clv": -4.0,
+  "close": 8.5,
+  "units": 0.455,
+  "final": "Illinois 35 - North Carolina 14"
  },
  {
   "id": "401874422|total|over|m",
@@ -22711,7 +22715,11 @@
   "model": 3.5,
   "grp": "FBS",
   "limit": 8.5,
-  "status": "open"
+  "status": "L",
+  "clv": -2.0,
+  "close": 10.5,
+  "units": -0.5,
+  "final": "James Madison 31 - Pittsburgh 17"
  },
  {
   "id": "401874423|total|under|wx",
