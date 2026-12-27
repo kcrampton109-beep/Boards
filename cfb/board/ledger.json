@@ -22774,5 +22774,28 @@
   "grp": "FBS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401874423|total|under|wx|WEATHER",
+  "base": "401874423|total|under|wx",
+  "flagged": "2026-12-27T14:07-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874423,
+  "matchup": "Army vs Virginia Tech",
+  "kickoff": "2026-12-28 14:00:00-05:00",
+  "tier": "WEATHER",
+  "market": "total",
+  "side": "under",
+  "pick": "Under 44.5 (wind 23 mph)",
+  "book": "FD",
+  "line": 44.5,
+  "odds": -106.0,
+  "stake": 1.0,
+  "edge": 22.9,
+  "model": null,
+  "grp": "FBS",
+  "limit": null,
+  "status": "open"
  }
 ]
