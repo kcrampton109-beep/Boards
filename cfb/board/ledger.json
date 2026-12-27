@@ -22072,7 +22072,11 @@
   "model": 51.4,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 0.0,
+  "close": 41.5,
+  "units": -0.5,
+  "final": "Minnesota 3 - UCF 24"
  },
  {
   "id": "401915245|spread|home|m",
@@ -22461,7 +22465,11 @@
   "model": -1.6,
   "grp": "FBS",
   "limit": 3.5,
-  "status": "open"
+  "status": "L",
+  "clv": -3.5,
+  "close": 7.0,
+  "units": -0.5,
+  "final": "Marshall 41 - Central Michigan 24"
  },
  {
   "id": "401874408|spread|away|m",
