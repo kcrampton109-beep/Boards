@@ -18321,11 +18321,11 @@
   "model_line": -6.0,
   "flagged": "2026-12-21T10:17:45.703998-05:00",
   "kickoff_iso": "2026-12-26T20:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.87,
+  "close": 41.5,
+  "clv": 1.0,
+  "final": "WAS 17 - MIN 10"
  },
  {
   "id": "2026_16_NYG_DET:RLM:total:under",
