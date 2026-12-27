@@ -17565,11 +17565,11 @@
   "model_line": -4.1,
   "flagged": "2026-12-20T16:17:37.476101-05:00",
   "kickoff_iso": "2026-12-27T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.48,
+  "close": -3,
+  "clv": 1.5,
+  "final": "CLE 20 - BAL 23"
  },
  {
   "id": "2026_16_CLE_BAL:TEASER:teaser:away",
@@ -17593,11 +17593,11 @@
   "model_line": -4.1,
   "flagged": "2026-12-20T16:17:37.476101-05:00",
   "kickoff_iso": "2026-12-27T13:00:00-05:00",
-  "status": "open",
+  "status": "W",
   "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "close": 3,
+  "clv": -0.5,
+  "final": "CLE 20 - BAL 23"
  },
  {
   "id": "2026_16_CLE_BAL:TREND:spread:away",
@@ -17621,11 +17621,11 @@
   "model_line": -4.1,
   "flagged": "2026-12-20T16:17:37.476101-05:00",
   "kickoff_iso": "2026-12-27T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 3,
+  "clv": -0.5,
+  "final": "CLE 20 - BAL 23"
  },
  {
   "id": "2026_16_LAC_MIA:LEAN:spread:away",
@@ -18041,11 +18041,11 @@
   "model_line": -4.1,
   "flagged": "2026-12-20T19:18:03.986201-05:00",
   "kickoff_iso": "2026-12-27T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.91,
+  "close": -3,
+  "clv": 2,
+  "final": "CLE 20 - BAL 23"
  },
  {
   "id": "2026_16_CLE_BAL:RLM:total:under",
@@ -18069,11 +18069,11 @@
   "model_line": -4.1,
   "flagged": "2026-12-20T19:18:03.986201-05:00",
   "kickoff_iso": "2026-12-27T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "L",
+  "units": -1.0,
+  "close": 42.5,
+  "clv": -2.0,
+  "final": "CLE 20 - BAL 23"
  },
  {
   "id": "2026_16_LAC_MIA:RLM:total:under",
@@ -18209,11 +18209,11 @@
   "model_line": -4.1,
   "flagged": "2026-12-20T21:47:47.830513-05:00",
   "kickoff_iso": "2026-12-27T13:00:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.93,
+  "close": -3,
+  "clv": 0.5,
+  "final": "CLE 20 - BAL 23"
  },
  {
   "id": "2026_16_CAR_PIT:LEAN:spread:home",
