@@ -22797,5 +22797,28 @@
   "grp": "FBS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401874423|total|over|m",
+  "base": "401874423|total|over|m",
+  "flagged": "2026-12-27T16:08-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874423,
+  "matchup": "Army vs Virginia Tech",
+  "kickoff": "2026-12-28 14:00:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "over",
+  "pick": "Over 43.5",
+  "book": "MGM",
+  "line": 43.5,
+  "odds": -118.0,
+  "stake": 0.5,
+  "edge": 9.9,
+  "model": 53.4,
+  "grp": "FBS",
+  "limit": null,
+  "status": "open"
  }
 ]
