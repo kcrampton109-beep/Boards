@@ -69766,5 +69766,31 @@
   "limit": 153.0,
   "status": "open",
   "gap_open": 4.7
+ },
+ {
+  "id": "401921824|spread|2579",
+  "base": "401921824|spread|2579",
+  "flagged": "2026-12-28T17:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401921824,
+  "matchup": "South Carolina State @ South Carolina",
+  "kickoff": "2026-12-29T18:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2579,
+  "pick": "South Carolina -24.5",
+  "book": "FD",
+  "line": -24.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.8,
+  "model": 28.3,
+  "opener": -24.5,
+  "grp": "power 6",
+  "limit": -25.0,
+  "status": "open",
+  "gap_open": 3.8
  }
 ]
