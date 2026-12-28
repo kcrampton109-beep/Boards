@@ -15870,15 +15870,15 @@
    }
   },
   "291069": {
-   "ts": "2026-12-28T14:48:00.915272-05:00",
+   "ts": "2026-12-28T18:17:51.217056-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
-     "FD": -150
+     "FD": -145
     },
     "chase brown": {
      "name": "Chase Brown",
-     "FD": -120
+     "FD": -110
     },
     "derrick henry": {
      "name": "Derrick Henry",
@@ -15886,7 +15886,7 @@
     },
     "tee higgins": {
      "name": "Tee Higgins",
-     "FD": 105
+     "FD": 110
     },
     "samaje perine": {
      "name": "Samaje Perine",
@@ -15898,7 +15898,7 @@
     },
     "justice hill": {
      "name": "Justice Hill",
-     "FD": 180
+     "FD": 185
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
@@ -15914,7 +15914,7 @@
     },
     "mark andrews": {
      "name": "Mark Andrews",
-     "FD": 330
+     "FD": 340
     },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
@@ -15922,6 +15922,10 @@
     },
     "baltimore defense": {
      "name": "Baltimore Defense",
+     "FD": 600
+    },
+    "joe burrow": {
+     "name": "Joe Burrow",
      "FD": 600
     },
     "drew sample": {
@@ -15932,14 +15936,6 @@
      "name": "Jack Endries",
      "FD": 650
     },
-    "joe burrow": {
-     "name": "Joe Burrow",
-     "FD": 650
-    },
-    "elijah sarratt": {
-     "name": "Elijah Sarratt",
-     "FD": 700
-    },
     "matthew hibner": {
      "name": "Matthew Hibner",
      "FD": 700
@@ -15948,29 +15944,37 @@
      "name": "Josh Cuevas",
      "FD": 750
     },
+    "elijah sarratt": {
+     "name": "Elijah Sarratt",
+     "FD": 750
+    },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
      "FD": 900
+    },
+    "jacoby brissett": {
+     "name": "Jacoby Brissett",
+     "FD": 1000
     },
     "devin duvernay": {
      "name": "Devin Duvernay",
      "FD": 1000
     },
-    "jacoby brissett": {
-     "name": "Jacoby Brissett",
-     "FD": 1100
-    },
     "colbie young": {
      "name": "Colbie Young",
-     "FD": 1600
+     "FD": 1500
     },
     "mitchell tinsley": {
      "name": "Mitchell Tinsley",
-     "FD": 1600
+     "FD": 1500
     },
     "cam grandy": {
      "name": "Cam Grandy",
-     "FD": 1800
+     "FD": 1900
+    },
+    "nick vannett": {
+     "name": "Nick Vannett",
+     "FD": 2000
     },
     "adam randall": {
      "name": "Adam Randall",
@@ -15978,10 +15982,6 @@
     },
     "rasheen ali": {
      "name": "Rasheen Ali",
-     "FD": 2200
-    },
-    "nick vannett": {
-     "name": "Nick Vannett",
      "FD": 2200
     }
    }
@@ -16306,7 +16306,7 @@
    "odds": {}
   },
   "291080": {
-   "ts": "2026-12-28T14:48:00.915272-05:00",
+   "ts": "2026-12-28T18:17:51.217056-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
