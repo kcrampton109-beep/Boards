@@ -15874,7 +15874,7 @@
    }
   },
   "291069": {
-   "ts": "2026-12-28T05:17:48.618740-05:00",
+   "ts": "2026-12-28T08:17:58.390447-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -15898,27 +15898,27 @@
     },
     "zay flowers": {
      "name": "Zay Flowers",
-     "FD": 180
+     "FD": 175
     },
     "justice hill": {
      "name": "Justice Hill",
-     "FD": 185
-    },
-    "andrei iosivas": {
-     "name": "Andrei Iosivas",
-     "FD": 250
+     "FD": 175
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
+     "FD": 250
+    },
+    "andrei iosivas": {
+     "name": "Andrei Iosivas",
      "FD": 270
     },
     "jakobi lane": {
      "name": "Ja'Kobi Lane",
-     "FD": 330
+     "FD": 320
     },
     "mark andrews": {
      "name": "Mark Andrews",
-     "FD": 350
+     "FD": 340
     },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
@@ -15952,13 +15952,13 @@
      "name": "Elijah Sarratt",
      "FD": 800
     },
-    "devin duvernay": {
-     "name": "Devin Duvernay",
-     "FD": 950
-    },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
-     "FD": 1000
+     "FD": 900
+    },
+    "devin duvernay": {
+     "name": "Devin Duvernay",
+     "FD": 900
     },
     "jacoby brissett": {
      "name": "Jacoby Brissett",
@@ -15972,25 +15972,25 @@
      "name": "Mitchell Tinsley",
      "FD": 1600
     },
-    "tahj brooks": {
-     "name": "Tahj Brooks",
-     "FD": 1900
-    },
-    "cam grandy": {
-     "name": "Cam Grandy",
-     "FD": 2000
-    },
-    "nick vannett": {
-     "name": "Nick Vannett",
-     "FD": 2000
-    },
     "adam randall": {
      "name": "Adam Randall",
+     "FD": 2200
+    },
+    "tahj brooks": {
+     "name": "Tahj Brooks",
      "FD": 2200
     },
     "rasheen ali": {
      "name": "Rasheen Ali",
      "FD": 2200
+    },
+    "nick vannett": {
+     "name": "Nick Vannett",
+     "FD": 2200
+    },
+    "cam grandy": {
+     "name": "Cam Grandy",
+     "FD": 2500
     }
    }
   },
