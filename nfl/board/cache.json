@@ -15874,23 +15874,23 @@
    }
   },
   "291069": {
-   "ts": "2026-12-28T08:17:58.390447-05:00",
+   "ts": "2026-12-28T11:47:52.879425-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
-     "FD": -140
+     "FD": -150
     },
     "chase brown": {
      "name": "Chase Brown",
      "FD": -125
     },
-    "derrick henry": {
-     "name": "Derrick Henry",
-     "FD": 100
-    },
     "tee higgins": {
      "name": "Tee Higgins",
-     "FD": 110
+     "FD": 105
+    },
+    "derrick henry": {
+     "name": "Derrick Henry",
+     "FD": 105
     },
     "samaje perine": {
      "name": "Samaje Perine",
@@ -15898,11 +15898,11 @@
     },
     "zay flowers": {
      "name": "Zay Flowers",
-     "FD": 175
+     "FD": 165
     },
     "justice hill": {
      "name": "Justice Hill",
-     "FD": 175
+     "FD": 180
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
@@ -15914,27 +15914,27 @@
     },
     "jakobi lane": {
      "name": "Ja'Kobi Lane",
-     "FD": 320
+     "FD": 310
     },
     "mark andrews": {
      "name": "Mark Andrews",
-     "FD": 340
+     "FD": 330
     },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
-     "FD": 550
+     "FD": 500
     },
     "joe burrow": {
      "name": "Joe Burrow",
      "FD": 550
     },
+    "drew sample": {
+     "name": "Drew Sample",
+     "FD": 600
+    },
     "baltimore defense": {
      "name": "Baltimore Defense",
      "FD": 600
-    },
-    "drew sample": {
-     "name": "Drew Sample",
-     "FD": 650
     },
     "jack endries": {
      "name": "Jack Endries",
@@ -15942,7 +15942,7 @@
     },
     "matthew hibner": {
      "name": "Matthew Hibner",
-     "FD": 700
+     "FD": 650
     },
     "josh cuevas": {
      "name": "Josh Cuevas",
@@ -15950,7 +15950,7 @@
     },
     "elijah sarratt": {
      "name": "Elijah Sarratt",
-     "FD": 800
+     "FD": 750
     },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
@@ -15958,11 +15958,11 @@
     },
     "devin duvernay": {
      "name": "Devin Duvernay",
-     "FD": 900
+     "FD": 950
     },
     "jacoby brissett": {
      "name": "Jacoby Brissett",
-     "FD": 1000
+     "FD": 1100
     },
     "colbie young": {
      "name": "Colbie Young",
@@ -15972,12 +15972,12 @@
      "name": "Mitchell Tinsley",
      "FD": 1600
     },
-    "adam randall": {
-     "name": "Adam Randall",
-     "FD": 2200
-    },
     "tahj brooks": {
      "name": "Tahj Brooks",
+     "FD": 2000
+    },
+    "adam randall": {
+     "name": "Adam Randall",
      "FD": 2200
     },
     "rasheen ali": {
