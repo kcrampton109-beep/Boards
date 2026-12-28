@@ -69474,5 +69474,31 @@
   "limit": -31.0,
   "status": "open",
   "gap_open": 1.5
+ },
+ {
+  "id": "401922258|total|over",
+  "base": "401922258|total|over",
+  "flagged": "2026-12-28T11:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401922258,
+  "matchup": "West Florida @ Tarleton State",
+  "kickoff": "2026-12-28T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 140.5",
+  "book": "MGM",
+  "line": 140.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.3,
+  "model": 145.8,
+  "opener": 142.5,
+  "grp": "mid-major",
+  "limit": 140.5,
+  "status": "open",
+  "gap_open": 3.3
  }
 ]
