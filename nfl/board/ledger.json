@@ -19670,5 +19670,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_SEA_CAR:TD:td:00-0038797",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "SEA",
+  "pid": "00-0038797",
+  "game_id": "2026_17_SEA_CAR",
+  "week": 17,
+  "matchup": "SEA @ CAR",
+  "kickoff": "Sun Jan 3, 1:00 PM ET",
+  "pick": "Emanuel Wilson anytime TD",
+  "line": null,
+  "odds": 250,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.112,
+  "note": "model 40% vs FD 29%",
+  "limit": null,
+  "model_line": 5.1,
+  "flagged": "2026-12-28T13:17:41.529533-05:00",
+  "kickoff_iso": "2027-01-03T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
