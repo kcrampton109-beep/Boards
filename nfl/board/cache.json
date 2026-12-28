@@ -15874,15 +15874,15 @@
    }
   },
   "291069": {
-   "ts": "2026-12-27T22:47:43.002071-05:00",
+   "ts": "2026-12-28T01:47:44.753495-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
-     "FD": -130
+     "FD": -140
     },
     "chase brown": {
      "name": "Chase Brown",
-     "FD": -115
+     "FD": -125
     },
     "derrick henry": {
      "name": "Derrick Henry",
@@ -15890,15 +15890,15 @@
     },
     "tee higgins": {
      "name": "Tee Higgins",
-     "FD": 120
+     "FD": 110
     },
     "samaje perine": {
      "name": "Samaje Perine",
-     "FD": 140
+     "FD": 135
     },
     "zay flowers": {
      "name": "Zay Flowers",
-     "FD": 175
+     "FD": 180
     },
     "justice hill": {
      "name": "Justice Hill",
@@ -15906,11 +15906,11 @@
     },
     "andrei iosivas": {
      "name": "Andrei Iosivas",
-     "FD": 260
+     "FD": 250
     },
     "mike gesicki": {
      "name": "Mike Gesicki",
-     "FD": 280
+     "FD": 270
     },
     "jakobi lane": {
      "name": "Ja'Kobi Lane",
@@ -15918,27 +15918,27 @@
     },
     "mark andrews": {
      "name": "Mark Andrews",
-     "FD": 340
+     "FD": 350
     },
     "cincinnati defense": {
      "name": "Cincinnati Defense",
+     "FD": 550
+    },
+    "joe burrow": {
+     "name": "Joe Burrow",
      "FD": 550
     },
     "baltimore defense": {
      "name": "Baltimore Defense",
      "FD": 600
     },
-    "joe burrow": {
-     "name": "Joe Burrow",
-     "FD": 600
+    "drew sample": {
+     "name": "Drew Sample",
+     "FD": 650
     },
     "jack endries": {
      "name": "Jack Endries",
      "FD": 650
-    },
-    "drew sample": {
-     "name": "Drew Sample",
-     "FD": 700
     },
     "matthew hibner": {
      "name": "Matthew Hibner",
@@ -15946,34 +15946,42 @@
     },
     "josh cuevas": {
      "name": "Josh Cuevas",
-     "FD": 800
+     "FD": 750
     },
     "elijah sarratt": {
      "name": "Elijah Sarratt",
      "FD": 800
     },
-    "jacoby brissett": {
-     "name": "Jacoby Brissett",
-     "FD": 1000
-    },
     "devin duvernay": {
      "name": "Devin Duvernay",
-     "FD": 1000
+     "FD": 950
     },
     "dohnte meyers": {
      "name": "Dohnte Meyers",
-     "FD": 1100
+     "FD": 1000
+    },
+    "jacoby brissett": {
+     "name": "Jacoby Brissett",
+     "FD": 1000
     },
     "colbie young": {
      "name": "Colbie Young",
      "FD": 1600
     },
+    "mitchell tinsley": {
+     "name": "Mitchell Tinsley",
+     "FD": 1600
+    },
+    "tahj brooks": {
+     "name": "Tahj Brooks",
+     "FD": 1900
+    },
     "cam grandy": {
      "name": "Cam Grandy",
      "FD": 2000
     },
-    "tahj brooks": {
-     "name": "Tahj Brooks",
+    "nick vannett": {
+     "name": "Nick Vannett",
      "FD": 2000
     },
     "adam randall": {
@@ -15982,10 +15990,6 @@
     },
     "rasheen ali": {
      "name": "Rasheen Ali",
-     "FD": 2200
-    },
-    "nick vannett": {
-     "name": "Nick Vannett",
      "FD": 2200
     }
    }
