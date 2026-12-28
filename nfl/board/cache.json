@@ -16265,8 +16265,109 @@
    "odds": {}
   },
   "291080": {
-   "ts": "2026-12-27T20:48:10.071092-05:00",
-   "odds": {}
+   "ts": "2026-12-28T11:17:51.290714-05:00",
+   "odds": {
+    "rhamondre stevenson": {
+     "name": "Rhamondre Stevenson",
+     "FD": -110
+    },
+    "jonah coleman": {
+     "name": "Jonah Coleman",
+     "FD": 110
+    },
+    "rj harvey": {
+     "name": "RJ Harvey",
+     "FD": 220
+    },
+    "pat bryant": {
+     "name": "Pat Bryant",
+     "FD": 250
+    },
+    "jaylen waddle": {
+     "name": "Jaylen Waddle",
+     "FD": 360
+    },
+    "hunter henry": {
+     "name": "Hunter Henry",
+     "FD": 380
+    },
+    "mack hollins": {
+     "name": "Mack Hollins",
+     "FD": 410
+    },
+    "courtland sutton": {
+     "name": "Courtland Sutton",
+     "FD": 460
+    },
+    "eli raridon": {
+     "name": "Eli Raridon",
+     "FD": 500
+    },
+    "romeo doubs": {
+     "name": "Romeo Doubs",
+     "FD": 550
+    },
+    "bo nix": {
+     "name": "Bo Nix",
+     "FD": 600
+    },
+    "evan engram": {
+     "name": "Evan Engram",
+     "FD": 600
+    },
+    "demario douglas": {
+     "name": "Demario Douglas",
+     "FD": 650
+    },
+    "new england defense": {
+     "name": "New England Defense",
+     "FD": 700
+    },
+    "denver defense": {
+     "name": "Denver Defense",
+     "FD": 700
+    },
+    "tommy devito": {
+     "name": "Tommy DeVito",
+     "FD": 900
+    },
+    "adam trautman": {
+     "name": "Adam Trautman",
+     "FD": 950
+    },
+    "troy franklin": {
+     "name": "Troy Franklin",
+     "FD": 1000
+    },
+    "marvin mims": {
+     "name": "Marvin Mims Jr.",
+     "FD": 1200
+    },
+    "nate adkins": {
+     "name": "Nate Adkins",
+     "FD": 1300
+    },
+    "tyler badie": {
+     "name": "Tyler Badie",
+     "FD": 1700
+    },
+    "kyle williams": {
+     "name": "Kyle Williams",
+     "FD": 1700
+    },
+    "adam prentice": {
+     "name": "Adam Prentice",
+     "FD": 2700
+    },
+    "efton chism": {
+     "name": "Efton Chism III",
+     "FD": 3000
+    },
+    "cameron latu": {
+     "name": "Cameron Latu",
+     "FD": 4000
+    }
+   }
   }
  }
 }
