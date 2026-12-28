@@ -19698,5 +19698,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_WAS_JAX:LEAN:spread:home",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "team": "JAX",
+  "pid": null,
+  "game_id": "2026_17_WAS_JAX",
+  "week": 17,
+  "matchup": "WAS @ JAX",
+  "kickoff": "Sat Jan 2, 4:30 PM ET",
+  "pick": "JAX -6.5",
+  "line": -6.5,
+  "odds": -125,
+  "book": "MGM",
+  "stake": 0.5,
+  "edge": 2.3,
+  "note": null,
+  "limit": -7.0,
+  "model_line": -8.8,
+  "flagged": "2026-12-28T17:17:45.291224-05:00",
+  "kickoff_iso": "2027-01-02T16:30:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
