@@ -15874,8 +15874,121 @@
    }
   },
   "291069": {
-   "ts": "2026-12-24T20:17:51.104104-05:00",
-   "odds": {}
+   "ts": "2026-12-27T22:47:43.002071-05:00",
+   "odds": {
+    "jamarr chase": {
+     "name": "Ja'Marr Chase",
+     "FD": -130
+    },
+    "chase brown": {
+     "name": "Chase Brown",
+     "FD": -115
+    },
+    "derrick henry": {
+     "name": "Derrick Henry",
+     "FD": 100
+    },
+    "tee higgins": {
+     "name": "Tee Higgins",
+     "FD": 120
+    },
+    "samaje perine": {
+     "name": "Samaje Perine",
+     "FD": 140
+    },
+    "zay flowers": {
+     "name": "Zay Flowers",
+     "FD": 175
+    },
+    "justice hill": {
+     "name": "Justice Hill",
+     "FD": 185
+    },
+    "andrei iosivas": {
+     "name": "Andrei Iosivas",
+     "FD": 260
+    },
+    "mike gesicki": {
+     "name": "Mike Gesicki",
+     "FD": 280
+    },
+    "jakobi lane": {
+     "name": "Ja'Kobi Lane",
+     "FD": 330
+    },
+    "mark andrews": {
+     "name": "Mark Andrews",
+     "FD": 340
+    },
+    "cincinnati defense": {
+     "name": "Cincinnati Defense",
+     "FD": 550
+    },
+    "baltimore defense": {
+     "name": "Baltimore Defense",
+     "FD": 600
+    },
+    "joe burrow": {
+     "name": "Joe Burrow",
+     "FD": 600
+    },
+    "jack endries": {
+     "name": "Jack Endries",
+     "FD": 650
+    },
+    "drew sample": {
+     "name": "Drew Sample",
+     "FD": 700
+    },
+    "matthew hibner": {
+     "name": "Matthew Hibner",
+     "FD": 700
+    },
+    "josh cuevas": {
+     "name": "Josh Cuevas",
+     "FD": 800
+    },
+    "elijah sarratt": {
+     "name": "Elijah Sarratt",
+     "FD": 800
+    },
+    "jacoby brissett": {
+     "name": "Jacoby Brissett",
+     "FD": 1000
+    },
+    "devin duvernay": {
+     "name": "Devin Duvernay",
+     "FD": 1000
+    },
+    "dohnte meyers": {
+     "name": "Dohnte Meyers",
+     "FD": 1100
+    },
+    "colbie young": {
+     "name": "Colbie Young",
+     "FD": 1600
+    },
+    "cam grandy": {
+     "name": "Cam Grandy",
+     "FD": 2000
+    },
+    "tahj brooks": {
+     "name": "Tahj Brooks",
+     "FD": 2000
+    },
+    "adam randall": {
+     "name": "Adam Randall",
+     "FD": 2200
+    },
+    "rasheen ali": {
+     "name": "Rasheen Ali",
+     "FD": 2200
+    },
+    "nick vannett": {
+     "name": "Nick Vannett",
+     "FD": 2200
+    }
+   }
   },
   "291073": {
    "ts": "2026-12-26T16:47:47.102209-05:00",
