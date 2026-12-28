@@ -15757,7 +15757,7 @@
    }
   },
   "291068": {
-   "ts": "2026-12-27T17:18:21.334654-05:00",
+   "ts": "2026-12-27T20:48:10.071092-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
@@ -15827,16 +15827,16 @@
      "name": "J.J McCarthy",
      "FD": 950
     },
-    "jared goff": {
-     "name": "Jared Goff",
-     "FD": 950
-    },
     "detroit defense": {
      "name": "Detroit Defense",
      "FD": 950
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
+     "FD": 1000
+    },
+    "jared goff": {
+     "name": "Jared Goff",
      "FD": 1000
     },
     "tay martin": {
@@ -15853,11 +15853,11 @@
     },
     "thomas fidone": {
      "name": "Thomas Fidone II",
-     "FD": 1600
+     "FD": 1500
     },
     "theo johnson": {
      "name": "Theo Johnson",
-     "FD": 1600
+     "FD": 1500
     },
     "patrick ricard": {
      "name": "Patrick Ricard",
@@ -15927,6 +15927,10 @@
   },
   "291083": {
    "ts": "2026-12-27T16:47:41.990237-05:00",
+   "odds": {}
+  },
+  "291080": {
+   "ts": "2026-12-27T20:48:10.071092-05:00",
    "odds": {}
   }
  }
