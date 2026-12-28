@@ -991,10 +991,10 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "ts": "2026-12-28T06:18:06.559039-05:00",
+   "ts": "2026-12-28T09:48:09.060283-05:00",
    "wx": {
-    "wind": 4.8,
-    "gust": 16.6,
+    "wind": 5.1,
+    "gust": 20.1,
     "temp": 36.0,
     "precip": 5
    }
@@ -15999,7 +15999,7 @@
    "odds": {}
   },
   "291079": {
-   "ts": "2026-12-28T06:47:47.404501-05:00",
+   "ts": "2026-12-28T09:48:09.060283-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -16007,7 +16007,7 @@
     },
     "travis kelce": {
      "name": "Travis Kelce",
-     "FD": 120
+     "FD": 125
     },
     "omarion hampton": {
      "name": "Omarion Hampton",
@@ -16035,7 +16035,7 @@
     },
     "cyrus allen": {
      "name": "Cyrus Allen",
-     "FD": 470
+     "FD": 480
     },
     "noah gray": {
      "name": "Noah Gray",
@@ -16063,11 +16063,11 @@
     },
     "xavier worthy": {
      "name": "Xavier Worthy",
-     "FD": 700
+     "FD": 750
     },
     "derius davis": {
      "name": "Derius Davis",
-     "FD": 850
+     "FD": 900
     },
     "oronde gadsden": {
      "name": "Oronde Gadsden",
@@ -16077,16 +16077,16 @@
      "name": "LA Chargers Defense",
      "FD": 1100
     },
-    "keandre lambert-smith": {
-     "name": "KeAndre Lambert-Smith",
-     "FD": 1900
+    "kimani vidal": {
+     "name": "Kimani Vidal",
+     "FD": 1600
     },
     "keaton mitchell": {
      "name": "Keaton Mitchell",
-     "FD": 2000
+     "FD": 1800
     },
-    "kimani vidal": {
-     "name": "Kimani Vidal",
+    "keandre lambert-smith": {
+     "name": "KeAndre Lambert-Smith",
      "FD": 2000
     },
     "jake briningstool": {
@@ -16140,8 +16140,117 @@
    "odds": {}
   },
   "291078": {
-   "ts": "2026-12-27T13:17:44.451476-05:00",
-   "odds": {}
+   "ts": "2026-12-28T09:48:09.060283-05:00",
+   "odds": {
+    "chuba hubbard": {
+     "name": "Chuba Hubbard",
+     "FD": -160
+    },
+    "zach charbonnet": {
+     "name": "Zach Charbonnet",
+     "FD": -135
+    },
+    "jaxon smith-njigba": {
+     "name": "Jaxon Smith-Njigba",
+     "FD": -135
+    },
+    "tetairoa mcmillan": {
+     "name": "Tetairoa McMillan",
+     "FD": 140
+    },
+    "aj barner": {
+     "name": "AJ Barner",
+     "FD": 160
+    },
+    "jalen coker": {
+     "name": "Jalen Coker",
+     "FD": 250
+    },
+    "tommy tremble": {
+     "name": "Tommy Tremble",
+     "FD": 260
+    },
+    "emanuel wilson": {
+     "name": "Emanuel Wilson",
+     "FD": 360
+    },
+    "cooper kupp": {
+     "name": "Cooper Kupp",
+     "FD": 380
+    },
+    "rashid shaheed": {
+     "name": "Rashid Shaheed",
+     "FD": 440
+    },
+    "mitchell evans": {
+     "name": "Mitchell Evans",
+     "FD": 600
+    },
+    "carolina defense": {
+     "name": "Carolina Defense",
+     "FD": 750
+    },
+    "jonathon brooks": {
+     "name": "Jonathon Brooks",
+     "FD": 850
+    },
+    "seattle defense": {
+     "name": "Seattle Defense",
+     "FD": 850
+    },
+    "sam darnold": {
+     "name": "Sam Darnold",
+     "FD": 1100
+    },
+    "john metchie": {
+     "name": "John Metchie III",
+     "FD": 1100
+    },
+    "bryce young": {
+     "name": "Bryce Young",
+     "FD": 1300
+    },
+    "jatavion sanders": {
+     "name": "Ja'Tavion Sanders",
+     "FD": 1500
+    },
+    "tory horton": {
+     "name": "Tory Horton",
+     "FD": 1600
+    },
+    "eric saubert": {
+     "name": "Eric Saubert",
+     "FD": 1900
+    },
+    "brycen tremayne": {
+     "name": "Brycen Tremayne",
+     "FD": 2500
+    },
+    "velus jones": {
+     "name": "Velus Jones Jr.",
+     "FD": 2700
+    },
+    "nick kallerup": {
+     "name": "Nick Kallerup",
+     "FD": 3300
+    },
+    "trevor etienne": {
+     "name": "Trevor Etienne",
+     "FD": 3300
+    },
+    "david moore": {
+     "name": "David Moore",
+     "FD": 3500
+    },
+    "brady russell": {
+     "name": "Brady Russell",
+     "FD": 5000
+    },
+    "anthony tyus": {
+     "name": "Anthony Tyus III",
+     "FD": 5500
+    }
+   }
   },
   "291081": {
    "ts": "2026-12-27T16:17:47.046375-05:00",
