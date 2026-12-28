@@ -19530,5 +19530,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_IND_CLE:RLM:spread:away",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team": "IND",
+  "pid": null,
+  "game_id": "2026_17_IND_CLE",
+  "week": 17,
+  "matchup": "IND @ CLE",
+  "kickoff": "Sun Jan 3, 1:00 PM ET",
+  "pick": "IND +5.5",
+  "line": 5.5,
+  "odds": -108,
+  "book": "DK",
+  "stake": 1.0,
+  "edge": null,
+  "note": "70% of bets on CLE, line moved -6.5 \u2192 -5",
+  "limit": null,
+  "model_line": -3.9,
+  "flagged": "2026-12-28T00:47:43.722172-05:00",
+  "kickoff_iso": "2027-01-03T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
