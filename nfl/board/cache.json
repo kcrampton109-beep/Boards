@@ -15757,63 +15757,63 @@
    }
   },
   "291068": {
-   "ts": "2026-12-28T13:47:45.638467-05:00",
+   "ts": "2026-12-28T16:47:52.369938-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -370
+     "FD": -330
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
-     "FD": -115
-    },
-    "cam skattebo": {
-     "name": "Cam Skattebo",
-     "FD": 135
-    },
-    "sam laporta": {
-     "name": "Sam LaPorta",
-     "FD": 140
+     "FD": -105
     },
     "jameson williams": {
      "name": "Jameson Williams",
-     "FD": 140
+     "FD": 125
+    },
+    "sam laporta": {
+     "name": "Sam LaPorta",
+     "FD": 130
     },
     "isaiah likely": {
      "name": "Isaiah Likely",
-     "FD": 155
+     "FD": 145
+    },
+    "cam skattebo": {
+     "name": "Cam Skattebo",
+     "FD": 145
     },
     "malik nabers": {
      "name": "Malik Nabers",
-     "FD": 160
+     "FD": 155
     },
     "jameis winston": {
      "name": "Jameis Winston",
-     "FD": 270
+     "FD": 290
     },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
-     "FD": 350
+     "FD": 330
     },
     "tyrone tracy": {
      "name": "Tyrone Tracy Jr",
-     "FD": 380
+     "FD": 370
     },
     "malachi fields": {
      "name": "Malachi Fields",
-     "FD": 400
-    },
-    "jj mccarthy": {
-     "name": "J.J McCarthy",
-     "FD": 500
+     "FD": 380
     },
     "isiah pacheco": {
      "name": "Isiah Pacheco",
-     "FD": 750
+     "FD": 700
+    },
+    "jj mccarthy": {
+     "name": "J.J McCarthy",
+     "FD": 700
     },
     "sione vaki": {
      "name": "Sione Vaki",
-     "FD": 750
+     "FD": 700
     },
     "ny giants defense": {
      "name": "NY Giants Defense",
@@ -15821,11 +15821,11 @@
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 800
+     "FD": 900
     },
     "brock wright": {
      "name": "Brock Wright",
-     "FD": 800
+     "FD": 900
     },
     "jared goff": {
      "name": "Jared Goff",
@@ -15837,31 +15837,27 @@
     },
     "jalin hyatt": {
      "name": "Jalin Hyatt",
-     "FD": 1200
-    },
-    "thomas fidone": {
-     "name": "Thomas Fidone II",
-     "FD": 1600
-    },
-    "theo johnson": {
-     "name": "Theo Johnson",
-     "FD": 1600
+     "FD": 1100
     },
     "xavier gipson": {
      "name": "Xavier Gipson",
      "FD": 1700
     },
+    "thomas fidone": {
+     "name": "Thomas Fidone II",
+     "FD": 1900
+    },
+    "theo johnson": {
+     "name": "Theo Johnson",
+     "FD": 1900
+    },
     "tay martin": {
      "name": "Tay Martin",
      "FD": 2200
     },
-    "deandre carter": {
-     "name": "DeAndre Carter",
-     "FD": 2200
-    },
     "devin singletary": {
      "name": "Devin Singletary",
-     "FD": 2200
+     "FD": 2500
     },
     "patrick ricard": {
      "name": "Patrick Ricard",
@@ -15991,8 +15987,73 @@
    }
   },
   "291073": {
-   "ts": "2026-12-26T16:47:47.102209-05:00",
-   "odds": {}
+   "ts": "2026-12-28T16:47:52.369938-05:00",
+   "odds": {
+    "bhayshul tuten": {
+     "name": "Bhayshul Tuten",
+     "FD": -150
+    },
+    "parker washington": {
+     "name": "Parker Washington",
+     "FD": 120
+    },
+    "jakobi meyers": {
+     "name": "Jakobi Meyers",
+     "FD": 155
+    },
+    "josh cameron": {
+     "name": "Josh Cameron",
+     "FD": 220
+    },
+    "brenton strange": {
+     "name": "Brenton Strange",
+     "FD": 220
+    },
+    "jk dobbins": {
+     "name": "J.K. Dobbins",
+     "FD": 240
+    },
+    "jayden daniels": {
+     "name": "Jayden Daniels",
+     "FD": 360
+    },
+    "nate boerkircher": {
+     "name": "Nate Boerkircher",
+     "FD": 550
+    },
+    "trevor lawrence": {
+     "name": "Trevor Lawrence",
+     "FD": 600
+    },
+    "cj williams": {
+     "name": "C.J. Williams",
+     "FD": 600
+    },
+    "jacksonville defense": {
+     "name": "Jacksonville Defense",
+     "FD": 750
+    },
+    "washington defense": {
+     "name": "Washington Defense",
+     "FD": 750
+    },
+    "chris rodriguez": {
+     "name": "Chris Rodriguez Jr.",
+     "FD": 750
+    },
+    "quintin morris": {
+     "name": "Quintin Morris",
+     "FD": 1300
+    },
+    "tanner koziol": {
+     "name": "Tanner Koziol",
+     "FD": 1300
+    },
+    "ameer abdullah": {
+     "name": "Ameer Abdullah",
+     "FD": 1600
+    }
+   }
   },
   "291079": {
    "ts": "2026-12-28T16:17:55.971701-05:00",
