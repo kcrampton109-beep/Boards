@@ -15757,22 +15757,22 @@
    }
   },
   "291068": {
-   "ts": "2026-12-28T10:17:46.760728-05:00",
+   "ts": "2026-12-28T13:47:45.638467-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -350
+     "FD": -370
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
      "FD": -115
     },
-    "sam laporta": {
-     "name": "Sam LaPorta",
-     "FD": 140
-    },
     "cam skattebo": {
      "name": "Cam Skattebo",
+     "FD": 135
+    },
+    "sam laporta": {
+     "name": "Sam LaPorta",
      "FD": 140
     },
     "jameson williams": {
@@ -15785,7 +15785,7 @@
     },
     "malik nabers": {
      "name": "Malik Nabers",
-     "FD": 165
+     "FD": 160
     },
     "jameis winston": {
      "name": "Jameis Winston",
@@ -15793,15 +15793,19 @@
     },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
-     "FD": 340
+     "FD": 350
     },
     "tyrone tracy": {
      "name": "Tyrone Tracy Jr",
-     "FD": 390
+     "FD": 380
     },
     "malachi fields": {
      "name": "Malachi Fields",
-     "FD": 410
+     "FD": 400
+    },
+    "jj mccarthy": {
+     "name": "J.J McCarthy",
+     "FD": 500
     },
     "isiah pacheco": {
      "name": "Isiah Pacheco",
@@ -15823,14 +15827,6 @@
      "name": "Brock Wright",
      "FD": 800
     },
-    "jalin hyatt": {
-     "name": "Jalin Hyatt",
-     "FD": 900
-    },
-    "jj mccarthy": {
-     "name": "J.J McCarthy",
-     "FD": 950
-    },
     "jared goff": {
      "name": "Jared Goff",
      "FD": 950
@@ -15839,17 +15835,21 @@
      "name": "Detroit Defense",
      "FD": 950
     },
-    "xavier gipson": {
-     "name": "Xavier Gipson",
-     "FD": 1500
+    "jalin hyatt": {
+     "name": "Jalin Hyatt",
+     "FD": 1200
     },
     "thomas fidone": {
      "name": "Thomas Fidone II",
-     "FD": 1800
+     "FD": 1600
     },
     "theo johnson": {
      "name": "Theo Johnson",
-     "FD": 1800
+     "FD": 1600
+    },
+    "xavier gipson": {
+     "name": "Xavier Gipson",
+     "FD": 1700
     },
     "tay martin": {
      "name": "Tay Martin",
@@ -15865,11 +15865,11 @@
     },
     "patrick ricard": {
      "name": "Patrick Ricard",
-     "FD": 2500
+     "FD": 2700
     },
     "chris manhertz": {
      "name": "Chris Manhertz",
-     "FD": 4000
+     "FD": 4500
     }
    }
   },
