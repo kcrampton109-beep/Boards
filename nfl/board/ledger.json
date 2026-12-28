@@ -19502,5 +19502,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_NYG_DAL:LEAN:spread:home",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "home",
+  "team": "DAL",
+  "pid": null,
+  "game_id": "2026_17_NYG_DAL",
+  "week": 17,
+  "matchup": "NYG @ DAL",
+  "kickoff": "Sun Jan 3, 1:00 PM ET",
+  "pick": "DAL -1.5",
+  "line": -1.5,
+  "odds": -110,
+  "book": "FD",
+  "stake": 0.5,
+  "edge": 2.3,
+  "note": null,
+  "limit": -2.0,
+  "model_line": -3.8,
+  "flagged": "2026-12-28T00:17:48.927550-05:00",
+  "kickoff_iso": "2027-01-03T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]

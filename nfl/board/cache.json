@@ -15757,11 +15757,11 @@
    }
   },
   "291068": {
-   "ts": "2026-12-27T20:48:10.071092-05:00",
+   "ts": "2026-12-28T00:17:48.927550-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -350
+     "FD": -360
     },
     "amon-ra st brown": {
      "name": "Amon-Ra St. Brown",
@@ -15785,11 +15785,11 @@
     },
     "malik nabers": {
      "name": "Malik Nabers",
-     "FD": 160
+     "FD": 165
     },
     "isaac teslaa": {
      "name": "Isaac TeSlaa",
-     "FD": 220
+     "FD": 210
     },
     "jameis winston": {
      "name": "Jameis Winston",
@@ -15801,7 +15801,7 @@
     },
     "malachi fields": {
      "name": "Malachi Fields",
-     "FD": 370
+     "FD": 380
     },
     "brock wright": {
      "name": "Brock Wright",
@@ -15809,10 +15809,6 @@
     },
     "isiah pacheco": {
      "name": "Isiah Pacheco",
-     "FD": 700
-    },
-    "jalin hyatt": {
-     "name": "Jalin Hyatt",
      "FD": 700
     },
     "sione vaki": {
@@ -15823,8 +15819,16 @@
      "name": "NY Giants Defense",
      "FD": 700
     },
+    "jalin hyatt": {
+     "name": "Jalin Hyatt",
+     "FD": 750
+    },
     "jj mccarthy": {
      "name": "J.J McCarthy",
+     "FD": 900
+    },
+    "jared goff": {
+     "name": "Jared Goff",
      "FD": 950
     },
     "detroit defense": {
@@ -15835,21 +15839,17 @@
      "name": "Tyler Conklin",
      "FD": 1000
     },
-    "jared goff": {
-     "name": "Jared Goff",
-     "FD": 1000
-    },
     "tay martin": {
      "name": "Tay Martin",
-     "FD": 1200
+     "FD": 1100
     },
     "deandre carter": {
      "name": "DeAndre Carter",
-     "FD": 1200
+     "FD": 1100
     },
     "xavier gipson": {
      "name": "Xavier Gipson",
-     "FD": 1200
+     "FD": 1300
     },
     "thomas fidone": {
      "name": "Thomas Fidone II",
