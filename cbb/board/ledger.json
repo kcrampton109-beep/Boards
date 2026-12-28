@@ -69500,5 +69500,31 @@
   "limit": 140.5,
   "status": "open",
   "gap_open": 3.3
+ },
+ {
+  "id": "401913534|total|under",
+  "base": "401913534|total|under",
+  "flagged": "2026-12-28T14:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401913534,
+  "matchup": "Seattle U @ Illinois",
+  "kickoff": "2026-12-29T19:00:00-05:00",
+  "tier": "TOTAL",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 169.5",
+  "book": "FD",
+  "line": 169.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 7.8,
+  "model": 161.7,
+  "opener": 169.5,
+  "grp": "power 6",
+  "limit": 168.0,
+  "status": "open",
+  "gap_open": 7.8
  }
 ]
