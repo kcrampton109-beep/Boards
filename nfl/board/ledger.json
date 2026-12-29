@@ -19866,5 +19866,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_BAL_CIN:STRONG:spread:away",
+  "tier": "STRONG",
+  "market": "spread",
+  "side": "away",
+  "team": "BAL",
+  "pid": null,
+  "game_id": "2026_17_BAL_CIN",
+  "week": 17,
+  "matchup": "BAL @ CIN",
+  "kickoff": "Thu Dec 31, 8:15 PM ET",
+  "pick": "BAL +11",
+  "line": 11,
+  "odds": -110,
+  "book": "MGM",
+  "stake": 1.5,
+  "edge": 4.2,
+  "note": null,
+  "limit": 10.0,
+  "model_line": -6.8,
+  "flagged": "2026-12-29T16:17:44.323806-05:00",
+  "kickoff_iso": "2026-12-31T20:15:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
