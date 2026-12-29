@@ -69454,8 +69454,12 @@
   "opener": -36.5,
   "grp": "power 6",
   "limit": -37.5,
-  "status": "open",
-  "gap_open": 5.4
+  "status": "W",
+  "gap_open": 5.4,
+  "close": -37.5,
+  "clv": 1.0,
+  "units": 0.909,
+  "final": "Mississippi Valley State 55 - Texas Tech 93"
  },
  {
   "id": "401911400|spread|96",
@@ -69912,14 +69916,18 @@
   "opener": 13.5,
   "grp": "mid-major",
   "limit": 13.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 87,
   "money": 63,
   "bets": 2489,
   "moved": 1.0,
-  "mins": 11
+  "mins": 11,
+  "close": 13.0,
+  "clv": 0.5,
+  "units": 1.709,
+  "final": "Stetson 77 - Central Arkansas 79"
  },
  {
   "id": "401906814|total|over",
@@ -70102,5 +70110,31 @@
   "limit": 170.5,
   "status": "open",
   "gap_open": 6.5
+ },
+ {
+  "id": "401925082|spread|2617|SPREAD",
+  "base": "401925082|spread|2617",
+  "flagged": "2026-12-28T21:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401925082,
+  "matchup": "Northwestern State @ Stephen F. Austin",
+  "kickoff": "2026-12-29T19:30:00-05:00",
+  "tier": "SPREAD",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2617,
+  "pick": "Stephen F. Austin -5.5",
+  "book": "DK",
+  "line": -5.5,
+  "odds": -109.0,
+  "stake": 1.0,
+  "edge": 4.6,
+  "model": 10.1,
+  "opener": -5.5,
+  "grp": "low-major",
+  "limit": -6.0,
+  "status": "open",
+  "gap_open": 4.6
  }
 ]
