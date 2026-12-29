@@ -16221,7 +16221,7 @@
    "odds": {}
   },
   "291077": {
-   "ts": "2026-12-29T03:47:46.621431-05:00",
+   "ts": "2026-12-29T06:47:55.004066-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -16451,8 +16451,117 @@
    "odds": {}
   },
   "291082": {
-   "ts": "2026-12-27T16:47:41.990237-05:00",
-   "odds": {}
+   "ts": "2026-12-29T06:47:55.004066-05:00",
+   "odds": {
+    "jahmyr gibbs": {
+     "name": "Jahmyr Gibbs",
+     "FD": -210
+    },
+    "dandre swift": {
+     "name": "D'Andre Swift",
+     "FD": -175
+    },
+    "amon-ra st brown": {
+     "name": "Amon-Ra St. Brown",
+     "FD": 100
+    },
+    "rome odunze": {
+     "name": "Rome Odunze",
+     "FD": 135
+    },
+    "luther burden": {
+     "name": "Luther Burden III",
+     "FD": 150
+    },
+    "colston loveland": {
+     "name": "Colston Loveland",
+     "FD": 170
+    },
+    "jameson williams": {
+     "name": "Jameson Williams",
+     "FD": 180
+    },
+    "sam laporta": {
+     "name": "Sam LaPorta",
+     "FD": 200
+    },
+    "caleb williams": {
+     "name": "Caleb Williams",
+     "FD": 250
+    },
+    "kalif raymond": {
+     "name": "Kalif Raymond",
+     "FD": 310
+    },
+    "salvon ahmed": {
+     "name": "Salvon Ahmed",
+     "FD": 350
+    },
+    "isaac teslaa": {
+     "name": "Isaac TeSlaa",
+     "FD": 500
+    },
+    "sam roush": {
+     "name": "Sam Roush",
+     "FD": 600
+    },
+    "detroit defense": {
+     "name": "Detroit Defense",
+     "FD": 700
+    },
+    "chicago defense": {
+     "name": "Chicago Defense",
+     "FD": 950
+    },
+    "roschon johnson": {
+     "name": "Roschon Johnson",
+     "FD": 1000
+    },
+    "zavion thomas": {
+     "name": "Zavion Thomas",
+     "FD": 1000
+    },
+    "sione vaki": {
+     "name": "Sione Vaki",
+     "FD": 1100
+    },
+    "isiah pacheco": {
+     "name": "Isiah Pacheco",
+     "FD": 1100
+    },
+    "jared goff": {
+     "name": "Jared Goff",
+     "FD": 1200
+    },
+    "brock wright": {
+     "name": "Brock Wright",
+     "FD": 1400
+    },
+    "qadir ismail": {
+     "name": "Qadir Ismail",
+     "FD": 1700
+    },
+    "tyler conklin": {
+     "name": "Tyler Conklin",
+     "FD": 2200
+    },
+    "jahdae walker": {
+     "name": "Jahdae Walker",
+     "FD": 2500
+    },
+    "hayden large": {
+     "name": "Hayden Large",
+     "FD": 3000
+    },
+    "jacob saylors": {
+     "name": "Jacob Saylors",
+     "FD": 4000
+    },
+    "tay martin": {
+     "name": "Tay Martin",
+     "FD": 4500
+    }
+   }
   },
   "291083": {
    "ts": "2026-12-27T16:47:41.990237-05:00",
