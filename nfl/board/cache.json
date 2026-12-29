@@ -15987,11 +15987,15 @@
    }
   },
   "291073": {
-   "ts": "2026-12-28T16:47:52.369938-05:00",
+   "ts": "2026-12-28T20:18:12.137741-05:00",
    "odds": {
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
      "FD": -150
+    },
+    "jacory croskey-merritt": {
+     "name": "Jacory Croskey-Merritt",
+     "FD": 110
     },
     "parker washington": {
      "name": "Parker Washington",
@@ -15999,35 +16003,51 @@
     },
     "jakobi meyers": {
      "name": "Jakobi Meyers",
-     "FD": 155
+     "FD": 150
     },
     "josh cameron": {
      "name": "Josh Cameron",
-     "FD": 220
+     "FD": 195
     },
     "brenton strange": {
      "name": "Brenton Strange",
-     "FD": 220
+     "FD": 195
     },
     "jk dobbins": {
      "name": "J.K. Dobbins",
      "FD": 240
     },
+    "stefon diggs": {
+     "name": "Stefon Diggs",
+     "FD": 240
+    },
+    "antonio williams": {
+     "name": "Antonio Williams",
+     "FD": 250
+    },
+    "chigoziem okonkwo": {
+     "name": "Chigoziem Okonkwo",
+     "FD": 330
+    },
     "jayden daniels": {
      "name": "Jayden Daniels",
-     "FD": 360
+     "FD": 400
     },
     "nate boerkircher": {
      "name": "Nate Boerkircher",
      "FD": 550
     },
-    "trevor lawrence": {
-     "name": "Trevor Lawrence",
-     "FD": 600
-    },
     "cj williams": {
      "name": "C.J. Williams",
      "FD": 600
+    },
+    "trevor lawrence": {
+     "name": "Trevor Lawrence",
+     "FD": 650
+    },
+    "austin ekeler": {
+     "name": "Austin Ekeler",
+     "FD": 650
     },
     "jacksonville defense": {
      "name": "Jacksonville Defense",
@@ -16041,17 +16061,41 @@
      "name": "Chris Rodriguez Jr.",
      "FD": 750
     },
+    "van jefferson": {
+     "name": "Van Jefferson",
+     "FD": 800
+    },
+    "rachaad white": {
+     "name": "Rachaad White",
+     "FD": 1100
+    },
+    "ben sinnott": {
+     "name": "Ben Sinnott",
+     "FD": 1100
+    },
     "quintin morris": {
      "name": "Quintin Morris",
-     "FD": 1300
+     "FD": 1200
     },
     "tanner koziol": {
      "name": "Tanner Koziol",
-     "FD": 1300
+     "FD": 1200
+    },
+    "jaden bradley": {
+     "name": "Jaden Bradley",
+     "FD": 1200
     },
     "ameer abdullah": {
      "name": "Ameer Abdullah",
-     "FD": 1600
+     "FD": 1500
+    },
+    "colson yankoff": {
+     "name": "Colson Yankoff",
+     "FD": 1900
+    },
+    "john bates": {
+     "name": "John Bates",
+     "FD": 1900
     }
    }
   },
@@ -16409,6 +16453,10 @@
      "FD": 4000
     }
    }
+  },
+  "291084": {
+   "ts": "2026-12-28T20:18:12.137741-05:00",
+   "odds": {}
   }
  }
 }
