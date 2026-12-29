@@ -16459,8 +16459,117 @@
    "odds": {}
   },
   "291072": {
-   "ts": "2026-12-27T13:17:44.451476-05:00",
-   "odds": {}
+   "ts": "2026-12-29T15:02:45.292493-05:00",
+   "odds": {
+    "javonte williams": {
+     "name": "Javonte Williams",
+     "FD": -220
+    },
+    "ceedee lamb": {
+     "name": "CeeDee Lamb",
+     "FD": -145
+    },
+    "george pickens": {
+     "name": "George Pickens",
+     "FD": -145
+    },
+    "isaiah likely": {
+     "name": "Isaiah Likely",
+     "FD": 110
+    },
+    "malik nabers": {
+     "name": "Malik Nabers",
+     "FD": 120
+    },
+    "cam skattebo": {
+     "name": "Cam Skattebo",
+     "FD": 125
+    },
+    "ryan flournoy": {
+     "name": "Ryan Flournoy",
+     "FD": 145
+    },
+    "tyrone tracy": {
+     "name": "Tyrone Tracy Jr",
+     "FD": 180
+    },
+    "jameis winston": {
+     "name": "Jameis Winston",
+     "FD": 190
+    },
+    "brevyn spann-ford": {
+     "name": "Brevyn Spann-Ford",
+     "FD": 210
+    },
+    "dak prescott": {
+     "name": "Dak Prescott",
+     "FD": 280
+    },
+    "kavontae turpin": {
+     "name": "KaVontae Turpin",
+     "FD": 290
+    },
+    "malachi fields": {
+     "name": "Malachi Fields",
+     "FD": 360
+    },
+    "tyler goodson": {
+     "name": "Tyler Goodson",
+     "FD": 500
+    },
+    "dallas defense": {
+     "name": "Dallas Defense",
+     "FD": 650
+    },
+    "darnell mooney": {
+     "name": "Darnell Mooney",
+     "FD": 650
+    },
+    "jalin hyatt": {
+     "name": "Jalin Hyatt",
+     "FD": 650
+    },
+    "jonathan mingo": {
+     "name": "Jonathan Mingo",
+     "FD": 700
+    },
+    "ny giants defense": {
+     "name": "NY Giants Defense",
+     "FD": 750
+    },
+    "james mitchell": {
+     "name": "James Mitchell",
+     "FD": 950
+    },
+    "theo johnson": {
+     "name": "Theo Johnson",
+     "FD": 1000
+    },
+    "thomas fidone": {
+     "name": "Thomas Fidone II",
+     "FD": 1000
+    },
+    "xavier gipson": {
+     "name": "Xavier Gipson",
+     "FD": 1100
+    },
+    "devin singletary": {
+     "name": "Devin Singletary",
+     "FD": 1300
+    },
+    "hunter luepke": {
+     "name": "Hunter Luepke",
+     "FD": 2000
+    },
+    "patrick ricard": {
+     "name": "Patrick Ricard",
+     "FD": 2700
+    },
+    "chris manhertz": {
+     "name": "Chris Manhertz",
+     "FD": 3000
+    }
+   }
   },
   "291076": {
    "ts": "2026-12-27T13:17:44.451476-05:00",
