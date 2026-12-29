@@ -991,7 +991,7 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "ts": "2026-12-29T01:47:55.066961-05:00",
+   "ts": "2026-12-29T04:56:40.531998-05:00",
    "wx": {
     "wind": 4.2,
     "gust": 11.9,
@@ -15870,7 +15870,7 @@
    }
   },
   "291069": {
-   "ts": "2026-12-29T01:17:45.753963-05:00",
+   "ts": "2026-12-29T04:56:40.531998-05:00",
    "odds": {
     "jamarr chase": {
      "name": "Ja'Marr Chase",
@@ -16100,7 +16100,7 @@
    }
   },
   "291079": {
-   "ts": "2026-12-29T01:47:55.066961-05:00",
+   "ts": "2026-12-29T04:56:40.531998-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -16346,15 +16346,15 @@
    "odds": {}
   },
   "291078": {
-   "ts": "2026-12-29T01:47:55.066961-05:00",
+   "ts": "2026-12-29T04:56:40.531998-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
-     "FD": -155
+     "FD": -160
     },
     "jaxon smith-njigba": {
      "name": "Jaxon Smith-Njigba",
-     "FD": -135
+     "FD": -130
     },
     "zach charbonnet": {
      "name": "Zach Charbonnet",
@@ -16382,7 +16382,7 @@
     },
     "cooper kupp": {
      "name": "Cooper Kupp",
-     "FD": 390
+     "FD": 400
     },
     "rashid shaheed": {
      "name": "Rashid Shaheed",
@@ -16402,11 +16402,11 @@
     },
     "seattle defense": {
      "name": "Seattle Defense",
-     "FD": 850
+     "FD": 900
     },
     "john metchie": {
      "name": "John Metchie III",
-     "FD": 1200
+     "FD": 1100
     },
     "sam darnold": {
      "name": "Sam Darnold",
@@ -16434,7 +16434,7 @@
     },
     "nick kallerup": {
      "name": "Nick Kallerup",
-     "FD": 3300
+     "FD": 3500
     },
     "trevor etienne": {
      "name": "Trevor Etienne",
@@ -16442,7 +16442,7 @@
     },
     "anthony tyus": {
      "name": "Anthony Tyus III",
-     "FD": 5500
+     "FD": 5000
     }
    }
   },
@@ -16459,7 +16459,7 @@
    "odds": {}
   },
   "291080": {
-   "ts": "2026-12-29T01:17:45.753963-05:00",
+   "ts": "2026-12-29T04:56:40.531998-05:00",
    "odds": {
     "rhamondre stevenson": {
      "name": "Rhamondre Stevenson",
