@@ -991,10 +991,10 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "ts": "2026-12-28T22:47:53.641709-05:00",
+   "ts": "2026-12-29T01:47:55.066961-05:00",
    "wx": {
-    "wind": 4.4,
-    "gust": 11.0,
+    "wind": 4.2,
+    "gust": 11.9,
     "temp": 35.0,
     "precip": 0
    }
@@ -16100,7 +16100,7 @@
    }
   },
   "291079": {
-   "ts": "2026-12-28T22:47:53.641709-05:00",
+   "ts": "2026-12-29T01:47:55.066961-05:00",
    "odds": {
     "kenneth walker": {
      "name": "Kenneth Walker III",
@@ -16108,7 +16108,7 @@
     },
     "travis kelce": {
      "name": "Travis Kelce",
-     "FD": 130
+     "FD": 125
     },
     "omarion hampton": {
      "name": "Omarion Hampton",
@@ -16124,7 +16124,7 @@
     },
     "josh downs": {
      "name": "Josh Downs",
-     "FD": 230
+     "FD": 240
     },
     "quentin johnston": {
      "name": "Quentin Johnston",
@@ -16136,7 +16136,7 @@
     },
     "cyrus allen": {
      "name": "Cyrus Allen",
-     "FD": 480
+     "FD": 490
     },
     "justin herbert": {
      "name": "Justin Herbert",
@@ -16172,7 +16172,7 @@
     },
     "oronde gadsden": {
      "name": "Oronde Gadsden",
-     "FD": 1000
+     "FD": 1100
     },
     "la chargers defense": {
      "name": "LA Chargers Defense",
@@ -16190,6 +16190,10 @@
      "name": "KeAndre Lambert-Smith",
      "FD": 2000
     },
+    "jake briningstool": {
+     "name": "Jake Briningstool",
+     "FD": 3500
+    },
     "gregory desrosiers": {
      "name": "Gregory Desrosiers",
      "FD": 4000
@@ -16198,13 +16202,13 @@
      "name": "Scott Matlock",
      "FD": 4000
     },
-    "jake briningstool": {
-     "name": "Jake Briningstool",
-     "FD": 4000
-    },
     "andrew armstrong": {
      "name": "Andrew Armstrong",
-     "FD": 7000
+     "FD": 6500
+    },
+    "jaydn ott": {
+     "name": "Jaydn Ott",
+     "FD": 7500
     }
    }
   },
@@ -16342,7 +16346,7 @@
    "odds": {}
   },
   "291078": {
-   "ts": "2026-12-28T22:47:53.641709-05:00",
+   "ts": "2026-12-29T01:47:55.066961-05:00",
    "odds": {
     "chuba hubbard": {
      "name": "Chuba Hubbard",
