@@ -16217,8 +16217,113 @@
    "odds": {}
   },
   "291077": {
-   "ts": "2026-12-27T13:17:44.451476-05:00",
-   "odds": {}
+   "ts": "2026-12-29T00:47:45.590438-05:00",
+   "odds": {
+    "blake corum": {
+     "name": "Blake Corum",
+     "FD": -140
+    },
+    "sean tucker": {
+     "name": "Sean Tucker",
+     "FD": 100
+    },
+    "kyren williams": {
+     "name": "Kyren Williams",
+     "FD": 175
+    },
+    "emeka egbuka": {
+     "name": "Emeka Egbuka",
+     "FD": 230
+    },
+    "konata mumpfield": {
+     "name": "Konata Mumpfield",
+     "FD": 230
+    },
+    "colby parkinson": {
+     "name": "Colby Parkinson",
+     "FD": 230
+    },
+    "ted hurst": {
+     "name": "Ted Hurst III",
+     "FD": 270
+    },
+    "tyler higbee": {
+     "name": "Tyler Higbee",
+     "FD": 280
+    },
+    "cade otton": {
+     "name": "Cade Otton",
+     "FD": 400
+    },
+    "jalen mcmillan": {
+     "name": "Jalen McMillan",
+     "FD": 550
+    },
+    "max klare": {
+     "name": "Max Klare",
+     "FD": 700
+    },
+    "chris godwin": {
+     "name": "Chris Godwin",
+     "FD": 750
+    },
+    "los angeles rams defense": {
+     "name": "Los Angeles Rams Defense",
+     "FD": 800
+    },
+    "josh williams": {
+     "name": "Josh Williams",
+     "FD": 800
+    },
+    "cj daniels": {
+     "name": "CJ Daniels",
+     "FD": 800
+    },
+    "tampa bay defense": {
+     "name": "Tampa Bay Defense",
+     "FD": 1000
+    },
+    "xavier smith": {
+     "name": "Xavier Smith",
+     "FD": 1000
+    },
+    "tutu atwell": {
+     "name": "Tutu Atwell",
+     "FD": 1000
+    },
+    "baker mayfield": {
+     "name": "Baker Mayfield",
+     "FD": 1100
+    },
+    "tez johnson": {
+     "name": "Tez Johnson",
+     "FD": 1300
+    },
+    "bauer sharp": {
+     "name": "Bauer Sharp",
+     "FD": 1800
+    },
+    "matthew stafford": {
+     "name": "Matthew Stafford",
+     "FD": 2000
+    },
+    "craig reynolds": {
+     "name": "Craig Reynolds",
+     "FD": 3000
+    },
+    "ronnie rivers": {
+     "name": "Ronnie Rivers",
+     "FD": 3500
+    },
+    "jack stoll": {
+     "name": "Jack Stoll",
+     "FD": 4000
+    },
+    "payne durham": {
+     "name": "Payne Durham",
+     "FD": 5500
+    }
+   }
   },
   "291071": {
    "ts": "2026-12-27T13:17:44.451476-05:00",
