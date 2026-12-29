@@ -16686,8 +16686,25 @@
    }
   },
   "291081": {
-   "ts": "2026-12-27T16:17:47.046375-05:00",
-   "odds": {}
+   "ts": "2026-12-29T18:47:46.107165-05:00",
+   "odds": {
+    "fernando mendoza": {
+     "name": "Fernando Mendoza",
+     "FD": 270
+    },
+    "arizona defense": {
+     "name": "Arizona Defense",
+     "FD": 800
+    },
+    "carson beck": {
+     "name": "Carson Beck",
+     "FD": 850
+    },
+    "las vegas defense": {
+     "name": "Las Vegas Defense",
+     "FD": 850
+    }
+   }
   },
   "291082": {
    "ts": "2026-12-29T16:26:39.427539-05:00",
