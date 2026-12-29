@@ -22908,6 +22908,10 @@
   "model": 6.2,
   "grp": "FBS",
   "limit": 11.5,
-  "status": "open"
+  "status": "W",
+  "clv": 0.0,
+  "close": 12.5,
+  "units": 0.455,
+  "final": "Duke 14 - Arizona 24"
  }
 ]
