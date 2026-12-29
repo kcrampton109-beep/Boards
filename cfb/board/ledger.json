@@ -22750,7 +22750,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 8.0,
+  "close": 38.5,
+  "units": -0.5,
+  "final": "Army 34 - Virginia Tech 18"
  },
  {
   "id": "401874423|total|under|rain",
@@ -22773,7 +22777,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 8.0,
+  "close": 38.5,
+  "units": -0.5,
+  "final": "Army 34 - Virginia Tech 18"
  },
  {
   "id": "401874423|total|under|wx|WEATHER",
@@ -22796,7 +22804,11 @@
   "model": null,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "L",
+  "clv": 6.0,
+  "close": 38.5,
+  "units": -1.0,
+  "final": "Army 34 - Virginia Tech 18"
  },
  {
   "id": "401874423|total|over|m",
@@ -22819,7 +22831,11 @@
   "model": 53.4,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": -5.0,
+  "close": 38.5,
+  "units": 0.424,
+  "final": "Army 34 - Virginia Tech 18"
  },
  {
   "id": "401874428|spread|away|m",
@@ -22865,7 +22881,11 @@
   "model": -1.4,
   "grp": "FBS",
   "limit": 4.0,
-  "status": "open"
+  "status": "L",
+  "clv": -2.5,
+  "close": 6.5,
+  "units": -0.5,
+  "final": "Army 34 - Virginia Tech 18"
  },
  {
   "id": "401915453|spread|away|m",
