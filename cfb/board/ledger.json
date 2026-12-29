@@ -22913,5 +22913,28 @@
   "close": 12.5,
   "units": 0.455,
   "final": "Duke 14 - Arizona 24"
+ },
+ {
+  "id": "401874425|spread|away|m",
+  "base": "401874425|spread|away|m",
+  "flagged": "2026-12-29T13:37-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874425,
+  "matchup": "Oklahoma State vs Clemson",
+  "kickoff": "2026-12-29 17:30:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "away",
+  "pick": "Oklahoma State +5",
+  "book": "MGM",
+  "line": 5.0,
+  "odds": -110.0,
+  "stake": 0.5,
+  "edge": 6.2,
+  "model": -1.2,
+  "grp": "FBS",
+  "limit": 4.0,
+  "status": "open"
  }
 ]
