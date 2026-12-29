@@ -70208,5 +70208,31 @@
   "limit": 19.0,
   "status": "open",
   "gap_open": 1.4
+ },
+ {
+  "id": "401909770|spread|38",
+  "base": "401909770|spread|38",
+  "flagged": "2026-12-29T00:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401909770,
+  "matchup": "Denver @ Colorado",
+  "kickoff": "2026-12-29T20:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 38,
+  "pick": "Colorado -15.5",
+  "book": "FD",
+  "line": -15.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.2,
+  "model": 18.7,
+  "opener": -16.5,
+  "grp": "power 6",
+  "limit": -15.5,
+  "status": "open",
+  "gap_open": 2.2
  }
 ]
