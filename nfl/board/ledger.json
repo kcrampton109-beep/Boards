@@ -18349,11 +18349,11 @@
   "model_line": -7.3,
   "flagged": "2026-12-21T10:17:45.703998-05:00",
   "kickoff_iso": "2026-12-28T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.9,
+  "close": 50.5,
+  "clv": -1.0,
+  "final": "NYG 10 - DET 17"
  },
  {
   "id": "2026_16_LA_SEA:TD:td:00-0037840",
