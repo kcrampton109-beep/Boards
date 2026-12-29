@@ -69760,14 +69760,18 @@
   "opener": 10.5,
   "grp": "power 6",
   "limit": 9.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 69,
   "money": 83,
   "bets": 328,
   "moved": 1.0,
-  "mins": 1187
+  "mins": 1187,
+  "close": 10.5,
+  "clv": -1.0,
+  "units": 0.455,
+  "final": "Virginia 74 - Clemson 65"
  },
  {
   "id": "401917592|total|under",
