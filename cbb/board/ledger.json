@@ -69316,8 +69316,12 @@
   "opener": -12.5,
   "grp": "power 6",
   "limit": -12.5,
-  "status": "open",
-  "gap_open": 3.1
+  "status": "W",
+  "gap_open": 3.1,
+  "close": -16.0,
+  "clv": 3.5,
+  "units": 0.901,
+  "final": "Cornell 64 - Washington 85"
  },
  {
   "id": "401906814|spread|201",
