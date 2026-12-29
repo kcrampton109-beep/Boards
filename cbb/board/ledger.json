@@ -69342,8 +69342,12 @@
   "opener": -24.5,
   "grp": "power 6",
   "limit": -24.5,
-  "status": "open",
-  "gap_open": 4.5
+  "status": "L",
+  "gap_open": 4.5,
+  "close": -27.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "UL Monroe 60 - Oklahoma 69"
  },
  {
   "id": "401918093|spread|52",
@@ -69514,8 +69518,12 @@
   "opener": 142.5,
   "grp": "mid-major",
   "limit": 140.5,
-  "status": "open",
-  "gap_open": 3.3
+  "status": "W",
+  "gap_open": 3.3,
+  "close": 138.5,
+  "clv": -2.0,
+  "units": 0.909,
+  "final": "West Florida 70 - Tarleton State 77"
  },
  {
   "id": "401913534|total|under",
@@ -69832,14 +69840,18 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 73,
   "money": 70,
   "bets": 2892,
   "moved": 1.0,
-  "mins": 107
+  "mins": 107,
+  "close": 7.5,
+  "clv": 0.0,
+  "units": 0.49,
+  "final": "West Florida 70 - Tarleton State 77"
  },
  {
   "id": "401906778|spread|112358",
@@ -69952,8 +69964,12 @@
   "opener": 144.5,
   "grp": "power 6",
   "limit": 142.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "L",
+  "gap_open": 3.0,
+  "close": 142.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "UL Monroe 60 - Oklahoma 69"
  },
  {
   "id": "401906859|spread|2633",
@@ -70136,5 +70152,31 @@
   "limit": -6.0,
   "status": "open",
   "gap_open": 4.6
+ },
+ {
+  "id": "401920805|spread|2",
+  "base": "401920805|spread|2",
+  "flagged": "2026-12-28T22:13-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401920805,
+  "matchup": "Morgan State @ Auburn",
+  "kickoff": "2026-12-29T20:30:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2,
+  "pick": "Auburn -38.5",
+  "book": "FD",
+  "line": -38.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": 41.6,
+  "opener": -39.5,
+  "grp": "power 6",
+  "limit": -38.5,
+  "status": "open",
+  "gap_open": 2.1
  }
 ]
