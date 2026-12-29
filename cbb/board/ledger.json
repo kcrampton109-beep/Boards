@@ -70504,5 +70504,31 @@
   "bets": 323,
   "moved": 1.0,
   "mins": 587
+ },
+ {
+  "id": "401925019|spread|2320",
+  "base": "401925019|spread|2320",
+  "flagged": "2026-12-29T09:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401925019,
+  "matchup": "Lamar @ Boise State",
+  "kickoff": "2026-12-29T21:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2320,
+  "pick": "Lamar +19.5",
+  "book": "DK",
+  "line": 19.5,
+  "odds": -117.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": -16.0,
+  "opener": 18.5,
+  "grp": "mid-major",
+  "limit": 19.5,
+  "status": "open",
+  "gap_open": 2.5
  }
 ]
