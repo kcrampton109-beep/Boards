@@ -70178,5 +70178,31 @@
   "limit": -38.5,
   "status": "open",
   "gap_open": 2.1
+ },
+ {
+  "id": "401911464|spread|2571",
+  "base": "401911464|spread|2571",
+  "flagged": "2026-12-28T22:43-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401911464,
+  "matchup": "South Dakota State @ Nevada",
+  "kickoff": "2026-12-29T22:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2571,
+  "pick": "South Dakota State +19.5",
+  "book": "MGM",
+  "line": 19.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.9,
+  "model": -15.6,
+  "opener": 17.0,
+  "grp": "mid-major",
+  "limit": 19.0,
+  "status": "open",
+  "gap_open": 1.4
  }
 ]
