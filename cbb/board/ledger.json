@@ -71002,5 +71002,31 @@
   "bets": 1635,
   "moved": 2.0,
   "mins": 77
+ },
+ {
+  "id": "401916302|total|over",
+  "base": "401916302|total|over",
+  "flagged": "2026-12-29T18:13-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401916302,
+  "matchup": "Radford @ Maryland",
+  "kickoff": "2026-12-29T18:30:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 142.5",
+  "book": "MGM",
+  "line": 142.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.2,
+  "model": 147.7,
+  "opener": 145.5,
+  "grp": "power 6",
+  "limit": 142.5,
+  "status": "open",
+  "gap_open": 2.2
  }
 ]
