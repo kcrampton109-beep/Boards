@@ -16455,8 +16455,129 @@
    }
   },
   "291084": {
-   "ts": "2026-12-28T20:18:12.137741-05:00",
-   "odds": {}
+   "ts": "2026-12-28T23:18:09.976041-05:00",
+   "odds": {
+    "josh jacobs": {
+     "name": "Josh Jacobs",
+     "FD": -125
+    },
+    "christian watson": {
+     "name": "Christian Watson",
+     "FD": 100
+    },
+    "matthew golden": {
+     "name": "Matthew Golden",
+     "FD": 115
+    },
+    "woody marks": {
+     "name": "Woody Marks",
+     "FD": 155
+    },
+    "nico collins": {
+     "name": "Nico Collins",
+     "FD": 240
+    },
+    "marvin harrison": {
+     "name": "Marvin Harrison Jr.",
+     "FD": 330
+    },
+    "xavier hutchinson": {
+     "name": "Xavier Hutchinson",
+     "FD": 340
+    },
+    "emari demercado": {
+     "name": "Emari Demercado",
+     "FD": 380
+    },
+    "savion williams": {
+     "name": "Savion Williams",
+     "FD": 390
+    },
+    "dalton schultz": {
+     "name": "Dalton Schultz",
+     "FD": 450
+    },
+    "tank dell": {
+     "name": "Tank Dell",
+     "FD": 490
+    },
+    "jonnu smith": {
+     "name": "Jonnu Smith",
+     "FD": 550
+    },
+    "jordan love": {
+     "name": "Jordan Love",
+     "FD": 600
+    },
+    "houston defense": {
+     "name": "Houston Defense",
+     "FD": 750
+    },
+    "green bay defense": {
+     "name": "Green Bay Defense",
+     "FD": 750
+    },
+    "kayshon boutte": {
+     "name": "Kayshon Boutte",
+     "FD": 800
+    },
+    "cj stroud": {
+     "name": "C.J. Stroud",
+     "FD": 900
+    },
+    "chris brooks": {
+     "name": "Chris Brooks",
+     "FD": 950
+    },
+    "mark redman": {
+     "name": "Mark Redman",
+     "FD": 1500
+    },
+    "marlin klein": {
+     "name": "Marlin Klein",
+     "FD": 1600
+    },
+    "foster moreau": {
+     "name": "Foster Moreau",
+     "FD": 1600
+    },
+    "bo melton": {
+     "name": "Bo Melton",
+     "FD": 1700
+    },
+    "marshawn lloyd": {
+     "name": "MarShawn Lloyd",
+     "FD": 2200
+    },
+    "kaleb johnson": {
+     "name": "Kaleb Johnson",
+     "FD": 2200
+    },
+    "skyy moore": {
+     "name": "Skyy Moore",
+     "FD": 2500
+    },
+    "cade stover": {
+     "name": "Cade Stover",
+     "FD": 2700
+    },
+    "brevin jordan": {
+     "name": "Brevin Jordan",
+     "FD": 2700
+    },
+    "j michael sturdivant": {
+     "name": "J. Michael Sturdivant",
+     "FD": 3000
+    },
+    "nikko remigio": {
+     "name": "Nikko Remigio",
+     "FD": 4000
+    },
+    "tanner arkin": {
+     "name": "Tanner Arkin",
+     "FD": 7000
+    }
+   }
   }
  }
 }
