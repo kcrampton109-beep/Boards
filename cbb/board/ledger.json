@@ -69382,8 +69382,8 @@
   "limit": 1.5,
   "status": "W",
   "gap_open": 0.3,
-  "close": -3.0,
-  "clv": 4.5,
+  "close": 2.0,
+  "clv": -0.5,
   "units": 0.855,
   "final": "Syracuse 53 - Florida State 67"
  },
@@ -71058,8 +71058,12 @@
   "opener": 145.5,
   "grp": "power 6",
   "limit": 142.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "L",
+  "gap_open": 2.2,
+  "close": 142.0,
+  "clv": -0.5,
+  "units": -1.0,
+  "final": "Radford 53 - Maryland 70"
  },
  {
   "id": "rlm|401918094|spread|152",
