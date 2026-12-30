@@ -70884,8 +70884,12 @@
   "opener": -24.5,
   "grp": "power 6",
   "limit": -22.0,
-  "status": "open",
-  "gap_open": 0.6
+  "status": "W",
+  "gap_open": 0.6,
+  "close": -22.0,
+  "clv": 0.5,
+  "units": 0.833,
+  "final": "Bethune-Cookman 59 - Cincinnati 94"
  },
  {
   "id": "rlm|401920805|spread|2",
@@ -71092,5 +71096,37 @@
   "bets": 2236,
   "moved": 1.0,
   "mins": 197
+ },
+ {
+  "id": "rlm|401917592|spread|328",
+  "base": "rlm|401917592|spread|328",
+  "flagged": "2026-12-29T19:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401917592,
+  "matchup": "Pacific @ Utah State",
+  "kickoff": "2026-12-29T21:00:00-05:00",
+  "tier": "RLM_90",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 328,
+  "pick": "Utah State -21.5",
+  "book": "FD",
+  "line": -21.5,
+  "odds": -120.0,
+  "stake": 3.0,
+  "edge": 1.0,
+  "model": 22.1,
+  "opener": -21.5,
+  "grp": "mid-major",
+  "limit": -21.5,
+  "status": "open",
+  "total_stake": 3.0,
+  "signal": "rlm",
+  "tix": 93,
+  "money": 44,
+  "bets": 2509,
+  "moved": 1.0,
+  "mins": 107
  }
 ]
