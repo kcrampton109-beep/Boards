@@ -1000,10 +1000,10 @@
    }
   },
   "2026_17_WAS_JAX": {
-   "ts": "2026-12-29T19:47:45.987315-05:00",
+   "ts": "2026-12-29T23:18:03.326771-05:00",
    "wx": {
     "wind": 5.1,
-    "gust": 7.2,
+    "gust": 7.4,
     "temp": 65.0,
     "precip": 0
    }
@@ -16234,7 +16234,7 @@
    "odds": {}
   },
   "291077": {
-   "ts": "2026-12-29T19:47:45.987315-05:00",
+   "ts": "2026-12-29T23:18:03.326771-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -16250,7 +16250,7 @@
     },
     "emeka egbuka": {
      "name": "Emeka Egbuka",
-     "FD": 230
+     "FD": 240
     },
     "konata mumpfield": {
      "name": "Konata Mumpfield",
@@ -16296,6 +16296,10 @@
      "name": "Tampa Bay Defense",
      "FD": 1000
     },
+    "baker mayfield": {
+     "name": "Baker Mayfield",
+     "FD": 1000
+    },
     "josh williams": {
      "name": "Josh Williams",
      "FD": 1000
@@ -16303,10 +16307,6 @@
     "tutu atwell": {
      "name": "Tutu Atwell",
      "FD": 1000
-    },
-    "baker mayfield": {
-     "name": "Baker Mayfield",
-     "FD": 1100
     },
     "xavier smith": {
      "name": "Xavier Smith",
@@ -16322,7 +16322,7 @@
     },
     "bauer sharp": {
      "name": "Bauer Sharp",
-     "FD": 2000
+     "FD": 2200
     },
     "craig reynolds": {
      "name": "Craig Reynolds",
@@ -16343,7 +16343,7 @@
    }
   },
   "291071": {
-   "ts": "2026-12-29T19:47:45.987315-05:00",
+   "ts": "2026-12-29T23:18:03.326771-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -16791,7 +16791,7 @@
    }
   },
   "291082": {
-   "ts": "2026-12-29T19:47:45.987315-05:00",
+   "ts": "2026-12-29T23:18:03.326771-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
