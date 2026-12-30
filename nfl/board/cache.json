@@ -1000,9 +1000,9 @@
    }
   },
   "2026_17_WAS_JAX": {
-   "ts": "2026-12-29T16:32:48.576587-05:00",
+   "ts": "2026-12-29T19:47:45.987315-05:00",
    "wx": {
-    "wind": 4.9,
+    "wind": 5.1,
     "gust": 7.2,
     "temp": 65.0,
     "precip": 0
@@ -16230,7 +16230,7 @@
    "odds": {}
   },
   "291077": {
-   "ts": "2026-12-29T16:26:39.427539-05:00",
+   "ts": "2026-12-29T19:47:45.987315-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -16339,7 +16339,7 @@
    }
   },
   "291071": {
-   "ts": "2026-12-29T16:26:39.427539-05:00",
+   "ts": "2026-12-29T19:47:45.987315-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -16353,12 +16353,12 @@
      "name": "Jordan Mason",
      "FD": 195
     },
-    "tj hockenson": {
-     "name": "T.J. Hockenson",
-     "FD": 200
-    },
     "breece hall": {
      "name": "Breece Hall",
+     "FD": 210
+    },
+    "tj hockenson": {
+     "name": "T.J. Hockenson",
      "FD": 210
     },
     "braelon allen": {
@@ -16367,7 +16367,7 @@
     },
     "jordan addison": {
      "name": "Jordan Addison",
-     "FD": 280
+     "FD": 270
     },
     "garrett wilson": {
      "name": "Garrett Wilson",
@@ -16407,23 +16407,19 @@
     },
     "kirk cousins": {
      "name": "Kirk Cousins",
-     "FD": 1700
+     "FD": 1500
+    },
+    "cody white": {
+     "name": "Cody White",
+     "FD": 1600
     },
     "andrew beck": {
      "name": "Andrew Beck",
      "FD": 1900
     },
-    "cody white": {
-     "name": "Cody White",
-     "FD": 2000
-    },
-    "jeshaun jones": {
-     "name": "Jeshaun Jones",
-     "FD": 2000
-    },
     "isaiah williams": {
      "name": "Isaiah Williams",
-     "FD": 2000
+     "FD": 1900
     },
     "jeremy ruckert": {
      "name": "Jeremy Ruckert",
@@ -16433,9 +16429,13 @@
      "name": "Jelani Woods",
      "FD": 2500
     },
+    "jeshaun jones": {
+     "name": "Jeshaun Jones",
+     "FD": 3000
+    },
     "tai felton": {
      "name": "Tai Felton",
-     "FD": 3500
+     "FD": 3000
     },
     "devin culp": {
      "name": "Devin Culp",
@@ -16707,7 +16707,7 @@
    }
   },
   "291082": {
-   "ts": "2026-12-29T16:26:39.427539-05:00",
+   "ts": "2026-12-29T19:47:45.987315-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
