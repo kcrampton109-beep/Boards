@@ -71654,8 +71654,12 @@
   "opener": 164.5,
   "grp": "power 6",
   "limit": 167.0,
-  "status": "open",
-  "gap_open": 2.6
+  "status": "W",
+  "gap_open": 2.6,
+  "close": 168.0,
+  "clv": -0.5,
+  "units": 0.901,
+  "final": "Toledo 61 - Michigan 86"
  },
  {
   "id": "rlm|401918096|spread|153",
