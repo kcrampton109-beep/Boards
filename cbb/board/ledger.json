@@ -71944,5 +71944,31 @@
   "bets": 767,
   "moved": 1.0,
   "mins": 557
+ },
+ {
+  "id": "401927339|spread|139",
+  "base": "401927339|spread|139",
+  "flagged": "2026-12-30T11:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401927339,
+  "matchup": "Saint Louis @ Fordham",
+  "kickoff": "2026-12-30T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 139,
+  "pick": "Saint Louis -4.5",
+  "book": "DK",
+  "line": -4.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": 7.6,
+  "opener": -5.5,
+  "grp": "mid-major",
+  "limit": -4.5,
+  "status": "open",
+  "gap_open": 2.1
  }
 ]
