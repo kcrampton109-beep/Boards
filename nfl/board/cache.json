@@ -16226,8 +16226,57 @@
    }
   },
   "291075": {
-   "ts": "2026-12-27T13:17:44.451476-05:00",
-   "odds": {}
+   "ts": "2026-12-30T01:17:49.401151-05:00",
+   "odds": {
+    "james cook": {
+     "name": "James Cook",
+     "FD": -250
+    },
+    "josh allen": {
+     "name": "Josh Allen",
+     "FD": -140
+    },
+    "dj moore": {
+     "name": "D.J. Moore",
+     "FD": 150
+    },
+    "khalil shakir": {
+     "name": "Khalil Shakir",
+     "FD": 190
+    },
+    "dalton kincaid": {
+     "name": "Dalton Kincaid",
+     "FD": 210
+    },
+    "ollie gordon": {
+     "name": "Ollie Gordon II",
+     "FD": 230
+    },
+    "caleb douglas": {
+     "name": "Caleb Douglas",
+     "FD": 290
+    },
+    "chris bell": {
+     "name": "Chris Bell",
+     "FD": 400
+    },
+    "greg dulcich": {
+     "name": "Greg Dulcich",
+     "FD": 440
+    },
+    "buffalo defense": {
+     "name": "Buffalo Defense",
+     "FD": 550
+    },
+    "miami defense": {
+     "name": "Miami Defense",
+     "FD": 800
+    },
+    "kyle mccord": {
+     "name": "Kyle McCord",
+     "FD": 1500
+    }
+   }
   },
   "291070": {
    "ts": "2026-12-27T13:17:44.451476-05:00",
@@ -16690,7 +16739,7 @@
    }
   },
   "291081": {
-   "ts": "2026-12-29T21:48:10.725736-05:00",
+   "ts": "2026-12-30T01:17:49.401151-05:00",
    "odds": {
     "ashton jeanty": {
      "name": "Ashton Jeanty",
@@ -16700,17 +16749,17 @@
      "name": "Brock Bowers",
      "FD": -115
     },
-    "tyler allgeier": {
-     "name": "Tyler Allgeier",
-     "FD": 145
+    "jeremiyah love": {
+     "name": "Jeremiyah Love",
+     "FD": 150
     },
     "trey mcbride": {
      "name": "Trey McBride",
      "FD": 150
     },
-    "jeremiyah love": {
-     "name": "Jeremiyah Love",
-     "FD": 180
+    "tyler allgeier": {
+     "name": "Tyler Allgeier",
+     "FD": 170
     },
     "tre tucker": {
      "name": "Tre Tucker",
@@ -16718,7 +16767,7 @@
     },
     "fernando mendoza": {
      "name": "Fernando Mendoza",
-     "FD": 270
+     "FD": 260
     },
     "harrison wallace": {
      "name": "Harrison Wallace III",
@@ -16730,7 +16779,7 @@
     },
     "reggie virgil": {
      "name": "Reggie Virgil",
-     "FD": 370
+     "FD": 380
     },
     "jack bech": {
      "name": "Jack Bech",
@@ -16786,7 +16835,7 @@
     },
     "keshawn williams": {
      "name": "Ke'Shawn Williams",
-     "FD": 2700
+     "FD": 3000
     }
    }
   },
