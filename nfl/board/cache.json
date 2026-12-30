@@ -16710,38 +16710,66 @@
    }
   },
   "291074": {
-   "ts": "2026-12-30T13:48:07.565688-05:00",
+   "ts": "2026-12-30T17:18:11.136715-05:00",
    "odds": {
     "bijan robinson": {
      "name": "Bijan Robinson",
-     "FD": -170
+     "FD": -175
+    },
+    "chris olave": {
+     "name": "Chris Olave",
+     "FD": 145
+    },
+    "audric estime": {
+     "name": "Audric Estime",
+     "FD": 165
     },
     "drake london": {
      "name": "Drake London",
-     "FD": 165
+     "FD": 170
+    },
+    "travis etienne": {
+     "name": "Travis Etienne",
+     "FD": 170
     },
     "kyle pitts": {
      "name": "Kyle Pitts",
      "FD": 230
     },
+    "juwan johnson": {
+     "name": "Juwan Johnson",
+     "FD": 250
+    },
+    "jordyn tyson": {
+     "name": "Jordyn Tyson",
+     "FD": 270
+    },
     "jahan dotson": {
      "name": "Jahan Dotson",
-     "FD": 370
+     "FD": 350
     },
     "zachariah branch": {
      "name": "Zachariah Branch",
-     "FD": 370
+     "FD": 350
     },
     "brian robinson": {
      "name": "Brian Robinson Jr.",
      "FD": 380
     },
+    "devaughn vele": {
+     "name": "Devaughn Vele",
+     "FD": 440
+    },
     "spencer rattler": {
      "name": "Spencer Rattler",
-     "FD": 400
+     "FD": 460
     },
     "daniel jones": {
      "name": "Daniel Jones",
+     "FD": 600
+    },
+    "noah fant": {
+     "name": "Noah Fant",
      "FD": 600
     },
     "atlanta defense": {
@@ -16752,17 +16780,61 @@
      "name": "New Orleans Defense",
      "FD": 650
     },
+    "alvin kamara": {
+     "name": "Alvin Kamara",
+     "FD": 700
+    },
+    "charlie woerner": {
+     "name": "Charlie Woerner",
+     "FD": 750
+    },
     "chris blair": {
      "name": "Chris Blair",
-     "FD": 700
+     "FD": 750
+    },
+    "olamide zaccheaus": {
+     "name": "Olamide Zaccheaus",
+     "FD": 1400
     },
     "jamarion miller": {
      "name": "Jamarion Miller",
-     "FD": 1600
+     "FD": 1700
     },
     "khalil herbert": {
      "name": "Khalil Herbert",
-     "FD": 1600
+     "FD": 1700
+    },
+    "nick muse": {
+     "name": "Nick Muse",
+     "FD": 1700
+    },
+    "austin hooper": {
+     "name": "Austin Hooper",
+     "FD": 1700
+    },
+    "oscar delp": {
+     "name": "Oscar Delp",
+     "FD": 1900
+    },
+    "bryce lance": {
+     "name": "Bryce Lance",
+     "FD": 2500
+    },
+    "barion brown": {
+     "name": "Barion Brown",
+     "FD": 2500
+    },
+    "zamir white": {
+     "name": "Zamir White",
+     "FD": 2700
+    },
+    "jalen moreno-cropper": {
+     "name": "Jalen Moreno-Cropper",
+     "FD": 2700
+    },
+    "cedric tillman": {
+     "name": "Cedric Tillman",
+     "FD": 3000
     }
    }
   },
