@@ -69740,8 +69740,12 @@
   "opener": 163.5,
   "grp": "power 6",
   "limit": 163.5,
-  "status": "open",
-  "gap_open": 5.1
+  "status": "L",
+  "gap_open": 5.1,
+  "close": 173.0,
+  "clv": -9.5,
+  "units": -1.0,
+  "final": "Air Force 98 - Utah 95"
  },
  {
   "id": "401917594|spread|2351",
@@ -69766,8 +69770,12 @@
   "opener": 1.5,
   "grp": "mid-major",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 3.4
+  "status": "W",
+  "gap_open": 3.4,
+  "close": 2.5,
+  "clv": -1.0,
+  "units": 0.82,
+  "final": "Pepperdine 77 - Loyola Marymount 80"
  },
  {
   "id": "rlm|401918095|spread|228",
