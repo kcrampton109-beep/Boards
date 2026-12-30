@@ -69650,8 +69650,12 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -23.0,
-  "status": "open",
-  "gap_open": 4.7
+  "status": "W",
+  "gap_open": 4.7,
+  "close": -21.5,
+  "clv": -1.0,
+  "units": 0.833,
+  "final": "South Dakota 45 - Iowa 72"
  },
  {
   "id": "401920731|total|over",
@@ -69676,8 +69680,12 @@
   "opener": 134.5,
   "grp": "power 6",
   "limit": 135.5,
-  "status": "open",
-  "gap_open": 7.0
+  "status": "L",
+  "gap_open": 7.0,
+  "close": 133.0,
+  "clv": -1.5,
+  "units": -1.0,
+  "final": "South Dakota 45 - Iowa 72"
  },
  {
   "id": "401929183|spread|278",
@@ -70065,7 +70073,7 @@
   "close": -27.5,
   "clv": 2.0,
   "units": -1.0,
-  "final": "Fairleigh Dickinson 59 - Villanova 76"
+  "final": "Fairleigh Dickinson 59 - Villanova 78"
  },
  {
   "id": "401925082|spread|2617",
@@ -70236,8 +70244,12 @@
   "opener": -39.5,
   "grp": "power 6",
   "limit": -38.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "W",
+  "gap_open": 2.1,
+  "close": -40.5,
+  "clv": 2.0,
+  "units": 0.909,
+  "final": "Morgan State 56 - Auburn 109"
  },
  {
   "id": "401911464|spread|2571",
@@ -70354,8 +70366,12 @@
   "opener": -10.5,
   "grp": "power 6",
   "limit": -8.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "W",
+  "gap_open": 1.1,
+  "close": -8.5,
+  "clv": 0.0,
+  "units": 0.833,
+  "final": "NC State 75 - Miami 85"
  },
  {
   "id": "401917591|total|under",
@@ -70591,7 +70607,7 @@
   "close": -27.5,
   "clv": 2.0,
   "units": -0.5,
-  "final": "Fairleigh Dickinson 59 - Villanova 76"
+  "final": "Fairleigh Dickinson 59 - Villanova 78"
  },
  {
   "id": "401925019|spread|2320",
@@ -70918,14 +70934,18 @@
   "opener": 12.5,
   "grp": "mid-major",
   "limit": 11.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 71,
   "bets": 1519,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": 12.0,
+  "clv": -0.5,
+  "units": -0.5,
+  "final": "UIC 64 - Murray State 102"
  },
  {
   "id": "401911834|total|over",
@@ -71006,14 +71026,18 @@
   "opener": -39.5,
   "grp": "power 6",
   "limit": -40.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 97,
   "money": 48,
   "bets": 595,
   "moved": 1.0,
-  "mins": 227
+  "mins": 227,
+  "close": -40.5,
+  "clv": 0.0,
+  "units": 2.857,
+  "final": "Morgan State 56 - Auburn 109"
  },
  {
   "id": "401928839|total|under",
@@ -71043,7 +71067,7 @@
   "close": 146.5,
   "clv": 1.0,
   "units": 0.909,
-  "final": "Fairleigh Dickinson 59 - Villanova 76"
+  "final": "Fairleigh Dickinson 59 - Villanova 78"
  },
  {
   "id": "401906778|total|over",
@@ -71164,14 +71188,18 @@
   "opener": 10.5,
   "grp": "power 6",
   "limit": 8.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 65,
   "bets": 5614,
   "moved": 2.0,
-  "mins": 77
+  "mins": 77,
+  "close": 8.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "NC State 75 - Miami 85"
  },
  {
   "id": "rlm|401921070|spread|43",
