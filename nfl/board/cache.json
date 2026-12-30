@@ -16686,23 +16686,103 @@
    }
   },
   "291081": {
-   "ts": "2026-12-29T18:47:46.107165-05:00",
+   "ts": "2026-12-29T21:48:10.725736-05:00",
    "odds": {
+    "ashton jeanty": {
+     "name": "Ashton Jeanty",
+     "FD": -210
+    },
+    "brock bowers": {
+     "name": "Brock Bowers",
+     "FD": -115
+    },
+    "tyler allgeier": {
+     "name": "Tyler Allgeier",
+     "FD": 145
+    },
+    "trey mcbride": {
+     "name": "Trey McBride",
+     "FD": 150
+    },
+    "jeremiyah love": {
+     "name": "Jeremiyah Love",
+     "FD": 180
+    },
+    "tre tucker": {
+     "name": "Tre Tucker",
+     "FD": 250
+    },
     "fernando mendoza": {
      "name": "Fernando Mendoza",
      "FD": 270
+    },
+    "harrison wallace": {
+     "name": "Harrison Wallace III",
+     "FD": 310
+    },
+    "ian thomas": {
+     "name": "Ian Thomas",
+     "FD": 320
+    },
+    "reggie virgil": {
+     "name": "Reggie Virgil",
+     "FD": 370
+    },
+    "jack bech": {
+     "name": "Jack Bech",
+     "FD": 440
+    },
+    "donte thornton": {
+     "name": "Dont'e Thornton Jr.",
+     "FD": 440
+    },
+    "jalen nailor": {
+     "name": "Jalen Nailor",
+     "FD": 500
+    },
+    "simi fehoko": {
+     "name": "Simi Fehoko",
+     "FD": 550
     },
     "arizona defense": {
      "name": "Arizona Defense",
      "FD": 800
     },
-    "carson beck": {
-     "name": "Carson Beck",
-     "FD": 850
-    },
     "las vegas defense": {
      "name": "Las Vegas Defense",
-     "FD": 850
+     "FD": 900
+    },
+    "connor heyward": {
+     "name": "Connor Heyward",
+     "FD": 1100
+    },
+    "carson beck": {
+     "name": "Carson Beck",
+     "FD": 1200
+    },
+    "elijah higgins": {
+     "name": "Elijah Higgins",
+     "FD": 1200
+    },
+    "bam knight": {
+     "name": "Bam Knight",
+     "FD": 1600
+    },
+    "dareke young": {
+     "name": "Dareke Young",
+     "FD": 1600
+    },
+    "hunter long": {
+     "name": "Hunter Long",
+     "FD": 2200
+    },
+    "malik benson": {
+     "name": "Malik Benson",
+     "FD": 2500
+    },
+    "keshawn williams": {
+     "name": "Ke'Shawn Williams",
+     "FD": 2700
     }
    }
   },
