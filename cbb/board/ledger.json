@@ -71576,14 +71576,18 @@
   "opener": 10.5,
   "grp": "power 6",
   "limit": 9.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 80,
   "money": 77,
   "bets": 631,
   "moved": 1.0,
-  "mins": 797
+  "mins": 797,
+  "close": 9.0,
+  "clv": 0.5,
+  "units": -2.0,
+  "final": "Oregon 76 - Ohio State 94"
  },
  {
   "id": "401927337|spread|227",
@@ -71696,14 +71700,18 @@
   "opener": -4.5,
   "grp": "power 6",
   "limit": -5.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 73,
   "money": 70,
   "bets": 615,
   "moved": 1.0,
-  "mins": 677
+  "mins": 677,
+  "close": -5.0,
+  "clv": -0.5,
+  "units": 0.472,
+  "final": "California 62 - North Carolina 79"
  },
  {
   "id": "rlm|401920899|spread|275",
@@ -71856,14 +71864,18 @@
   "opener": -3.5,
   "grp": "power 6",
   "limit": -4.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 80,
   "bets": 1156,
   "moved": 2.0,
-  "mins": 437
+  "mins": 437,
+  "close": -5.5,
+  "clv": 1.0,
+  "units": 0.417,
+  "final": "Seton Hall 64 - DePaul 73"
  },
  {
   "id": "rlm|401911836|spread|2678",
@@ -71920,14 +71932,18 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 75,
   "bets": 716,
   "moved": 3.0,
-  "mins": 317
+  "mins": 317,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "Lafayette 67 - Navy 69"
  },
  {
   "id": "rlm|401922245|spread|2031",
