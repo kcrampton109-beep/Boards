@@ -69954,8 +69954,12 @@
   "opener": 4.5,
   "grp": "mid-major",
   "limit": 5.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "W",
+  "gap_open": 2.9,
+  "close": 5.5,
+  "clv": 0.0,
+  "units": 0.877,
+  "final": "Valparaiso 78 - Bradley 82"
  },
  {
   "id": "rlm|401917946|spread|56",
@@ -70196,8 +70200,12 @@
   "opener": 170.5,
   "grp": "mid-major",
   "limit": 170.5,
-  "status": "open",
-  "gap_open": 6.5
+  "status": "L",
+  "gap_open": 6.5,
+  "close": 169.0,
+  "clv": 2.5,
+  "units": -1.0,
+  "final": "Lamar 106 - Boise State 118"
  },
  {
   "id": "401925082|spread|2617|SPREAD",
@@ -70640,8 +70648,12 @@
   "opener": 18.5,
   "grp": "mid-major",
   "limit": 19.5,
-  "status": "open",
-  "gap_open": 2.5
+  "status": "W",
+  "gap_open": 2.5,
+  "close": 19.5,
+  "clv": 0.0,
+  "units": 0.855,
+  "final": "Lamar 106 - Boise State 118"
  },
  {
   "id": "rlm|401916312|spread|2636",
@@ -70732,14 +70744,18 @@
   "opener": -18.5,
   "grp": "mid-major",
   "limit": -18.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 78,
   "money": 59,
   "bets": 661,
   "moved": 1.0,
-  "mins": 437
+  "mins": 437,
+  "close": -19.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "Lamar 106 - Boise State 118"
  },
  {
   "id": "rlm|401921190|spread|127",
@@ -70800,14 +70816,18 @@
   "opener": -18.5,
   "grp": "mid-major",
   "limit": -18.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 97,
   "money": 91,
   "bets": 716,
   "moved": 1.0,
-  "mins": 378
+  "mins": 378,
+  "close": -19.5,
+  "clv": 1.0,
+  "units": -2.5,
+  "final": "Lamar 106 - Boise State 118"
  },
  {
   "id": "rlm|401920958|spread|9",
