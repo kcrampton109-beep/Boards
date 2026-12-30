@@ -19894,5 +19894,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_IND_CLE:TD:td:00-0040466",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "CLE",
+  "pid": "00-0040466",
+  "game_id": "2026_17_IND_CLE",
+  "week": 17,
+  "matchup": "IND @ CLE",
+  "kickoff": "Sun Jan 3, 1:00 PM ET",
+  "pick": "Raheim Sanders anytime TD",
+  "line": null,
+  "odds": 650,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.099,
+  "note": "model 23% vs FD 13%",
+  "limit": null,
+  "model_line": -3.9,
+  "flagged": "2026-12-30T05:17:51.408942-05:00",
+  "kickoff_iso": "2027-01-03T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
