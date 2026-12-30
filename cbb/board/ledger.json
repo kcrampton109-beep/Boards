@@ -69742,8 +69742,8 @@
   "limit": 163.5,
   "status": "L",
   "gap_open": 5.1,
-  "close": 173.0,
-  "clv": -9.5,
+  "close": 163.0,
+  "clv": 0.5,
   "units": -1.0,
   "final": "Air Force 98 - Utah 95"
  },
@@ -71374,14 +71374,18 @@
   "opener": 9.5,
   "grp": "power 6",
   "limit": 8.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 69,
   "money": 37,
   "bets": 4513,
   "moved": 1.0,
-  "mins": 137
+  "mins": 137,
+  "close": 8.5,
+  "clv": 0.0,
+  "units": 0.472,
+  "final": "San Diego State 84 - UCLA 85"
  },
  {
   "id": "401926140|spread|26",
@@ -71406,8 +71410,12 @@
   "opener": -9.5,
   "grp": "power 6",
   "limit": -8.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": -8.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "San Diego State 84 - UCLA 85"
  },
  {
   "id": "rlm|401917591|spread|163",
