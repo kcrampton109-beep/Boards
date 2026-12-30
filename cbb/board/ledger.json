@@ -70290,8 +70290,12 @@
   "opener": 17.0,
   "grp": "mid-major",
   "limit": 19.0,
-  "status": "open",
-  "gap_open": 1.4
+  "status": "L",
+  "gap_open": 1.4,
+  "close": 17.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "South Dakota State 64 - Nevada 86"
  },
  {
   "id": "401909770|spread|38",
@@ -70412,8 +70416,12 @@
   "opener": 153.5,
   "grp": "mid-major",
   "limit": 154.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "L",
+  "gap_open": 4.6,
+  "close": 152.5,
+  "clv": 2.0,
+  "units": -1.0,
+  "final": "Princeton 87 - Saint Mary's 97"
  },
  {
   "id": "rlm|401909758|spread|239",
@@ -71256,14 +71264,18 @@
   "opener": 6.5,
   "grp": "mid-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 72,
   "money": 34,
   "bets": 2236,
   "moved": 1.0,
-  "mins": 197
+  "mins": 197,
+  "close": 6.0,
+  "clv": -0.5,
+  "units": -0.5,
+  "final": "Yale 61 - San Francisco 77"
  },
  {
   "id": "rlm|401917592|spread|328",
@@ -71412,14 +71424,18 @@
   "opener": 14.5,
   "grp": "mid-major",
   "limit": 13.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 68,
   "money": 44,
   "bets": 1403,
   "moved": 1.0,
-  "mins": 17
+  "mins": 17,
+  "close": 13.5,
+  "clv": 0.0,
+  "units": 0.467,
+  "final": "Princeton 87 - Saint Mary's 97"
  },
  {
   "id": "401917591|spread|2608",
@@ -71444,8 +71460,12 @@
   "opener": -14.5,
   "grp": "mid-major",
   "limit": -14.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "L",
+  "gap_open": 2.9,
+  "close": -13.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Princeton 87 - Saint Mary's 97"
  },
  {
   "id": "401926066|total|under",
