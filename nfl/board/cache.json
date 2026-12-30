@@ -16692,8 +16692,61 @@
    }
   },
   "291074": {
-   "ts": "2026-12-27T13:17:44.451476-05:00",
-   "odds": {}
+   "ts": "2026-12-30T13:48:07.565688-05:00",
+   "odds": {
+    "bijan robinson": {
+     "name": "Bijan Robinson",
+     "FD": -170
+    },
+    "drake london": {
+     "name": "Drake London",
+     "FD": 165
+    },
+    "kyle pitts": {
+     "name": "Kyle Pitts",
+     "FD": 230
+    },
+    "jahan dotson": {
+     "name": "Jahan Dotson",
+     "FD": 370
+    },
+    "zachariah branch": {
+     "name": "Zachariah Branch",
+     "FD": 370
+    },
+    "brian robinson": {
+     "name": "Brian Robinson Jr.",
+     "FD": 380
+    },
+    "spencer rattler": {
+     "name": "Spencer Rattler",
+     "FD": 400
+    },
+    "daniel jones": {
+     "name": "Daniel Jones",
+     "FD": 600
+    },
+    "atlanta defense": {
+     "name": "Atlanta Defense",
+     "FD": 650
+    },
+    "new orleans defense": {
+     "name": "New Orleans Defense",
+     "FD": 650
+    },
+    "chris blair": {
+     "name": "Chris Blair",
+     "FD": 700
+    },
+    "jamarion miller": {
+     "name": "Jamarion Miller",
+     "FD": 1600
+    },
+    "khalil herbert": {
+     "name": "Khalil Herbert",
+     "FD": 1600
+    }
+   }
   },
   "291072": {
    "ts": "2026-12-30T11:18:00.949042-05:00",
