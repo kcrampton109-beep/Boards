@@ -15996,7 +15996,7 @@
    }
   },
   "291073": {
-   "ts": "2026-12-29T22:47:38.624975-05:00",
+   "ts": "2026-12-30T01:47:42.617639-05:00",
    "odds": {
     "bhayshul tuten": {
      "name": "Bhayshul Tuten",
@@ -16008,7 +16008,7 @@
     },
     "parker washington": {
      "name": "Parker Washington",
-     "FD": 135
+     "FD": 130
     },
     "jakobi meyers": {
      "name": "Jakobi Meyers",
@@ -16052,7 +16052,7 @@
     },
     "trevor lawrence": {
      "name": "Trevor Lawrence",
-     "FD": 600
+     "FD": 650
     },
     "chris rodriguez": {
      "name": "Chris Rodriguez Jr.",
@@ -17171,7 +17171,7 @@
    }
   },
   "291084": {
-   "ts": "2026-12-29T22:47:38.624975-05:00",
+   "ts": "2026-12-30T01:47:42.617639-05:00",
    "odds": {
     "josh jacobs": {
      "name": "Josh Jacobs",
@@ -17199,7 +17199,7 @@
     },
     "xavier hutchinson": {
      "name": "Xavier Hutchinson",
-     "FD": 370
+     "FD": 360
     },
     "emari demercado": {
      "name": "Emari Demercado",
@@ -17233,12 +17233,12 @@
      "name": "Green Bay Defense",
      "FD": 800
     },
-    "cj stroud": {
-     "name": "C.J. Stroud",
-     "FD": 900
-    },
     "chris brooks": {
      "name": "Chris Brooks",
+     "FD": 950
+    },
+    "cj stroud": {
+     "name": "C.J. Stroud",
      "FD": 950
     },
     "marlin klein": {
@@ -17287,7 +17287,11 @@
     },
     "nikko remigio": {
      "name": "Nikko Remigio",
-     "FD": 4500
+     "FD": 4000
+    },
+    "tanner arkin": {
+     "name": "Tanner Arkin",
+     "FD": 7500
     }
    }
   }
