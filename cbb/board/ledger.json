@@ -69290,8 +69290,12 @@
   "opener": 160.5,
   "grp": "power 6",
   "limit": 160.0,
-  "status": "open",
-  "gap_open": 5.6
+  "status": "W",
+  "gap_open": 5.6,
+  "close": 152.5,
+  "clv": 8.0,
+  "units": 0.917,
+  "final": "Syracuse 53 - Florida State 67"
  },
  {
   "id": "401924726|spread|264",
@@ -69376,8 +69380,12 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": 1.5,
-  "status": "open",
-  "gap_open": 0.3
+  "status": "W",
+  "gap_open": 0.3,
+  "close": -3.0,
+  "clv": 4.5,
+  "units": 0.855,
+  "final": "Syracuse 53 - Florida State 67"
  },
  {
   "id": "401911388|spread|2127",
@@ -69822,8 +69830,12 @@
   "opener": -24.5,
   "grp": "power 6",
   "limit": -25.0,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "W",
+  "gap_open": 3.8,
+  "close": -25.5,
+  "clv": 1.0,
+  "units": 0.833,
+  "final": "South Carolina State 63 - South Carolina 99"
  },
  {
   "id": "rlm|401922258|spread|2697",
@@ -69884,8 +69896,12 @@
   "opener": 38.5,
   "grp": "power 6",
   "limit": 41.5,
-  "status": "open",
-  "gap_open": 0.5
+  "status": "W",
+  "gap_open": 0.5,
+  "close": 41.0,
+  "clv": 0.5,
+  "units": 0.87,
+  "final": "Long Island University 48 - Florida 77"
  },
  {
   "id": "401922525|spread|71",
@@ -70404,14 +70420,18 @@
   "opener": -38.5,
   "grp": "power 6",
   "limit": -41.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 75,
   "money": 26,
   "bets": 257,
   "moved": 4.0,
-  "mins": 767
+  "mins": 767,
+  "close": -41.0,
+  "clv": -0.5,
+  "units": -0.5,
+  "final": "Long Island University 48 - Florida 77"
  },
  {
   "id": "rlm|401909770|spread|2172",
@@ -70468,14 +70488,18 @@
   "opener": -27.5,
   "grp": "power 6",
   "limit": -27.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 84,
   "money": 34,
   "bets": 262,
   "moved": 1.0,
-  "mins": 527
+  "mins": 527,
+  "close": -28.5,
+  "clv": 1.0,
+  "units": 1.667,
+  "final": "Delaware State 51 - Rutgers 104"
  },
  {
   "id": "rlm|401928839|spread|222",
@@ -70972,8 +70996,12 @@
   "opener": 148.5,
   "grp": "power 6",
   "limit": 145.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": 145.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Long Island University 48 - Florida 77"
  },
  {
   "id": "rlm|401922521|spread|282",
