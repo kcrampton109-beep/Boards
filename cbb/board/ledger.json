@@ -70904,8 +70904,12 @@
   "opener": -37.5,
   "grp": "power 6",
   "limit": -37.5,
-  "status": "open",
-  "gap_open": 3.0
+  "status": "W",
+  "gap_open": 3.0,
+  "close": -37.5,
+  "clv": 0.0,
+  "units": 0.833,
+  "final": "New Haven 53 - Nebraska 93"
  },
  {
   "id": "401911838|spread|2747",
@@ -71506,8 +71510,12 @@
   "opener": 136.5,
   "grp": "power 6",
   "limit": 141.5,
-  "status": "open",
-  "gap_open": 0.0
+  "status": "L",
+  "gap_open": 0.0,
+  "close": 140.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "New Haven 53 - Nebraska 93"
  },
  {
   "id": "rlm|401921271|spread|2352",
