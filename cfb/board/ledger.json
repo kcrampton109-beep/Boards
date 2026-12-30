@@ -22157,7 +22157,11 @@
   "model": -1.2,
   "grp": "FBS",
   "limit": 4.0,
-  "status": "open"
+  "status": "L",
+  "clv": -8.0,
+  "close": 14.5,
+  "units": -0.5,
+  "final": "Louisville 17 - Auburn 61"
  },
  {
   "id": "401874403|spread|home|m",
