@@ -69620,8 +69620,12 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -23.0,
-  "status": "open",
-  "gap_open": 3.6
+  "status": "W",
+  "gap_open": 3.6,
+  "close": -22.0,
+  "clv": -0.5,
+  "units": 0.833,
+  "final": "UTSA 56 - Minnesota 91"
  },
  {
   "id": "401920731|spread|2294",
@@ -70086,8 +70090,12 @@
   "opener": -5.5,
   "grp": "low-major",
   "limit": -7.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "L",
+  "gap_open": 4.6,
+  "close": -8.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "Northwestern State 74 - Stephen F. Austin 73"
  },
  {
   "id": "401919743|spread|77",
@@ -70112,8 +70120,12 @@
   "opener": -13.5,
   "grp": "power 6",
   "limit": -17.0,
-  "status": "open",
-  "gap_open": 7.8
+  "status": "W",
+  "gap_open": 7.8,
+  "close": -16.0,
+  "clv": 2.5,
+  "units": 0.862,
+  "final": "Chicago State 62 - Northwestern 83"
  },
  {
   "id": "401921830|total|under",
@@ -70138,8 +70150,12 @@
   "opener": 165.5,
   "grp": "power 6",
   "limit": 165.5,
-  "status": "open",
-  "gap_open": 6.1
+  "status": "L",
+  "gap_open": 6.1,
+  "close": 167.0,
+  "clv": -1.5,
+  "units": -1.0,
+  "final": "Alcorn State 71 - Vanderbilt 106"
  },
  {
   "id": "401925019|total|under",
@@ -70190,8 +70206,12 @@
   "opener": -5.5,
   "grp": "low-major",
   "limit": -6.0,
-  "status": "open",
-  "gap_open": 4.6
+  "status": "L",
+  "gap_open": 4.6,
+  "close": -8.0,
+  "clv": 2.5,
+  "units": -1.0,
+  "final": "Northwestern State 74 - Stephen F. Austin 73"
  },
  {
   "id": "401920805|spread|2",
@@ -70268,8 +70288,12 @@
   "opener": -16.5,
   "grp": "power 6",
   "limit": -15.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "L",
+  "gap_open": 2.2,
+  "close": -14.5,
+  "clv": -1.0,
+  "units": -1.0,
+  "final": "Denver 66 - Colorado 73"
  },
  {
   "id": "rlm|401906859|spread|2633",
@@ -70484,14 +70508,18 @@
   "opener": 16.5,
   "grp": "power 6",
   "limit": 15.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 85,
   "money": 22,
   "bets": 262,
   "moved": 1.0,
-  "mins": 677
+  "mins": 677,
+  "close": 14.5,
+  "clv": 1.0,
+  "units": 1.818,
+  "final": "Denver 66 - Colorado 73"
  },
  {
   "id": "rlm|401926137|spread|164",
@@ -70614,14 +70642,18 @@
   "opener": 22.5,
   "grp": "power 6",
   "limit": 21.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 77,
   "money": 71,
   "bets": 474,
   "moved": 1.0,
-  "mins": 587
+  "mins": 587,
+  "close": 22.0,
+  "clv": -0.5,
+  "units": -0.5,
+  "final": "UTSA 56 - Minnesota 91"
  },
  {
   "id": "401919855|total|over",
@@ -70708,14 +70740,18 @@
   "opener": -22.5,
   "grp": "power 6",
   "limit": -24.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 84,
   "money": 18,
   "bets": 1600,
   "moved": 2.0,
-  "mins": 318
+  "mins": 318,
+  "close": -25.5,
+  "clv": 1.0,
+  "units": 1.818,
+  "final": "Pennsylvania 65 - Michigan State 110"
  },
  {
   "id": "rlm|401925019|spread|68|RLM_90",
@@ -71224,8 +71260,12 @@
   "opener": -37.5,
   "grp": "power 6",
   "limit": -34.5,
-  "status": "open",
-  "gap_open": 0.2
+  "status": "W",
+  "gap_open": 0.2,
+  "close": -34.5,
+  "clv": 0.0,
+  "units": 0.885,
+  "final": "New Hampshire 41 - Iowa State 97"
  },
  {
   "id": "rlm|401926140|spread|21",
