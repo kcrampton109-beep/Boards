@@ -21872,7 +21872,11 @@
   "model": -13.3,
   "grp": "FBS",
   "limit": -8.0,
-  "status": "open"
+  "status": "W",
+  "clv": 3.0,
+  "close": -6.5,
+  "units": 0.472,
+  "final": "Houston 16 - Oregon 38"
  },
  {
   "id": "401874405|spread|home|m",
