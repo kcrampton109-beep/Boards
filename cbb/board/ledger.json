@@ -72432,8 +72432,12 @@
   "opener": 3.5,
   "grp": "low-major",
   "limit": 4.0,
-  "status": "open",
-  "gap_open": 2.9
+  "status": "L",
+  "gap_open": 2.9,
+  "close": 4.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Northern Arizona 81 - Weber State 67"
  },
  {
   "id": "rlm|401911960|spread|2572",
@@ -72902,8 +72906,8 @@
   "bets": 383,
   "moved": 1.0,
   "mins": 317,
-  "close": 2.5,
-  "clv": 13.0,
+  "close": 13.5,
+  "clv": 2.0,
   "units": 0.435,
   "final": "Missouri State 76 - Sam Houston 70"
  },
@@ -73218,7 +73222,11 @@
   "opener": 148.5,
   "grp": "low-major",
   "limit": 152.0,
-  "status": "open",
-  "gap_open": 1.7
+  "status": "L",
+  "gap_open": 1.7,
+  "close": 152.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Portland State 74 - Montana State 79"
  }
 ]
