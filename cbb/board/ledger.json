@@ -73122,5 +73122,31 @@
   "limit": 1.0,
   "status": "open",
   "gap_open": 3.5
+ },
+ {
+  "id": "401913429|total|under",
+  "base": "401913429|total|under",
+  "flagged": "2026-12-31T14:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401913429,
+  "matchup": "Portland State @ Montana State",
+  "kickoff": "2026-12-31T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 152.5",
+  "book": "DK",
+  "line": 152.5,
+  "odds": -116.0,
+  "stake": 1.0,
+  "edge": 5.7,
+  "model": 146.8,
+  "opener": 148.5,
+  "grp": "low-major",
+  "limit": 152.0,
+  "status": "open",
+  "gap_open": 1.7
  }
 ]
