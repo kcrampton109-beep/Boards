@@ -71030,8 +71030,12 @@
   "opener": 139.5,
   "grp": "low-major",
   "limit": 139.5,
-  "status": "open",
-  "gap_open": 5.1
+  "status": "W",
+  "gap_open": 5.1,
+  "close": 142.5,
+  "clv": 3.0,
+  "units": 0.909,
+  "final": "The Citadel 69 - UNC Greensboro 77"
  },
  {
   "id": "401921752|spread|2132",
@@ -71620,8 +71624,12 @@
   "opener": 5.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
-  "gap_open": 1.5
+  "status": "L",
+  "gap_open": 1.5,
+  "close": 6.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Rhode Island 62 - Saint Joseph's 75"
  },
  {
   "id": "rlm|401918098|spread|150",
@@ -71776,14 +71784,18 @@
   "opener": -5.5,
   "grp": "mid-major",
   "limit": -6.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 93,
   "money": 96,
   "bets": 318,
   "moved": 1.0,
-  "mins": 797
+  "mins": 797,
+  "close": -6.5,
+  "clv": 0.0,
+  "units": 2.727,
+  "final": "Rhode Island 62 - Saint Joseph's 75"
  },
  {
   "id": "rlm|401921892|spread|2509",
@@ -72190,14 +72202,18 @@
   "opener": 10.5,
   "grp": "mid-major",
   "limit": 9.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 85,
   "money": 79,
   "bets": 1125,
   "moved": 1.0,
-  "mins": 137
+  "mins": 137,
+  "close": 9.5,
+  "clv": 0.0,
+  "units": -2.0,
+  "final": "La Salle 66 - Dayton 81"
  },
  {
   "id": "rlm|401927748|spread|2655",
