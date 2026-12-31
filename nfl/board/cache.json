@@ -991,19 +991,19 @@
    }
   },
   "2026_17_BAL_CIN": {
-   "ts": "2026-12-31T07:47:49.852677-05:00",
+   "ts": "2026-12-31T11:47:36.052353-05:00",
    "wx": {
-    "wind": 1.6,
-    "gust": 4.9,
+    "wind": 1.8,
+    "gust": 6.3,
     "temp": 31.0,
     "precip": 0
    }
   },
   "2026_17_WAS_JAX": {
-   "ts": "2026-12-31T08:18:01.977503-05:00",
+   "ts": "2026-12-31T11:47:36.052353-05:00",
    "wx": {
     "wind": 4.9,
-    "gust": 7.8,
+    "gust": 7.6,
     "temp": 65.0,
     "precip": 0
    }
@@ -16549,7 +16549,7 @@
    }
   },
   "291077": {
-   "ts": "2026-12-31T08:18:01.977503-05:00",
+   "ts": "2026-12-31T11:47:36.052353-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -16658,7 +16658,7 @@
    }
   },
   "291071": {
-   "ts": "2026-12-31T08:18:01.977503-05:00",
+   "ts": "2026-12-31T11:47:36.052353-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -17025,7 +17025,7 @@
    }
   },
   "291076": {
-   "ts": "2026-12-31T08:18:01.977503-05:00",
+   "ts": "2026-12-31T11:47:36.052353-05:00",
    "odds": {
     "tony pollard": {
      "name": "Tony Pollard",
@@ -17340,11 +17340,11 @@
    }
   },
   "291082": {
-   "ts": "2026-12-31T08:18:01.977503-05:00",
+   "ts": "2026-12-31T11:47:36.052353-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
-     "FD": -230
+     "FD": -220
     },
     "dandre swift": {
      "name": "D'Andre Swift",
@@ -17376,7 +17376,7 @@
     },
     "caleb williams": {
      "name": "Caleb Williams",
-     "FD": 240
+     "FD": 250
     },
     "kalif raymond": {
      "name": "Kalif Raymond",
@@ -17396,7 +17396,7 @@
     },
     "detroit defense": {
      "name": "Detroit Defense",
-     "FD": 800
+     "FD": 750
     },
     "chicago defense": {
      "name": "Chicago Defense",
@@ -17422,12 +17422,12 @@
      "name": "Jared Goff",
      "FD": 1200
     },
-    "qadir ismail": {
-     "name": "Qadir Ismail",
-     "FD": 1700
-    },
     "brock wright": {
      "name": "Brock Wright",
+     "FD": 1700
+    },
+    "qadir ismail": {
+     "name": "Qadir Ismail",
      "FD": 1800
     },
     "jahdae walker": {
@@ -17436,7 +17436,7 @@
     },
     "tyler conklin": {
      "name": "Tyler Conklin",
-     "FD": 2500
+     "FD": 2700
     },
     "hayden large": {
      "name": "Hayden Large",
