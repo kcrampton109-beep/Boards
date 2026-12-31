@@ -71864,14 +71864,18 @@
   "opener": 11.5,
   "grp": "low-major",
   "limit": 10.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 93,
   "money": 94,
   "bets": 444,
   "moved": 1.0,
-  "mins": 797
+  "mins": 797,
+  "close": 10.0,
+  "clv": 0.5,
+  "units": -3.0,
+  "final": "Morehead State 67 - UT Martin 84"
  },
  {
   "id": "rlm|401920580|spread|305",
@@ -72290,14 +72294,18 @@
   "opener": -3.5,
   "grp": "mid-major",
   "limit": -3.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 84,
   "bets": 1549,
   "moved": 1.0,
-  "mins": 197
+  "mins": 197,
+  "close": -4.5,
+  "clv": 1.0,
+  "units": 0.435,
+  "final": "George Washington 98 - Loyola Chicago 93"
  },
  {
   "id": "401918099|total|over",
@@ -72352,14 +72360,18 @@
   "opener": 6.5,
   "grp": "low-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 87,
   "money": 80,
   "bets": 696,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": 5.5,
+  "clv": 0.0,
+  "units": -2.0,
+  "final": "Lindenwood 62 - SIU Edwardsville 74"
  },
  {
   "id": "rlm|401920581|spread|2507",
