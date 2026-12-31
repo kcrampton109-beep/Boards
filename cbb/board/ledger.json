@@ -70934,8 +70934,12 @@
   "opener": 9.5,
   "grp": "low-major",
   "limit": 9.0,
-  "status": "open",
-  "gap_open": 3.7
+  "status": "W",
+  "gap_open": 3.7,
+  "close": 9.5,
+  "clv": 0.0,
+  "units": 0.909,
+  "final": "Tennessee Tech 81 - Wofford 79"
  },
  {
   "id": "401911835|spread|2382",
@@ -72026,8 +72030,12 @@
   "opener": 151.5,
   "grp": "low-major",
   "limit": 154.0,
-  "status": "open",
-  "gap_open": 3.8
+  "status": "W",
+  "gap_open": 3.8,
+  "close": 158.0,
+  "clv": -3.5,
+  "units": 0.909,
+  "final": "Akron 81 - Massachusetts 70"
  },
  {
   "id": "401919216|spread|2754",
@@ -72052,8 +72060,12 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": 2.5,
-  "status": "open",
-  "gap_open": 2.2
+  "status": "L",
+  "gap_open": 2.2,
+  "close": 2.5,
+  "clv": 0.0,
+  "units": -1.0,
+  "final": "Northern Illinois 77 - Youngstown State 74"
  },
  {
   "id": "rlm|401911835|spread|2382",
@@ -72316,13 +72328,17 @@
   "opener": 3.5,
   "grp": "power 6",
   "limit": 3.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 77,
   "money": 88,
   "bets": 8608,
   "moved": 1.0,
-  "mins": 47
+  "mins": 47,
+  "close": 2.5,
+  "clv": 1.0,
+  "units": 0.455,
+  "final": "St. John's 58 - Providence 79"
  }
 ]
