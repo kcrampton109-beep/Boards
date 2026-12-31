@@ -73096,5 +73096,31 @@
   "limit": 1.0,
   "status": "open",
   "gap_open": 0.7
+ },
+ {
+  "id": "401922527|spread|2057",
+  "base": "401922527|spread|2057",
+  "flagged": "2026-12-31T14:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401922527,
+  "matchup": "UIC @ Belmont",
+  "kickoff": "2027-01-01T17:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2057,
+  "pick": "Belmont +1.5",
+  "book": "FD",
+  "line": 1.5,
+  "odds": -122.0,
+  "stake": 1.0,
+  "edge": 3.5,
+  "model": 2.0,
+  "opener": 1.5,
+  "grp": "mid-major",
+  "limit": 1.0,
+  "status": "open",
+  "gap_open": 3.5
  }
 ]
