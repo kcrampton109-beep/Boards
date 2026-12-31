@@ -1000,10 +1000,10 @@
    }
   },
   "2026_17_WAS_JAX": {
-   "ts": "2026-12-31T01:47:54.567410-05:00",
+   "ts": "2026-12-31T05:17:47.784824-05:00",
    "wx": {
     "wind": 4.9,
-    "gust": 7.4,
+    "gust": 7.8,
     "temp": 65.0,
     "precip": 0
    }
@@ -16549,7 +16549,7 @@
    }
   },
   "291077": {
-   "ts": "2026-12-31T01:47:54.567410-05:00",
+   "ts": "2026-12-31T05:17:47.784824-05:00",
    "odds": {
     "blake corum": {
      "name": "Blake Corum",
@@ -16658,7 +16658,7 @@
    }
   },
   "291071": {
-   "ts": "2026-12-31T01:47:54.567410-05:00",
+   "ts": "2026-12-31T05:17:47.784824-05:00",
    "odds": {
     "justin jefferson": {
      "name": "Justin Jefferson",
@@ -17025,7 +17025,7 @@
    }
   },
   "291076": {
-   "ts": "2026-12-31T01:47:54.567410-05:00",
+   "ts": "2026-12-31T05:17:47.784824-05:00",
    "odds": {
     "tony pollard": {
      "name": "Tony Pollard",
@@ -17033,7 +17033,7 @@
     },
     "jaylen warren": {
      "name": "Jaylen Warren",
-     "FD": 130
+     "FD": 125
     },
     "rico dowdle": {
      "name": "Rico Dowdle",
@@ -17045,7 +17045,7 @@
     },
     "elic ayomanor": {
      "name": "Elic Ayomanor",
-     "FD": 300
+     "FD": 290
     },
     "pat freiermuth": {
      "name": "Pat Freiermuth",
@@ -17057,7 +17057,7 @@
     },
     "gunnar helm": {
      "name": "Gunnar Helm",
-     "FD": 370
+     "FD": 360
     },
     "xavier restrepo": {
      "name": "Xavier Restrepo",
@@ -17065,11 +17065,11 @@
     },
     "calvin ridley": {
      "name": "Calvin Ridley",
-     "FD": 400
+     "FD": 390
     },
     "germie bernard": {
      "name": "Germie Bernard",
-     "FD": 500
+     "FD": 490
     },
     "cam ward": {
      "name": "Cam Ward",
@@ -17091,17 +17091,17 @@
      "name": "Daniel Bellinger",
      "FD": 850
     },
+    "tennessee defense": {
+     "name": "Tennessee Defense",
+     "FD": 950
+    },
     "roman wilson": {
      "name": "Roman Wilson",
      "FD": 950
     },
-    "tennessee defense": {
-     "name": "Tennessee Defense",
-     "FD": 1000
-    },
     "robert tonyan": {
      "name": "Robert Tonyan",
-     "FD": 1000
+     "FD": 1100
     },
     "kaden wetjen": {
      "name": "Kaden Wetjen",
@@ -17117,15 +17117,15 @@
     },
     "lew nichols": {
      "name": "Lew Nichols III",
-     "FD": 3300
+     "FD": 3000
     },
     "kj osborn": {
      "name": "K.J. Osborn",
-     "FD": 3300
+     "FD": 3000
     },
     "eli heidenreich": {
      "name": "Eli Heidenreich",
-     "FD": 3300
+     "FD": 3000
     },
     "kylen granson": {
      "name": "Kylen Granson",
@@ -17133,7 +17133,7 @@
     },
     "julius chestnut": {
      "name": "Julius Chestnut",
-     "FD": 4000
+     "FD": 4500
     }
    }
   },
@@ -17340,7 +17340,7 @@
    }
   },
   "291082": {
-   "ts": "2026-12-31T01:47:54.567410-05:00",
+   "ts": "2026-12-31T05:17:47.784824-05:00",
    "odds": {
     "jahmyr gibbs": {
      "name": "Jahmyr Gibbs",
