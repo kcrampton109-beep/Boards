@@ -23002,5 +23002,28 @@
   "grp": "FBS",
   "limit": null,
   "status": "open"
+ },
+ {
+  "id": "401874430|spread|away|m",
+  "base": "401874430|spread|away|m",
+  "flagged": "2026-12-31T08:37-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874430,
+  "matchup": "USC vs Ole Miss",
+  "kickoff": "2026-12-31 15:45:00-05:00",
+  "tier": "LEAN",
+  "market": "spread",
+  "side": "away",
+  "pick": "USC +4",
+  "book": "DK",
+  "line": 4.0,
+  "odds": -112.0,
+  "stake": 0.5,
+  "edge": 5.3,
+  "model": -1.3,
+  "grp": "FBS",
+  "limit": 4.0,
+  "status": "open"
  }
 ]
