@@ -72658,5 +72658,31 @@
   "bets": 262,
   "moved": 1.0,
   "mins": 528
+ },
+ {
+  "id": "401920582|spread|269",
+  "base": "401920582|spread|269",
+  "flagged": "2026-12-31T08:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401920582,
+  "matchup": "Marquette @ Creighton",
+  "kickoff": "2026-12-31T17:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 269,
+  "pick": "Marquette +2.5",
+  "book": "DK",
+  "line": 2.5,
+  "odds": -113.0,
+  "stake": 1.0,
+  "edge": 3.1,
+  "model": 0.6,
+  "opener": -2.0,
+  "grp": "power 6",
+  "limit": 2.5,
+  "status": "open",
+  "gap_open": -1.4
  }
 ]
