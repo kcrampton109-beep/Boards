@@ -72494,14 +72494,18 @@
   "opener": 15.5,
   "grp": "mid-major",
   "limit": 13.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 66,
   "bets": 287,
   "moved": 2.0,
-  "mins": 677
+  "mins": 677,
+  "close": 13.5,
+  "clv": 0.0,
+  "units": 0.49,
+  "final": "UL Monroe 61 - Old Dominion 68"
  },
  {
   "id": "rlm|401905215|spread|2097",
@@ -72558,14 +72562,18 @@
   "opener": 7.5,
   "grp": "low-major",
   "limit": 6.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 67,
   "money": 70,
   "bets": 262,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": 6.0,
+  "clv": 0.5,
+  "units": 0.49,
+  "final": "North Carolina A&T 74 - Elon 65"
  },
  {
   "id": "rlm|401911957|spread|2653",
@@ -72716,8 +72724,12 @@
   "opener": 139.5,
   "grp": "mid-major",
   "limit": 138.0,
-  "status": "open",
-  "gap_open": 4.5
+  "status": "L",
+  "gap_open": 4.5,
+  "close": 139.0,
+  "clv": 1.5,
+  "units": -1.0,
+  "final": "UL Monroe 61 - Old Dominion 68"
  },
  {
   "id": "401905214|spread|2210",
@@ -72742,8 +72754,12 @@
   "opener": -7.5,
   "grp": "low-major",
   "limit": -5.5,
-  "status": "open",
-  "gap_open": 1.3
+  "status": "L",
+  "gap_open": 1.3,
+  "close": -6.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "North Carolina A&T 74 - Elon 65"
  },
  {
   "id": "rlm|401917911|spread|2698",
@@ -72800,14 +72816,18 @@
   "opener": 7.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 74,
   "bets": 454,
   "moved": 1.0,
-  "mins": 257
+  "mins": 257,
+  "close": -2.5,
+  "clv": 10.0,
+  "units": 0.435,
+  "final": "Florida Gulf Coast 67 - Central Arkansas 64"
  },
  {
   "id": "401917911|spread|288",
@@ -72952,8 +72972,12 @@
   "opener": 6.5,
   "grp": "mid-major",
   "limit": 8.5,
-  "status": "open",
-  "gap_open": 1.1
+  "status": "L",
+  "gap_open": 1.1,
+  "close": 7.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Austin Peay 70 - Queens University 86"
  },
  {
   "id": "rlm|401905215|spread|2097|RLM_80",
@@ -73010,14 +73034,18 @@
   "opener": 5.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 74,
   "money": 74,
   "bets": 848,
   "moved": 1.0,
-  "mins": 77
+  "mins": 77,
+  "close": 4.5,
+  "clv": 0.0,
+  "units": 0.49,
+  "final": "North Alabama 73 - Bellarmine 63"
  },
  {
   "id": "rlm|401905605|spread|98",
