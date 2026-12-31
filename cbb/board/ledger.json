@@ -72638,14 +72638,18 @@
   "opener": 4.5,
   "grp": "mid-major",
   "limit": 3.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 66,
   "money": 36,
   "bets": 267,
   "moved": 1.0,
-  "mins": 408
+  "mins": 408,
+  "close": 3.5,
+  "clv": 0.0,
+  "units": 0.463,
+  "final": "Jacksonville 76 - UT Arlington 65"
  },
  {
   "id": "rlm|401913426|spread|253",
@@ -72788,14 +72792,18 @@
   "opener": 6.5,
   "grp": "mid-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 70,
   "money": 44,
   "bets": 313,
   "moved": 1.0,
-  "mins": 348
+  "mins": 348,
+  "close": 10.5,
+  "clv": -5.0,
+  "units": -0.5,
+  "final": "West Georgia 74 - Lipscomb 83"
  },
  {
   "id": "rlm|401917947|spread|526",
@@ -72856,8 +72864,12 @@
   "opener": -6.5,
   "grp": "mid-major",
   "limit": -4.5,
-  "status": "open",
-  "gap_open": 1.4
+  "status": "W",
+  "gap_open": 1.4,
+  "close": -10.5,
+  "clv": 6.0,
+  "units": 0.847,
+  "final": "West Georgia 74 - Lipscomb 83"
  },
  {
   "id": "rlm|401905606|spread|2623",
