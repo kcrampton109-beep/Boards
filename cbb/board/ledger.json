@@ -73228,5 +73228,31 @@
   "clv": 0.5,
   "units": -1.0,
   "final": "Portland State 74 - Montana State 79"
+ },
+ {
+  "id": "401920583|total|over",
+  "base": "401920583|total|over",
+  "flagged": "2026-12-31T18:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401920583,
+  "matchup": "UConn @ Butler",
+  "kickoff": "2026-12-31T19:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 142.5",
+  "book": "FD",
+  "line": 142.5,
+  "odds": -115.0,
+  "stake": 1.0,
+  "edge": 5.7,
+  "model": 148.2,
+  "opener": 148.5,
+  "grp": "power 6",
+  "limit": 143.0,
+  "status": "open",
+  "gap_open": -0.3
  }
 ]
