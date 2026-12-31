@@ -229,16 +229,6 @@
   "close_spread": -23.5,
   "close_total": 146.0
  },
- "401920899": {
-  "away": "Colorado State",
-  "home": "Wisconsin",
-  "away_pts": 61,
-  "home_pts": 69,
-  "away_eid": 36,
-  "home_eid": 275,
-  "close_spread": -11.0,
-  "close_total": 148.5
- },
  "401921891": {
   "away": "Oregon",
   "home": "Ohio State",
@@ -278,5 +268,25 @@
   "home_eid": 2168,
   "close_spread": -9.5,
   "close_total": 143.0
+ },
+ "401922245": {
+  "away": "Stetson",
+  "home": "Little Rock",
+  "away_pts": 88,
+  "home_pts": 90,
+  "away_eid": 56,
+  "home_eid": 2031,
+  "close_spread": -7.5,
+  "close_total": 158.0
+ },
+ "401920899": {
+  "away": "Colorado State",
+  "home": "Wisconsin",
+  "away_pts": 61,
+  "home_pts": 69,
+  "away_eid": 36,
+  "home_eid": 275,
+  "close_spread": -11.0,
+  "close_total": 148.5
  }
 }

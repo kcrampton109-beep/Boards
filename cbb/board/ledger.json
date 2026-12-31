@@ -72004,14 +72004,18 @@
   "opener": -7.5,
   "grp": "mid-major",
   "limit": -8.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 97,
   "money": 96,
   "bets": 767,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": -7.5,
+  "clv": -1.0,
+  "units": -3.0,
+  "final": "Stetson 88 - Little Rock 90"
  },
  {
   "id": "401927339|spread|139",
@@ -72318,8 +72322,12 @@
   "opener": 147.5,
   "grp": "power 6",
   "limit": 145.5,
-  "status": "open",
-  "gap_open": 3.2
+  "status": "W",
+  "gap_open": 3.2,
+  "close": 145.5,
+  "clv": 0.0,
+  "units": 0.87,
+  "final": "Louisville 84 - Virginia Tech 80"
  },
  {
   "id": "rlm|401911563|spread|2815",
@@ -72388,5 +72396,31 @@
   "clv": 1.0,
   "units": 0.455,
   "final": "St. John's 58 - Providence 79"
+ },
+ {
+  "id": "401913430|spread|2692",
+  "base": "401913430|spread|2692",
+  "flagged": "2026-12-30T22:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401913430,
+  "matchup": "Northern Arizona @ Weber State",
+  "kickoff": "2026-12-31T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2692,
+  "pick": "Weber State +4.5",
+  "book": "FD",
+  "line": 4.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.9,
+  "model": -0.6,
+  "opener": 3.5,
+  "grp": "low-major",
+  "limit": 4.0,
+  "status": "open",
+  "gap_open": 2.9
  }
 ]
