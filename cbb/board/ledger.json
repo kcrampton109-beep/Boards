@@ -70964,8 +70964,12 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": 1.0,
-  "status": "open",
-  "gap_open": 3.5
+  "status": "L",
+  "gap_open": 3.5,
+  "close": -1.5,
+  "clv": 3.0,
+  "units": -1.0,
+  "final": "East Tennessee State 82 - Mercer 80"
  },
  {
   "id": "rlm|401922523|spread|82",
@@ -71804,14 +71808,18 @@
   "opener": -1.5,
   "grp": "power 6",
   "limit": -2.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 54,
   "bets": 1241,
   "moved": 1.0,
-  "mins": 617
+  "mins": 617,
+  "close": -2.5,
+  "clv": 0.0,
+  "units": 0.459,
+  "final": "USC 76 - Purdue 81"
  },
  {
   "id": "rlm|401911577|spread|2413",
@@ -71904,14 +71912,18 @@
   "opener": 7.5,
   "grp": "low-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 89,
   "money": 94,
   "bets": 272,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": 6.5,
+  "clv": 1.0,
+  "units": 1.667,
+  "final": "Furman 83 - VMI 78"
  },
  {
   "id": "rlm|401921248|spread|322",
@@ -72090,14 +72102,18 @@
   "opener": 1.5,
   "grp": "low-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 63,
   "bets": 1514,
   "moved": 3.0,
-  "mins": 197
+  "mins": 197,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": -0.5,
+  "final": "East Tennessee State 82 - Mercer 80"
  },
  {
   "id": "401924727|spread|172",
