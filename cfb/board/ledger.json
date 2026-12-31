@@ -22870,7 +22870,11 @@
   "model": -1.2,
   "grp": "FBS",
   "limit": 4.0,
-  "status": "open"
+  "status": "W",
+  "clv": 1.5,
+  "close": 2.5,
+  "units": 0.463,
+  "final": "Penn State 27 - Kentucky 20"
  },
  {
   "id": "401874423|spread|home|m",
