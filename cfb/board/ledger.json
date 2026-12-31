@@ -23025,5 +23025,28 @@
   "grp": "FBS",
   "limit": 4.0,
   "status": "open"
+ },
+ {
+  "id": "401874430|total|under|m",
+  "base": "401874430|total|under|m",
+  "flagged": "2026-12-31T15:07-05:00",
+  "season": 2026,
+  "week": 1,
+  "game_id": 401874430,
+  "matchup": "USC vs Ole Miss",
+  "kickoff": "2026-12-31 15:45:00-05:00",
+  "tier": "RESEARCH",
+  "market": "total",
+  "side": "under",
+  "pick": "Under 71.5",
+  "book": "DK",
+  "line": 71.5,
+  "odds": -108.0,
+  "stake": 1.0,
+  "edge": 9.6,
+  "model": 61.9,
+  "grp": "FBS",
+  "limit": null,
+  "status": "open"
  }
 ]
