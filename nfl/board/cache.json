@@ -1079,6 +1079,15 @@
     "temp": 56.0,
     "precip": 87
    }
+  },
+  "2026_17_DEN_NE": {
+   "ts": "2026-12-30T20:47:49.717722-05:00",
+   "wx": {
+    "wind": 8.8,
+    "gust": 26.6,
+    "temp": 29.0,
+    "precip": 1
+   }
   }
  },
  "props": {
@@ -16706,7 +16715,7 @@
    }
   },
   "291074": {
-   "ts": "2026-12-30T17:18:11.136715-05:00",
+   "ts": "2026-12-30T20:47:49.717722-05:00",
    "odds": {
     "bijan robinson": {
      "name": "Bijan Robinson",
@@ -16738,7 +16747,7 @@
     },
     "jordyn tyson": {
      "name": "Jordyn Tyson",
-     "FD": 270
+     "FD": 280
     },
     "jahan dotson": {
      "name": "Jahan Dotson",
@@ -16754,7 +16763,7 @@
     },
     "devaughn vele": {
      "name": "Devaughn Vele",
-     "FD": 440
+     "FD": 430
     },
     "spencer rattler": {
      "name": "Spencer Rattler",
