@@ -71654,14 +71654,18 @@
   "opener": -19.5,
   "grp": "power 6",
   "limit": -20.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 75,
   "money": 74,
   "bets": 333,
   "moved": 1.0,
-  "mins": 1007
+  "mins": 1007,
+  "close": -21.0,
+  "clv": 0.5,
+  "units": -0.5,
+  "final": "Duke 80 - Georgia Tech 60"
  },
  {
   "id": "401925736|total|under",
@@ -71752,14 +71756,18 @@
   "opener": -9.5,
   "grp": "power 6",
   "limit": -10.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 3.0,
   "signal": "rlm",
   "tix": 91,
   "money": 88,
   "bets": 353,
   "moved": 1.0,
-  "mins": 917
+  "mins": 917,
+  "close": -11.0,
+  "clv": 0.5,
+  "units": -3.0,
+  "final": "Colorado State 61 - Wisconsin 69"
  },
  {
   "id": "rlm|401927337|spread|2603",
