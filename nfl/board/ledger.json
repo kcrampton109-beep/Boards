@@ -20006,5 +20006,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_WAS_JAX:RLM:spread:away",
+  "tier": "RLM",
+  "market": "spread",
+  "side": "away",
+  "team": "WAS",
+  "pid": null,
+  "game_id": "2026_17_WAS_JAX",
+  "week": 17,
+  "matchup": "WAS @ JAX",
+  "kickoff": "Sat Jan 2, 4:30 PM ET",
+  "pick": "WAS +6.5",
+  "line": 6.5,
+  "odds": -109,
+  "book": "DK",
+  "stake": 1.0,
+  "edge": null,
+  "note": "57% of bets on JAX, line moved -7.5 \u2192 -6.5",
+  "limit": null,
+  "model_line": -8.8,
+  "flagged": "2026-12-31T10:47:38.700690-05:00",
+  "kickoff_iso": "2027-01-02T16:30:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
