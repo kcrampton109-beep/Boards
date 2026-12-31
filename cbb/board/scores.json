@@ -229,16 +229,6 @@
   "close_spread": -23.5,
   "close_total": 146.0
  },
- "401927336": {
-  "away": "La Salle",
-  "home": "Dayton",
-  "away_pts": 66,
-  "home_pts": 81,
-  "away_eid": 2325,
-  "home_eid": 2168,
-  "close_spread": -9.5,
-  "close_total": 143.0
- },
  "401921891": {
   "away": "Oregon",
   "home": "Ohio State",
@@ -268,5 +258,15 @@
   "home_eid": 2603,
   "close_spread": -6.5,
   "close_total": 143.5
+ },
+ "401927336": {
+  "away": "La Salle",
+  "home": "Dayton",
+  "away_pts": 66,
+  "home_pts": 81,
+  "away_eid": 2325,
+  "home_eid": 2168,
+  "close_spread": -9.5,
+  "close_total": 143.0
  }
 }

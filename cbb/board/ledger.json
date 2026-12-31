@@ -72028,8 +72028,12 @@
   "opener": -5.5,
   "grp": "mid-major",
   "limit": -4.5,
-  "status": "open",
-  "gap_open": 2.1
+  "status": "L",
+  "gap_open": 2.1,
+  "close": -5.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Saint Louis 82 - Fordham 91"
  },
  {
   "id": "401911067|total|under",
@@ -72238,14 +72242,18 @@
   "opener": 5.5,
   "grp": "mid-major",
   "limit": 4.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 76,
   "money": 61,
   "bets": 1312,
   "moved": 1.0,
-  "mins": 167
+  "mins": 167,
+  "close": 4.0,
+  "clv": 0.5,
+  "units": 0.435,
+  "final": "Tulane 81 - UAB 80"
  },
  {
   "id": "rlm|401927335|spread|45",
