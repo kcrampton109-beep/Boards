@@ -72458,14 +72458,18 @@
   "opener": 8.5,
   "grp": "mid-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 69,
   "money": 50,
   "bets": 262,
   "moved": 1.0,
-  "mins": 648
+  "mins": 648,
+  "close": 6.5,
+  "clv": 1.0,
+  "units": -0.5,
+  "final": "Southern Miss 64 - Georgia State 82"
  },
  {
   "id": "rlm|401911963|spread|2433",
@@ -72586,14 +72590,18 @@
   "opener": 9.5,
   "grp": "mid-major",
   "limit": 8.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 63,
   "bets": 641,
   "moved": 1.0,
-  "mins": 437
+  "mins": 437,
+  "close": 8.5,
+  "clv": 0.0,
+  "units": 0.476,
+  "final": "Troy 85 - App State 75"
  },
  {
   "id": "rlm|401920885|spread|294",
@@ -72908,14 +72916,18 @@
   "opener": 8.5,
   "grp": "low-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 66,
   "bets": 1373,
   "moved": 1.0,
-  "mins": 137
+  "mins": 137,
+  "close": 7.5,
+  "clv": 0.0,
+  "units": 0.476,
+  "final": "Monmouth 54 - Stony Brook 56"
  },
  {
   "id": "401917960|spread|2046",
