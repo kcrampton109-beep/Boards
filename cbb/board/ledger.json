@@ -72530,14 +72530,18 @@
   "opener": 9.5,
   "grp": "low-major",
   "limit": 8.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 65,
   "money": 43,
   "bets": 560,
   "moved": 1.0,
-  "mins": 557
+  "mins": 557,
+  "close": 6.5,
+  "clv": 2.0,
+  "units": 0.455,
+  "final": "Campbell 78 - UNC Wilmington 85"
  },
  {
   "id": "rlm|401905214|spread|2448",
@@ -72824,8 +72828,8 @@
   "bets": 454,
   "moved": 1.0,
   "mins": 257,
-  "close": -2.5,
-  "clv": 10.0,
+  "close": 7.5,
+  "clv": 0.0,
   "units": 0.435,
   "final": "Florida Gulf Coast 67 - Central Arkansas 64"
  },
@@ -73002,14 +73006,18 @@
   "opener": 9.5,
   "grp": "low-major",
   "limit": 7.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 80,
   "money": 71,
   "bets": 1575,
   "moved": 2.0,
-  "mins": 137
+  "mins": 137,
+  "close": 6.5,
+  "clv": 1.0,
+  "units": 1.471,
+  "final": "Campbell 78 - UNC Wilmington 85"
  },
  {
   "id": "rlm|401921113|spread|2453",
