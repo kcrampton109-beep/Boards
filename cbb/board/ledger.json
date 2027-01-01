@@ -72678,14 +72678,18 @@
   "opener": 6.5,
   "grp": "low-major",
   "limit": 5.5,
-  "status": "open",
+  "status": "L",
   "total_stake": 2.0,
   "signal": "rlm",
   "tix": 89,
   "money": 77,
   "bets": 262,
   "moved": 1.0,
-  "mins": 528
+  "mins": 528,
+  "close": 8.5,
+  "clv": -3.0,
+  "units": -2.0,
+  "final": "Southern Utah 84 - Eastern Washington 93"
  },
  {
   "id": "401920582|spread|269",
