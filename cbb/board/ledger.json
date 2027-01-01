@@ -72170,8 +72170,12 @@
   "opener": 33.5,
   "grp": "mid-major",
   "limit": 31.5,
-  "status": "open",
-  "gap_open": 6.0
+  "status": "L",
+  "gap_open": 6.0,
+  "close": 32.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Cornell 66 - Gonzaga 112"
  },
  {
   "id": "401911711|total|under",
