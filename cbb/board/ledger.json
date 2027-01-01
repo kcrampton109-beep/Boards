@@ -73306,8 +73306,12 @@
   "opener": 162.5,
   "grp": "low-major",
   "limit": 163.5,
-  "status": "open",
-  "gap_open": 4.4
+  "status": "W",
+  "gap_open": 4.4,
+  "close": 165.5,
+  "clv": -2.0,
+  "units": 0.885,
+  "final": "Iona 71 - Siena 84"
  },
  {
   "id": "401924033|total|over",
@@ -73546,5 +73550,31 @@
   "limit": 8.5,
   "status": "open",
   "gap_open": 4.2
+ },
+ {
+  "id": "401918104|total|over",
+  "base": "401918104|total|over",
+  "flagged": "2027-01-01T17:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401918104,
+  "matchup": "Clemson @ NC State",
+  "kickoff": "2027-01-02T13:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "over",
+  "team_eid": null,
+  "pick": "Over 137.5",
+  "book": "MGM",
+  "line": 137.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 5.0,
+  "model": 142.5,
+  "opener": 140.5,
+  "grp": "power 6",
+  "limit": 137.5,
+  "status": "open",
+  "gap_open": 2.0
  }
 ]
