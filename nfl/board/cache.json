@@ -1009,81 +1009,81 @@
    }
   },
   "2026_17_BUF_MIA": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 10.3,
+    "wind": 9.1,
     "gust": 10.7,
     "temp": 74.0,
     "precip": 2
    }
   },
   "2026_17_IND_CLE": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 5.7,
+    "wind": 6.0,
     "gust": 9.8,
     "temp": 42.0,
     "precip": 0
    }
   },
   "2026_17_LA_TB": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 7.5,
+    "wind": 8.1,
     "gust": 9.2,
-    "temp": 70.0,
+    "temp": 69.0,
     "precip": 0
    }
   },
   "2026_17_MIN_NYJ": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 12.2,
+    "wind": 12.8,
     "gust": 17.2,
     "temp": 41.0,
     "precip": 0
    }
   },
   "2026_17_PIT_TEN": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 7.6,
+    "wind": 7.7,
     "gust": 12.3,
-    "temp": 59.0,
+    "temp": 58.0,
     "precip": 7
    }
   },
   "2026_17_SEA_CAR": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 4.7,
+    "wind": 4.9,
     "gust": 6.9,
     "temp": 48.0,
     "precip": 0
    }
   },
   "2026_17_DET_CHI": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 11.6,
+    "wind": 12.2,
     "gust": 32.9,
     "temp": 42.0,
     "precip": 0
    }
   },
   "2026_17_PHI_SF": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 10.5,
+    "wind": 6.9,
     "gust": 24.2,
-    "temp": 56.0,
+    "temp": 53.0,
     "precip": 70
    }
   },
   "2026_17_DEN_NE": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "wx": {
-    "wind": 7.7,
+    "wind": 6.7,
     "gust": 24.8,
     "temp": 30.0,
     "precip": 0
@@ -16796,7 +16796,7 @@
    }
   },
   "291074": {
-   "ts": "2027-01-01T05:17:39.465604-05:00",
+   "ts": "2027-01-01T08:17:54.471957-05:00",
    "odds": {
     "bijan robinson": {
      "name": "Bijan Robinson",
@@ -16820,7 +16820,7 @@
     },
     "juwan johnson": {
      "name": "Juwan Johnson",
-     "FD": 260
+     "FD": 250
     },
     "jordyn tyson": {
      "name": "Jordyn Tyson",
@@ -16836,7 +16836,7 @@
     },
     "jahan dotson": {
      "name": "Jahan Dotson",
-     "FD": 380
+     "FD": 370
     },
     "devaughn vele": {
      "name": "Devaughn Vele",
@@ -16876,11 +16876,11 @@
     },
     "chris blair": {
      "name": "Chris Blair",
-     "FD": 1200
+     "FD": 1300
     },
     "oscar delp": {
      "name": "Oscar Delp",
-     "FD": 2000
+     "FD": 1900
     },
     "jamarion miller": {
      "name": "Jamarion Miller",
@@ -16890,37 +16890,37 @@
      "name": "Khalil Herbert",
      "FD": 2200
     },
+    "bryce lance": {
+     "name": "Bryce Lance",
+     "FD": 2500
+    },
+    "barion brown": {
+     "name": "Barion Brown",
+     "FD": 2500
+    },
     "nick muse": {
      "name": "Nick Muse",
-     "FD": 2500
+     "FD": 2700
     },
     "austin hooper": {
      "name": "Austin Hooper",
-     "FD": 2500
-    },
-    "zamir white": {
-     "name": "Zamir White",
      "FD": 2700
     },
     "jalen moreno-cropper": {
      "name": "Jalen Moreno-Cropper",
      "FD": 2700
     },
-    "bryce lance": {
-     "name": "Bryce Lance",
-     "FD": 2700
+    "olamide zaccheaus": {
+     "name": "Olamide Zaccheaus",
+     "FD": 3000
     },
-    "barion brown": {
-     "name": "Barion Brown",
-     "FD": 2700
+    "zamir white": {
+     "name": "Zamir White",
+     "FD": 3000
     },
     "cedric tillman": {
      "name": "Cedric Tillman",
      "FD": 3000
-    },
-    "olamide zaccheaus": {
-     "name": "Olamide Zaccheaus",
-     "FD": 3300
     }
    }
   },
