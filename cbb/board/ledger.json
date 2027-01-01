@@ -72200,8 +72200,12 @@
   "opener": 150.5,
   "grp": "low-major",
   "limit": 152.5,
-  "status": "open",
-  "gap_open": 4.3
+  "status": "W",
+  "gap_open": 4.3,
+  "close": 150.5,
+  "clv": 2.0,
+  "units": 0.962,
+  "final": "Tennessee State 80 - Southern Indiana 67"
  },
  {
   "id": "rlm|401927336|spread|2325",
