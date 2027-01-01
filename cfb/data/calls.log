@@ -980,3 +980,7 @@
 2027-01-01 00:37:50	200	994	/lines	{'year': 2026, 'seasonType': 'both'}
 2027-01-01 00:37:57	200	993	/stats/game/advanced	{'year': 2026, 'seasonType': 'both', 'excludeGarbageTime': 'true'}
 2027-01-01 00:38:03	200	992	/drives	{'year': 2026, 'seasonType': 'both'}
+2027-01-01 17:07:49	200	991	/games	{'year': 2026, 'seasonType': 'both'}
+2027-01-01 17:07:50	200	990	/lines	{'year': 2026, 'seasonType': 'both'}
+2027-01-01 17:08:01	200	989	/stats/game/advanced	{'year': 2026, 'seasonType': 'both', 'excludeGarbageTime': 'true'}
+2027-01-01 17:08:10	200	988	/drives	{'year': 2026, 'seasonType': 'both'}
