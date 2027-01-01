@@ -20174,5 +20174,33 @@
   "close": null,
   "clv": null,
   "final": null
+ },
+ {
+  "id": "2026_17_NYG_DAL:TD:td:00-0037120",
+  "tier": "TD",
+  "market": "td",
+  "side": null,
+  "team": "DAL",
+  "pid": "00-0037120",
+  "game_id": "2026_17_NYG_DAL",
+  "week": 17,
+  "matchup": "NYG @ DAL",
+  "kickoff": "Sun Jan 3, 1:00 PM ET",
+  "pick": "Tyler Goodson anytime TD",
+  "line": null,
+  "odds": 550,
+  "book": "FD",
+  "stake": 1.0,
+  "edge": 0.052,
+  "note": "model 21% vs FD 15%",
+  "limit": null,
+  "model_line": -2.7,
+  "flagged": "2027-01-01T12:47:38.013334-05:00",
+  "kickoff_iso": "2027-01-03T13:00:00-05:00",
+  "status": "open",
+  "units": null,
+  "close": null,
+  "clv": null,
+  "final": null
  }
 ]
