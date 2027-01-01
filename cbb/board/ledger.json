@@ -72944,8 +72944,8 @@
   "limit": 1.0,
   "status": "L",
   "gap_open": 0.6,
-  "close": 1.0,
-  "clv": 0.5,
+  "close": -1.5,
+  "clv": 3.0,
   "units": -1.0,
   "final": "Cal Poly 73 - UC Riverside 70"
  },
@@ -73110,14 +73110,18 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": -1.5,
-  "status": "open",
+  "status": "W",
   "total_stake": 0.5,
   "signal": "rlm",
   "tix": 72,
   "money": 68,
   "bets": 1292,
   "moved": 1.0,
-  "mins": 317
+  "mins": 317,
+  "close": -1.5,
+  "clv": 0.0,
+  "units": 0.417,
+  "final": "Western Kentucky 65 - Kennesaw State 61"
  },
  {
   "id": "rlm|401911959|spread|309",
