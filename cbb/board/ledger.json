@@ -73658,5 +73658,31 @@
   "limit": 148.0,
   "status": "open",
   "gap_open": 3.0
+ },
+ {
+  "id": "401911840|spread|2535",
+  "base": "401911840|spread|2535",
+  "flagged": "2027-01-01T18:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401911840,
+  "matchup": "East Tennessee State @ Samford",
+  "kickoff": "2027-01-02T17:00:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2535,
+  "pick": "Samford +1.5",
+  "book": "FD",
+  "line": 1.5,
+  "odds": -122.0,
+  "stake": 1.0,
+  "edge": 3.6,
+  "model": 2.1,
+  "opener": 1.5,
+  "grp": "low-major",
+  "limit": 1.0,
+  "status": "open",
+  "gap_open": 3.6
  }
 ]
