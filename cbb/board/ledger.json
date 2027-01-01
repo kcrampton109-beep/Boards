@@ -72686,8 +72686,8 @@
   "bets": 262,
   "moved": 1.0,
   "mins": 528,
-  "close": 8.5,
-  "clv": -3.0,
+  "close": 5.5,
+  "clv": 0.0,
   "units": -2.0,
   "final": "Southern Utah 84 - Eastern Washington 93"
  },
@@ -72714,8 +72714,12 @@
   "opener": -2.0,
   "grp": "power 6",
   "limit": 2.5,
-  "status": "open",
-  "gap_open": -1.4
+  "status": "L",
+  "gap_open": -1.4,
+  "close": 1.5,
+  "clv": 1.0,
+  "units": -1.0,
+  "final": "Marquette 81 - Creighton 91"
  },
  {
   "id": "401911963|total|over",
@@ -72938,8 +72942,12 @@
   "opener": -1.5,
   "grp": "mid-major",
   "limit": 1.0,
-  "status": "open",
-  "gap_open": 0.6
+  "status": "L",
+  "gap_open": 0.6,
+  "close": 1.0,
+  "clv": 0.5,
+  "units": -1.0,
+  "final": "Cal Poly 73 - UC Riverside 70"
  },
  {
   "id": "rlm|401905212|spread|2405",
