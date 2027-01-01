@@ -73270,5 +73270,31 @@
   "limit": 143.0,
   "status": "open",
   "gap_open": -0.3
+ },
+ {
+  "id": "401921197|total|under",
+  "base": "401921197|total|under",
+  "flagged": "2026-12-31T21:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401921197,
+  "matchup": "Iona @ Siena",
+  "kickoff": "2027-01-01T15:00:00-05:00",
+  "tier": "LATE",
+  "market": "total",
+  "side": "under",
+  "team_eid": null,
+  "pick": "Under 163.5",
+  "book": "DK",
+  "line": 163.5,
+  "odds": -113.0,
+  "stake": 1.0,
+  "edge": 5.4,
+  "model": 158.1,
+  "opener": 162.5,
+  "grp": "low-major",
+  "limit": 163.5,
+  "status": "open",
+  "gap_open": 4.4
  }
 ]
