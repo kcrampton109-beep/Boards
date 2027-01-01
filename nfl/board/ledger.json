@@ -19609,11 +19609,11 @@
   "model_line": -6.7,
   "flagged": "2026-12-28T11:47:52.879425-05:00",
   "kickoff_iso": "2026-12-31T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.87,
+  "close": 51.5,
+  "clv": -0.0,
+  "final": "BAL 30 - CIN 37"
  },
  {
   "id": "2026_17_LV_ARI:RLM:total:over",
@@ -19861,11 +19861,11 @@
   "model_line": -6.8,
   "flagged": "2026-12-29T16:02:50.575565-05:00",
   "kickoff_iso": "2026-12-31T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 0.46,
+  "close": 10.5,
+  "clv": -1.0,
+  "final": "BAL 30 - CIN 37"
  },
  {
   "id": "2026_17_BAL_CIN:STRONG:spread:away",
@@ -19889,11 +19889,11 @@
   "model_line": -6.8,
   "flagged": "2026-12-29T16:17:44.323806-05:00",
   "kickoff_iso": "2026-12-31T20:15:00-05:00",
-  "status": "open",
-  "units": null,
-  "close": null,
-  "clv": null,
-  "final": null
+  "status": "W",
+  "units": 1.36,
+  "close": 10.5,
+  "clv": 0.5,
+  "final": "BAL 30 - CIN 37"
  },
  {
   "id": "2026_17_IND_CLE:TD:td:00-0040466",
