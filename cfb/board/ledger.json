@@ -22292,7 +22292,11 @@
   "model": 51.1,
   "grp": "FBS",
   "limit": null,
-  "status": "open"
+  "status": "W",
+  "clv": 4.0,
+  "close": 45.5,
+  "units": 0.446,
+  "final": "Baylor 28 - Missouri 31"
  },
  {
   "id": "401934111|spread|away|m",
