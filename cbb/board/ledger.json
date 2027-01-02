@@ -74334,5 +74334,31 @@
   "limit": 11.0,
   "status": "open",
   "gap_open": 1.7
+ },
+ {
+  "id": "401913273|spread|2349",
+  "base": "401913273|spread|2349",
+  "flagged": "2027-01-02T03:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401913273,
+  "matchup": "New Hampshire @ UMass Lowell",
+  "kickoff": "2027-01-02T12:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2349,
+  "pick": "UMass Lowell -4.5",
+  "book": "MGM",
+  "line": -4.5,
+  "odds": -105.0,
+  "stake": 1.0,
+  "edge": 4.0,
+  "model": 8.5,
+  "opener": -10.5,
+  "grp": "low-major",
+  "limit": -4.5,
+  "status": "open",
+  "gap_open": -2.0
  }
 ]
