@@ -73370,8 +73370,12 @@
   "opener": 165.5,
   "grp": "low-major",
   "limit": 165.5,
-  "status": "open",
-  "gap_open": 5.2
+  "status": "W",
+  "gap_open": 5.2,
+  "close": 162.5,
+  "clv": 3.0,
+  "units": 0.909,
+  "final": "Charleston Southern 75 - Longwood 71"
  },
  {
   "id": "401922770|spread|252",
