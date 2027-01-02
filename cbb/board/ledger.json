@@ -74218,5 +74218,31 @@
   "limit": 13.5,
   "status": "open",
   "gap_open": 2.1
+ },
+ {
+  "id": "401925645|spread|2010",
+  "base": "401925645|spread|2010",
+  "flagged": "2027-01-01T23:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401925645,
+  "matchup": "Arkansas-Pine Bluff @ Alabama A&M",
+  "kickoff": "2027-01-02T17:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2010,
+  "pick": "Alabama A&M -12.5",
+  "book": "DK",
+  "line": -12.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 4.1,
+  "model": 16.6,
+  "opener": -14.5,
+  "grp": "low-major",
+  "limit": -12.5,
+  "status": "open",
+  "gap_open": 2.1
  }
 ]
