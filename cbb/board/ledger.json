@@ -74114,5 +74114,31 @@
   "limit": 162.5,
   "status": "open",
   "gap_open": 5.1
+ },
+ {
+  "id": "401922528|spread|2460",
+  "base": "401922528|spread|2460",
+  "flagged": "2027-01-01T22:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401922528,
+  "matchup": "Evansville @ Northern Iowa",
+  "kickoff": "2027-01-02T14:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 2460,
+  "pick": "Northern Iowa -4.5",
+  "book": "FD",
+  "line": -4.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": 7.8,
+  "opener": -5.5,
+  "grp": "mid-major",
+  "limit": -4.5,
+  "status": "open",
+  "gap_open": 2.3
  }
 ]
