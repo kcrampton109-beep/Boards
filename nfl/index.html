@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NFL picks</title>
+<!-- The boards share one page now (site/index.html). This keeps the alert links and old bookmarks (/nfl/, /nfl/#tab) working. -->
+<script>location.replace("../#nfl/" + (location.hash.slice(1).split(/[-/]/)[0] || "picks"));</script>
+<p><a href="../#nfl/picks">NFL picks</a></p>
+</html>
