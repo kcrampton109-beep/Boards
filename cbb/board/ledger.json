@@ -74308,5 +74308,31 @@
   "bets": 1923,
   "moved": 1.0,
   "mins": 872
+ },
+ {
+  "id": "401905611|spread|2623",
+  "base": "401905611|spread|2623",
+  "flagged": "2027-01-02T02:42-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401905611,
+  "matchup": "Missouri State @ New Mexico State",
+  "kickoff": "2027-01-02T16:00:00-05:00",
+  "tier": "LATE",
+  "market": "spread",
+  "side": "away",
+  "team_eid": 2623,
+  "pick": "Missouri State +11.5",
+  "book": "FD",
+  "line": 11.5,
+  "odds": -110.0,
+  "stake": 1.0,
+  "edge": 3.7,
+  "model": -7.8,
+  "opener": 9.5,
+  "grp": "mid-major",
+  "limit": 11.0,
+  "status": "open",
+  "gap_open": 1.7
  }
 ]
