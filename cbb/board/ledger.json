@@ -73770,5 +73770,31 @@
   "limit": 144.5,
   "status": "open",
   "gap_open": 7.3
+ },
+ {
+  "id": "401927219|spread|227",
+  "base": "401927219|spread|227",
+  "flagged": "2027-01-01T20:12-05:00",
+  "season": 2026,
+  "week": 9,
+  "game_id": 401927219,
+  "matchup": "George Mason @ Rhode Island",
+  "kickoff": "2027-01-02T16:30:00-05:00",
+  "tier": "SPREAD_LEAN",
+  "market": "spread",
+  "side": "home",
+  "team_eid": 227,
+  "pick": "Rhode Island +4.5",
+  "book": "FD",
+  "line": 4.5,
+  "odds": -120.0,
+  "stake": 1.0,
+  "edge": 3.3,
+  "model": -1.2,
+  "opener": 4.5,
+  "grp": "mid-major",
+  "limit": 4.5,
+  "status": "open",
+  "gap_open": 3.3
  }
 ]
